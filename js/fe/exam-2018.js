@@ -139,9 +139,18 @@ const _FE_EX = { "FE-2018": FE18 };
 const _FE_SRC = {}; // nota sobre el origen de la clave de cada examen
 const _FE_KEYBY = {}; // "doc" = respuestas marcadas en el documento original; por defecto, propuesta razonada
 const _FE_SEC = { "FE-2018": ["gen-intro", "gen-intro", "gen-intro", "gen-intro", "fis-reacciones", "fis-reactores", "fis-reactores", "fis-fisica", "fis-residuos", "fis-fisica", "fis-fisica", "fis-reacciones", "fus-magnetico", "fus-inercial", "fus-magnetico", "fus-termo", "fus-retos", "fus-iter", "fus-termo", "fus-magnetico", "sol-termoelectrica", "sol-concentracion", "sol-termoelectrica", "sol-colector", "sol-colector", "sol-curvaiv", "sol-concentracion", "sol-celula", "eol-aerogen", "eol-ventajas", "eol-futuro", "eol-recurso", "eol-recurso", "eol-principio", "eol-aerogen", "eol-aerogen", "gen-sistema", "gen-sistema", "gen-sistema", "gen-sistema"] };
+// Sección más parecida (por palabras en común) para los exámenes sin secciones asignadas a mano
+const _feNorm = t => String(t).replace(/<[^>]+>/g, " ").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ");
+function _feSec(tema, ap, q, o) {
+  const th = THEORY[tema]; if (!th) return undefined;
+  const words = [...new Set(_feNorm(ap + " " + q + " " + o.join(" ")).split(" ").filter(w => w.length > 4))];
+  let best = th.sections[0].id, bs = -1;
+  th.sections.forEach(s => { const tx = " " + _feNorm(s.title + " " + s.title + " " + s.html) + " "; const sc = words.reduce((n, w) => n + (tx.includes(" " + w) ? 1 : 0), 0); if (sc > bs) { bs = sc; best = s.id; } });
+  return best;
+}
 function buildExamQuestions(exam) {
   return _FE_EX[exam.id].map(([tema, ap, q, o, key, conf, exp], i) => ({
-    id: exam.id + "-P" + (i + 1), n: i + 1, canon: "C" + (i + 1), tema, apartado: ap, q, o, a: key.split(",").map(k => "abcd".indexOf(k.trim())), multi: false,
-    sec: _FE_SEC[exam.id] ? _FE_SEC[exam.id][i] : undefined, exp, official: null, src: "Examen " + exam.conv + (_FE_SRC[exam.id] ? " · " + _FE_SRC[exam.id] : ""), keyText: key, conf, keyBy: _FE_KEYBY[exam.id] || "ia", unofficial: true, noKey: false, pts: 10 / _FE_EX[exam.id].length, pen: 3 / _FE_EX[exam.id].length, part: null
+    id: exam.id + "-P" + (i + 1), n: i + 1, canon: "C" + (i + 1), tema, apartado: ap, q, o, a: key ? key.split(",").map(k => "abcd".indexOf(k.trim())) : [], multi: false, open: !o.length,
+    sec: _FE_SEC[exam.id] ? _FE_SEC[exam.id][i] : _feSec(tema, ap, q, o), exp, official: null, src: "Examen " + exam.conv + (_FE_SRC[exam.id] ? " · " + _FE_SRC[exam.id] : ""), keyText: key, conf, keyBy: _FE_KEYBY[exam.id] || "ia", unofficial: true, noKey: !key, pts: 10 / _FE_EX[exam.id].length, pen: 3 / _FE_EX[exam.id].length, part: null
   }));
 }

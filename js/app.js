@@ -244,6 +244,37 @@ function viewMastery(key) {
   $$("[data-one]").forEach(li => li.onclick = () => startQuiz({ ids: [li.dataset.one], title: "Repaso" }));
 }
 
+/* ---------- problemas numéricos (los que se resuelven con cálculo) ---------- */
+let _probs = null;
+const isProb = q => /\\boxed|\\dfrac|\\frac/.test((q.exp || "") + (q.expHtml || "")) && q.o.some(o => /\d/.test(o)) && (q.bank !== "exam" || EXAM_POOL.includes(q.id));
+const PROBS = () => _probs || (_probs = Object.values(QMAP).filter(q => isProb(q)));
+function viewProblems() {
+  const ps = PROBS(), stat = q => !S.qs[q.id] ? "new" : S.qs[q.id].last === "ok" ? "ok" : "ko";
+  const ok = ps.filter(q => stat(q) === "ok").length, ko = ps.filter(q => stat(q) === "ko"), nw = ps.filter(q => stat(q) === "new");
+  const big = ps.filter(q => q.o.length >= 10);
+  const byT = TOPICS.map(t => ({ t, qs: ps.filter(q => q.tema === t.id) })).filter(x => x.qs.length);
+  app.innerHTML = `<h1>Aprendizaje</h1>${learnTabs("problemas")}
+  <div class="card hero-card"><div><div class="eyebrow">Problemas numéricos</div><h2 class="mb0">${ps.length} problemas resueltos paso a paso</h2>
+    <p class="muted small mb0">Calcula con papel y calculadora y elige el resultado. Al responder verás la solución completa en LaTeX: datos, fórmula de los apuntes, sustitución y resultado.${big.length ? ` Hay ${big.length} en <b>formato examen</b> (15 opciones numéricas).` : ""}</p></div>
+    ${donut(pct(ok, ps.length), "resueltos", "", "#0f8a5f", 120)}</div>
+  <div class="row mt">
+    <button class="btn primary big" data-pr="sim">${ic("exam")} Simulacro de problemas</button>
+    ${ko.length + nw.length ? `<button class="btn soft" data-pr="pend">Los que me faltan (${ko.length + nw.length})</button>` : ""}
+    ${ko.length ? `<button class="btn soft" data-pr="ko">Fallados (${ko.length})</button>` : ""}
+    <button class="btn ghost" data-pr="all">Todos (${ps.length})</button></div>
+  <p class="tiny muted">Simulacro: ${Math.min(3, ps.length)} problemas al azar como en el examen (sin penalización por fallo), priorizando los de formato examen y los que aún no dominas.</p>
+  ${byT.map(({ t, qs }) => `<div class="card mt" style="border-top:4px solid ${t.color}"><div class="card-h"><h3>Tema ${t.num} · ${esc(t.short)}</h3><button class="btn sm soft" data-prt="${t.id}">Practicar (${qs.length})</button></div>
+    ${hbars(LESSONS.filter(l => l.tema === t.id).map(l => ({ l, qs: qs.filter(q => q.sec === l.id) })).filter(x => x.qs.length).map(x => ({ label: x.l.title.replace(/^[\d.]+\s*/, "").slice(0, 30) + " (" + x.qs.length + ")", value: mastery(x.qs), color: t.color, pm: "lesson:" + x.l.id })), { labelW: 230 })}
+    <ul class="list mt">${qs.slice(0, 50).map(q => `<li class="clickable" data-one="${q.id}"><span>${{ ok: '<span class="tag ok">Resuelto</span>', ko: '<span class="tag ko">Fallado</span>', new: '<span class="tag">Sin hacer</span>' }[stat(q)]} ${q.o.length >= 10 ? '<span class="tag brand">Examen</span> ' : ""}${escF(q.q.length > 130 ? q.q.slice(0, 130) + "…" : q.q)}</span>${ic("arrow", "chev")}</li>`).join("")}</ul></div>`).join("")}`;
+  const run = (list, title) => list.length ? startQuiz({ ids: list.map(q => q.id), title }) : confirmBox("Nada pendiente", "No hay problemas en este grupo.", "Aceptar", () => {}, { noCancel: true });
+  $$("[data-pr]").forEach(b => b.onclick = () => { const k = b.dataset.pr;
+    if (k === "sim") { const pool = shuffle(ps).sort((a, b) => (b.o.length >= 10) - (a.o.length >= 10) || (stat(a) === "ok") - (stat(b) === "ok")); return run(shuffle(pool.slice(0, 3)), "Simulacro de problemas"); }
+    run(shuffle(k === "pend" ? ko.concat(nw) : k === "ko" ? ko : ps), { pend: "Problemas que me faltan", ko: "Problemas fallados", all: "Todos los problemas" }[k]); });
+  $$("[data-prt]").forEach(b => b.onclick = () => run(shuffle(ps.filter(q => q.tema === b.dataset.prt)), "Problemas · Tema " + topicById(b.dataset.prt).num));
+  $$("[data-one]").forEach(li => li.onclick = () => startQuiz({ ids: [li.dataset.one], title: "Problema" }));
+  renderMath(app);
+}
+
 /* ---------- todos los resúmenes juntos ---------- */
 function viewSummaries() {
   app.innerHTML = `<h1>Aprendizaje</h1>${learnTabs("resumenes")}
@@ -385,7 +416,7 @@ function route() {
   const md = $("#modal"); if (!md.hidden && !md.dataset.keep) { md.hidden = true; md.innerHTML = ""; } delete md.dataset.keep;
   const parts = (location.hash.replace(/^#\/?/, "") || "").split("/").map(decodeURIComponent);
   const [p0, p1, p2] = parts;
-  const nav = { "": "home", aprender: "aprender", tema: "aprender", leccion: "aprender", tarjetas: "aprender", repaso: "aprender", diferenciar: "aprender", ejercicio: "aprender", practicar: "aprender", falladas: "aprender", quiz: S.quiz && S.quiz.fromExam ? "examenes" : "aprender", examenes: "examenes", examen: "examenes", resultado: "examenes", progreso: "progreso", cuenta: "progreso", ranking: "progreso", admin: "progreso", consulta: "consulta", temario: "aprender", definiciones: "aprender", resumenes: "aprender", dominio: "progreso" }[p0 || ""];
+  const nav = { "": "home", aprender: "aprender", tema: "aprender", leccion: "aprender", tarjetas: "aprender", repaso: "aprender", diferenciar: "aprender", ejercicio: "aprender", practicar: "aprender", falladas: "aprender", quiz: S.quiz && S.quiz.fromExam ? "examenes" : "aprender", examenes: "examenes", examen: "examenes", resultado: "examenes", progreso: "progreso", cuenta: "progreso", ranking: "progreso", admin: "progreso", consulta: "consulta", temario: "aprender", definiciones: "aprender", resumenes: "aprender", problemas: "aprender", dominio: "progreso" }[p0 || ""];
   $$("[data-nav]").forEach(a => a.classList.toggle("active", a.dataset.nav === nav));
   try {
     switch (p0 || "") {
@@ -409,6 +440,7 @@ function route() {
       case "temario": viewSyllabus(p1); break;
       case "definiciones": viewGlossary(p1 || "def"); break;
       case "resumenes": viewSummaries(); break;
+      case "problemas": viewProblems(); break;
       case "dominio": viewMastery(p1 || "all"); break;
       default: if (!(window.CLOUD && CLOUD.view(p0, p1))) viewHome();
     }
@@ -559,7 +591,7 @@ function viewHome() {
    APRENDIZAJE: ruta de lecciones
    ===================================================================== */
 function learnTabs(active) {
-  return `<div class="seg">${[["aprender", "Lecciones"], ["temario", "Temario"], ["resumenes", "Resúmenes"], ["definiciones", "Definiciones"], ["tarjetas", "Tarjetas"], ["diferenciar", "Diferenciar"], ["practicar", "Test libre"]].map(([k, l]) => `<a class="${k === active ? "on" : ""}" href="#/${k}">${l}</a>`).join("")}</div>`;
+  return `<div class="seg">${[["aprender", "Lecciones"], ["temario", "Temario"], ["resumenes", "Resúmenes"], ["definiciones", "Definiciones"], ...(PROBS().length ? [["problemas", "Problemas"]] : []), ["tarjetas", "Tarjetas"], ["diferenciar", "Diferenciar"], ["practicar", "Test libre"]].map(([k, l]) => `<a class="${k === active ? "on" : ""}" href="#/${k}">${l}</a>`).join("")}</div>`;
 }
 function lessonRow(l, i) {
   const done = S.lessons[l.id] && S.lessons[l.id].done, m = lessonMastery(l), isNext = nextLesson() === l;
@@ -831,7 +863,7 @@ function startFailedQuiz() { const ids = failedIds(); if (!ids.length) return go
 const escF = t => esc(t).replace(/&lt;(\/?)(sub|sup|b|i|br)\s*\/?&gt;/g, "<$1$2>").replace(/&amp;(lt|gt|amp|nbsp|le|ge|middot|minus|asymp|deg);/g, "&$1;");
 const qText = t => escF(t).replace(/\b(incorrectas?|falsas?|INCORRECTAS?|FALSAS?|NO es|no es|no son|NO|no corresponde|excepto|EXCEPTO)\b/g, m => `<b class="neg">${m.toUpperCase()}</b>`);
 const explainHtml = q => `${q.official ? `<div class="official">${q.official}</div>` : ""}${q.expHtml ? `<div class="exp-html"><b>Explicación del recopilatorio:</b>${q.expHtml}</div>` : (q.bank === "exam" ? `<b>${q.official ? "Comentario" : "Explicación orientativa (no oficial)"}:</b> ` : "") + escF(q.exp)}
-  <div class="src">${q.bank === "exam" ? (q.unofficial ? (q.noKey ? "<b>Sin solución oficial ni propuesta</b> · " : (q.keyBy === "doc" ? "<b>Respuesta indicada en el documento original (no oficial): " + esc(q.keyText) + "</b> · " : "<b>Solución PROPUESTA por IA (no oficial): " + esc(q.keyText) + " · confianza " + esc(q.conf) + "</b> · ")) : "Solución oficial: " + esc(q.keyText) + " · ") : ""}${esc(q.src)}</div>${q.sec && lessonById(q.sec) ? `<div class="slide-btns"><button class="btn sm soft" data-theory="${q.id}">📘 Ver la teoría de esta pregunta</button></div>` : ""}${slideButtons(q)}`;
+  <div class="src">${q.bank === "exam" ? (q.unofficial ? (q.noKey ? "<b>Sin solución oficial ni propuesta</b> · " : (q.keyBy === "calc" ? "<b>Solución calculada por la app (no oficial): " + esc(q.keyText || "respuesta abierta") + "</b> · " : q.keyBy === "doc" ? "<b>Respuesta indicada en el documento original (no oficial): " + esc(q.keyText) + "</b> · " : "<b>Solución PROPUESTA por IA (no oficial): " + esc(q.keyText) + " · confianza " + esc(q.conf) + "</b> · ")) : "Solución oficial: " + esc(q.keyText) + " · ") : ""}${esc(q.src)}</div>${q.sec && lessonById(q.sec) ? `<div class="slide-btns"><button class="btn sm soft" data-theory="${q.id}">📘 Ver la teoría de esta pregunta</button></div>` : ""}${slideButtons(q)}`;
 function viewQuiz() {
   const Z = S.quiz;
   if (!Z) return go("#/aprender");
@@ -995,7 +1027,7 @@ function viewExamRunner() {
       <div class="qtext">${qText(q.q)}</div>
       ${q.fig2 ? `<figure class="qfig"><img src="${q.fig2}" alt=""></figure>` : ""}${q.fig ? `<figure class="qfig"><img src="${q.fig}" alt="${esc(q.figAlt || "Figura")}"><figcaption>Figura original del examen</figcaption></figure>` : ""}
       <div class="opts">${q.o.map((o, i) => `<button class="opt ${sel.includes(i) ? "sel" : ""} ${peek && q.a.includes(i) ? "peek-ok" : ""}" data-i="${i}"><span class="k">${"abcdefghijklmnopqrst"[i]}</span><span class="t">${escF(o)}</span></button>`).join("")}</div>
-      <div class="row between mt">${sel.length ? `<button class="linkbtn" id="e-clear">Dejar en blanco</button>` : "<span></span>"}${q.noKey && !q.expHtml ? "" : `<button class="btn sm ${peek ? "ghost" : "soft"}" id="e-peek">${peek ? "Ocultar solución" : "💡 Ver solución explicada"}</button>`}</div>
+      <div class="row between mt">${sel.length ? `<button class="linkbtn" id="e-clear">Dejar en blanco</button>` : "<span></span>"}${q.noKey && !q.expHtml && !q.open ? "" : `<button class="btn sm ${peek ? "ghost" : "soft"}" id="e-peek">${peek ? "Ocultar solución" : "💡 Ver solución explicada"}</button>`}</div>
       ${q.open ? `<p class="small muted mt">Pregunta de respuesta abierta (no es tipo test): piensa la respuesta y después mira la solución. No puntúa.</p>` : ""}
       ${peek ? `<div class="explain mt">${q.open ? "" : `<div class="peek-key">Respuesta${q.a.length > 1 ? "s" : ""} ${q.unofficial ? "propuesta" + (q.a.length > 1 ? "s" : "") + " (no oficial)" : "correcta" + (q.a.length > 1 ? "s" : "")}: <b>${q.a.map(i => "abcdefghijklmnopqrst"[i]).join(", ")}</b></div>`}${explainHtml(q)}</div>` : ""}
     </article>

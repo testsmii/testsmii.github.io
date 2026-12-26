@@ -18,9 +18,10 @@ window.SUBJECT = {
     P1: D("P1", 7, "Problema 1", "Resolución del problema 1"), P2: D("P2", 4, "Problema 2", "Resolución del problema 2"), P3: D("P3", 3, "Problema 3", "Resolución del problema 3") },
   temaDeck: {}, secSlides: {}, slideDir: "slides/fe/",
   p2: false,
-  examsBlurb: "Exámenes tipo test de convocatorias anteriores y test de biomasa, con solución propuesta y razonada. Penaliza −0,3 por fallo.",
+  examsBlurb: "Exámenes de 2018, 2020 y 2021, test de biomasa, cuestionario de 15 problemas de biomasa y 208 preguntas de examen por temas.",
   examIntro: "Preguntas originales de los exámenes. Puntuación como en el examen de 2018: acierto +1, fallo −0,3 y blanco 0, escalado a 10. Ninguno tiene hoja de soluciones oficial: la clave es una propuesta razonada, o las respuestas marcadas en el documento original, y se indica en cada caso.",
-  examKinds: [["Test", "Exámenes tipo test", "No hay hojas de soluciones oficiales. Algunas cifras (potencia instalada, cobertura de la demanda…) han cambiado desde entonces: en la explicación se indica el dato actual de tus apuntes."]],
+  examKinds: [["Test", "Exámenes tipo test", "No hay hojas de soluciones oficiales. Algunas cifras (potencia instalada, cobertura de la demanda…) han cambiado desde entonces: en la explicación se indica el dato actual de tus apuntes."],
+    ["Temas", "Test de examen por temas", "208 preguntas de exámenes anteriores agrupadas por tema (recopilación de Daypo), con la respuesta marcada en el original. Úsalas para repasar un tema concreto.", "mas", true]],
   examFoot: "* Nota estimada con la solución propuesta (no oficial)."
 };
 })();
