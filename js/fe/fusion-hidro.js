@@ -7,18 +7,18 @@
 THEORY.FUS = {
   summary: [
     "Cada fuente tiene su problema: <b>fósiles</b> (reservas finitas y GEI), <b>renovables</b> (baja intensidad, grandes superficies, irregularidad) y <b>fisión</b> (radiactividad y proliferación). La fusión se plantea como solución a la escasez de combustible y al cambio climático.",
-    "Densidad energética: carbón <b>20 kJ/g</b>, gasolina <b>44 kJ/g</b>, D-T <b>350.000.000 kJ/g</b>. Unos <b>3 g de D-T</b> equivalen a casi <b>30 t de carbón</b>. Hay <b>1 átomo de D por cada 6.500 de H</b>; el tritio no existe en la naturaleza y se produce a partir del <b><sup>6</sup>Li</b>.",
-    "La <b>energía de enlace por nucleón</b> mide la estabilidad del núcleo; el máximo está en el <b>hierro (<sup>56</sup>Fe)</b>. Se libera energía cuando aumenta la energía de enlace: <b>fusión</b> de núcleos ligeros y <b>fisión</b> de núcleos pesados.",
+    "Densidad energética: carbón <b>20 kJ/g</b>, gasolina <b>44 kJ/g</b>, D-T <b>350.000.000 kJ/g</b>. Unos <b>3 g de D-T</b> equivalen a casi <b>30 t de carbón</b>. Hay <b>1 átomo de D por cada 6.500 de H</b>; el tritio no existe en la naturaleza y se produce a partir del <b>$^{6}\\mathrm{Li}$</b>.",
+    "La <b>energía de enlace por nucleón</b> mide la estabilidad del núcleo; el máximo está en el <b>hierro ($^{56}\\mathrm{Fe}$)</b>. Se libera energía cuando aumenta la energía de enlace: <b>fusión</b> de núcleos ligeros y <b>fisión</b> de núcleos pesados.",
     "Para fusionar hay que vencer la <b>repulsión de Coulomb</b>: acelerar haces y colisionarlos <b>no es rentable</b>; se calienta la materia (<b>fusión termonuclear</b>, como en el Sol) y solo fusionan los núcleos de la <b>cola energética</b> de la distribución.",
-    "Temperaturas de ignición: <b>D-T 45 millones ºC (4 keV)</b>, D-<sup>3</sup>He 350 millones ºC (30 keV), D-D 400 millones ºC (35 keV). Se elige <b>D-T</b> porque requiere una temperatura «relativamente baja» y tiene la mayor tasa de reacción.",
-    "Reacción D-T: <b>D + T → <sup>4</sup>He (3,5 MeV) + n (14,1 MeV)</b>, 17,588 MeV en total. El <b>neutrón</b> sale del plasma y calienta agua; el <b>helio</b> deposita su energía en el plasma.",
+    "Temperaturas de ignición: <b>D-T 45 millones ºC (4 keV)</b>, $D\\text{-}{}^{3}\\mathrm{He}$ 350 millones ºC (30 keV), D-D 400 millones ºC (35 keV). Se elige <b>D-T</b> porque requiere una temperatura «relativamente baja» y tiene la mayor tasa de reacción.",
+    "Reacción D-T: <b>$D+T$ → $^{4}\\mathrm{He}$ (3,5 MeV) + n (14,1 MeV)</b>, 17,588 MeV en total. El <b>neutrón</b> sale del plasma y calienta agua; el <b>helio</b> deposita su energía en el plasma.",
     "El <b>plasma</b> es el cuarto estado de la materia (átomos ionizados). El deuterio se ioniza a ~<b>100.000 ºC</b>; hacia <b>50.000.000 ºC</b> empiezan a fusionar algunos núcleos (velocidades ~<b>1000 km/s</b>).",
     "<b>Criterio de Lawson (triple producto)</b>: $n\\,\\tau\\,T > 3{,}5\\cdot10^{28}$ K·s/m³ para que el plasma genere más energía de la que pierde por difusión.",
     "<b>Magnético</b>: $n\\sim10^{20}$ m⁻³, $\\tau\\sim$ 1-10 s, $T\\sim10^{8}$ ºC. <b>Inercial</b>: $n\\sim10^{29}$ m⁻³, $\\tau\\sim10^{-9}$ s, $T\\sim10^{8}$ ºC. El aire tiene $n=10^{25}$ m⁻³.",
     "Con un campo $\\vec B$ (fuerza de Lorentz $\\vec F=q\\,\\vec v\\times\\vec B$) se confina en la dirección <b>perpendicular</b> al campo; las líneas se cierran en un <b>toro</b>, pero al mezclar cargas aparecen <b>inestabilidades</b> y hacen falta líneas <b>poloidales</b>: <b>tokamak</b> y <b>stellarator</b>.",
-    "El <b>tokamak</b> es la configuración con mejores resultados; <b>JET</b> (UK) tiene el récord de extracción de energía ($Q\\approx0{,}6$). Reto: aumentar $\\tau$ (récord ~<b>6 s</b>). <b>ITER</b> (Francia): D = 12,4 m, V = 800 m³, <b>Q ≈ 10</b>, <b>P ≈ 500 MW<sub>th</sub></b>.",
+    "El <b>tokamak</b> es la configuración con mejores resultados; <b>JET</b> (UK) tiene el récord de extracción de energía ($Q\\approx0{,}6$). Reto: aumentar $\\tau$ (récord ~<b>6 s</b>). <b>ITER</b> (Francia): $D=12{,}4\\ \\text{m}$, $V=800\\ \\text{m}^3$, <b>$Q\\approx10$</b>, <b>$P\\approx500\\ \\text{MW}_{th}$</b>.",
     "<b>Confinamiento inercial</b>: la propia inercia de la materia al implosionar confina el plasma. Láseres en <b>ataque indirecto</b> (menos eficiente, compresión más homogénea) o <b>directo</b> (más eficiente, menos homogénea).",
-    "<b>NIF</b> (EE. UU.): 2 MJ, 10⁻⁹ s, 1 mm³. Alcanzó la <b>ignición el 5 de diciembre de 2022</b> y el récord de <b>5,2 MJ</b> el 12 de febrero de 2024, gracias a reducir inestabilidades (<b>Rayleigh-Taylor</b>).",
+    "<b>NIF</b> (EE. UU.): 2 MJ, $10^{-9}\\ \\text{s}$, 1 mm³. Alcanzó la <b>ignición el 5 de diciembre de 2022</b> y el récord de <b>5,2 MJ</b> el 12 de febrero de 2024, gracias a reducir inestabilidades (<b>Rayleigh-Taylor</b>).",
     "Retos: aún <b>no hay producción neta</b> de energía en un reactor; materiales de la <b>primera pared</b>; en magnético, <b>producción de tritio</b> y tamaño (¿superconductores?); en inercial, <b>eficiencia de los láseres</b> y producción de blancos."
   ],
   sections: [
@@ -42,14 +42,14 @@ THEORY.FUS = {
 </tbody></table>
 <ul><li>Unos <b>3 g</b> de deuterio y tritio proporcionarían la misma energía que casi <b>30 t de carbón</b>.</li>
 <li><b>1 átomo de D por cada 6.500 de H</b>: se encuentra en el agua de mar y océanos.</li>
-<li>El <b>tritio no existe de manera natural</b>, pero se puede producir con reacciones intermedias con <b><sup>6</sup>Li</b>.</li></ul>
+<li>El <b>tritio no existe de manera natural</b>, pero se puede producir con reacciones intermedias con <b>$^{6}\\mathrm{Li}$</b>.</li></ul>
 ` },
     { id: "fus-atomo", title: "2. El átomo, energía de enlace y fusión frente a fisión", slides: ["FUS", 9, 16], html: `
 <h4>Estructura del átomo</h4>
 <p>El átomo tiene un <b>núcleo</b> (protones y neutrones) rodeado de <b>electrones</b> (diap. 9). Los elementos se clasifican en la tabla periódica según su <b>número de protones</b> (diap. 10).</p>
 <h4>Energía de enlace</h4>
-<p><b>Energía de enlace</b> (<i>binding energy</i>): energía que mantiene unido el núcleo atómico (protones y neutrones). <b>A mayor energía de enlace, más estable es el núcleo.</b> La curva de energía de enlace media por nucleón frente al número másico (diap. 12) sube muy deprisa desde el <sup>2</sup>H (~1 MeV) pasando por <sup>6</sup>Li (~5,3), <sup>4</sup>He (~7), hasta un máximo de ≈ 8,7-8,8 MeV en torno al <b><sup>56</sup>Fe</b>, el núcleo más estable, y luego baja suavemente hasta el <sup>238</sup>U (~7,6 MeV).</p>
-<div class="gen"><b>Ampliación (conocimiento general, no está en los apuntes):</b> la diapositiva escribe «Fe, 56 protones», pero 56 es el número másico (protones + neutrones) del isótopo <sup>56</sup>Fe; el hierro tiene 26 protones.</div>
+<p><b>Energía de enlace</b> (<i>binding energy</i>): energía que mantiene unido el núcleo atómico (protones y neutrones). <b>A mayor energía de enlace, más estable es el núcleo.</b> La curva de energía de enlace media por nucleón frente al número másico (diap. 12) sube muy deprisa desde el $^{2}\\mathrm{H}$ (~1 MeV) pasando por $^{6}\\mathrm{Li}$ (~5,3), $^{4}\\mathrm{He}$ (~7), hasta un máximo de ≈ 8,7-8,8 MeV en torno al <b>$^{56}\\mathrm{Fe}$</b>, el núcleo más estable, y luego baja suavemente hasta el $^{238}\\mathrm{U}$ (~7,6 MeV).</p>
+<div class="gen"><b>Ampliación (conocimiento general, no está en los apuntes):</b> la diapositiva escribe «Fe, 56 protones», pero 56 es el número másico (protones + neutrones) del isótopo $^{56}\\mathrm{Fe}$; el hierro tiene 26 protones.</div>
 <h4>¿Cuándo se libera energía?</h4>
 <p>En una transmutación atómica se libera energía (<b>reacción exotérmica</b>) cuando <b>aumenta la energía de enlace</b> de los núcleos (diap. 13): los núcleos ligeros ganan estabilidad <b>uniéndose</b> (<b>fusión</b>, hacia la derecha de la curva) y los pesados <b>dividiéndose</b> (<b>fisión</b>, hacia la izquierda). En la fusión $\\mathrm{D + T \\rightarrow He + n}$; en la fisión un neutrón rompe un núcleo pesado en dos fragmentos y varios neutrones (diap. 14). La fisión se cubrió en clase por E. Oliva.</p>
 <h4>Fusión frente a fisión</h4>
@@ -67,13 +67,13 @@ THEORY.FUS = {
 <h4>Fusión termonuclear</h4>
 <p>Solo los núcleos <b>más energéticos de la distribución</b> (la cola de alta energía) pueden fusionar (diap. 22). ¿Cuánto hay que calentar? <b>Depende de los núcleos</b> que queramos fusionar (diap. 23):</p>
 <table class="tbl"><thead><tr><th>Reacción</th><th>Productos</th><th>T de ignición (millones ºC)</th><th>(keV)</th><th>Energía liberada (keV)</th></tr></thead><tbody>
-<tr><td><b>D + T</b></td><td><sup>4</sup>He + n</td><td><b>45</b></td><td><b>4</b></td><td>17.600</td></tr>
-<tr><td>D + <sup>3</sup>He</td><td><sup>4</sup>He + p</td><td>350</td><td>30</td><td>18.300</td></tr>
-<tr><td>D + D</td><td><sup>3</sup>He + n</td><td>400</td><td>35</td><td>~4.000</td></tr>
-<tr><td>D + D</td><td>T + p</td><td>400</td><td>35</td><td>~4.000</td></tr>
+<tr><td><b>$D+T$</b></td><td>$^{4}\\mathrm{He}+n$</td><td><b>45</b></td><td><b>4</b></td><td>17.600</td></tr>
+<tr><td>$D+{}^{3}\\mathrm{He}$</td><td>$^{4}\\mathrm{He}+p$</td><td>350</td><td>30</td><td>18.300</td></tr>
+<tr><td>$D+D$</td><td>$^{3}\\mathrm{He}+n$</td><td>400</td><td>35</td><td>~4.000</td></tr>
+<tr><td>$D+D$</td><td>T + p</td><td>400</td><td>35</td><td>~4.000</td></tr>
 </tbody></table>
 <h4>¿Por qué deuterio-tritio?</h4>
-<p>La curva de tasa de reacción (m³/s) frente a la temperatura (diap. 24) muestra que la <b>D-T</b> tiene la mayor tasa a bajas temperaturas (máximo ≈ 10⁻²¹ m³/s hacia 10² keV), por encima de D-D y D-<sup>3</sup>He. La reacción D + T requiere una temperatura <b>«relativamente baja»</b>.</p>
+<p>La curva de tasa de reacción (m³/s) frente a la temperatura (diap. 24) muestra que la <b>D-T</b> tiene la mayor tasa a bajas temperaturas (máximo ≈ $10^{-21}\\ \\text{m}^3\\text{/s}$ hacia $10^2\\ \\text{keV}$), por encima de D-D y $D\\text{-}{}^{3}\\mathrm{He}$. La reacción $D+T$ requiere una temperatura <b>«relativamente baja»</b>.</p>
 <table class="tbl"><thead><tr><th>Nº</th><th>Reacción</th><th>Energía</th></tr></thead><tbody>
 <tr><td>1</td><td>$\\mathrm{D + T \\rightarrow  {}^{4}He + n}$</td><td>+17,588 MeV</td></tr>
 <tr><td>2</td><td>$\\mathrm{D + D \\rightarrow  {}^{3}He + n}$</td><td>+3,2689 MeV</td></tr>
@@ -89,9 +89,9 @@ THEORY.FUS = {
     { id: "fus-lawson", title: "4. Receta de la fusión y criterio de Lawson", slides: ["FUS", 26, 38], html: `
 <h4>Receta para obtener fusión termonuclear</h4>
 <ol><li><b>Llenar un tanque de combustible</b>: deuterio (extraído del agua) + tritio (del litio).</li>
-<li><b>Calentar</b> hasta que los núcleos alcancen velocidades del orden de <b>1000 km/s</b> (a 300 K la distribución de velocidades está prácticamente en cero; el «objetivo» está en ~10⁶ m/s):
+<li><b>Calentar</b> hasta que los núcleos alcancen velocidades del orden de <b>1000 km/s</b> (a 300 K la distribución de velocidades está prácticamente en cero; el «objetivo» está en ~$10^6\\ \\text{m/s}$):
 <ul><li>el deuterio se <b>ioniza a ~100.000 ºC</b>;</li><li>alrededor de <b>50.000.000 ºC</b> algunos núcleos empiezan a fusionar.</li></ul></li>
-<li>Las reacciones de fusión son lo suficientemente frecuentes como para <b>mantener la temperatura del plasma sin que sigamos calentando</b> (plasma termonuclear a <b>5·10<sup>7</sup> ºC</b>).</li></ol>
+<li>Las reacciones de fusión son lo suficientemente frecuentes como para <b>mantener la temperatura del plasma sin que sigamos calentando</b> (plasma termonuclear a <b>$5\\cdot10^7\\,{}^\\circ\\text{C}$</b>).</li></ol>
 <h4>Reacción D-T y reparto de la energía</h4>
 <div class="formula">$$ {}^{2}_{1}D + {}^{3}_{1}T \\rightarrow {}^{4}_{2}He\\,(3{,}5\\ \\text{MeV}) + n\\,(14{,}1\\ \\text{MeV})$$</div>
 <ul><li>El <b>neutrón</b> (sin carga) <b>sale del tanque</b> y se utiliza para <b>calentar agua</b> (como en las centrales de fisión).</li>
@@ -103,11 +103,11 @@ THEORY.FUS = {
 <h4>Tipos de confinamiento</h4>
 <table class="tbl cmp"><thead><tr><th></th><th>Confinamiento magnético</th><th>Confinamiento inercial</th></tr></thead><tbody>
 <tr><td>Idea</td><td>El plasma está formado por partículas cargadas: se atrapa con campos magnéticos (tokamaks)</td><td>Basado en la idea de la bomba de hidrógeno: comprimir y calentar el combustible rápidamente para generar energía antes de que ocurran pérdidas por difusión</td></tr>
-<tr><td>Densidad $n$</td><td>10<sup>20</sup> partículas/m³</td><td>10<sup>29</sup> partículas/m³</td></tr>
-<tr><td>Tiempo $\\tau$</td><td>1-10 s</td><td>10<sup>−9</sup> s</td></tr>
-<tr><td>Temperatura $T$</td><td>10<sup>8</sup> ºC</td><td>10<sup>8</sup> ºC</td></tr>
+<tr><td>Densidad $n$</td><td>$10^{20}$ partículas/m³</td><td>$10^{29}$ partículas/m³</td></tr>
+<tr><td>Tiempo $\\tau$</td><td>1-10 s</td><td>$10^{-9}\\ \\text{s}$</td></tr>
+<tr><td>Temperatura $T$</td><td>$10^8\\,{}^\\circ\\text{C}$</td><td>$10^8\\,{}^\\circ\\text{C}$</td></tr>
 </tbody></table>
-<p>Referencia: el aire a presión atmosférica tiene una densidad $n = 10^{25}$ partículas/m³, es decir, el plasma magnético es unas <b>10⁵ veces menos denso</b> que el aire y el inercial unas <b>10⁴ veces más denso</b>.</p>
+<p>Referencia: el aire a presión atmosférica tiene una densidad $n = 10^{25}$ partículas/m³, es decir, el plasma magnético es unas <b>$10^5$ veces menos denso</b> que el aire y el inercial unas <b>$10^4$ veces más denso</b>.</p>
 ` },
     { id: "fus-magnetico", title: "5. Confinamiento magnético: principios", slides: ["FUS", 39, 48], html: `
 <h4>Partículas en campos magnéticos</h4>
@@ -130,20 +130,20 @@ THEORY.FUS = {
 <h4>JET y el factor Q</h4>
 <p>El tokamak <b>JET</b> (<i>Joint European Torus</i>, en <b>Reino Unido</b>) tiene el <b>récord de extracción de energía</b>. La ganancia se mide con</p>
 <div class="formula">$$Q = \\frac{P_{generada}}{P_{calentamiento}}$$</div>
-<p>El gráfico de la diap. 50 representa el triple producto (×10<sup>20</sup> keV·m⁻³·s) frente a la temperatura (keV) de las máquinas desde los <b>años 70</b> (T3, TFR, T10…) hasta los <b>90</b> (JET, JT-60U, TFTR, DIII-D), acercándose a las bandas <b>Q<sub>DT</sub> = 0,1</b> y <b>Q<sub>DT</sub> = 1</b>; <b>ITER</b> aparece en la zona de <b>ignición / condiciones de reactor</b>.</p>
+<p>El gráfico de la diap. 50 representa el triple producto (×$10^{20}\\ \\text{keV}\\cdot \\text{m}^{-3}\\cdot \\text{s}$) frente a la temperatura (keV) de las máquinas desde los <b>años 70</b> (T3, TFR, T10…) hasta los <b>90</b> (JET, JT-60U, TFTR, DIII-D), acercándose a las bandas <b>$Q_{DT}=0{,}1$</b> y <b>$Q_{DT}=1$</b>; <b>ITER</b> aparece en la zona de <b>ignición / condiciones de reactor</b>.</p>
 <h4>El reto: el tiempo de confinamiento</h4>
 <p>El mayor reto de los tokamaks es <b>aumentar el tiempo de confinamiento</b> (récord del orden de <b>6 s</b>) <b>reduciendo las inestabilidades</b> (objetivo: $n\\sim10^{20}$ m⁻³, $T\\sim10^8$ ºC, $\\tau\\sim$ 1-10 s). <b>Construir reactores más grandes mejora el confinamiento</b> → <b>ITER</b> (los apuntes lo desarrollan como <i>International Thermonuclear Reactor</i>), en <b>Francia</b>.</p>
 <table class="tbl"><thead><tr><th></th><th>JET</th><th>ITER</th><th>DEMO</th></tr></thead><tbody>
 <tr><td>Diámetro D</td><td>5,92 m</td><td>12,4 m</td><td>≈ 13-19 m</td></tr>
 <tr><td>Volumen V</td><td>80 m³</td><td>800 m³</td><td>≈ 1000-3500 m³</td></tr>
 <tr><td>Q</td><td>≈ 0,6</td><td>≈ 10</td><td>≈ 25</td></tr>
-<tr><td>Potencia P</td><td>≈ 16 MW<sub>th</sub></td><td>≈ 500 MW<sub>th</sub></td><td>≈ 2000-4000 MW<sub>th</sub></td></tr>
+<tr><td>Potencia P</td><td>≈ $16\\ \\text{MW}_{th}$</td><td>≈ $500\\ \\text{MW}_{th}$</td><td>≈ $2000\\text{–}4000\\ \\text{MW}_{th}$</td></tr>
 </tbody></table>
 <h4>Componentes de ITER</h4>
 <table class="tbl cmp"><thead><tr><th>Componente</th><th>Material</th><th>Temperatura</th></tr></thead><tbody>
-<tr><td>Solenoide central</td><td>Nb<sub>3</sub>Sn superconductor</td><td>−269 ºC</td></tr>
+<tr><td>Solenoide central</td><td>$\\mathrm{Nb_3Sn}$ superconductor</td><td>−269 ºC</td></tr>
 <tr><td>Bobina de campo poloidal</td><td>NbTi superconductor</td><td>−269 ºC</td></tr>
-<tr><td>Bobina de campo toroidal</td><td>Nb<sub>3</sub>Sn superconductor</td><td>−269 ºC</td></tr>
+<tr><td>Bobina de campo toroidal</td><td>$\\mathrm{Nb_3Sn}$ superconductor</td><td>−269 ºC</td></tr>
 <tr><td>Criostato</td><td>Acero inoxidable</td><td>—</td></tr>
 <tr><td>Cámara de vacío</td><td>Acero inoxidable</td><td>200 ºC</td></tr>
 <tr><td>Módulos de protección</td><td>Be – acero inoxidable</td><td>—</td></tr>
@@ -154,7 +154,7 @@ THEORY.FUS = {
 ` },
     { id: "fus-inercial", title: "7. Confinamiento inercial y NIF", slides: ["FUS", 55, 67], html: `
 <h4>Principio</h4>
-<p>En el confinamiento inercial es la <b>propia inercia de la materia al implosionar</b> la que confina el plasma. Se basa en <b>producir energía antes de que el plasma tenga tiempo de expandirse</b>, para lo que son necesarias condiciones de <b>presión y temperatura extremadamente elevadas</b>. Los tiempos de confinamiento son <b>mucho más cortos</b> que en el magnético, <b>~10⁻⁹ s</b>; $T\\sim10^8$ ºC; la compresión (según la diap. 59) supone una <b>reducción del volumen ×10</b> y un <b>aumento de densidad ×1000</b>.</p>
+<p>En el confinamiento inercial es la <b>propia inercia de la materia al implosionar</b> la que confina el plasma. Se basa en <b>producir energía antes de que el plasma tenga tiempo de expandirse</b>, para lo que son necesarias condiciones de <b>presión y temperatura extremadamente elevadas</b>. Los tiempos de confinamiento son <b>mucho más cortos</b> que en el magnético, <b>~$10^{-9}\\ \\text{s}$</b>; $T\\sim10^8$ ºC; la compresión (según la diap. 59) supone una <b>reducción del volumen ×10</b> y un <b>aumento de densidad ×1000</b>.</p>
 <h4>Láseres: ataque directo e indirecto</h4>
 <p>¿Cómo concentrar tanta energía en tan poco espacio y tan poco tiempo? Con <b>láseres</b> (ondas electromagnéticas de alta potencia), capaces de depositar mucha energía en la materia. Dos configuraciones (diap. 61):</p>
 <table class="tbl cmp"><thead><tr><th>Configuración</th><th>Cómo</th><th>Eficiencia</th><th>Compresión</th></tr></thead><tbody>
@@ -164,7 +164,7 @@ THEORY.FUS = {
 <h4>Fases de la implosión</h4>
 <p>(a) <b>Energía láser</b> sobre la cápsula; (b) el material exterior se <b>ablaciona</b> y sale hacia fuera, empujando el resto hacia dentro; (c) <b>energía térmica transportada hacia el interior</b> (compresión); (d) <b>combustión termonuclear</b> (<i>thermonuclear burn</i>) (diap. 62).</p>
 <h4>NIF y otras instalaciones</h4>
-<p>Hay <b>pocas instalaciones</b> con láseres de la potencia necesaria (diap. 63-64): <b>NIF</b> (<i>National Ignition Facility</i>, EE. UU.), OMEGA, NIKE y SANDIA (EE. UU.), <b>LMJ</b> (Francia) y GEKKO XII (Japón). NIF: <b>2 MJ</b>, <b>10⁻⁹ s</b>, <b>1 mm³</b>.</p>
+<p>Hay <b>pocas instalaciones</b> con láseres de la potencia necesaria (diap. 63-64): <b>NIF</b> (<i>National Ignition Facility</i>, EE. UU.), OMEGA, NIKE y SANDIA (EE. UU.), <b>LMJ</b> (Francia) y GEKKO XII (Japón). NIF: <b>2 MJ</b>, <b>$10^{-9}\\ \\text{s}$</b>, <b>1 mm³</b>.</p>
 <p>Evolución de NIF (diap. 65): en los primeros años producía una energía de fusión unas <b>1.000 veces menor</b> de la necesaria para la ignición; su objetivo inicial era la ignición a <b>finales de 2012</b>. El <b>5 de diciembre de 2022</b> alcanzó la <b>ignición</b>, y el <b>12 de febrero de 2024</b> fijó un récord de <b>5,2 MJ</b>. La mejora del rendimiento se ha obtenido gracias a la <b>reducción de inestabilidades</b> (diap. 66).</p>
 <h4>Inestabilidad de Rayleigh-Taylor</h4>
 <p>Al comprimir el plasma surgen <b>inestabilidades que limitan la compresión</b>: la <b>inestabilidad de Rayleigh-Taylor</b> (diap. 67).</p>
@@ -182,20 +182,20 @@ THEORY.FUS = {
 <li><b>Confinamiento magnético</b>: <b>producción de tritio</b>, <b>tamaño del reactor</b> (¿superconductores?).</li>
 <li><b>Confinamiento inercial</b>: <b>eficiencia de los láseres</b>, <b>producción de blancos</b>.</li></ul>
 <h4>Esquema de una central de fusión</h4>
-<p>La diap. 70 muestra los sistemas de una futura central de tokamak: criostato, bobinas de campo poloidal y toroidal, <b>manto fértil</b> (<i>breeding blanket</i>), <b>sistemas de calentamiento y generación de corriente</b> (alimentados con <b>potencia recirculada</b>), <b>manipulación remota</b>, el <b>ciclo de combustible</b> (entran Li y D; se bombea D + T + cenizas; separación isotópica; se recupera T y sale He) y la <b>producción de electricidad</b> (sistema de conversión de potencia → red).</p>
+<p>La diap. 70 muestra los sistemas de una futura central de tokamak: criostato, bobinas de campo poloidal y toroidal, <b>manto fértil</b> (<i>breeding blanket</i>), <b>sistemas de calentamiento y generación de corriente</b> (alimentados con <b>potencia recirculada</b>), <b>manipulación remota</b>, el <b>ciclo de combustible</b> (entran Li y D; se bombea $D+T$ + cenizas; separación isotópica; se recupera T y sale He) y la <b>producción de electricidad</b> (sistema de conversión de potencia → red).</p>
 <h4>Un nuevo mercado privado</h4>
 <p>Aunque la mayor parte de la financiación es <b>pública</b>, está surgiendo un <b>nuevo mercado</b> que pretende acelerar el desarrollo de la fusión (diap. 71): la inversión privada podría superar los <b>1.000 millones de dólares en 2022</b>, y hay empresas de tokamaks/stellarators, de confinamiento inercial con láseres y de otras aproximaciones, junto a los grandes centros de investigación (ITER, CCFE, Max Planck, LLNL…).</p>
 ` }
   ],
   confusions: [
-    ["<b>Confinamiento magnético</b> vs <b>inercial</b> (cifras)", "Magnético: n ≈ 10<sup>20</sup> m⁻³, τ ≈ 1-10 s. Inercial: n ≈ 10<sup>29</sup> m⁻³, τ ≈ 10⁻⁹ s. En ambos T ≈ 10<sup>8</sup> ºC. El aire (10<sup>25</sup>) está en medio."],
+    ["<b>Confinamiento magnético</b> vs <b>inercial</b> (cifras)", "Magnético: $n\\approx10^{20}\\ \\text{m}^{-3}$, $\\tau\\approx1\\text{–}10\\ \\text{s}$. Inercial: $n\\approx10^{29}\\ \\text{m}^{-3}$, $\\tau\\approx10^{-9}\\ \\text{s}$. En ambos $T\\approx10^8\\,{}^\\circ\\text{C}$. El aire ($10^{25}$) está en medio."],
     ["<b>Ataque directo</b> vs <b>indirecto</b>", "Indirecto (hohlraum): menos eficiente pero compresión más homogénea. Directo: más eficiente pero compresión menos homogénea."],
     ["<b>3,5 MeV</b> vs <b>14,1 MeV</b>", "3,5 MeV se los lleva el <b>helio</b>, que calienta el plasma; 14,1 MeV el <b>neutrón</b>, que escapa y calienta agua. Total ≈ 17,6 MeV."],
     ["<b>100.000 ºC</b> vs <b>50.000.000 ºC</b> vs <b>45 millones ºC</b>", "~100.000 ºC: se ioniza el deuterio. ~50 millones ºC: empiezan a fusionar algunos núcleos (receta). 45 millones ºC (4 keV): temperatura de ignición D-T de la tabla."],
-    ["<b>JET</b> vs <b>ITER</b> vs <b>DEMO</b>", "JET (UK): 80 m³, Q ≈ 0,6, 16 MW<sub>th</sub>. ITER (Francia): 800 m³, Q ≈ 10, 500 MW<sub>th</sub>. DEMO: 1000-3500 m³, Q ≈ 25, 2000-4000 MW<sub>th</sub>."],
+    ["<b>JET</b> vs <b>ITER</b> vs <b>DEMO</b>", "JET (UK): 80 m³, $Q\\approx0{,}6$, $16\\ \\text{MW}_{th}$. ITER (Francia): 800 m³, $Q\\approx10$, $500\\ \\text{MW}_{th}$. DEMO: 1000-3500 m³, $Q\\approx25$, $2000\\text{–}4000\\ \\text{MW}_{th}$."],
     ["<b>Ignición en NIF</b> vs <b>producción neta</b>", "NIF alcanzó la ignición el 5/12/2022 (récord de 5,2 MJ en 2024), pero los apuntes recalcan que aún no hay producción neta de energía en un reactor."],
     ["<b>Rayleigh-Taylor</b> vs <b>sausage/kink</b>", "Rayleigh-Taylor: inestabilidad que limita la compresión en el confinamiento <b>inercial</b>. Salchicha y torsión (kink): inestabilidades del plasma en el confinamiento <b>magnético</b>."],
-    ["<b>Bobina poloidal</b> vs <b>toroidal</b> en ITER", "Poloidal: NbTi superconductor. Toroidal y solenoide central: Nb<sub>3</sub>Sn superconductor. Todas a −269 ºC."],
+    ["<b>Bobina poloidal</b> vs <b>toroidal</b> en ITER", "Poloidal: NbTi superconductor. Toroidal y solenoide central: $\\mathrm{Nb_3Sn}$ superconductor. Todas a −269 ºC."],
     ["<b>Fusión</b> vs <b>fisión</b> en la curva de enlace", "Ambas liberan energía porque <b>aumenta</b> la energía de enlace por nucleón: la fusión desde los ligeros hacia el Fe, la fisión desde los pesados hacia el Fe."]
   ]
 };
@@ -492,24 +492,24 @@ L("FUS", "fus-retos", "Mercado", 1, "Según los apuntes, ¿cómo se financia may
   0, "«A pesar de que la mayor parte de la financiación es pública, está surgiendo un nuevo mercado…». La inversión privada podría superar los 1.000 M$ en 2022.", "Apuntes FUS, diap. 71");
 
 C("FUS", "fus-panorama", "Energía por gramo: carbón, gasolina y D-T", "Carbón <b>20 kJ/g</b>, gasolina <b>44 kJ/g</b>, D-T <b>350.000.000 kJ/g</b>. 3 g de D-T ≈ casi 30 t de carbón.");
-C("FUS", "fus-panorama", "¿Cuánto deuterio hay en el agua?", "<b>1 átomo de D por cada 6.500 de H</b> (agua de mar y océanos). El tritio no es natural: se produce a partir del <b>⁶Li</b>.");
-C("FUS", "fus-atomo", "¿Cuándo es exotérmica una transmutación nuclear?", "Cuando <b>aumenta la energía de enlace</b> por nucleón: fusión de ligeros o fisión de pesados, ambas hacia el máximo del <b>⁵⁶Fe</b>.");
+C("FUS", "fus-panorama", "¿Cuánto deuterio hay en el agua?", "<b>1 átomo de D por cada 6.500 de H</b> (agua de mar y océanos). El tritio no es natural: se produce a partir del <b>$^{6}\\mathrm{Li}$</b>.");
+C("FUS", "fus-atomo", "¿Cuándo es exotérmica una transmutación nuclear?", "Cuando <b>aumenta la energía de enlace</b> por nucleón: fusión de ligeros o fisión de pesados, ambas hacia el máximo del <b>$^{56}\\mathrm{Fe}$</b>.");
 C("FUS", "fus-atomo", "Ventajas de la fusión frente a la fisión", "<b>Mayor disponibilidad de combustible</b> y <b>menor riesgo de proliferación</b>; además, el He es estable y no hay riesgo de reacción descontrolada.");
-C("FUS", "fus-termo", "Temperaturas de ignición D-T, D-³He y D-D", "D-T <b>45 M ºC (4 keV)</b>; D-³He 350 M ºC (30 keV); D-D 400 M ºC (35 keV).");
+C("FUS", "fus-termo", "Temperaturas de ignición D-T, $D\\text{-}{}^{3}\\mathrm{He}$ y D-D", "D-T <b>45 M ºC (4 keV)</b>; $D\\text{-}{}^{3}\\mathrm{He}$ 350 M ºC (30 keV); D-D 400 M ºC (35 keV).");
 C("FUS", "fus-termo", "¿Por qué se usa D-T?", "Requiere una temperatura <b>«relativamente baja»</b> (mayor tasa de reacción a baja T). Inconvenientes: tritio difícil de producir y genera <b>neutrones</b>.");
-C("FUS", "fus-termo", "Reacciones del litio en la lista de los apuntes", "⁶Li + n → T + ⁴He <b>+4,7829 MeV</b>; ⁷Li + n → T + ⁴He + n <b>−2,4670 MeV</b> (endotérmica).");
+C("FUS", "fus-termo", "Reacciones del litio en la lista de los apuntes", "$^{6}\\mathrm{Li}+n$ → $T+{}^{4}\\mathrm{He}$ <b>+4,7829 MeV</b>; $^{7}\\mathrm{Li}+n$ → $T+{}^{4}\\mathrm{He}+n$ <b>−2,4670 MeV</b> (endotérmica).");
 C("FUS", "fus-termo", "¿Qué es un plasma?", "El <b>cuarto estado de la materia</b>, con los átomos <b>ionizados</b>; aparece al calentar a millones de ºC.");
-C("FUS", "fus-lawson", "Reacción D-T y reparto de energía", "D + T → ⁴He (<b>3,5 MeV</b>, calienta el plasma) + n (<b>14,1 MeV</b>, sale y calienta agua). Total 17,588 MeV.");
+C("FUS", "fus-lawson", "Reacción D-T y reparto de energía", "$D+T$ → $^{4}\\mathrm{He}$ (<b>3,5 MeV</b>, calienta el plasma) + n (<b>14,1 MeV</b>, sale y calienta agua). Total 17,588 MeV.");
 C("FUS", "fus-lawson", "Criterio de Lawson", "$n\\,\\tau\\,T > 3{,}5\\cdot10^{28}$ K·s/m³ (densidad × tiempo de confinamiento × temperatura).");
-C("FUS", "fus-lawson", "Magnético vs inercial: n, τ, T", "Magnético: 10²⁰ m⁻³, 1-10 s, 10⁸ ºC. Inercial: 10²⁹ m⁻³, 10⁻⁹ s, 10⁸ ºC. Aire: 10²⁵ m⁻³.");
+C("FUS", "fus-lawson", "Magnético vs inercial: n, $\\tau$, T", "Magnético: $10^{20}\\ \\text{m}^{-3}$, 1-10 s, $10^8\\,{}^\\circ\\text{C}$. Inercial: $10^{29}\\ \\text{m}^{-3}$, $10^{-9}\\ \\text{s}$, $10^8\\,{}^\\circ\\text{C}$. Aire: $10^{25}\\ \\text{m}^{-3}$.");
 C("FUS", "fus-lawson", "Temperaturas de la receta", "Ionización del D a <b>~100.000 ºC</b>; empiezan a fusionar a <b>~50.000.000 ºC</b>; velocidades ~<b>1000 km/s</b>.");
 C("FUS", "fus-magnetico", "¿En qué dirección confina un campo magnético?", "En la <b>perpendicular</b> al campo. A lo largo del campo se escapan: se cierran las líneas en un <b>toro</b>.");
 C("FUS", "fus-magnetico", "¿Por qué no basta un toro con campo toroidal?", "Confina un solo tipo de carga indefinidamente, pero en un plasma (± mezcladas) aparecen <b>inestabilidades</b> (sausage, kink): hacen falta <b>líneas poloidales</b> (tokamak, stellarator).");
-C("FUS", "fus-iter", "JET, ITER y DEMO: Q y potencia", "JET Q ≈ 0,6, 16 MW<sub>th</sub>; ITER Q ≈ 10, 500 MW<sub>th</sub>; DEMO Q ≈ 25, 2000-4000 MW<sub>th</sub>.");
+C("FUS", "fus-iter", "JET, ITER y DEMO: Q y potencia", "JET $Q\\approx0{,}6$, $16\\ \\text{MW}_{th}$; ITER $Q\\approx10$, $500\\ \\text{MW}_{th}$; DEMO $Q\\approx25$, $2000\\text{–}4000\\ \\text{MW}_{th}$.");
 C("FUS", "fus-iter", "Récord de tiempo de confinamiento en tokamaks", "Del orden de <b>6 s</b>. Reactores más grandes mejoran el confinamiento.");
-C("FUS", "fus-iter", "Materiales de las bobinas de ITER", "Solenoide central y bobina toroidal: <b>Nb₃Sn</b>-SC; bobina poloidal: <b>NbTi</b>-SC; todas a <b>−269 ºC</b>.");
+C("FUS", "fus-iter", "Materiales de las bobinas de ITER", "Solenoide central y bobina toroidal: <b>$\\mathrm{Nb_3Sn}$</b>-SC; bobina poloidal: <b>NbTi</b>-SC; todas a <b>−269 ºC</b>.");
 C("FUS", "fus-inercial", "Ataque directo vs indirecto", "Indirecto (hohlraum): <b>menos eficiente</b>, compresión <b>más homogénea</b>. Directo: más eficiente, menos homogénea.");
-C("FUS", "fus-inercial", "NIF: cifras", "2 MJ, 10⁻⁹ s, 1 mm³. Ignición el <b>5/12/2022</b>; récord de <b>5,2 MJ</b> el 12/2/2024.");
+C("FUS", "fus-inercial", "NIF: cifras", "2 MJ, $10^{-9}\\ \\text{s}$, 1 mm³. Ignición el <b>5/12/2022</b>; récord de <b>5,2 MJ</b> el 12/2/2024.");
 C("FUS", "fus-inercial", "¿Qué inestabilidad limita la compresión inercial?", "La de <b>Rayleigh-Taylor</b>. Reducir inestabilidades es lo que ha mejorado el rendimiento de NIF.");
 C("FUS", "fus-retos", "Retos sin resolver", "Producción neta; primera pared; magnético: tritio y tamaño (¿superconductores?); inercial: eficiencia láser y blancos.");
 
@@ -525,13 +525,13 @@ DRILLS.push({ id: "fus-m-maquinas", type: "match", tema: "FUS", sec: "fus-iter",
 DRILLS.push({ id: "fus-c-iter", type: "classify", tema: "FUS", sec: "fus-iter", title: "Material de cada componente de ITER", cats: ["Nb₃Sn superconductor", "NbTi superconductor", "Acero inox. (solo o con otro metal)"], items: [
   ["Solenoide central", 0], ["Bobina de campo toroidal", 0], ["Bobina de campo poloidal", 1], ["Criostato", 2], ["Cámara de vacío (200 ºC)", 2], ["Desviador (W, 2000 ºC)", 2], ["Módulos de protección (Be)", 2] ] });
 
-MNEMO["fus-panorama"] = ["«20-44-350 millones»: carbón, gasolina y D-T en kJ/g; el D-T gana por un factor de ~10⁷.", "«Un D cada 6.500 H»: un vaso de agua lleva su pizca de combustible de fusión."];
+MNEMO["fus-panorama"] = ["«20-44-350 millones»: carbón, gasolina y D-T en kJ/g; el D-T gana por un factor de ~$10^7$.", "«Un D cada 6.500 H»: un vaso de agua lleva su pizca de combustible de fusión."];
 MNEMO["fus-atomo"] = ["La curva de enlace es una «montaña con la cima en el hierro»: se baja hacia ella (más estable) uniendo ligeros o rompiendo pesados.", "Ventajas «C-P»: más Combustible, menos Proliferación."];
-MNEMO["fus-termo"] = ["D-T, la «barata»: 45 millones y 4 keV; las demás piden ~10 veces más (350-400 M ºC, 30-35 keV).", "En la lista, el ⁷Li es el «raro»: su reacción es la única con energía negativa."];
-MNEMO["fus-lawson"] = ["«14 fuera, 3,5 dentro»: el neutrón (14,1 MeV) escapa al agua; el helio (3,5 MeV) se queda calentando el plasma.", "Lawson «3,5·10²⁸»: el mismo 3,5 que la energía del helio, ahora con 28 ceros.", "Magnético = «poca densidad, mucho tiempo» (10²⁰, segundos); inercial = «mucha densidad, nada de tiempo» (10²⁹, nanosegundos). El aire, 10²⁵, en medio."];
+MNEMO["fus-termo"] = ["D-T, la «barata»: 45 millones y 4 keV; las demás piden ~10 veces más (350-400 M ºC, 30-35 keV).", "En la lista, el $^{7}\\mathrm{Li}$ es el «raro»: su reacción es la única con energía negativa."];
+MNEMO["fus-lawson"] = ["«14 fuera, 3,5 dentro»: el neutrón (14,1 MeV) escapa al agua; el helio (3,5 MeV) se queda calentando el plasma.", "Lawson «$3{,}5\\cdot10^{28}$»: el mismo 3,5 que la energía del helio, ahora con 28 ceros.", "Magnético = «poca densidad, mucho tiempo» ($10^{20}$, segundos); inercial = «mucha densidad, nada de tiempo» ($10^{29}$, nanosegundos). El aire, $10^{25}$, en medio."];
 MNEMO["fus-magnetico"] = ["El campo B es un «raíl»: la partícula gira alrededor y solo puede avanzar a lo largo de él; por eso se cierra el raíl en un donut.", "Inestabilidades magnéticas = «salchicha y torsión» (sausage y kink)."];
-MNEMO["fus-iter"] = ["«JET 0,6 → ITER 10 → DEMO 25»: cada generación multiplica el volumen (80 → 800 → hasta 3500 m³).", "ITER «500 entre 10»: 500 MW<sub>th</sub> con 50 MW de calentamiento.", "En ITER, «Ti solo en el polo»: NbTi en la bobina poloidal; Nb₃Sn en el resto."];
-MNEMO["fus-inercial"] = ["«El indirecto da un rodeo»: los láseres pasan por el hohlraum, se pierde eficiencia pero la compresión es más homogénea; el directo, al revés.", "NIF «2-9-1»: 2 MJ, 10⁻⁹ s, 1 mm³. Ignición en el «5-12-22».", "Rayleigh-Taylor = la inestabilidad del «aceite sobre agua» que arruga la cápsula al comprimirla."];
+MNEMO["fus-iter"] = ["«JET 0,6 → ITER 10 → DEMO 25»: cada generación multiplica el volumen (80 → 800 → hasta 3500 m³).", "ITER «500 entre 10»: $500\\ \\text{MW}_{th}$ con 50 MW de calentamiento.", "En ITER, «Ti solo en el polo»: NbTi en la bobina poloidal; $\\mathrm{Nb_3Sn}$ en el resto."];
+MNEMO["fus-inercial"] = ["«El indirecto da un rodeo»: los láseres pasan por el hohlraum, se pierde eficiencia pero la compresión es más homogénea; el directo, al revés.", "NIF «2-9-1»: 2 MJ, $10^{-9}\\ \\text{s}$, 1 mm³. Ignición en el «5-12-22».", "Rayleigh-Taylor = la inestabilidad del «aceite sobre agua» que arruga la cápsula al comprimirla."];
 MNEMO["fus-retos"] = ["Retos «pared + tritio + láser»: primera pared (ambos), tritio y tamaño (magnético), láseres y blancos (inercial).", "Ignición ≠ producción neta: NIF ha encendido la «cerilla», pero ningún reactor da aún más energía de la que consume."];
 
 DIAGRAMS.push({ sec: "fus-atomo", h4: "¿Cuándo se libera energía?", cap: "Energía de enlace media por nucleón frente al número másico (valores aproximados leídos de la curva de los apuntes). El máximo está en el <b>⁵⁶Fe</b>: la fusión de núcleos ligeros y la fisión de núcleos pesados se mueven hacia él y liberan energía.", svg: `<svg class="dg" viewBox="0 0 520 270" role="img" aria-label="Curva de energía de enlace por nucleón">
@@ -668,7 +668,7 @@ DIAGRAMS.push({ sec: "fus-inercial", h4: "Fases de la implosión", cap: "Fases d
 THEORY.HID = {
   summary: [
     "Energía máxima de un caudal másico $\\dot m$ que cae una altura H: <b>$W_{max} = \\dot m\\,g\\,H$</b>. La turbina extrae menos por su <b>rendimiento, típicamente 72-84 %</b>. Las grandes plantas tienen <b>5-30 canales</b> hacia turbinas en paralelo.",
-    "La energía potencial específica es muy baja: 1 kg de agua con 30 m de salto tiene <b>0,294 kJ/kg</b>, frente a ~<b>3000 kJ/kg</b> de energía interna del vapor (×10.000). La gran potencia hidráulica viene de los <b>enormes caudales</b> (10⁴-10⁵ m³/s): con 30 m y 75 % se obtienen <b>2.200-22.000 MW</b> (una CN típica ≈ 1.000 MW).",
+    "La energía potencial específica es muy baja: 1 kg de agua con 30 m de salto tiene <b>0,294 kJ/kg</b>, frente a ~<b>3000 kJ/kg</b> de energía interna del vapor (×10.000). La gran potencia hidráulica viene de los <b>enormes caudales</b> ($10^4\\text{–}10^5\\ \\text{m}^3\\text{/s}$): con 30 m y 75 % se obtienen <b>2.200-22.000 MW</b> (una CN típica ≈ 1.000 MW).",
     "Mundo: <b>~770 GW</b> instalados (2009), capaces de producir <b>6.754 TWh</b> (≈ 1/3 de la demanda, ~20.000 TWh). En 2009 se produjeron <b>3.200 TWh</b>: factor de carga <b>47 %</b>, <b>16 %</b> de la demanda eléctrica y <b>más del 90 %</b> de la electricidad renovable.",
     "Mayores centrales de la tabla: <b>Tres Gargantas 18.200 MW</b> (22.500 MW previstos en 2012), Itaipú 12.600, Guri 10.300, La Grande 10.000. Mayor potencia instalada por país: China 172 GW; mayor % de su electricidad: Noruega 98 %, Brasil 86 %.",
     "Operación <b>sencilla y rápida</b> (ajuste del caudal); se usa en <b>horas de mayor demanda</b>. Vida muy larga (<b>&gt; 80 años</b>), limitada por la <b>sedimentación</b> del embalse (favorecida por la floculación). Electricidad más barata que la térmica, sin combustible.",
@@ -677,7 +677,7 @@ THEORY.HID = {
     "España: <b>55.000 hm³</b> de embalses, el <b>40 %</b> hidroeléctricos. <b>Agua fluyente</b>: &lt; 5 MW, <b>75 %</b> del mercado; <b>pie de presa</b>: &gt; 5 MW, ~<b>20 %</b> (incluye bombeo). <b>Minihidráulica &lt; 10 MW</b>; microturbinas &lt; 10 kW. ~<b>800 centrales</b>; 20 de &gt; 200 MW suman el 50 %.",
     "REE 2023: total <b>125.620 MW</b>; hidráulica <b>13,6 %</b> de la potencia y <b>9,5 %</b> de la cobertura de demanda (turbinación bombeo 2,7 % y 1,9 %).",
     "<b>Bombeo</b>: dos embalses; se bombea en horas valle y se turbina en horas pico. Es <b>la forma más económica de almacenar electricidad</b>. <b>Puro</b> (sin aportes al superior) o <b>mixto</b>. Gran inversión, suelen superar <b>500 MW</b>. <b>La Muela</b>: 630 + 852 MW (2013), la mayor de Europa.",
-    "<b>Mareas</b>: Luna (más cerca) y Sol. Vivas con los tres alineados, muertas en triángulo rectángulo; 2 + 2 por ciclo lunar (≈ 29,5 días). Abultamiento máximo teórico <b>0,36 m</b> (medido ~0,5 m); período <b>12 h 25 min ≈ 45.000 s</b>; c ≈ 200 m/s, λ ≈ <b>9.000 km</b>.",
+    "<b>Mareas</b>: Luna (más cerca) y Sol. Vivas con los tres alineados, muertas en triángulo rectángulo; 2 + 2 por ciclo lunar (≈ 29,5 días). Abultamiento máximo teórico <b>0,36 m</b> (medido ~0,5 m); período <b>12 h 25 min ≈ 45.000 s</b>; $c\\approx200\\ \\text{m/s}$, $\\lambda$ ≈ <b>9.000 km</b>.",
     "Piscina única: $W=\\tfrac12 A\\eta\\rho g H^2$ por llenado y $\\dot W = A\\eta\\rho g H^2/T$ de media (dos ráfagas por marea, de 20-30 min). Inconvenientes: picos sin demanda, turbinas muy caras, desgaste por arranques. Ejemplo: <b>Rance</b> (Francia).",
     "<b>Olas</b>: causadas por el viento (indirectamente por el Sol); 20-80 kW/m en costas del Atlántico y Pacífico; $\\dot W/L \\propto \\rho\\,a^2 g\\sqrt{g\\lambda}$. La energía está en las ondas de <b>gran longitud de onda y amplitud</b>. Fuerzas mayores que en eólica, corrosión, anclajes.",
     "<b>OTEC</b>: superficie 27-32 ºC y fondo 5-8 ºC; Carnot <b>&lt; 9 %</b>, real <b>1-2 %</b>; continua y limpia, pero corrosión y algas hicieron fallar las plantas piloto en pocos meses."
@@ -687,13 +687,13 @@ THEORY.HID = {
 <h4>Energía máxima de un salto</h4>
 <p>La cantidad máxima de energía que se puede producir con un flujo de agua de caudal másico $\\dot m$ que cae una altura H es (diap. 3):</p>
 <div class="formula">$$W_{max} = \\dot m\\,g\\,H \\qquad P_{el} \\approx \\eta\\,\\rho\\,Q\\,g\\,H$$</div>
-<p>El trabajo extraído por una turbina es inferior por su eficiencia, <b>típicamente del 72-84 %</b>. Una planta grande tiene varios <b>canales (5-30)</b> que llevan el agua a varias turbinas en paralelo. El río abastece un embalse artificial y el caudal debe bastar para mantener el nivel H aproximadamente constante. El esquema de la diap. 4 muestra embalse, presa, tubería forzada (<i>penstock</i>), turbina, salto Δz y salida al río.</p>
+<p>El trabajo extraído por una turbina es inferior por su eficiencia, <b>típicamente del 72-84 %</b>. Una planta grande tiene varios <b>canales (5-30)</b> que llevan el agua a varias turbinas en paralelo. El río abastece un embalse artificial y el caudal debe bastar para mantener el nivel H aproximadamente constante. El esquema de la diap. 4 muestra embalse, presa, tubería forzada (<i>penstock</i>), turbina, salto $\\Delta z$ y salida al río.</p>
 <h4>Energía específica: baja frente a la térmica</h4>
 <ul><li>1 kg de agua con un salto de <b>30 m</b> tiene $g\\,H$ = <b>0,294 kJ/kg</b>.</li>
 <li>1 kg de vapor tiene una energía interna específica de unos <b>3000 kJ/kg</b> (×10.000).</li>
 <li>Incluso con la limitación de Carnot de una máquina térmica (<b>30-40 %</b>), la energía específica térmica es muy superior a la potencial.</li></ul>
 <h4>La clave: el caudal</h4>
-<p>La gran potencia de las hidroeléctricas proviene de la <b>enorme cantidad de agua</b>: <b>10⁴-10⁵ m³/s</b> en un río muy caudaloso. Con estos caudales, un salto de 30 m y un rendimiento del 75 %, se obtienen <b>entre 2.200 y 22.000 MW</b> eléctricos. Una central nuclear típica tiene unos <b>1.000 MW</b>.</p>
+<p>La gran potencia de las hidroeléctricas proviene de la <b>enorme cantidad de agua</b>: <b>$10^4\\text{–}10^5\\ \\text{m}^3\\text{/s}$</b> en un río muy caudaloso. Con estos caudales, un salto de 30 m y un rendimiento del 75 %, se obtienen <b>entre 2.200 y 22.000 MW</b> eléctricos. Una central nuclear típica tiene unos <b>1.000 MW</b>.</p>
 <p>Salvo la presa de las <b>Tres Gargantas</b> (China), la mayoría de las grandes hidroeléctricas del mundo son <b>instalaciones viejas</b>, algunas operando desde los <b>años 1930</b> (Krasnoyarsk, presa Hoover…).</p>
 ` },
     { id: "hid-mundo", title: "2. Hidroeléctrica en el mundo: datos, vida útil y expansión", slides: ["HID", 7, 13], html: `
@@ -719,7 +719,7 @@ THEORY.HID = {
 <h4>Costes y expansión futura</h4>
 <p>Salvo el coste de construir el embalse, son relativamente simples de operar, de construcción barata y <b>no requieren combustible</b>. Las grandes centrales funcionan <b>más de 80 años</b> con mantenimiento relativamente bajo, por lo que producen electricidad a un coste significativamente <b>menor que las térmicas</b>.</p>
 <ul><li>Casi toda la expansión inmediata será en <b>países en desarrollo</b> (China, Sudamérica, África): proyectos en China que suman <b>70.000 MW</b> además de Tres Gargantas; Brasil y Argentina ~<b>10.000 MW</b>; <b>Gran Inga</b> (RD del Congo) <b>40.000 MW</b>.</li>
-<li>En países que ya han usado sus grandes recursos: <b>pequeñas centrales (&lt; 30 MW)</b> o <b>micro (&lt; 1 MW)</b>, de producción local. Un río con <b>10³ m³/s</b> y <b>4 m</b> de salto puede producir <b>39,2 MW</b>; ríos de 100-500 m³/s, <b>3-15 MW</b>.</li></ul>
+<li>En países que ya han usado sus grandes recursos: <b>pequeñas centrales (&lt; 30 MW)</b> o <b>micro (&lt; 1 MW)</b>, de producción local. Un río con <b>$10^3\\ \\text{m}^3\\text{/s}$</b> y <b>4 m</b> de salto puede producir <b>39,2 MW</b>; ríos de 100-500 m³/s, <b>3-15 MW</b>.</li></ul>
 ` },
     { id: "hid-impacto", title: "3. Impacto ambiental y seguridad", slides: ["HID", 14, 15], html: `
 <h4>Problemas ambientales de la construcción</h4>
@@ -778,12 +778,12 @@ THEORY.HID = {
 <li><b>Dos</b> períodos de vivas y <b>dos</b> de muertas en cada ciclo lunar (≈ <b>29,5 días</b>).</li></ul>
 <h4>Altura, período y longitud de onda</h4>
 <div class="formula">$$h(\\theta)=\\frac{r^4 m}{M d^3}\\left(\\frac32\\cos^2\\theta-\\frac12\\right)$$</div>
-<p>θ: ángulo entre la línea Tierra-Luna y la línea centro-punto; M, m: masas de Tierra y Luna (m/M = 0,0123); r ≈ 6.387 km; d ≈ 384.420 km. <b>Abultamiento máximo: 0,36 m</b>, cerca de la altura media medida (~<b>0,5 m</b>). El <b>rango de marea H</b> es la diferencia entre alturas máxima y mínima; el promedio en océanos es el doble de la altura máxima, ≈ <b>1 m</b>. Siempre hay <b>dos pleamares y dos bajamares</b>.</p>
+<p>$\\theta$: ángulo entre la línea Tierra-Luna y la línea centro-punto; M, m: masas de Tierra y Luna ($m/M=0{,}0123$); $r\\approx6.387\\ \\text{km}$; $d\\approx384.420\\ \\text{km}$. <b>Abultamiento máximo: 0,36 m</b>, cerca de la altura media medida (~<b>0,5 m</b>). El <b>rango de marea H</b> es la diferencia entre alturas máxima y mínima; el promedio en océanos es el doble de la altura máxima, ≈ <b>1 m</b>. Siempre hay <b>dos pleamares y dos bajamares</b>.</p>
 <p>La Tierra gira en 24 h y la Luna aparenta girar en <b>24 h 50 min</b>; las ondas de marea tienen la mitad de ese período: <b>12 h 25 min ≈ 45.000 s</b>. Con velocidades de ≈ <b>200 m/s</b> y $c=\\lambda/T$, la longitud de onda es ≈ <b>9.000 km</b>, mayor que el ancho del Atlántico y del orden del ancho máximo del Pacífico.</p>
 <h4>Sistema de piscina única (barrera de marea)</h4>
-<p>Energía <b>perfectamente predecible</b> (T = 12 h 25 min), pero no coincide con la demanda, por lo que debería almacenarse. Una <b>presa de marea</b> separa el océano de una cuenca (golfo o estuario); las compuertas cerca del fondo llevan a <b>turbinas de baja presión reversibles</b>, que producen con el agua fluyendo en <b>cualquier dirección</b>. Ejemplo: <b>estuario del Rance (Francia)</b>.</p>
+<p>Energía <b>perfectamente predecible</b> ($T=12\\ \\text{h}$ 25 min), pero no coincide con la demanda, por lo que debería almacenarse. Una <b>presa de marea</b> separa el océano de una cuenca (golfo o estuario); las compuertas cerca del fondo llevan a <b>turbinas de baja presión reversibles</b>, que producen con el agua fluyendo en <b>cualquier dirección</b>. Ejemplo: <b>estuario del Rance (Francia)</b>.</p>
 <div class="formula">$$W=\\int_0^H \\eta g h\\,A\\rho\\,dh=\\tfrac12 A\\eta\\rho g H^2 \\qquad \\dot W=\\frac{A\\eta\\rho g H^2}{T}$$</div>
-<p>Se produce energía al <b>llenar</b> la piscina (pleamar) y otra vez al <b>vaciarla</b> (bajamar): el doble por período, de ahí $\\dot W$ con T = 12,5 h = 45.000 s.</p>
+<p>Se produce energía al <b>llenar</b> la piscina (pleamar) y otra vez al <b>vaciarla</b> (bajamar): el doble por período, de ahí $\\dot W$ con $T=12{,}5\\ \\text{h}$ = 45.000 s.</p>
 <h4>Inconvenientes</h4>
 <p>No produce continuamente: genera en <b>dos «ráfagas»</b> de unos <b>20-30 minutos</b> y está inactiva el resto del tiempo. Desventajas: potencia muy alta en períodos muy cortos, quizá <b>sin demanda</b> (obliga a fluctuar otras centrales); turbinas de <b>muy alta potencia</b>, más caras; y el encendido y apagado frecuente <b>desgasta</b> turbinas, excitadores y generadores.</p>
 ` },
@@ -791,7 +791,7 @@ THEORY.HID = {
 <h4>Origen y recurso</h4>
 <p>Las olas las causa <b>directamente el viento</b> e <b>indirectamente la energía solar</b>. Como los océanos cubren <b>más del 70 %</b> de la superficie terrestre, la energía de las olas es abundante.</p>
 <h4>Mecánica de ondas</h4>
-<p>Parámetros: <b>amplitud a</b> (mitad de la distancia vertical cresta-valle), <b>longitud de onda λ</b> (distancia horizontal entre crestas), <b>período</b> (tiempo entre dos crestas en un punto), frecuencia $=1/\\text{período}$ y velocidad $c=\\lambda/\\text{período}$. Las partículas de fluido realizan <b>oscilaciones circulares</b> (diap. 43).</p>
+<p>Parámetros: <b>amplitud a</b> (mitad de la distancia vertical cresta-valle), <b>longitud de onda $\\lambda$</b> (distancia horizontal entre crestas), <b>período</b> (tiempo entre dos crestas en un punto), frecuencia $=1/\\text{período}$ y velocidad $c=\\lambda/\\text{período}$. Las partículas de fluido realizan <b>oscilaciones circulares</b> (diap. 43).</p>
 <div class="formula">$$\\frac{\\dot W}{L}=\\frac{\\rho a^2 g\\sqrt{g\\lambda}}{\\sqrt{8\\pi}} \\qquad \\frac{\\dot W}{A}=\\frac{\\rho a^2 g\\sqrt{g}}{\\sqrt{8\\pi\\lambda}}$$</div>
 <p>Densidades típicas por unidad de ancho cerca de las costas del Atlántico y el Pacífico: <b>20-80 kW/m</b>; en <b>tormentas</b> la potencia es mucho mayor y los sistemas deben soportar fuerzas muy altas.</p>
 <h4>Sistemas de aprovechamiento</h4>
@@ -1090,12 +1090,12 @@ L("HID", "hid-otec", "Problemas", 2, "¿Por qué fallaron y se retiraron tras po
   0, "Corrosión y crecimiento de algas en el medio marino/costero, además de la baja eficiencia inherente.", "Apuntes HID, diap. 57");
 
 C("HID", "hid-fundamentos", "Energía máxima de un salto y rendimiento de turbina", "$W_{max}=m\\,g\\,H$; la turbina extrae menos, con un rendimiento típico del <b>72-84 %</b>.");
-C("HID", "hid-fundamentos", "Energía específica: agua con 30 m frente a vapor", "Agua: <b>0,294 kJ/kg</b>; vapor: ~<b>3000 kJ/kg</b> (×10.000). La potencia hidráulica viene del <b>caudal</b> (10⁴-10⁵ m³/s).");
-C("HID", "hid-fundamentos", "Potencia con 10⁴-10⁵ m³/s, 30 m y 75 %", "<b>2.200-22.000 MW</b> eléctricos (una CN típica ≈ 1.000 MW).");
+C("HID", "hid-fundamentos", "Energía específica: agua con 30 m frente a vapor", "Agua: <b>0,294 kJ/kg</b>; vapor: ~<b>3000 kJ/kg</b> (×10.000). La potencia hidráulica viene del <b>caudal</b> ($10^4\\text{–}10^5\\ \\text{m}^3\\text{/s}$).");
+C("HID", "hid-fundamentos", "Potencia con $10^4\\text{–}10^5\\ \\text{m}^3\\text{/s}$, 30 m y 75 %", "<b>2.200-22.000 MW</b> eléctricos (una CN típica ≈ 1.000 MW).");
 C("HID", "hid-mundo", "Hidroeléctrica mundial (2009)", "~<b>770 GW</b>; capacidad 6.754 TWh (≈ 1/3 de la demanda). Producido: <b>3.200 TWh</b>, FC <b>47 %</b>, 16 % de la demanda, &gt; 90 % de la renovable.");
 C("HID", "hid-mundo", "Las mayores centrales de la tabla", "Tres Gargantas <b>18.200 MW</b> (22.500 en 2012), Itaipú 12.600, Guri 10.300, La Grande 10.000.");
 C("HID", "hid-mundo", "¿Qué limita la vida de una central hidroeléctrica?", "La <b>sedimentación</b> del embalse aguas arriba (región de estancamiento, floculación). Las grandes centrales duran &gt; 80 años.");
-C("HID", "hid-mundo", "Pequeña y micro hidroeléctrica (contexto mundial)", "Pequeña &lt; <b>30 MW</b>; micro &lt; <b>1 MW</b>. 10³ m³/s y 4 m → 39,2 MW.");
+C("HID", "hid-mundo", "Pequeña y micro hidroeléctrica (contexto mundial)", "Pequeña &lt; <b>30 MW</b>; micro &lt; <b>1 MW</b>. $10^3\\ \\text{m}^3\\text{/s}$ y 4 m → 39,2 MW.");
 C("HID", "hid-impacto", "Efectos aguas abajo", "Sedimentación, fluctuación del caudal y reducción del oxígeno disuelto. Mayor riesgo: <b>fallo de presas</b>.");
 C("HID", "hid-espana", "Embalses en España", "<b>55.000 hm³</b>, el <b>40 %</b> hidroeléctricos.");
 C("HID", "hid-espana", "Agua fluyente vs pie de presa", "Fluyente: &lt; 5 MW, <b>75 %</b> del mercado (incluye canal de riego). Pie de presa: &gt; 5 MW, ~<b>20 %</b> (incluye bombeo).");
@@ -1104,7 +1104,7 @@ C("HID", "hid-espana", "REE 2023: hidráulica", "Total 125.620 MW. Hidráulica <
 C("HID", "hid-bombeo", "Bombeo puro vs mixto", "Puro: el embalse superior solo recibe agua bombeada. Mixto: además recibe aportes naturales.");
 C("HID", "hid-bombeo", "La Muela", "630 MW + 852 MW (2013); depósito superior de 23 hm³, inferior Cortes; noche con energía de Cofrentes. Mayor bombeo de Europa.");
 C("HID", "hid-mareas", "Mareas vivas y muertas", "Vivas: Tierra, Luna y Sol <b>alineados</b>. Muertas: <b>triángulo rectángulo</b>. Dos de cada en ~29,5 días.");
-C("HID", "hid-mareas", "Período y longitud de onda de las mareas", "T = 12 h 25 min ≈ <b>45.000 s</b>; c ≈ 200 m/s → λ ≈ <b>9.000 km</b>.");
+C("HID", "hid-mareas", "Período y longitud de onda de las mareas", "$T=12\\ \\text{h}$ 25 min ≈ <b>45.000 s</b>; $c\\approx200\\ \\text{m/s}$ → $\\lambda$ ≈ <b>9.000 km</b>.");
 C("HID", "hid-mareas", "Potencia media de una piscina única", "$\\dot W = A\\eta\\rho g H^2/T$ (dos llenados/vaciados de $\\tfrac12 A\\eta\\rho g H^2$ por período).");
 C("HID", "hid-olas", "Potencia de las olas en costas", "<b>20-80 kW/m</b> (Atlántico y Pacífico); $\\dot W/L \\propto a^2\\sqrt{\\lambda}$.");
 C("HID", "hid-otec", "OTEC: temperaturas y rendimientos", "Superficie 27-32 ºC, fondo 5-8 ºC. Carnot &lt; <b>9 %</b>; real <b>1-2 %</b>.");
@@ -1123,7 +1123,7 @@ DRILLS.push({ id: "hid-m-cifras", type: "match", tema: "HID", sec: "hid-fundamen
   ["72-84 %", "Rendimiento de turbina"], ["0,294 kJ/kg", "Agua con 30 m de salto"], ["47 %", "Factor de carga mundial (2009)"], ["~770 GW", "Potencia mundial (2009)"],
   ["55.000 hm³", "Embalses en España"], ["0,36 m", "Abultamiento máximo de marea"], ["&lt; 9 %", "Carnot del ciclo OTEC"] ] });
 
-MNEMO["hid-fundamentos"] = ["«m·g·H y un 80 % largo»: la turbina rinde 72-84 %.", "«30 metros = 0,3 kJ/kg»: el agua pesa poco energéticamente; lo que manda es el caudal (10⁴-10⁵ m³/s → 2,2-22 GW)."];
+MNEMO["hid-fundamentos"] = ["«$m\\cdot g\\cdot H$ y un 80 % largo»: la turbina rinde 72-84 %.", "«30 metros = 0,3 kJ/kg»: el agua pesa poco energéticamente; lo que manda es el caudal ($10^4\\text{–}10^5\\ \\text{m}^3\\text{/s}$ → 2,2-22 GW)."];
 MNEMO["hid-mundo"] = ["2009: «770 – 3.200 – 47 – 16 – 90»: GW, TWh, factor de carga, % demanda y % de la renovable.", "«Noruega 98, Brasil 86»: casi toda su electricidad es hidráulica; China es la que más potencia tiene (172 GW).", "Gran Inga «40», China «70», Brasil-Argentina «10» (miles de MW)."];
 MNEMO["hid-impacto"] = ["Aguas abajo, «SFO»: Sedimentación, Fluctuación del caudal y Oxígeno disuelto (menos).", "Presa «50 × 20»: más de 50 m de alto y 20 m de ancho."];
 MNEMO["hid-espana"] = ["«Fluyente: 5 MW y 75 %; presa: más de 5 y 20 %».", "Escala de tamaños: microturbina &lt; 10 kW · micro &lt; 1 MW · mini &lt; 10 MW · pequeña &lt; 30 MW.", "REE 2023 «13,6 instalada, 9,5 cubierta»."];

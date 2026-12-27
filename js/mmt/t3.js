@@ -12,9 +12,9 @@ THEORY.T3 = {
     "La turbina de vapor es un motor de <b>combustión externa</b> y <b>ciclo cerrado</b>, válido para cualquier fuente térmica, de <b>baja potencia específica</b> (por volumen de planta) y gran potencia (hasta <b>1750 MW</b> en nucleares).",
     "Ciclo simple: 1 condensador → bomba → 2 → economizador → 3 (líquido saturado, calderín) → evaporador → 4 (vapor saturado) → sobrecalentador → 5 → turbina → 6 → condensador. $w_t = h_5 - h_6 = \\eta_t(h_5 - h_{6s})$, $w_b = (p_2 - p_1)/(\\rho_a \\eta_b)$, $\\eta_i = [(h_5-h_6)-(h_2-h_1)]/(h_5-h_2)$.",
     "Variables de diseño: $T_5$, $p_5$ y $p_6$ ($T_6$). Indicadores: $\\eta_i$, $w_i$ y el título $x_6$ (mínimo permitido ≈ <b>0,85-0,90</b> por la erosión).",
-    "$T_5 \\uparrow$: sube η, w y $x_6$ (todo positivo; lo limitan los materiales). $p_5 \\uparrow$: sube η, w sube o baja y <b>baja $x_6$</b>. $p_6 \\downarrow$: sube η <b>notablemente</b> y w, baja ligeramente $x_6$; lo limita el refrigerante: $T_6 = T_{er} + \\Delta T + \\delta T$.",
+    "$T_5 \\uparrow$: sube $\\eta$, w y $x_6$ (todo positivo; lo limitan los materiales). $p_5 \\uparrow$: sube $\\eta$, w sube o baja y <b>baja $x_6$</b>. $p_6 \\downarrow$: sube $\\eta$ <b>notablemente</b> y w, baja ligeramente $x_6$; lo limita el refrigerante: $T_6 = T_{er} + \\Delta T + \\delta T$.",
     "Ciclo simple de diseño: 350 ºC → 32 bar; 450 ºC → 70 bar; 550 ºC → 140 bar; 600 ºC → 195 bar. El rendimiento de la turbina fija la pendiente de la línea de expansión.",
-    "<b>Recalentamiento</b> a mitad de expansión (hasta 2 en supercríticos): con mismos $p_5$ y $T_6$ suben η, w y $x_6$; con mismos $T_5$ y $x_6$ permite subir $p_5$. <b>Regenerativo</b>: se extrae una fracción α para calentar el agua de alimentación (sube $\\bar T_{a.c.}$); 4-9 extracciones, una de mezcla (desgasificador) y el resto de superficie.",
+    "<b>Recalentamiento</b> a mitad de expansión (hasta 2 en supercríticos): con mismos $p_5$ y $T_6$ suben $\\eta$, w y $x_6$; con mismos $T_5$ y $x_6$ permite subir $p_5$. <b>Regenerativo</b>: se extrae una fracción $\\alpha$ para calentar el agua de alimentación (sube $\\bar T_{a.c.}$); 4-9 extracciones, una de mezcla (desgasificador) y el resto de superficie.",
     "Montaje: 1-3 cuerpos (alta/media/baja), baja con <b>flujos contrapuestos</b>; <b>discos</b> (acción, admisión parcial, sin empuje axial) frente a <b>tambor</b> (reacción, empuje axial); carcasas partidas por el plano horizontal, <b>doble carcasa</b> en alta; cierres laberínticos; erosión por gotas tras la <b>zona de Wilson</b> (≈ 1 % de rendimiento por cada 1 % de humedad)."
   ],
   sections: [
@@ -65,7 +65,7 @@ THEORY.T3 = {
 <div class="formula">$$\\eta=1-\\frac{Q_{c.c.}}{Q_{a.c.}}=1-\\frac{\\bar T_{c.c.}}{\\bar T_{a.c.}}$$</div>
 <p>Con $q=\\Delta h$ en los intercambiadores, la temperatura media se calcula de forma muy sencilla: $\\bar T_{a.c.}=(h_3-h_2)/(s_3-s_2)$. En un ciclo de vapor la cesión es una condensación a presión constante, así que $\\bar T_{c.c.}$ es prácticamente la <b>temperatura de saturación del condensador</b>.</p>
 <h4>Modificación de un ciclo y beneficio</h4>
-<p>Si al ciclo base C se le añade un ciclo B (a la derecha, a temperaturas altas), cada minicíclo añadido tiene <b>mayor $\\bar T_{a.c.}$ y la misma $\\bar T_{c.c.}$</b>: el ciclo C+B tiene mayor $\\bar T_{a.c.}$ con la misma $\\bar T_{c.c.}$ y, por tanto, <b>aumenta el rendimiento</b>. Si se le añade el ciclo A (a la izquierda, a temperaturas bajas), ocurre lo contrario. Si se añaden A y B a la vez, <b>no se puede saber</b> si el rendimiento sube o baja sin cálculo previo.</p>
+<p>Si al ciclo base C se le añade un ciclo B (a la derecha, a temperaturas altas), cada minicíclo añadido tiene <b>mayor $\\bar T_{a.c.}$ y la misma $\\bar T_{c.c.}$</b>: el ciclo $C+B$ tiene mayor $\\bar T_{a.c.}$ con la misma $\\bar T_{c.c.}$ y, por tanto, <b>aumenta el rendimiento</b>. Si se le añade el ciclo A (a la izquierda, a temperaturas bajas), ocurre lo contrario. Si se añaden A y B a la vez, <b>no se puede saber</b> si el rendimiento sube o baja sin cálculo previo.</p>
 <p>El <b>beneficio</b> de una modificación es la reducción porcentual del calor aportado en el foco caliente <b>manteniendo la potencia</b>:</p>
 <div class="formula">$$B=\\frac{\\dot Q_{orig}-\\dot Q_{modif}}{\\dot Q_{orig}}=1-\\frac{\\eta_{orig}}{\\eta_{modif}}$$</div>
 <p>(La segunda forma sale de $\\dot Q=\\dot W/\\eta$ con la misma $\\dot W$.) Esta idea guía todo el tema: el sobrecalentamiento, el recalentamiento y la regeneración funcionan porque <b>suben $\\bar T_{a.c.}$</b>, y bajar la presión del condensador funciona porque <b>baja $\\bar T_{c.c.}$</b>.</p>
@@ -130,7 +130,7 @@ THEORY.T3 = {
 <li>La <b>presión del calderín</b>, $p_5$.</li>
 <li>La <b>presión (temperatura) del condensador</b>, $p_6$ ($T_6$).</li>
 </ul>
-<h4>Indicadores de comportamiento: η, w y x6</h4>
+<h4>Indicadores de comportamiento: $\\eta$, w y x6</h4>
 <ul>
 <li><b>Rendimiento $\\eta_i$</b>: objetivo, minimizar el consumo de fuente térmica. Cuanto mayor sea el coste relativo de la fuente de energía (por coste o por tamaño), más importante es.</li>
 <li><b>Trabajo específico $w_i$</b>: mayores trabajos específicos llevan a máquinas más pequeñas para la misma potencia. Su importancia es <b>limitada</b> por tratarse de motores de combustión externa, donde lo que manda en tamaño es la caldera y los intercambiadores.</li>
@@ -216,7 +216,7 @@ THEORY.T3 = {
 <p>El trabajo específico <b>baja</b> (menos vapor llega al final), pero el calor aportado baja más y el <b>rendimiento sube</b>.</p>
 <h4>Varias extracciones</h4>
 <p>Generalmente hay <b>entre 4 y 9 extracciones</b> regenerativas (diap. 28):</p>
-<ul><li>Generalmente con el <b>mismo Δh</b> entre extracciones.</li>
+<ul><li>Generalmente con el <b>mismo $\\Delta h$</b> entre extracciones.</li>
 <li><b>Una</b> usada como <b>desgasificador</b> (mezcla).</li>
 <li>El resto, con intercambiadores de <b>superficie</b>.</li></ul>
 <p>A mayor número de extracciones, mayor rendimiento, pero <b>la mejora disminuye</b> con el número de extracciones. En el esquema de la diap. 28 hay tres extracciones: $a$ (calentador de superficie de alta, tras la bomba de alimentación), $b$ (desgasificador) y $c$ (superficie de baja, tras la bomba de condensado); por el condensador pasa $\\dot m_v(1-\\alpha-\\beta-\\gamma)$. Las purgas de los calentadores de superficie se laminan hacia el depósito anterior en presión.</p>
@@ -276,9 +276,9 @@ THEORY.T3 = {
     ["Potencia efectiva de <b>turbina</b> vs de <b>compresor</b>", "Turbina: $\\dot W_e=\\dot W_i-\\dot W_{pm}$ (las pérdidas la reducen). Compresor: $\\dot W_e=\\dot W_i+\\dot W_{pm}$ (las pérdidas aumentan lo que hay que dar en el eje)."],
     ["$\\eta_i$ del <b>ciclo</b> vs $\\eta_t$ de la <b>turbina</b>", "En el tema, $\\eta_i=w_i/q_c$ es el rendimiento del ciclo; $\\eta_t=(h_5-h_6)/(h_5-h_{6s})$ es el rendimiento interno de la turbina (pendiente de la línea de expansión). $T_5$ sube el primero, pero no fija el segundo."],
     ["Efecto de <b>$T_5$</b> vs de <b>$p_5$</b> sobre $x_6$", "Subir $T_5$ seca la salida ($x_6\\uparrow$). Subir $p_5$ la humedece ($x_6\\downarrow$). Los dos suben el rendimiento."],
-    ["Bajar <b>$p_6$</b> vs subir <b>$p_5$</b>", "Ambos suben η y bajan $x_6$, pero bajar $p_6$ sube η <b>notablemente</b> con un aumento <b>ligero</b> de humedad, y siempre sube w; subir $p_5$ puede subir o bajar w."],
+    ["Bajar <b>$p_6$</b> vs subir <b>$p_5$</b>", "Ambos suben $\\eta$ y bajan $x_6$, pero bajar $p_6$ sube $\\eta$ <b>notablemente</b> con un aumento <b>ligero</b> de humedad, y siempre sube w; subir $p_5$ puede subir o bajar w."],
     ["Calentador de <b>superficie</b> vs de <b>mezcla</b>", "Superficie: no se mezclan, purga laminada al depósito anterior, $\\alpha(h_a-h_{a'})=h_{2'}-h_2$. Mezcla: se mezclan, sale líquido saturado, necesita otra bomba, hace de desgasificador, $\\alpha(h_a-h_{1'})=(1-\\alpha)(h_{1'}-h_2)$."],
-    ["<b>Recalentamiento</b> vs <b>regeneración</b>", "Recalentar sube η, w y $x_6$ (o permite más $p_5$). Regenerar sube η pero <b>baja</b> el trabajo específico (parte del vapor no llega al final) y no cambia $x_6$."],
+    ["<b>Recalentamiento</b> vs <b>regeneración</b>", "Recalentar sube $\\eta$, w y $x_6$ (o permite más $p_5$). Regenerar sube $\\eta$ pero <b>baja</b> el trabajo específico (parte del vapor no llega al final) y no cambia $x_6$."],
     ["Montaje en <b>discos</b> vs en <b>tambor</b>", "Discos: acción, mayor salto por escalonamiento, admisión parcial, sin empuje axial. Tambor: reacción, más escalonamientos, empuje axial."],
     ["Cierre laberíntico en eje de <b>alta</b> vs de <b>baja</b>", "Alta: evitar que salga vapor (se lleva a puntos de menor presión). Baja: evitar que entre aire (vapor de sellado y condensador de vahos)."]
   ]
@@ -530,12 +530,12 @@ C("T3", "t3-diseno", "Efecto de $p_5\\uparrow$", "$\\eta\\Uparrow$, $w\\Uparrow\
 C("T3", "t3-diseno", "Efecto de $p_6\\downarrow$", "$\\eta\\Uparrow$ (notablemente), $w\\Uparrow$, $x_6\\Downarrow$ (ligeramente). Límite: temperatura del refrigerante.");
 C("T3", "t3-diseno", "Temperatura de condensación", "$T_6=T_{er}+\\Delta T+\\delta T$; $T_{er}=f(T_{amb})$, $\\Delta T=f(\\dot m_r/\\dot m_v)$, $\\delta T=f(1/A,U)$. Río: bajo y estable; torre: medio; aire: muy variable.");
 C("T3", "t3-diseno", "Tabla del ciclo simple ($T_5$ → $p_5$)", "350 ºC → 32 bar · 450 ºC → 70 bar · 550 ºC → 140 bar · 600 ºC → 195 bar.");
-C("T3", "t3-recal", "Recalentamiento intermedio", "A mitad de expansión (entre alta y media/baja), hasta una T parecida a $T_5$; por caldera o con vapor vivo (nucleares); hasta 2 (supercríticos). Mismos $p_5,T_6$: η↑ w↑ $x_6$↑. Mismos $T_5,x_6$: η↑ w↑ $p_5$↑.");
+C("T3", "t3-recal", "Recalentamiento intermedio", "A mitad de expansión (entre alta y media/baja), hasta una T parecida a $T_5$; por caldera o con vapor vivo (nucleares); hasta 2 (supercríticos). Mismos $p_5,T_6$: $\\eta$↑ w↑ $x_6$↑. Mismos $T_5,x_6$: $\\eta$↑ w↑ $p_5$↑.");
 C("T3", "t3-regen", "Balances de los calentadores", "Superficie: $\\alpha(h_a-h_{a'})=h_{2'}-h_2$ (purga laminada al depósito anterior). Mezcla: $\\alpha(h_a-h_{1'})=(1-\\alpha)(h_{1'}-h_2)$ (desgasificador, otra bomba).");
-C("T3", "t3-regen", "Extracciones regenerativas en plantas reales", "4-9, mismo Δh entre ellas, una de mezcla (desgasificador) y el resto de superficie. Más extracciones → más η, con mejora decreciente.");
+C("T3", "t3-regen", "Extracciones regenerativas en plantas reales", "4-9, mismo $\\Delta h$ entre ellas, una de mezcla (desgasificador) y el resto de superficie. Más extracciones → más $\\eta$, con mejora decreciente.");
 C("T3", "t3-montaje", "Discos vs tambor", "Discos: acción, más salto por escalonamiento, admisión parcial, sin empuje axial. Tambor: reacción, más escalonamientos, empuje axial.");
 C("T3", "t3-montaje", "Fijación de álabes", "Raíz de abeto (axial): mucha carga · cola de milano (tangencial): álabes cortos, barata · horquilla con pasadores (radial): últimas etapas, fácil sustitución.");
-C("T3", "t3-montaje", "Erosión por gotas", "Gotas tras la zona de Wilson; impactan en la zona alta del álabe, en el dorso; −1 % de η por cada 1 % de humedad; protección: endurecido o estelita.");
+C("T3", "t3-montaje", "Erosión por gotas", "Gotas tras la zona de Wilson; impactan en la zona alta del álabe, en el dorso; −1 % de $\\eta$ por cada 1 % de humedad; protección: endurecido o estelita.");
 
 /* ===================== EJERCICIOS ===================== */
 DRILLS.push({ id: "t3-c-motgen", type: "classify", tema: "T3", sec: "t3-maquinas", title: "¿Máquina motora o generadora?", cats: ["Motora (turbina)", "Generadora (bomba, compresor)"], items: [
@@ -558,12 +558,12 @@ DRILLS.push({ id: "t3-m-montaje", type: "match", tema: "T3", sec: "t3-montaje", 
 
 /* ===================== MNEMOTECNIA ===================== */
 MNEMO["t3-maquinas"] = ["«Lo real siempre es peor»: en la motora lo real va arriba (sale menos), en la generadora abajo (cuesta más). Así ningún rendimiento pasa de 1.", "Pérdidas mecánicas: la turbina las <b>resta</b> (da menos en el eje), el compresor las <b>suma</b> (pide más en el eje)."];
-MNEMO["t3-ciclos"] = ["Carnot equivalente: «mismo calor, misma η»; sus focos son las temperaturas <b>medias</b>, $\\bar T=\\Delta h/\\Delta s$.", "Toda mejora del ciclo de vapor se explica con dos palancas: subir $\\bar T_{a.c.}$ o bajar $\\bar T_{c.c.}$."];
+MNEMO["t3-ciclos"] = ["Carnot equivalente: «mismo calor, misma $\\eta$»; sus focos son las temperaturas <b>medias</b>, $\\bar T=\\Delta h/\\Delta s$.", "Toda mejora del ciclo de vapor se explica con dos palancas: subir $\\bar T_{a.c.}$ o bajar $\\bar T_{c.c.}$."];
 MNEMO["t3-planta"] = ["Recorrido del agua: «<b>B-E-C-E-S-T-C</b>»: Bomba, Economizador, Calderín, Evaporador, Sobrecalentador, Turbina, Condensador.", "Puntos impares en la caldera: 3 líquido saturado, 5 vapor vivo; el 4 es el vapor saturado entre ambos."];
 MNEMO["t3-simple"] = ["$q_c$ empieza en el <b>2</b> (tras la bomba), no en el 1.", "El título real es más alto que el isentrópico: las pérdidas «secan» el vapor (más entalpía a la salida)."];
-MNEMO["t3-diseno"] = ["$T_5$: «todo sube» (η, w, x). $p_5$: «η sube, x baja, w duda». $p_6$ abajo: «η sube mucho, x baja poco».", "$T_6$ = «entrada + calentamiento + pinch»: $T_{er}$ (ambiente), $\\Delta T$ (caudal de refrigerante), $\\delta T$ (área)."];
-MNEMO["t3-recal"] = ["Recalentar es «volver a subir a $T_5$ a mitad de camino»: equivale a más $T_5$ (η, w y x suben).", "Más presión de recalentamiento = salida más húmeda, igual que más $p_5$."];
-MNEMO["t3-regen"] = ["Regenerar: «el vapor calienta su propia agua»; sube η pero baja w.", "Superficie = Separados (purga laminada); Mezcla = Mezclados (desgasificador + otra bomba). «4 a 9 extracciones, 1 desgasificador»."];
+MNEMO["t3-diseno"] = ["$T_5$: «todo sube» ($\\eta$, w, x). $p_5$: «$\\eta$ sube, x baja, w duda». $p_6$ abajo: «$\\eta$ sube mucho, x baja poco».", "$T_6$ = «entrada + calentamiento + pinch»: $T_{er}$ (ambiente), $\\Delta T$ (caudal de refrigerante), $\\delta T$ (área)."];
+MNEMO["t3-recal"] = ["Recalentar es «volver a subir a $T_5$ a mitad de camino»: equivale a más $T_5$ ($\\eta$, w y x suben).", "Más presión de recalentamiento = salida más húmeda, igual que más $p_5$."];
+MNEMO["t3-regen"] = ["Regenerar: «el vapor calienta su propia agua»; sube $\\eta$ pero baja w.", "Superficie = Separados (purga laminada); Mezcla = Mezclados (desgasificador + otra bomba). «4 a 9 extracciones, 1 desgasificador»."];
 MNEMO["t3-montaje"] = ["<b>D</b>iscos = acción, «<b>D</b>escarga parcial» (admisión parcial) y sin empuje; <b>T</b>ambor = reacción y «<b>T</b>irón» axial.", "Abeto aguanta carga, milano es barato y corto, horquilla para la última etapa (se cambia fácil)."];
 
 /* ===================== ESQUEMAS Y FIGURAS ===================== */

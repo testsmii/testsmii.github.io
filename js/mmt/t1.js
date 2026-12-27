@@ -15,8 +15,8 @@ THEORY.T1 = {
     "Máquina de vapor (≤ 5 %), Stirling (CCE, micro-CHP, disco Stirling), Wankel (CCI volumétrico rotativo), ORC (fluido orgánico, &lt; 300 ºC, ≤ 25 %), sCO2 (TG de ciclo cerrado, &gt; 550 ºC, ≤ 50 % previsto).",
     "<b>Ciclo combinado</b>: el escape de un MCI alimenta un MCE; ambos dan potencia mecánica. <b>Cogeneración</b>: energía mecánica + térmica; $\\eta_t = (\\dot W_t + \\dot Q_{pi})/(\\dot m_f H_c)$ y $\\eta_{t_{ee}} = \\dot W_t/(\\dot m_f H_c - \\dot Q_{pi}/\\eta_c)$.",
     "Combustión <b>premezclada</b> (frente de llama: deflagración subsónica o detonación supersónica; o autoinflamación) frente a combustión por <b>difusión</b> (se mezcla mientras quema).",
-    "$C_xH_y + a(O_2 + 3{,}76N_2)$ con $a = x + y/4$; $F_e = \\dfrac{12x + y}{137{,}28\\,(x + y/4)}$; $F_R = F/F_e$, $\\lambda = 1/F_R$; pobre $F_R \\lt 1$, rica $F_R \\gt 1$. CO2: $44/(12 + y/x)$ kg/kg de combustible.",
-    "Contaminantes <b>primarios</b> (CO, NOx, HC-COV, SOx, PM) y <b>secundarios</b> (O3, ácidos, aldehídos). El CO2 es gas de efecto invernadero (nivel <b>planetario</b>), no contaminante. NOx: máximo con $F_R \\approx 0{,}9$; CO: muerte dulce; PM &lt; 2,5 µm llegan a los alveolos."
+    "$C_xH_y + a(O_2 + 3{,}76N_2)$ con $a = x + y/4$; $F_e = \\dfrac{12x + y}{137{,}28\\,(x + y/4)}$; $F_R = F/F_e$, $\\lambda = 1/F_R$; pobre $F_R \\lt 1$, rica $F_R \\gt 1$. $\\mathrm{CO_2}$: $44/(12 + y/x)$ kg/kg de combustible.",
+    "Contaminantes <b>primarios</b> (CO, $\\mathrm{NO_x}$, HC-COV, $\\mathrm{SO_x}$, PM) y <b>secundarios</b> ($\\mathrm{O_3}$, ácidos, aldehídos). El $\\mathrm{CO_2}$ es gas de efecto invernadero (nivel <b>planetario</b>), no contaminante. $\\mathrm{NO_x}$: máximo con $F_R \\approx 0{,}9$; CO: muerte dulce; PM &lt; 2,5 µm llegan a los alveolos."
   ],
   sections: [
     { id: "t1-definiciones", title: "1. Definiciones y cuadro de transformaciones energéticas", slides: ["T1", 4, 8], html: `
@@ -189,11 +189,11 @@ THEORY.T1 = {
 <table class="tbl"><tr><th>Propulsantes sólidos</th><th>Propulsantes líquidos</th></tr>
 <tr><td>Misiles (1 kN - 2 MN), lanzadores espaciales y <i>boosters</i> (5 - 15 MN), como los SRB de la NASA</td><td>Recolocación de satélites orbitales (mN - 100 N), lanzadores y naves espaciales (1 kN - 10 MN)</td></tr>
 <tr><td>Más <b>sencillos</b>, pero menos gestionables: <b>un solo arranque</b>, <b>sin regulación</b> de la combustión</td><td>Permiten <b>regular el empuje</b> (por ejemplo, SpaceX Falcon 9)</td></tr>
-<tr><td>Mezcla de <b>polvo de aluminio</b> (combustible) y <b>perclorato de amonio</b> NH<sub>4</sub>ClO<sub>4</sub> (comburente)</td><td>Combustible: <b>queroseno, H<sub>2</sub>, CH<sub>4</sub></b>; comburente: <b>O<sub>2</sub> líquido</b></td></tr></table>
+<tr><td>Mezcla de <b>polvo de aluminio</b> (combustible) y <b>perclorato de amonio</b> $\\mathrm{NH_4ClO_4}$ (comburente)</td><td>Combustible: <b>queroseno, $\\mathrm{H_2}$, $\\mathrm{CH_4}$</b>; comburente: <b>$\\mathrm{O_2}$ líquido</b></td></tr></table>
 <h4>Aerorreactores sin compresor</h4>
 <p>Resumen (diap. 33): <b>estatorreactor</b> → incrementador de empuje (avión espía); <b>pulsorreactor</b> → sin aplicación actual (la V-1 de la Segunda Guerra Mundial).</p>
 <ul>
-<li><b>Estatorreactor (ramjet)</b> (diap. 35): misiles (2 - 50 kN), Lockheed SR-71 (&gt; 100 kN), <i>booster</i> en punta de pala de helicóptero. Funciona por <b>compresión dinámica</b> del aire que entra (<b>ondas de choque oblicuas + difusor</b>): entrada supersónica (M &gt; 1), compresión a M &lt; 1, combustión con estabilizador de llama y tobera (M = 1 en la garganta, M &gt; 1 a la salida). <b>No puede arrancar desde parado</b>: necesita velocidad.</li>
+<li><b>Estatorreactor (ramjet)</b> (diap. 35): misiles (2 - 50 kN), Lockheed SR-71 (&gt; 100 kN), <i>booster</i> en punta de pala de helicóptero. Funciona por <b>compresión dinámica</b> del aire que entra (<b>ondas de choque oblicuas + difusor</b>): entrada supersónica ($M\\gt1$), compresión a $M\\lt1$, combustión con estabilizador de llama y tobera ($M=1$ en la garganta, $M\\gt1$ a la salida). <b>No puede arrancar desde parado</b>: necesita velocidad.</li>
 <li><b>Pulsorreactor (pulsejet)</b>: bomba V1 (2,7 kN). Versión <b>con válvulas de láminas</b> (impiden que los gases salgan por la admisión) y <b>sin válvulas</b> (el mayor volumen del escape y las ondas de rarefacción hacen que salgan prioritariamente por el escape). <b>Ruidoso y muy poco eficiente</b>.</li>
 </ul>
 <h4>Aerorreactores con compresor: turborreactor y turbofán</h4>
@@ -229,10 +229,10 @@ THEORY.T1 = {
 <li>Aplicaciones puntuales en automoción.</li>
 <li>Desarrollo de <b><i>range extenders</i></b> para vehículos híbridos.</li>
 </ul>
-<h4>ORC y ciclos de CO2 supercrítico</h4>
-<table class="tbl"><tr><th>Ciclos Rankine orgánicos (ORC)</th><th>Ciclos de CO<sub>2</sub> supercrítico (sCO<sub>2</sub>)</th></tr>
+<h4>ORC y ciclos de $\\mathrm{CO_2}$ supercrítico</h4>
+<table class="tbl"><tr><th>Ciclos Rankine orgánicos (ORC)</th><th>Ciclos de $\\mathrm{CO_2}$ supercrítico ($\\text{sCO}_2$)</th></tr>
 <tr><td>Motor térmico tipo «<b>turbina de vapor</b>»</td><td>Motor térmico tipo «<b>turbina de gas» de ciclo cerrado</b></td></tr>
-<tr><td>Fluidos <b>orgánicos</b> en vez de agua</td><td>Fluido motor: <b>CO<sub>2</sub> en estado supercrítico</b></td></tr>
+<tr><td>Fluidos <b>orgánicos</b> en vez de agua</td><td>Fluido motor: <b>$\\mathrm{CO_2}$ en estado supercrítico</b></td></tr>
 <tr><td>Para temperaturas <b>&lt; 300 ºC</b></td><td>Para temperaturas <b>&gt; 550 ºC</b></td></tr>
 <tr><td>Uso común en <b>geotermia</b> y <b>recuperación de energía térmica</b></td><td>Desarrollo para <b>reactores nucleares avanzados</b> y solar de concentración de alta temperatura</td></tr>
 <tr><td>Los ORC pequeños pueden usar un <b>expansor volumétrico</b> en vez de turbomáquinas</td><td>Esquema con compresor principal, compresor de recompresión, recuperadores de baja y alta, calentador y turbina</td></tr>
@@ -288,7 +288,7 @@ THEORY.T1 = {
 <div class="formula">$$C_xH_y+a\\,(O_2+3{,}76\\,N_2)\\Rightarrow x\\,CO_2+\\tfrac{y}{2}\\,H_2O+3{,}76\\,a\\,N_2\\qquad a=x+\\tfrac{y}{4}$$</div>
 <p>Los reactantes reaccionan según las <b>relaciones de masa estequiométricas</b> (masa molecular × coeficiente de ajuste). Relación de masas para una reacción completa:</p>
 <div class="formula">$$(12x+y)+137{,}28\\,a\\ \\Rightarrow\\ 44x+9y+105{,}28\\,a$$</div>
-<p>(137,28 = 32 + 3,76·28 es la masa de «un mol de O<sub>2</sub> con su nitrógeno»; 105,28 = 3,76·28.)</p>
+<p>(137,28 = 32 + 3,76·28 es la masa de «un mol de $\\mathrm{O_2}$ con su nitrógeno»; 105,28 = 3,76·28.)</p>
 <ul>
 <li><b>Dosado absoluto</b>: masa de combustible frente a masa de aire de una reacción determinada, $F = \\dot m_f/\\dot m_a$.</li>
 <li><b>Dosado estequiométrico</b>: el dosado absoluto de la reacción estequiométrica (completa, sin que sobre aire ni combustible):
@@ -296,11 +296,11 @@ THEORY.T1 = {
 <li><b>Dosado relativo</b>: $F_R = F/F_e$. <b>Factor lambda</b>: $\\lambda = 1/F_R$.</li>
 <li><b>Mezcla pobre</b> (sobra aire): $F_R \\lt 1$, $\\lambda \\gt 1$. <b>Mezcla rica</b> (sobra combustible): $F_R \\gt 1$, $\\lambda \\lt 1$.</li>
 </ul>
-<p>Valores que salen de la fórmula: metano CH<sub>4</sub> → $F_e = 1/17{,}16$; propano C<sub>3</sub>H<sub>8</sub> → $1/15{,}6$; octano C<sub>8</sub>H<sub>18</sub> → $1/15{,}05$. El gráfico de barras de la diapositiva recuerda que la masa de aire es <b>mucho mayor</b> que la de combustible.</p>
-<h4>Emisión de CO2</h4>
-<p>La emisión de CO<sub>2</sub> es <b>inherente</b> a la combustión de reactantes que contienen carbono (diap. 48). Por la química de la combustión (x moles de CO<sub>2</sub>, de 44 g, por cada 12x + y gramos de combustible):</p>
+<p>Valores que salen de la fórmula: metano $\\mathrm{CH_4}$ → $F_e = 1/17{,}16$; propano $\\mathrm{C_3H_8}$ → $1/15{,}6$; octano $\\mathrm{C_8H_{18}}$ → $1/15{,}05$. El gráfico de barras de la diapositiva recuerda que la masa de aire es <b>mucho mayor</b> que la de combustible.</p>
+<h4>Emisión de $\\mathrm{CO_2}$</h4>
+<p>La emisión de $\\mathrm{CO_2}$ es <b>inherente</b> a la combustión de reactantes que contienen carbono (diap. 48). Por la química de la combustión (x moles de $\\mathrm{CO_2}$, de 44 g, por cada $12x+y$ gramos de combustible):</p>
 <div class="formula">$$\\frac{44}{12+y/x}\\ \\ \\frac{\\text{kg CO}_2}{\\text{kg fuel}}$$</div>
-<p>Cuanto mayor es la relación H/C ($y/x$), menos CO<sub>2</sub> por kg: metano 2,75; octano ≈ 3,09; carbono puro 44/12 ≈ 3,67. Generalmente se mide en <b>kg CO<sub>2</sub>/kWh</b>, y ahí interviene el <b>rendimiento efectivo</b> del motor:</p>
+<p>Cuanto mayor es la relación $H/C$ ($y/x$), menos $\\mathrm{CO_2}$ por kg: metano 2,75; octano ≈ 3,09; carbono puro 44/12 ≈ 3,67. Generalmente se mide en <b>kg $\\mathrm{CO_2}$/kWh</b>, y ahí interviene el <b>rendimiento efectivo</b> del motor:</p>
 <div class="formula">$$\\frac{\\text{kg CO}_2}{\\text{kWh}}=\\frac{44}{12+y/x}\\cdot\\frac{3{,}6\\ \\text{MJ/kWh}}{\\eta_e\\,H_c}$$</div>
 <h4>Propiedades de los combustibles</h4>
 <ul>
@@ -311,17 +311,17 @@ THEORY.T1 = {
 <h4>Contaminantes y niveles de emisión</h4>
 <p><b>Contaminantes</b>: sustancias emitidas a la atmósfera en concentración suficiente para tener un efecto medible en los seres vivos; gases, partículas sólidas y gotas líquidas (diap. 50).</p>
 <ul>
-<li><b>Primarios</b>: emitidos directamente por el motor: <b>CO, NOx, HC-COV, SOx, PM</b>.</li>
-<li><b>Secundarios</b>: se forman en la atmósfera por interacción entre primarios y acción fotoquímica: <b>O<sub>3</sub></b>, ácidos sulfúrico y nítrico (HNO<sub>3</sub>), aldehídos.</li>
-<li><b>Gases de efecto invernadero</b>: causantes del cambio climático, principalmente <b>CO<sub>2</sub></b>. <b>No</b> son un problema local sino <b>global</b>, y <b>no son gases contaminantes</b>.</li>
+<li><b>Primarios</b>: emitidos directamente por el motor: <b>CO, $\\mathrm{NO_x}$, HC-COV, $\\mathrm{SO_x}$, PM</b>.</li>
+<li><b>Secundarios</b>: se forman en la atmósfera por interacción entre primarios y acción fotoquímica: <b>$\\mathrm{O_3}$</b>, ácidos sulfúrico y nítrico ($\\mathrm{HNO_3}$), aldehídos.</li>
+<li><b>Gases de efecto invernadero</b>: causantes del cambio climático, principalmente <b>$\\mathrm{CO_2}$</b>. <b>No</b> son un problema local sino <b>global</b>, y <b>no son gases contaminantes</b>.</li>
 </ul>
-<p><b>Niveles de emisión</b> (diap. 51): <b>local</b> (garajes, túneles) → CO; <b>zonal/regional/gran urbe</b> → CO, HC, SO<sub>2</sub>, PM, NOx, O<sub>3</sub>; <b>transfronterizo</b> → SO<sub>2</sub> (ácido sulfúrico), NOx (ácido nítrico), PM<sub>2,5</sub>; <b>planetario</b> → CO<sub>2</sub>.</p>
-<h4>CO, NOx, HC y partículas</h4>
+<p><b>Niveles de emisión</b> (diap. 51): <b>local</b> (garajes, túneles) → CO; <b>zonal/regional/gran urbe</b> → CO, HC, $\\mathrm{SO_2}$, PM, $\\mathrm{NO_x}$, $\\mathrm{O_3}$; <b>transfronterizo</b> → $\\mathrm{SO_2}$ (ácido sulfúrico), $\\mathrm{NO_x}$ (ácido nítrico), $\\text{PM}_{2{,}5}$; <b>planetario</b> → $\\mathrm{CO_2}$.</p>
+<h4>CO, $\\mathrm{NO_x}$, HC y partículas</h4>
 <table class="tbl"><tr><th></th><th>Efecto</th><th>Formación</th></tr>
-<tr><td><b>CO</b> (diap. 52)</td><td>Fuertemente <b>asfixiante</b> («muerte dulce»)</td><td>Producto <b>intermedio</b> de la combustión: $2CO + O_2 \\Leftrightarrow 2CO_2$. A <b>altas temperaturas y poco O<sub>2</sub></b> la reacción se desplaza hacia el CO; al bajar rápidamente la temperatura se <b>congela</b>. En horas, en la atmósfera, pasa a CO<sub>2</sub></td></tr>
-<tr><td><b>NOx</b></td><td>El <b>NO</b> es asfixiante; el <b>NO<sub>2</sub></b> es irritante y afecta al sistema inmunológico (cambios en el tejido pulmonar, efectos a largo plazo)</td><td>$N_2 + O_2 \\Leftrightarrow 2NO$: se desplaza a la derecha a temperaturas <b>muy altas (1550 ºC)</b>; favorecido por <b>exceso de O<sub>2</sub></b> → dosado relativo de máxima emisión <b>0,9</b>. Se congela al enfriar rápido; el NO se oxida paulatinamente a NO<sub>2</sub></td></tr>
-<tr><td><b>HC y COV</b> (diap. 53)</td><td>Benceno y aromáticos, <b>irritantes</b>; hay HC lineales <b>cancerígenos</b>; los COV (radicales carboxilo -CO-) reaccionan con NO<sub>2</sub> formando oxidantes</td><td><b>Apagado o no encendido</b> de la llama: mezclas <b>ricas o muy pobres</b> y <b>zonas frías</b></td></tr>
-<tr><td><b>PM</b></td><td>&gt; 5 µm: retenidas en las vías respiratorias o caen al suelo; <b>&lt; 2,5 µm: llegan a los alveolos</b>, cancerígenas e irritantes, efecto acumulativo</td><td><b>Deshidrogenación</b> a muy alta temperatura en zonas <b>faltas de O<sub>2</sub></b> → hollín. Etapas: <b>nucleación</b> (esqueleto carbonoso), <b>crecimiento</b> (en llama), <b>agregación</b> (en gases de escape), <b>condensación</b> (se añaden hidrocarburos)</td></tr></table>
+<tr><td><b>CO</b> (diap. 52)</td><td>Fuertemente <b>asfixiante</b> («muerte dulce»)</td><td>Producto <b>intermedio</b> de la combustión: $2CO + O_2 \\Leftrightarrow 2CO_2$. A <b>altas temperaturas y poco $\\mathrm{O_2}$</b> la reacción se desplaza hacia el CO; al bajar rápidamente la temperatura se <b>congela</b>. En horas, en la atmósfera, pasa a $\\mathrm{CO_2}$</td></tr>
+<tr><td><b>$\\mathrm{NO_x}$</b></td><td>El <b>NO</b> es asfixiante; el <b>$\\mathrm{NO_2}$</b> es irritante y afecta al sistema inmunológico (cambios en el tejido pulmonar, efectos a largo plazo)</td><td>$N_2 + O_2 \\Leftrightarrow 2NO$: se desplaza a la derecha a temperaturas <b>muy altas (1550 ºC)</b>; favorecido por <b>exceso de $\\mathrm{O_2}$</b> → dosado relativo de máxima emisión <b>0,9</b>. Se congela al enfriar rápido; el NO se oxida paulatinamente a $\\mathrm{NO_2}$</td></tr>
+<tr><td><b>HC y COV</b> (diap. 53)</td><td>Benceno y aromáticos, <b>irritantes</b>; hay HC lineales <b>cancerígenos</b>; los COV (radicales carboxilo -CO-) reaccionan con $\\mathrm{NO_2}$ formando oxidantes</td><td><b>Apagado o no encendido</b> de la llama: mezclas <b>ricas o muy pobres</b> y <b>zonas frías</b></td></tr>
+<tr><td><b>PM</b></td><td>&gt; 5 µm: retenidas en las vías respiratorias o caen al suelo; <b>&lt; 2,5 µm: llegan a los alveolos</b>, cancerígenas e irritantes, efecto acumulativo</td><td><b>Deshidrogenación</b> a muy alta temperatura en zonas <b>faltas de $\\mathrm{O_2}$</b> → hollín. Etapas: <b>nucleación</b> (esqueleto carbonoso), <b>crecimiento</b> (en llama), <b>agregación</b> (en gases de escape), <b>condensación</b> (se añaden hidrocarburos)</td></tr></table>
 ` }
   ],
   confusions: [
@@ -334,7 +334,7 @@ THEORY.T1 = {
     ["<b>Ciclo combinado</b>: el calor de escape del MCI se convierte en <b>más trabajo</b> en un MCE.", "<b>Cogeneración</b>: el calor residual se usa <b>como calor útil</b> en un proceso o calefacción."],
     ["<b>Premezclada</b>: aire y combustible mezclados antes; deflagración (subsónica), detonación (supersónica) o autoinflamación.", "<b>Difusión</b>: la mezcla ocurre a la vez que la combustión."],
     ["<b>Mezcla pobre</b>: sobra aire; $F_R \\lt 1$, $\\lambda \\gt 1$.", "<b>Mezcla rica</b>: sobra combustible; $F_R \\gt 1$, $\\lambda \\lt 1$."],
-    ["<b>Contaminante</b> (CO, NOx, HC, PM, SOx): efecto medible en los seres vivos, escala local a transfronteriza.", "<b>Gas de efecto invernadero</b> (CO<sub>2</sub>): problema global, no contaminante."]
+    ["<b>Contaminante</b> (CO, $\\mathrm{NO_x}$, HC, PM, $\\mathrm{SO_x}$): efecto medible en los seres vivos, escala local a transfronteriza.", "<b>Gas de efecto invernadero</b> ($\\mathrm{CO_2}$): problema global, no contaminante."]
   ]
 };
 
@@ -690,17 +690,17 @@ C("T1", "t1-turbomotores", "Turbina de vapor: cifras", "CCE con turbomáquinas; 
 C("T1", "t1-turbomotores", "Turbina de gas: cifras", "CCI con turbomáquinas; hasta <b>600 MW</b> y <b>40 %</b>; muy alta potencia específica; altas pérdidas a carga parcial; arranques muy rápidos; combustible de alta calidad.");
 C("T1", "t1-turbomotores", "Ciclo combinado: cifras", "CCI con turbomáquinas; hasta <b>1200 MW</b> (3x1) y <b>63 %</b>; potencia específica baja; arranques relativamente lentos; generación de base.");
 C("T1", "t1-mcia", "MCIA: cifras", "CCI volumétrico; hasta <b>80 MW</b> y <b>52 %</b>; potencia específica muy alta (menor que TG); pérdidas mínimas a carga parcial; modular; barato de fabricar y caro de mantener.");
-C("T1", "t1-reaccion", "Cohetes sólidos frente a líquidos", "Sólidos: Al + perclorato de amonio, un solo arranque, sin regulación, misiles y boosters. Líquidos: queroseno/H<sub>2</sub>/CH<sub>4</sub> + O<sub>2</sub> líquido, empuje regulable.");
+C("T1", "t1-reaccion", "Cohetes sólidos frente a líquidos", "Sólidos: Al + perclorato de amonio, un solo arranque, sin regulación, misiles y boosters. Líquidos: queroseno/$\\mathrm{H_2}$/$\\mathrm{CH_4}$ + $\\mathrm{O_2}$ líquido, empuje regulable.");
 C("T1", "t1-reaccion", "Aerorreactores", "Sin compresor: estatorreactor (compresión dinámica, no arranca parado) y pulsorreactor (V1, ruidoso). Con compresor: turborreactor (todo el caudal por la C.C.) y turbofán (derivación 5-12 en comerciales). Turbohélice: potencia en eje, <b>no</b> es aerorreactor.");
 C("T1", "t1-otros", "Vapor, Stirling, Wankel", "Máquina de vapor: CCE, primer motor, ≤ 5 %. Stirling: CCE, micro-CHP, disco Stirling. Wankel: CCI volumétrico rotativo, range extenders.");
-C("T1", "t1-otros", "ORC frente a sCO2", "ORC: «turbina de vapor» con fluido orgánico, &lt; 300 ºC, ≤ 25 %. sCO<sub>2</sub>: «turbina de gas» de ciclo cerrado, &gt; 550 ºC, ≤ 50 % previsto.");
+C("T1", "t1-otros", "ORC frente a sCO2", "ORC: «turbina de vapor» con fluido orgánico, &lt; 300 ºC, ≤ 25 %. $\\text{sCO}_2$: «turbina de gas» de ciclo cerrado, &gt; 550 ºC, ≤ 50 % previsto.");
 C("T1", "t1-otros", "Tabla resumen: rendimientos y media carga", "Diésel/gas 0,20-0,52 (1,0) · TG 0,25-0,40 (0,8-0,85) · TV 0,35-0,45 (0,91-0,96) · CC 0,48-0,63 (0,84-0,88).");
 C("T1", "t1-cogeneracion", "Rendimientos de la cogeneración", "Global: $\\eta_t = (\\dot W_t + \\dot Q_{pi})/(\\dot m_f H_c)$. Eléctrico equivalente: $\\eta_{t_{ee}} = \\dot W_t/(\\dot m_f H_c - \\dot Q_{pi}/\\eta_c)$.");
-C("T1", "t1-combustion", "Dosado estequiométrico de $C_xH_y$", "$F_e = \\dfrac{12x + y}{137{,}28\\,(x + y/4)}$. CH<sub>4</sub> 1/17,16; C<sub>3</sub>H<sub>8</sub> 1/15,6; C<sub>8</sub>H<sub>18</sub> 1/15,05.");
+C("T1", "t1-combustion", "Dosado estequiométrico de $C_xH_y$", "$F_e = \\dfrac{12x + y}{137{,}28\\,(x + y/4)}$. $\\mathrm{CH_4}$ 1/17,16; $\\mathrm{C_3H_8}$ 1/15,6; $\\mathrm{C_8H_{18}}$ 1/15,05.");
 C("T1", "t1-combustion", "Dosado relativo y lambda", "$F_R = F/F_e$, $\\lambda = 1/F_R$. Pobre: $F_R \\lt 1$, $\\lambda \\gt 1$ (sobra aire). Rica: $F_R \\gt 1$, $\\lambda \\lt 1$.");
-C("T1", "t1-combustion", "CO<sub>2</sub> por kg de combustible", "$44/(12 + y/x)$ kg CO<sub>2</sub>/kg. Metano 2,75; octano 3,09; carbono puro 3,67. Por kWh interviene el rendimiento efectivo.");
-C("T1", "t1-combustion", "NOx: formación", "$N_2 + O_2 \\Leftrightarrow 2NO$ a T muy altas (1550 ºC) y con exceso de O<sub>2</sub>; máxima emisión con $F_R \\approx 0{,}9$; se congela al enfriar; NO → NO<sub>2</sub> poco a poco.");
-C("T1", "t1-combustion", "Niveles de emisión", "Local: CO. Zonal/gran urbe: CO, HC, SO<sub>2</sub>, PM, NOx, O<sub>3</sub>. Transfronterizo: ácidos de SO<sub>2</sub> y NOx, PM<sub>2,5</sub>. Planetario: CO<sub>2</sub>.");
+C("T1", "t1-combustion", "$\\mathrm{CO_2}$ por kg de combustible", "$44/(12 + y/x)$ kg $\\mathrm{CO_2}$/kg. Metano 2,75; octano 3,09; carbono puro 3,67. Por kWh interviene el rendimiento efectivo.");
+C("T1", "t1-combustion", "$\\mathrm{NO_x}$: formación", "$N_2 + O_2 \\Leftrightarrow 2NO$ a T muy altas (1550 ºC) y con exceso de $\\mathrm{O_2}$; máxima emisión con $F_R \\approx 0{,}9$; se congela al enfriar; NO → $\\mathrm{NO_2}$ poco a poco.");
+C("T1", "t1-combustion", "Niveles de emisión", "Local: CO. Zonal/gran urbe: CO, HC, $\\mathrm{SO_2}$, PM, $\\mathrm{NO_x}$, $\\mathrm{O_3}$. Transfronterizo: ácidos de $\\mathrm{SO_2}$ y $\\mathrm{NO_x}$, $\\text{PM}_{2{,}5}$. Planetario: $\\mathrm{CO_2}$.");
 
 /* ---------- Ejercicios ---------- */
 DRILLS.push({ id: "t1-c-maquinas", type: "classify", tema: "T1", sec: "t1-maquinas", title: "¿Volumétrica o turbomáquina? (diap. 10-13)", cats: ["Volumétrica", "Turbomáquina"], items: [
@@ -727,7 +727,7 @@ MNEMO["t1-mcia"] = ["MCIA «<b>80 y 52</b>»: 80 MW y 52 %.", "«Barato de compr
 MNEMO["t1-reaccion"] = ["«<b>Sólido = soldado</b>» (misiles); «<b>líquido = lanzadera</b>» (espacial, regulable).", "«El estato está <b>estático</b> si está parado»: sin compresor no arranca a velocidad nula.", "Turbohélice: «la hélice va por <b>eje</b>, no por chorro» → no es aerorreactor."];
 MNEMO["t1-otros"] = ["«<b>5 % de vapor</b>»: la máquina de vapor, primer motor, apenas 5 %.", "«<b>ORC frío, sCO2 caliente</b>»: &lt; 300 ºC y 25 %; &gt; 550 ºC y 50 %.", "Wankel = «<b>rotativo pero volumétrico</b>»."];
 MNEMO["t1-cogeneracion"] = ["Combinado = «el calor se hace <b>trabajo</b>»; cogeneración = «el calor se queda como <b>calor</b>».", "En $\\eta_{t_{ee}}$ «<b>le quito al combustible lo que gastaría la caldera</b>»: $\\dot Q_{pi}/\\eta_c$.", "MCI cogenera «gratis» (calor residual); la TV «paga» el calor con trabajo."];
-MNEMO["t1-combustion"] = ["«<b>137,28</b> = 32 + 3,76 × 28»: un mol de O<sub>2</sub> con su nitrógeno.", "«<b>Pobre de combustible, rico en aire</b>»: $F_R \\lt 1$, $\\lambda \\gt 1$.", "NOx «<b>0,9 y 1550</b>»: algo pobre y muy caliente.", "PM «<b>N-C-A-C</b>»: nucleación, crecimiento, agregación, condensación."];
+MNEMO["t1-combustion"] = ["«<b>137,28</b> = 32 + 3,76 × 28»: un mol de $\\mathrm{O_2}$ con su nitrógeno.", "«<b>Pobre de combustible, rico en aire</b>»: $F_R \\lt 1$, $\\lambda \\gt 1$.", "$\\mathrm{NO_x}$ «<b>0,9 y 1550</b>»: algo pobre y muy caliente.", "PM «<b>N-C-A-C</b>»: nucleación, crecimiento, agregación, condensación."];
 
 /* ---------- Esquemas propios ---------- */
 (function () {

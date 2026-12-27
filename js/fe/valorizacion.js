@@ -8,7 +8,7 @@
 THEORY.B2 = {
   summary: [
     "La biomasa y los residuos se valorizan para obtener <b>electricidad</b>, <b>calor</b>, <b>combustibles para el transporte</b> y <b>materias primas para la industria química</b>.",
-    "En el <b>diagrama de van Krevelen</b> (H/C frente a O/C) la biomasa se sitúa en O/C ≈ 0,6-0,75 y H/C ≈ 1,3-1,7; transformarla en gasolina o diésel exige eliminar oxígeno (O/C ≈ 0, H/C ≈ 2).",
+    "En el <b>diagrama de van Krevelen</b> ($H/C$ frente a $O/C$) la biomasa se sitúa en $O/C\\approx0{,}6\\text{–}0{,}75$ y $H/C\\approx1{,}3\\text{–}1{,}7$; transformarla en gasolina o diésel exige eliminar oxígeno ($O/C\\approx0$, $H/C\\approx2$).",
     "La biomasa se quema en hornos de <b>parrillas</b>, de <b>lecho fluidizado</b> (partículas de 3-4 cm como máximo) y de <b>cocombustión</b> (partículas &lt; 1 mm); los residuos peligrosos, en hornos <b>rotatorios</b>. Antes se seca a &lt; 10 % de humedad (uso industrial) o &lt; 30 % (doméstico).",
     "Electricidad a partir de biomasa: turbinas de vapor en ciclo <b>Rankine</b> (500 kWe-500 MWe), ciclo <b>ORC</b> (400 kWe-1,5 MWe), máquinas de vapor (25 kWe-1,5 MWe), motores <b>Stirling</b> (1-100 kWe) y turbinas de gas en ciclo cerrado (500 kWe-500 MWe).",
     "En España el <b>72 %</b> de las instalaciones de biomasa y residuos renovables (<b>187 plantas</b>) tiene ≤ 5 MW: el tamaño lo limita la disponibilidad de recurso (APPA, 2019).",
@@ -18,10 +18,10 @@ THEORY.B2 = {
     "<b>Pirólisis</b> = descomposición por calor (&gt; 400 ºC) <b>sin oxígeno</b>. Rápida (≈ 700 ºC, segundos): <b>20 % coque, 20 % gas, 60 % líquido</b>. Lenta o <b>carbonización</b> (≈ 400 ºC, horas): <b>80 % coque y 20 % gas</b>.",
     "Una incineradora de residuos domésticos es <b>valorización</b> si su eficiencia energética es ≥ <b>0,60</b> (autorizada antes de 2009) o ≥ <b>0,65</b> (después del 31-12-2008); la energía eléctrica se pondera ×<b>2,6</b> y el calor ×<b>1,1</b>.",
     "Las concentraciones medidas se corrigen al oxígeno de referencia: $E_s = \\frac{21-O_s}{21-O_m}\\,E_m$. Referencias: <b>6 %</b> (sólidos), <b>3 %</b> (líquidos y gases), <b>11 %</b> (incineración de residuos), <b>15 %</b> (turbinas y motores de gas).",
-    "Normativa: <b>RD 815/2013</b> (≥ 50 MW térmicos), <b>RD 1042/2017</b> (medianas, 1-50 MW), <b>Reglamento 2015/1189</b> (calderas ≤ 500 kW, O<sub>2</sub> 10 %) y <b>2015/1185</b> (calefacción local ≤ 50 kW, O<sub>2</sub> 13 %).",
+    "Normativa: <b>RD 815/2013</b> (≥ 50 MW térmicos), <b>RD 1042/2017</b> (medianas, 1-50 MW), <b>Reglamento 2015/1189</b> (calderas ≤ 500 kW, $\\mathrm{O_2}$ 10 %) y <b>2015/1185</b> (calefacción local ≤ 50 kW, $\\mathrm{O_2}$ 13 %).",
     "<b>Bioetanol</b>: 1.ª generación con biomasa azucarada (azúcar, uva) o amilácea (trigo, maíz, cebada); 2.ª con lignocelulósica. Subproductos: <b>DDGS</b> (pienso) y <b>vinazas</b>.",
     "<b>Biodiésel</b> por <b>transesterificación</b>: 100 kg de triglicérido + 11 kg de metanol → 100 kg de metiléster + 11 kg de glicerina. 1.ª generación: plantas comestibles y grasas; 2.ª: no comestibles y residuos; 3.ª: algas.",
-    "Problemas resueltos: balance de un incinerador (P1), aire estequiométrico de la celulosa (<b>5,1 kg/kg</b>) y masa molecular de humos (P2), y biogás teórico con Buswell (<b>0,4 Nm³ CH<sub>4</sub>/kg</b>) (P3)."
+    "Problemas resueltos: balance de un incinerador (P1), aire estequiométrico de la celulosa (<b>5,1 kg/kg</b>) y masa molecular de humos (P2), y biogás teórico con Buswell (<b>0,4 Nm³ $\\mathrm{CH_4}$/kg</b>) (P3)."
   ],
   sections: [
     { id: "b2-alternativas", title: "1. Alternativas de valorización y plantas de combustión", slides: ["B2", 1, 8], html: `
@@ -29,8 +29,8 @@ THEORY.B2 = {
 <h4>Alternativas técnicas de valorización energética</h4>
 <p>A partir de <b>biomasa y residuos</b> se pueden obtener cuatro productos finales (diap. 2): <b>electricidad</b>, <b>calor</b>, <b>combustibles para el transporte</b> y <b>materias primas para la industria química</b>.</p>
 <h4>Diagrama de van Krevelen</h4>
-<p>Representa la <b>relación H/C</b> (ordenadas) frente a la <b>relación O/C</b> (abscisas) de los combustibles (diap. 3, Vermeiren y Gilson, 2009):</p>
-<table class="tbl"><thead><tr><th>Sustancia</th><th>O/C</th><th>H/C</th></tr></thead><tbody>
+<p>Representa la <b>relación $H/C$</b> (ordenadas) frente a la <b>relación $O/C$</b> (abscisas) de los combustibles (diap. 3, Vermeiren y Gilson, 2009):</p>
+<table class="tbl"><thead><tr><th>Sustancia</th><th>$O/C$</th><th>$H/C$</th></tr></thead><tbody>
 <tr><td>Diésel y gasolinas</td><td>≈ 0</td><td>≈ 1,9-2,1</td></tr>
 <tr><td>Etano / propano</td><td>0</td><td>3 / ≈ 2,7</td></tr>
 <tr><td>Lignina</td><td>≈ 0,35-0,4</td><td>≈ 1,2-1,3</td></tr>
@@ -38,9 +38,9 @@ THEORY.B2 = {
 <tr><td>Celulosa</td><td>≈ 0,8</td><td>≈ 1,7</td></tr>
 <tr><td>Etanol</td><td>0,5</td><td>3</td></tr>
 <tr><td>Metanol</td><td>1</td><td>4</td></tr>
-<tr><td>CO / CO<sub>2</sub></td><td>1 / 2</td><td>0</td></tr>
+<tr><td>CO / $\\mathrm{CO_2}$</td><td>1 / 2</td><td>0</td></tr>
 </tbody></table>
-<p>La flecha de la diapositiva va de la nube de la biomasa a la zona de diésel y gasolinas: para obtener combustibles de transporte hay que <b>reducir el oxígeno</b> y <b>aumentar la relación H/C</b>. Las cenizas quedan en la esquina inferior izquierda (H/C &lt; 0,5).</p>
+<p>La flecha de la diapositiva va de la nube de la biomasa a la zona de diésel y gasolinas: para obtener combustibles de transporte hay que <b>reducir el oxígeno</b> y <b>aumentar la relación $H/C$</b>. Las cenizas quedan en la esquina inferior izquierda ($H/C\\lt0{,}5$).</p>
 <h4>Calefacción centralizada y ejemplos de plantas</h4>
 <p>La combustión de biomasa se aplica en estufas de pellets domésticas, redes de calefacción centralizada (<i>district heating</i>) y sistemas mixtos de red de calor y producción eléctrica: zona de descarga, parque de almacenamiento, alimentación, caldera de vapor, turbina, generador, intercambiador de calefacción y red (diap. 4, IDAE 2007).</p>
 <p>Ejemplos de plantas de combustión de biomasa (diap. 5):</p>
@@ -59,13 +59,13 @@ THEORY.B2 = {
 <tr><td>Pontevedra (España)</td><td>36,6 MW</td><td>Residuos forestales y <b>licor negro</b>; térmica</td></tr>
 </tbody></table>
 <h4>Plantas de biomasa en España</h4>
-<p>El inventario de APPA (2011) muestra plantas de biomasa, biogás, gasificación, pellets y FORSU, y las previstas (diap. 6). Las instalaciones de biomasa y residuos renovables se <b>localizan en función de los recursos biomásicos</b>: así se reducen los costes e impactos del transporte, no se interrumpe la cadena de suministro y se maximiza la operación (diap. 7). En el mapa de 2020, Andalucía es la comunidad con más potencia instalada (P &gt; 200 MW).</p>
+<p>El inventario de APPA (2011) muestra plantas de biomasa, biogás, gasificación, pellets y FORSU, y las previstas (diap. 6). Las instalaciones de biomasa y residuos renovables se <b>localizan en función de los recursos biomásicos</b>: así se reducen los costes e impactos del transporte, no se interrumpe la cadena de suministro y se maximiza la operación (diap. 7). En el mapa de 2020, Andalucía es la comunidad con más potencia instalada ($P\\gt200\\ \\text{MW}$).</p>
 <table class="tbl"><thead><tr><th>Rango de potencia (2019)</th><th>Plantas</th><th>Potencia</th></tr></thead><tbody>
-<tr><td>P ≤ 1 MW</td><td>89</td><td>40 MW</td></tr>
-<tr><td>1 &lt; P ≤ 5 MW</td><td>98</td><td>187 MW</td></tr>
-<tr><td>5 &lt; P ≤ 10 MW</td><td>30</td><td>216 MW</td></tr>
-<tr><td>10 &lt; P ≤ 25 MW</td><td>26</td><td>417 MW</td></tr>
-<tr><td>25 &lt; P ≤ 50 MW</td><td>16</td><td>585 MW</td></tr>
+<tr><td>$P\\le1\\ \\text{MW}$</td><td>89</td><td>40 MW</td></tr>
+<tr><td>$1\\lt P\\le5\\ \\text{MW}$</td><td>98</td><td>187 MW</td></tr>
+<tr><td>$5\\lt P\\le10\\ \\text{MW}$</td><td>30</td><td>216 MW</td></tr>
+<tr><td>$10\\lt P\\le25\\ \\text{MW}$</td><td>26</td><td>417 MW</td></tr>
+<tr><td>$25\\lt P\\le50\\ \\text{MW}$</td><td>16</td><td>585 MW</td></tr>
 </tbody></table>
 <p>El tamaño de las plantas está <b>limitado por la disponibilidad de recursos</b>: el <b>72 %</b> de las instalaciones (<b>187 plantas</b>) tiene una capacidad ≤ 5 MW (APPA Biomasa 2021).</p>
 <p>Ejemplos de plantas eléctricas de biomasa en España (diap. 8): Corduente (2 MW, 20.000 t/año, 14 GWh), Villarta de San Juan (16 MW, orujillo, 92,5 GWh), Briviesca (16 MW, 102.000 t/año de <b>paja de cereal</b>, 128 GWh), Valencia de Don Juan (30 MW, 200 GWh), <b>Curtis Teixeiro</b> (la mayor de la tabla: <b>50 MW</b>, 500.000 t/año, 324 GWh, forestal), Biomasa Navia (36,65 MW, 262 GWh), Sangüesa (25 MW, 200 GWh), La Loma y Linares (16 MW, orujillo) y Biomasa Huelva (40,95 MW, 252 GWh).</p>
@@ -95,9 +95,9 @@ THEORY.B2 = {
 </tbody></table>
 <p>La diap. 10 muestra una caldera de parrilla con motor de vapor de tornillo (<i>screw-type engine</i>): vapor saturado a 26 bar y 225 ºC, recalentado a 25 bar y 255 ºC, y red de calor con impulsión a 80-110 ºC y retorno a 50-60 ºC.</p>
 <div class="gen"><b>Ampliación (conocimiento general, no está en los apuntes):</b> ORC significa <i>Organic Rankine Cycle</i>: un ciclo Rankine que usa un fluido orgánico en lugar de agua, adecuado para potencias pequeñas y fuentes de menor temperatura.</div>
-<p>En las parrillas (tipos <b>Martin</b>, de barras móviles y fijas, y <b>Düsseldorf</b>, de rodillos) y en los lechos fluidizados hay que controlar la <b>formación de NO<sub>x</sub></b>, la <b>depuración de gases</b> (ciclón, refrigerante de gases, filtro de mangas) y las <b>escorias</b> (diap. 11).</p>
+<p>En las parrillas (tipos <b>Martin</b>, de barras móviles y fijas, y <b>Düsseldorf</b>, de rodillos) y en los lechos fluidizados hay que controlar la <b>formación de $\\mathrm{NO_x}$</b>, la <b>depuración de gases</b> (ciclón, refrigerante de gases, filtro de mangas) y las <b>escorias</b> (diap. 11).</p>
 <h4>Dos casos en España: Soria y Briviesca</h4>
-<p><b>District heating de Soria</b>, el más extenso de España (diap. 12): edificio de más de 800 m² con <b>3 líneas</b>; cada una con una <b>caldera de parrilla fija de 6 MW</b> (dos entradas de aire secundario y una de primario, <b>rendimiento 85 %</b>). Depuración: <b>ciclón + filtro de mangas</b>. Genera unos <b>45·10⁶ kWh/año</b> para unos <b>8.000 clientes</b> (ampliación prevista a 16.000). Quema astillas con un <b>15 % de humedad</b>; consumo de <b>16.000 t/año</b>; almacenamiento de 150 t; 2 depósitos de inercia de 50.000 L y uno de 5.000 L; el agua llega al consumidor más alejado a <b>75-80 ºC</b>.</p>
+<p><b>District heating de Soria</b>, el más extenso de España (diap. 12): edificio de más de 800 m² con <b>3 líneas</b>; cada una con una <b>caldera de parrilla fija de 6 MW</b> (dos entradas de aire secundario y una de primario, <b>rendimiento 85 %</b>). Depuración: <b>ciclón + filtro de mangas</b>. Genera unos <b>$45\\cdot10^6\\ \\text{kWh/año}$</b> para unos <b>8.000 clientes</b> (ampliación prevista a 16.000). Quema astillas con un <b>15 % de humedad</b>; consumo de <b>16.000 t/año</b>; almacenamiento de 150 t; 2 depósitos de inercia de 50.000 L y uno de 5.000 L; el agua llega al consumidor más alejado a <b>75-80 ºC</b>.</p>
 <p><b>Briviesca</b> (Acciona, diap. 13): almacén de paja → desmenuzadora → <b>parrilla vibratoria</b> → caldera (economizador, calderín, sobrecalentador; paredes con agua circulante) → turbina de vapor y generador (transformador 11/45 kV) → condensador y torre de refrigeración. Gases: precalentador de aire, <b>filtro de mangas</b> y chimenea.</p>
 <h4>Incineración de residuos municipales</h4>
 <p>Una incineradora de RSU tiene recepción de camiones, foso de residuos, horno, caldera (electricidad/calor), tratamiento de gases, filtro de mangas, ventilador de tiro y chimenea (diap. 14). En el <b>horno de parrillas</b> (diap. 15):</p>
@@ -107,7 +107,7 @@ THEORY.B2 = {
 <li><b>Quemadores auxiliares</b> (gas natural y gasóleo) para alcanzar la temperatura mínima a la que la combustión se vuelve autosuficiente (<b>850 ºC</b>).</li>
 <li>Control de temperatura por <b>infrarrojos</b>; gases de escape a <b>160-220 ºC</b>.</li>
 </ul>
-<p>Plantas de valorización energética de residuos municipales en España (diap. 16): Cataluña (más plantas: San Adrián, Mataró, Gerona y Tarragona; ~690.000 t/a, 86 MW), Valdemingómez-Madrid (~240.000 t/a, 29 MWe), Meruelo-Cantabria (~115.000 t/a, 10,5 MWe), Cerceda-Galicia (~500.000 t/a, 50 MWe), Palma de Mallorca (~660.000 t/a, 80 MWe), Zabalgarbi-Bilbao (~230.000 t/a, 94 MWe) y Melilla (~36.000 t/a, 2,7 MWe). Capacidad <b>mundial ≈ 350·10⁶ t/a</b>; <b>España ≈ 2,4·10⁶ t/a</b>.</p>
+<p>Plantas de valorización energética de residuos municipales en España (diap. 16): Cataluña (más plantas: San Adrián, Mataró, Gerona y Tarragona; ~690.000 t/a, 86 MW), Valdemingómez-Madrid (~240.000 t/a, 29 MWe), Meruelo-Cantabria (~115.000 t/a, 10,5 MWe), Cerceda-Galicia (~500.000 t/a, 50 MWe), Palma de Mallorca (~660.000 t/a, 80 MWe), Zabalgarbi-Bilbao (~230.000 t/a, 94 MWe) y Melilla (~36.000 t/a, 2,7 MWe). Capacidad <b>mundial ≈ $350\\cdot10^6\\ \\text{t}$/a</b>; <b>España ≈ $2{,}4\\cdot10^6\\ \\text{t}$/a</b>.</p>
 <h4>Horno rotatorio y boquillas para líquidos</h4>
 <p><b>Incinerador rotatorio</b> (diap. 17): longitud <b>8-20 m</b>, diámetro <b>1-5 m</b>, capacidad <b>0,1-20 t/h</b>, temperatura <b>500-1450 ºC</b> y tiempo de residencia <b>30-90 minutos</b>. En el esquema, el incinerador trabaja a 1093-1427 ºC, los gases salen de la caldera a 315 ºC y pasan por dos lavadores (el segundo con NaOH) hasta 85 ºC.</p>
 <p>Los combustibles o residuos líquidos se inyectan con <b>boquillas de presión</b> o <b>boquillas de mezcla</b> (atomizadores de mezcla externa o interna con un fluido de atomización) (diap. 18).</p>
@@ -123,7 +123,7 @@ THEORY.B2 = {
 <p>Se gasifican residuos urbanos, lodos, biomasa vegetal, carbón, alquitranes y residuos industriales. Salen <b>escorias</b> del gasificador; tras el <b>tratamiento</b> del gas se obtiene electricidad + calor, productos para la industria química o combustible, y quedan efluentes líquidos y residuos.</p>
 <h4>Reacciones de gasificación</h4>
 <p>Se producen múltiples reacciones simultáneas (diap. 20):</p>
-<table class="tbl"><thead><tr><th>Reacción</th><th>Ecuación</th><th>ΔH° (kJ/mol)</th></tr></thead><tbody>
+<table class="tbl"><thead><tr><th>Reacción</th><th>Ecuación</th><th>$\\Delta H$° (kJ/mol)</th></tr></thead><tbody>
 <tr><td colspan="3"><b>Exotérmicas</b></td></tr>
 <tr><td>Combustión completa</td><td>$\\mathrm{C + O_{2} \\rightarrow  CO_{2}}$</td><td>−393,8</td></tr>
 <tr><td>Combustión incompleta</td><td>$\\mathrm{C + \\tfrac12\\, O_{2} \\rightarrow  CO}$</td><td>−123,1</td></tr>
@@ -138,7 +138,7 @@ THEORY.B2 = {
 <h4>Alquitranes y acondicionamiento del gas</h4>
 <p><b>Alquitranes (<i>tar</i>)</b>: compuestos orgánicos que van desde hidrocarburos de bajo peso molecular hasta <b>hidrocarburos aromáticos policíclicos (HAP)</b> de alto peso molecular (diap. 21). Según Devi et al. (2005), la biomasa da alquitranes <b>primarios</b> (muy rápido, baja temperatura), <b>secundarios</b> y <b>terciarios</b> (lento, alta temperatura).</p>
 <ul><li><b>Efectos</b>: afectan a las líneas de combustible y a los inyectores de los motores, condensan en compresores y sistemas de limpieza e imposibilitan el uso del gas en ciertas aplicaciones.</li>
-<li><b>Acondicionamiento</b>: eliminación de partículas (filtros, ciclones, lavadores), <b>craqueo térmico (T &gt; 1100 ºC)</b> y catalizadores.</li></ul>
+<li><b>Acondicionamiento</b>: eliminación de partículas (filtros, ciclones, lavadores), <b>craqueo térmico ($T\\gt1100^\\circ\\text{C}$)</b> y catalizadores.</li></ul>
 <h4>Tipos de gasificadores</h4>
 <table class="tbl cmp"><thead><tr><th>Gasificador</th><th>Características (diap. 22)</th></tr></thead><tbody>
 <tr><td>Lecho fijo <i>up draft</i> (contracorriente)</td><td>El aire entra por abajo y el gas sale por arriba; zonas de arriba abajo: secado, pirólisis, reducción y oxidación</td></tr>
@@ -166,7 +166,7 @@ THEORY.B2 = {
 <tr><td>Líquido orgánico (alquitrán)</td><td>Combustión (con problemas), alimentación (aromáticos), producción de combustibles líquidos</td></tr>
 <tr><td>Gas</td><td>Combustión, productos químicos</td></tr>
 </tbody></table>
-<p>Composición aproximada del gas de pirólisis: <b>48 % CO</b>, <b>20 % H<sub>2</sub></b>, 6,5 % CO<sub>2</sub>, <b>13 % CH<sub>4</sub></b> y 6 % hidrocarburos insaturados; <b>PCI ≈ 4500 kcal/Nm³</b>. Los productos se obtienen en proporciones variables según la materia prima y el proceso.</p>
+<p>Composición aproximada del gas de pirólisis: <b>48 % CO</b>, <b>20 % $\\mathrm{H_2}$</b>, 6,5 % $\\mathrm{CO_2}$, <b>13 % $\\mathrm{CH_4}$</b> y 6 % hidrocarburos insaturados; <b>PCI ≈ 4500 kcal/Nm³</b>. Los productos se obtienen en proporciones variables según la materia prima y el proceso.</p>
 ` },
     { id: "b2-emisiones", title: "5. Emisiones: valorización, coincineración e incineración", slides: ["B2", 28, 34], html: `
 <h4>Ámbito del RD 815/2013 y criterio de valorización</h4>
@@ -182,32 +182,32 @@ THEORY.B2 = {
 <li><b>$E_i$</b>: energía anual importada, excluyendo $E_w$ y $E_f$ (GJ/año).</li>
 <li><b>0,97</b>: pérdidas de energía por cenizas de fondo y radiación.</li></ul>
 <h4>Límites en la coincineración de residuos</h4>
-<p>Valores medios diarios (mg/Nm³) con <b>O<sub>2</sub> = 6 %</b>, condiciones normales 273,15 K y 101,3 kPa (diap. 29-30):</p>
+<p>Valores medios diarios (mg/Nm³) con <b>$\\mathrm{O_2}=6\\,\\%$</b>, condiciones normales 273,15 K y 101,3 kPa (diap. 29-30):</p>
 <table class="tbl"><thead><tr><th>Contaminante</th><th>&lt; 50 MWth</th><th>50-100 MWth</th><th>100-300 MWth</th><th>&gt; 300 MWth</th></tr></thead><tbody>
 <tr><td colspan="5"><b>Combustible biomasa</b> (diap. 29)</td></tr>
-<tr><td>SO<sub>2</sub></td><td>-</td><td>200</td><td>200</td><td>200</td></tr>
-<tr><td>NO<sub>x</sub></td><td>-</td><td>350</td><td>300</td><td>200</td></tr>
+<tr><td>$\\mathrm{SO_2}$</td><td>-</td><td>200</td><td>200</td><td>200</td></tr>
+<tr><td>$\\mathrm{NO_x}$</td><td>-</td><td>350</td><td>300</td><td>200</td></tr>
 <tr><td>Partículas</td><td>50</td><td>50</td><td>30</td><td>30</td></tr>
 <tr><td colspan="5"><b>Combustible sólido excepto biomasa</b> (diap. 30)</td></tr>
-<tr><td>SO<sub>2</sub></td><td>-</td><td>850</td><td>200</td><td>200</td></tr>
-<tr><td>NO<sub>x</sub></td><td>-</td><td>400</td><td>200</td><td>200</td></tr>
+<tr><td>$\\mathrm{SO_2}$</td><td>-</td><td>850</td><td>200</td><td>200</td></tr>
+<tr><td>$\\mathrm{NO_x}$</td><td>-</td><td>400</td><td>200</td><td>200</td></tr>
 <tr><td>Partículas</td><td>50</td><td>50</td><td>30</td><td>30</td></tr>
 <tr><td colspan="5"><b>Comunes a ambos</b></td></tr>
 <tr><td>Cd + Tl / Hg</td><td colspan="4">0,05 / 0,05 (muestreo de 30 min a 8 h)</td></tr>
 <tr><td>Sb + As + Pb + Cr + Co + Cu + Mn + Ni + V</td><td colspan="4">0,5 (muestreo de 30 min a 8 h)</td></tr>
 <tr><td>Dioxinas y furanos</td><td colspan="4">0,1 (muestreo de 6 a 8 h)</td></tr>
 </tbody></table>
-<p>La tabla de combustibles sólidos vale para los <b>líquidos</b>, salvo el SO<sub>2</sub> entre 100 y 300 MWth (de 400 a 200, disminución lineal) y con <b>O<sub>2</sub> = 3 %</b>.</p>
+<p>La tabla de combustibles sólidos vale para los <b>líquidos</b>, salvo el $\\mathrm{SO_2}$ entre 100 y 300 MWth (de 400 a 200, disminución lineal) y con <b>$\\mathrm{O_2}=3\\,\\%$</b>.</p>
 <h4>Límites en la incineración de residuos</h4>
-<p>Con <b>O<sub>2</sub> = 11 %</b> (diap. 31):</p>
+<p>Con <b>$\\mathrm{O_2}=11\\,\\%$</b> (diap. 31):</p>
 <table class="tbl"><thead><tr><th>Compuesto</th><th>Unidades</th><th>Media de ½ h</th><th>Media de 24 h</th></tr></thead><tbody>
 <tr><td>Partículas totales</td><td>mg/Nm³</td><td>30</td><td>10</td></tr>
 <tr><td>CO</td><td>mg/Nm³</td><td>100</td><td>50</td></tr>
 <tr><td>COT</td><td>mg/Nm³</td><td>20</td><td>10</td></tr>
 <tr><td>HCl</td><td>mg/Nm³</td><td>60</td><td>10</td></tr>
 <tr><td>HF</td><td>mg/Nm³</td><td>4</td><td>1</td></tr>
-<tr><td>SO<sub>2</sub></td><td>mg/Nm³</td><td>200</td><td>50</td></tr>
-<tr><td>NO<sub>x</sub> como NO<sub>2</sub></td><td>mg/Nm³</td><td>400</td><td>400</td></tr>
+<tr><td>$\\mathrm{SO_2}$</td><td>mg/Nm³</td><td>200</td><td>50</td></tr>
+<tr><td>$\\mathrm{NO_x}$ como $\\mathrm{NO_2}$</td><td>mg/Nm³</td><td>400</td><td>400</td></tr>
 <tr><td>PCDD y PCDF</td><td>ng TEQ/Nm³</td><td colspan="2">0,1 (discontinuo)</td></tr>
 <tr><td>Hg / Cd + Tl</td><td>mg/Nm³</td><td colspan="2">0,05 / 0,05 (discontinuo)</td></tr>
 <tr><td>As+Co+Cr+Cu+Mn+Ni+Pb+Sb+V</td><td>mg/Nm³</td><td colspan="2">0,005-0,5 (discontinuo)</td></tr>
@@ -215,15 +215,15 @@ THEORY.B2 = {
 <h4>Corrección por oxígeno y equivalencia tóxica</h4>
 <p>La concentración medida se refiere al oxígeno de referencia antes de compararla con el límite (diap. 32):</p>
 <div class="formula">$$E_s=\\frac{21-O_s}{21-O_m}\\,E_m$$</div>
-<p><b>$E_s$</b>: concentración corregida (gas seco, condiciones normales, O<sub>2</sub> de referencia); <b>$E_m$</b>: concentración medida (gas seco, condiciones normales); <b>$O_s$</b>: oxígeno de <b>referencia</b> (% vol.); <b>$O_m$</b>: oxígeno <b>medido</b> (% vol., gas seco). Se expresan en mg/m³ (ng/m³ para dioxinas y furanos). Si O<sub>m</sub> &gt; O<sub>s</sub>, el gas está diluido y E<sub>s</sub> &gt; E<sub>m</sub>.</p>
+<p><b>$E_s$</b>: concentración corregida (gas seco, condiciones normales, $\\mathrm{O_2}$ de referencia); <b>$E_m$</b>: concentración medida (gas seco, condiciones normales); <b>$O_s$</b>: oxígeno de <b>referencia</b> (% vol.); <b>$O_m$</b>: oxígeno <b>medido</b> (% vol., gas seco). Se expresan en mg/m³ (ng/m³ para dioxinas y furanos). Si $O_m\\gt O_s$, el gas está diluido y $E_s\\gt E_m$.</p>
 <p>Las dioxinas y furanos se expresan como equivalente tóxico multiplicando cada congénere por su <b>factor de equivalencia</b> (diap. 33): <b>2,3,7,8-TCDD = 1</b>; 1,2,3,7,8-PeCDD = 0,5; HxCDD = 0,1; HpCDD = 0,01; <b>OCDD = 0,001</b>; 2,3,7,8-TCDF = 0,1; 2,3,4,7,8-PeCDF = 0,5; 1,2,3,7,8-PeCDF = 0,05; HxCDF = 0,1; HpCDF = 0,01; OCDF = 0,001.</p>
 <h4>Aguas residuales de la depuración de gases</h4>
 <p>Límites en el agua de depuración de gases de las incineradoras (diap. 34, mg/L): SST 35 (95 %) - 40 (100 %); <b>Hg 0,03</b>; Cd 0,05; Tl 0,05; As 0,15; Pb 0,2; Cr 0,5; Cu 0,5; Ni 0,5; <b>Zn 1,5</b>; dioxinas y furanos <b>0,3 ng/L</b>.</p>
 ` },
     { id: "b2-limites", title: "6. Límites para instalaciones de combustión y ecodiseño", slides: ["B2", 35, 37], html: `
 <h4>Grandes instalaciones de combustión</h4>
-<p>Valores límite (mg/Nm³) con <b>O<sub>2</sub> = 6 %</b> (sólidos), <b>3 %</b> (líquidos y gases, salvo turbinas y motores de gas) y <b>15 %</b> (turbinas y motores de gas); la potencia es la <b>térmica nominal</b> (diap. 35):</p>
-<table class="tbl"><thead><tr><th>Combustible</th><th>SO<sub>2</sub> 50-100 / 100-300 / &gt;300 MW</th><th>NO<sub>x</sub> 50-100 / 100-300 / &gt;300 MW</th><th>Partículas 50-100 / 100-300 / &gt;300 MW</th></tr></thead><tbody>
+<p>Valores límite (mg/Nm³) con <b>$\\mathrm{O_2}=6\\,\\%$</b> (sólidos), <b>3 %</b> (líquidos y gases, salvo turbinas y motores de gas) y <b>15 %</b> (turbinas y motores de gas); la potencia es la <b>térmica nominal</b> (diap. 35):</p>
+<table class="tbl"><thead><tr><th>Combustible</th><th>$\\mathrm{SO_2}$ 50-100 / 100-300 / &gt;300 MW</th><th>$\\mathrm{NO_x}$ 50-100 / 100-300 / &gt;300 MW</th><th>Partículas 50-100 / 100-300 / &gt;300 MW</th></tr></thead><tbody>
 <tr><td>Hulla, lignito y resto</td><td>400 / 250 / 200</td><td>300 (450) / 200 / 200</td><td>30 / 25 / 20</td></tr>
 <tr><td><b>Biomasa</b></td><td>200 / 200 / 200</td><td>300 / 250 / 250</td><td>30 / 20 / 20</td></tr>
 <tr><td>Turba</td><td>300 / 300 / 200</td><td>300 / 250 / 250</td><td>30 / 20 / 20</td></tr>
@@ -234,8 +234,8 @@ THEORY.B2 = {
 <tr><td>Turbinas / motores de gas</td><td>-</td><td>120 / 100</td><td>- (CO 100)</td></tr>
 </tbody></table>
 <h4>Instalaciones medianas (RD 1042/2017)</h4>
-<p>Instalaciones de combustión con potencia térmica nominal total <b>≥ 1 MW y &lt; 50 MW</b> (diap. 36). Mismas referencias de O<sub>2</sub> (6 %, 3 % y 15 %). Valores para instalaciones <b>nuevas</b> que no sean motores ni turbinas de gas (mg/Nm³):</p>
-<table class="tbl"><thead><tr><th>Combustible</th><th>SO<sub>2</sub></th><th>NO<sub>x</sub></th><th>Partículas</th></tr></thead><tbody>
+<p>Instalaciones de combustión con potencia térmica nominal total <b>≥ 1 MW y &lt; 50 MW</b> (diap. 36). Mismas referencias de $\\mathrm{O_2}$ (6 %, 3 % y 15 %). Valores para instalaciones <b>nuevas</b> que no sean motores ni turbinas de gas (mg/Nm³):</p>
+<table class="tbl"><thead><tr><th>Combustible</th><th>$\\mathrm{SO_2}$</th><th>$\\mathrm{NO_x}$</th><th>Partículas</th></tr></thead><tbody>
 <tr><td>Biomasa sólida</td><td>200 (1)</td><td>300 (2)</td><td>20 (3)</td></tr>
 <tr><td>Otros combustibles sólidos</td><td>400</td><td>300 (2)</td><td>20 (3)</td></tr>
 <tr><td>Gasóleo</td><td>-</td><td>200</td><td>-</td></tr>
@@ -244,10 +244,10 @@ THEORY.B2 = {
 <tr><td>Otros combustibles gaseosos</td><td>35</td><td>200</td><td>-</td></tr>
 </tbody></table>
 <p>(1) No se aplica si se quema <b>exclusivamente biomasa sólida leñosa</b>. (2) <b>500 mg/Nm³</b> entre 1 y 5 MW. (3) <b>50 mg/Nm³</b> entre 1 y 5 MW y <b>30 mg/Nm³</b> entre 5 y 20 MW.</p>
-<p>Motores (M) y turbinas (T) de gas nuevos: gasóleo NO<sub>x</sub> 190 (M) / 75 (T); otros líquidos SO<sub>2</sub> 120, NO<sub>x</sub> 190 (M) / 75 (T), partículas 10; gas natural NO<sub>x</sub> 95 (M) / 70 (T); otros gaseosos SO<sub>2</sub> 15 (40 en el caso de biogás), NO<sub>x</sub> 190 (M) / 75 (T).</p>
+<p>Motores (M) y turbinas (T) de gas nuevos: gasóleo $\\mathrm{NO_x}$ 190 (M) / 75 (T); otros líquidos $\\mathrm{SO_2}$ 120, $\\mathrm{NO_x}$ 190 (M) / 75 (T), partículas 10; gas natural $\\mathrm{NO_x}$ 95 (M) / 70 (T); otros gaseosos $\\mathrm{SO_2}$ 15 (40 en el caso de biogás), $\\mathrm{NO_x}$ 190 (M) / 75 (T).</p>
 <h4>Ecodiseño de calderas y aparatos de calefacción local</h4>
-<p><b>Reglamento 2015/1189</b>: calderas de combustibles sólidos de <b>≤ 500 kW</b> (desde enero de 2020), <b>O<sub>2</sub> = 10 %</b>. <b>Reglamento 2015/1185</b>: aparatos de calefacción local de <b>≤ 50 kW</b> (desde enero de 2022), <b>O<sub>2</sub> = 13 %</b> (diap. 37).</p>
-<table class="tbl"><thead><tr><th>Equipo</th><th>CO</th><th>NO<sub>x</sub></th><th>COV</th><th>Partículas</th></tr></thead><tbody>
+<p><b>Reglamento 2015/1189</b>: calderas de combustibles sólidos de <b>≤ 500 kW</b> (desde enero de 2020), <b>$\\mathrm{O_2}=10\\,\\%$</b>. <b>Reglamento 2015/1185</b>: aparatos de calefacción local de <b>≤ 50 kW</b> (desde enero de 2022), <b>$\\mathrm{O_2}=13\\,\\%$</b> (diap. 37).</p>
+<table class="tbl"><thead><tr><th>Equipo</th><th>CO</th><th>$\\mathrm{NO_x}$</th><th>COV</th><th>Partículas</th></tr></thead><tbody>
 <tr><td colspan="5"><b>Calderas ≤ 500 kW</b> (2015/1189)</td></tr>
 <tr><td>Automáticos</td><td>500</td><td>200</td><td>20</td><td>40</td></tr>
 <tr><td>Manuales</td><td>700</td><td>200</td><td>30</td><td>60</td></tr>
@@ -257,7 +257,7 @@ THEORY.B2 = {
 <tr><td>Cerrado (estufa de pellets)</td><td>300</td><td>200</td><td>60</td><td>20</td></tr>
 <tr><td>Cocina</td><td>1500</td><td>200</td><td>120</td><td>40</td></tr>
 </tbody></table>
-<p>En calefacción local, el límite de NO<sub>x</sub> es <b>300 mg/Nm³</b> con combustibles fósiles. Se excluyen, entre otros, las calderas de <b>biomasa no leñosa</b> o las que solo calientan agua potable o sanitaria, y los aparatos de biomasa no leñosa o para uso exclusivo en exteriores.</p>
+<p>En calefacción local, el límite de $\\mathrm{NO_x}$ es <b>300 mg/Nm³</b> con combustibles fósiles. Se excluyen, entre otros, las calderas de <b>biomasa no leñosa</b> o las que solo calientan agua potable o sanitaria, y los aparatos de biomasa no leñosa o para uso exclusivo en exteriores.</p>
 ` },
     { id: "b2-biocarburantes", title: "7. Biocarburantes: bioetanol y biodiésel", slides: ["B2", 38, 39], html: `
 <h4>Rutas de obtención de bioetanol</h4>
@@ -277,9 +277,9 @@ THEORY.B2 = {
 <div class="formula">$$\\underbrace{\\text{Triglicérido}}_{100\\ \\text{kg}}+\\underbrace{3\\,\\text{CH}_3\\text{OH}}_{11\\ \\text{kg}}\\rightleftarrows\\underbrace{3\\ \\text{metiléster}}_{100\\ \\text{kg}}+\\underbrace{\\text{glicerina}}_{11\\ \\text{kg}}$$</div>
 ` },
     { id: "b2-problemas", title: "8. Problemas resueltos", slides: ["P1", 1, 7], html: `
-<p>Solución modelo de los tres problemas de combustión y biogás de la colección (Enunciados_Problemas_FE y Resolución P1, P2 y P3), paso a paso y con los resultados de la resolución oficial. Datos comunes: masas atómicas C = 12, H = 1, O = 16, N = 14 y S = 32 g/mol; el aire es 21 % de O<sub>2</sub> y 79 % de N<sub>2</sub> en volumen (79/21 = 3,76 mol de N<sub>2</sub> por mol de O<sub>2</sub>); en condiciones normales 1 mol de gas ocupa 22,4 L. Al final de cada problema se indican las erratas de la resolución oficial.</p>
+<p>Solución modelo de los tres problemas de combustión y biogás de la colección (Enunciados_Problemas_FE y Resolución P1, P2 y P3), paso a paso y con los resultados de la resolución oficial. Datos comunes: masas atómicas $C=12$, $H=1$, $O=16$, $N=14$ y $S=32\\ \\text{g/mol}$; el aire es 21 % de $\\mathrm{O_2}$ y 79 % de $\\mathrm{N_2}$ en volumen (79/21 = 3,76 mol de $\\mathrm{N_2}$ por mol de $\\mathrm{O_2}$); en condiciones normales 1 mol de gas ocupa 22,4 L. Al final de cada problema se indican las erratas de la resolución oficial.</p>
 <h4>Problema 1: balance de un horno de incineración</h4>
-<p><b>Enunciado</b>: se incineran <b>6000 kg/h</b> de un residuo con <b>70 % de humedad</b> (base húmeda); la materia no combustible es el <b>43 %</b> de la materia seca. Materia seca combustible (MSC): C 64,3 %, H 8,2 %, S 2,2 %, O 21,0 % y N 4,3 %. Calor latente del agua: 550 kcal/kg. Se pide (a) el balance de materia con combustión estequiométrica con aire (C, S y H dan solo CO<sub>2</sub>, SO<sub>2</sub> y H<sub>2</sub>O; el N del aire y el del residuo salen como N<sub>2</sub>; los inquemados salen como escorias), (b) el PCS de la fracción combustible y (c) el PCS y el PCI del residuo.</p>
+<p><b>Enunciado</b>: se incineran <b>6000 kg/h</b> de un residuo con <b>70 % de humedad</b> (base húmeda); la materia no combustible es el <b>43 %</b> de la materia seca. Materia seca combustible (MSC): C 64,3 %, H 8,2 %, S 2,2 %, O 21,0 % y N 4,3 %. Calor latente del agua: 550 kcal/kg. Se pide (a) el balance de materia con combustión estequiométrica con aire (C, S y H dan solo $\\mathrm{CO_2}$, $\\mathrm{SO_2}$ y $\\mathrm{H_2O}$; el N del aire y el del residuo salen como $\\mathrm{N_2}$; los inquemados salen como escorias), (b) el PCS de la fracción combustible y (c) el PCS y el PCI del residuo.</p>
 <p><b>Planteamiento</b> (P1, diap. 2): el horno es un sistema en régimen permanente, así que la masa que entra por hora es la que sale. Entran el residuo (E1) y el aire (E2); salen las escorias (S1), los gases de combustión (S2) y la humedad vaporizada (S3):</p>
 <div class="formula">$$\\underbrace{E_1}_{\\text{residuo}}+\\underbrace{E_2}_{\\text{aire}}=\\underbrace{S_1}_{\\text{escorias}}+\\underbrace{S_2}_{\\text{gases}}+\\underbrace{S_3}_{\\text{humedad}}$$</div>
 <p><b>(a.1) Reparto del residuo (E1)</b> (P1, diap. 2). Primero se quita la humedad y después se separa la materia no combustible de la materia seca:</p>
@@ -300,20 +300,20 @@ THEORY.B2 = {
 <tr><td>N</td><td>4,3</td><td>14</td><td>0,30714</td><td>4,5</td><td>5</td></tr>
 </tbody></table>
 <div class="formula">$$\\mathrm{C_{78}H_{120}O_{20}N_5S}$$ $$ M=78\\cdot12+120\\cdot1+20\\cdot16+5\\cdot14+1\\cdot32=\\mathbf{1478\\ g/mol}$$</div>
-<p><b>(a.3) Reacción de combustión estequiométrica</b> (P1, diap. 3). El O<sub>2</sub> necesario por mol de combustible es el de los productos menos el oxígeno que ya trae el combustible (la misma regla $x+\\tfrac{y}{4}+z-\\tfrac{w}{2}$ de Apuntes B4, diap. 5):</p>
+<p><b>(a.3) Reacción de combustión estequiométrica</b> (P1, diap. 3). El $\\mathrm{O_2}$ necesario por mol de combustible es el de los productos menos el oxígeno que ya trae el combustible (la misma regla $x+\\tfrac{y}{4}+z-\\tfrac{w}{2}$ de Apuntes B4, diap. 5):</p>
 <div class="formula">$$n_{O_2}=\\underbrace{78}_{C\\to CO_2}+\\underbrace{\\tfrac{120}{4}}_{H\\to H_2O}+\\underbrace{1}_{S\\to SO_2}-\\underbrace{\\tfrac{20}{2}}_{\\text{O propio}}=99\\ \\text{mol}$$</div>
 <div class="formula">$$\\mathrm{C_{78}H_{120}O_{20}N_5S}+99\\,\\mathrm{O_2}+\\tfrac{79}{21}\\,99\\,\\mathrm{N_2}\\rightarrow78\\,\\mathrm{CO_2}+60\\,\\mathrm{H_2O}+\\mathrm{SO_2}+\\left(\\tfrac{79}{21}\\,99+\\tfrac52\\right)\\mathrm{N_2}$$</div>
-<p>El N<sub>2</sub> de los gases es el del aire (79/21 · 99 = 372,43 mol) más el del propio residuo (5 átomos de N = 5/2 mol de N<sub>2</sub>): 374,93 mol por mol de combustible.</p>
-<p><b>(a.4) Aire estequiométrico (E2)</b> (P1, diap. 3). Caudal molar de combustible y masas de O<sub>2</sub> y N<sub>2</sub>:</p>
+<p>El $\\mathrm{N_2}$ de los gases es el del aire (79/21 · 99 = 372,43 mol) más el del propio residuo (5 átomos de $N=5/2\\ \\text{mol}$ de $\\mathrm{N_2}$): 374,93 mol por mol de combustible.</p>
+<p><b>(a.4) Aire estequiométrico (E2)</b> (P1, diap. 3). Caudal molar de combustible y masas de $\\mathrm{O_2}$ y $\\mathrm{N_2}$:</p>
 <div class="formula">$$\\dot n=\\frac{1026\\ \\text{kg/h}}{1478\\ \\text{kg/kmol}}=0{,}6942\\ \\text{kmol/h}$$</div>
 <div class="formula">$$\\dot m_{O_2}=99\\cdot32\\cdot0{,}6942=2199\\ \\text{kg/h}$$ $$ \\dot m_{N_2}=\\tfrac{79}{21}\\cdot99\\cdot28\\cdot0{,}6942=7239\\ \\text{kg/h}$$</div>
 <div class="formula">$$E_2=2199+7239=\\mathbf{9438\\ kg/h}$$ $$ E=E_1+E_2=6000+9438=\\mathbf{15.438\\ kg/h}$$</div>
 <p><b>(a.5) Gases de combustión (S2)</b> (P1, diap. 5). Cada producto: kmol/h de combustible × coeficiente de la reacción × masa molar.</p>
 <table class="tbl"><thead><tr><th>Gas</th><th>kmol por kmol de combustible</th><th>kmol/h</th><th>M (kg/kmol)</th><th>kg/h</th></tr></thead><tbody>
-<tr><td>CO<sub>2</sub></td><td>78</td><td>54,15</td><td>44</td><td>2382,5</td></tr>
-<tr><td>H<sub>2</sub>O (formada)</td><td>60</td><td>41,65</td><td>18</td><td>749,7</td></tr>
-<tr><td>SO<sub>2</sub></td><td>1</td><td>0,694</td><td>64</td><td>44,4</td></tr>
-<tr><td>N<sub>2</sub> (aire + residuo)</td><td>79/21 · 99 + 5/2 = 374,93</td><td>260,27</td><td>28</td><td>7287,7</td></tr>
+<tr><td>$\\mathrm{CO_2}$</td><td>78</td><td>54,15</td><td>44</td><td>2382,5</td></tr>
+<tr><td>$\\mathrm{H_2O}$ (formada)</td><td>60</td><td>41,65</td><td>18</td><td>749,7</td></tr>
+<tr><td>$\\mathrm{SO_2}$</td><td>1</td><td>0,694</td><td>64</td><td>44,4</td></tr>
+<tr><td>$\\mathrm{N_2}$ (aire + residuo)</td><td>79/21 · 99 + 5/2 = 374,93</td><td>260,27</td><td>28</td><td>7287,7</td></tr>
 <tr><td><b>S2</b></td><td></td><td></td><td></td><td><b>10.464</b></td></tr>
 </tbody></table>
 <p>Comprobación: los gases contienen exactamente la masa de la MSC más la del aire, $1026+9438=10.464$ kg/h.</p>
@@ -322,7 +322,7 @@ THEORY.B2 = {
 <p><b>Balance de materia global</b> (P1, diap. 5):</p>
 <table class="tbl"><thead><tr><th>Entradas</th><th>kg/h</th><th>Salidas</th><th>kg/h</th></tr></thead><tbody>
 <tr><td>E1 · residuo (4200 de agua + 1026 de MSC + 774 de inertes)</td><td>6000</td><td>S1 · escorias</td><td>774</td></tr>
-<tr><td>E2 · aire (2199 de O<sub>2</sub> + 7239 de N<sub>2</sub>)</td><td>9438</td><td>S2 · gases (CO<sub>2</sub>, H<sub>2</sub>O, SO<sub>2</sub>, N<sub>2</sub>)</td><td>10.464</td></tr>
+<tr><td>E2 · aire (2199 de $\\mathrm{O_2}$ + 7239 de $\\mathrm{N_2}$)</td><td>9438</td><td>S2 · gases ($\\mathrm{CO_2}$, $\\mathrm{H_2O}$, $\\mathrm{SO_2}$, $\\mathrm{N_2}$)</td><td>10.464</td></tr>
 <tr><td></td><td></td><td>S3 · humedad vaporizada</td><td>4200</td></tr>
 <tr><td><b>Total entradas</b></td><td><b>15.438</b></td><td><b>Total salidas</b></td><td><b>15.438</b></td></tr>
 </tbody></table>
@@ -338,37 +338,37 @@ THEORY.B2 = {
 <div class="formula">$$\\frac{m_{H_2O\\,\\text{formada}}}{m_{\\text{residuo}}}=\\frac{0{,}6942\\cdot60\\cdot18}{6000}=\\frac{749{,}7}{6000}=0{,}125\\ \\text{kg/kg}$$</div>
 <div class="formula">$$PCI=PCS-L_v\\,(w+m_{H_2O\\,\\text{formada}})=1222-550\\,(0{,}7+0{,}125)=\\mathbf{768\\ kcal/kg\\ de\\ residuo}$$</div>
 <p><b>Erratas de la resolución oficial del problema 1</b></p>
-<ul><li>Diap. 5, suma de S2: escribe «2.382,5 + 749,7 + <b>41,6</b> + 7.287,7 = 10.464», pero el SO<sub>2</sub> calculado justo encima es <b>44,4</b> kg/h; con 41,6 la suma daría 10.461,5. El total correcto, 10.464 kg/h, es el que corresponde a 44,4.</li>
-<li>Diap. 5, línea del N<sub>2</sub>: escribe «[(<b>719</b>/21) · 99 + 5/2]»; debe ser <b>79/21</b>. El resultado (7.287,7 kg/h) sí está calculado con 79/21.</li>
+<ul><li>Diap. 5, suma de S2: escribe «2.382,5 + 749,7 + <b>41,6</b> + 7.287,7 = 10.464», pero el $\\mathrm{SO_2}$ calculado justo encima es <b>44,4</b> kg/h; con 41,6 la suma daría 10.461,5. El total correcto, 10.464 kg/h, es el que corresponde a 44,4.</li>
+<li>Diap. 5, línea del $\\mathrm{N_2}$: escribe «[(<b>719</b>/21) · 99 + 5/2]»; debe ser <b>79/21</b>. El resultado (7.287,7 kg/h) sí está calculado con 79/21.</li>
 <li>Diap. 3: dice que la fórmula química permite calcular la corriente de gases de combustión «(S3)»; los gases son <b>S2</b> (S3 es la humedad vaporizada).</li>
-<li>Diap. 7: a la fórmula del PCI le falta cerrar un paréntesis, «PCI = PCS − L<sub>V</sub> (Humedad»; la expresión correcta es la de arriba.</li>
-<li>Redondeos: «redondeando al entero superior» se aplica a todos los elementos (77,9 → 78, 119,3 → 120, 19,1 → 20, 4,5 → 5). Por ello la fórmula C<sub>78</sub>H<sub>120</sub>O<sub>20</sub>N<sub>5</sub>S no reproduce exactamente los porcentajes de partida (tiene un 63,3 % de C), pero el balance cierra porque el caudal molar se calcula con su propia masa molecular.</li></ul>
+<li>Diap. 7: a la fórmula del PCI le falta cerrar un paréntesis, «PCI = PCS $-L_V$ (Humedad»; la expresión correcta es la de arriba.</li>
+<li>Redondeos: «redondeando al entero superior» se aplica a todos los elementos (77,9 → 78, 119,3 → 120, 19,1 → 20, 4,5 → 5). Por ello la fórmula $\\mathrm{C_{78}H_{120}O_{20}N_5S}$ no reproduce exactamente los porcentajes de partida (tiene un 63,3 % de C), pero el balance cierra porque el caudal molar se calcula con su propia masa molecular.</li></ul>
 <h4>Problema 2: aire estequiométrico de la celulosa y masa molecular de los humos</h4>
 <p><b>Enunciado</b>: calcular los kilos de aire estequiométrico necesarios para quemar 1 kg de celulosa, y el peso molecular medio de los gases de combustión cuando se quema con un <b>50 % de exceso de aire</b>. La resolución oficial tiene tres pasos: aire estequiométrico, masa molecular de los humos estequiométricos y masa molecular con exceso de aire.</p>
 <p><b>Paso 1. Aire estequiométrico</b> (P2, diap. 2). Celulosa $\\mathrm{C_6H_{10}O_5}$: $M=6\\cdot12+10\\cdot1+5\\cdot16=162$ g/mol y $n_{O_2}=6+\\tfrac{10}{4}-\\tfrac{5}{2}=6$ mol.</p>
 <div class="formula">$$\\mathrm{C_6H_{10}O_5}+6\\,\\mathrm{O_2}+\\tfrac{79}{21}\\,6\\,\\mathrm{N_2}\\rightarrow6\\,\\mathrm{CO_2}+5\\,\\mathrm{H_2O}+\\tfrac{79}{21}\\,6\\,\\mathrm{N_2}$$</div>
 <div class="formula">$$m_{O_2}=6\\cdot32=192\\ \\text{g}$$ $$ m_{N_2}=\\tfrac{79}{21}\\cdot6\\cdot28=632\\ \\text{g}$$ $$ m_{\\text{aire}}=824\\ \\text{g por mol de celulosa}$$</div>
 <div class="formula">$$\\frac{m_{\\text{aire}}}{m_{\\text{celulosa}}}=\\frac{824}{162}=\\mathbf{5{,}1\\ kg\\ de\\ aire/kg\\ de\\ celulosa}$$</div>
-<p><b>Paso 2. Humos estequiométricos</b> (P2, diap. 3). Por mol de celulosa salen 6 mol de CO<sub>2</sub>, 5 de H<sub>2</sub>O y 79/21 · 6 = 22,57 de N<sub>2</sub> sin reaccionar: 33,57 mol. La masa molecular media es la media de las masas moleculares ponderada con las fracciones molares:</p>
+<p><b>Paso 2. Humos estequiométricos</b> (P2, diap. 3). Por mol de celulosa salen 6 mol de $\\mathrm{CO_2}$, 5 de $\\mathrm{H_2O}$ y 79/21 · 6 = 22,57 de $\\mathrm{N_2}$ sin reaccionar: 33,57 mol. La masa molecular media es la media de las masas moleculares ponderada con las fracciones molares:</p>
 <div class="formula">$$\\bar M=\\sum_i X_i\\,M_i=\\frac{\\sum_i n_i\\,M_i}{\\sum_i n_i}$$</div>
-<table class="tbl"><thead><tr><th>Gas</th><th>n<sub>i</sub> (mol)</th><th>X<sub>i</sub> = n<sub>i</sub>/33,57</th><th>M<sub>i</sub> (g/mol)</th><th>X<sub>i</sub>·M<sub>i</sub></th></tr></thead><tbody>
-<tr><td>CO<sub>2</sub></td><td>6</td><td>0,18</td><td>44</td><td>7,92</td></tr>
-<tr><td>H<sub>2</sub>O</td><td>5</td><td>0,15</td><td>18</td><td>2,70</td></tr>
-<tr><td>N<sub>2</sub></td><td>22,57</td><td>0,67</td><td>28</td><td>18,76</td></tr>
+<table class="tbl"><thead><tr><th>Gas</th><th>$n_i$ (mol)</th><th>$X_i=n_i/33{,}57$</th><th>$M_i$ (g/mol)</th><th>$X_i\\cdot M_i$</th></tr></thead><tbody>
+<tr><td>$\\mathrm{CO_2}$</td><td>6</td><td>0,18</td><td>44</td><td>7,92</td></tr>
+<tr><td>$\\mathrm{H_2O}$</td><td>5</td><td>0,15</td><td>18</td><td>2,70</td></tr>
+<tr><td>$\\mathrm{N_2}$</td><td>22,57</td><td>0,67</td><td>28</td><td>18,76</td></tr>
 <tr><td><b>Total</b></td><td><b>33,57</b></td><td><b>1</b></td><td></td><td><b>29,38</b></td></tr>
 </tbody></table>
 <div class="formula">$$\\bar M_{\\text{esteq}}=0{,}18\\cdot44+0{,}15\\cdot18+0{,}67\\cdot28=\\mathbf{29{,}38\\ g/mol}$$</div>
-<p><b>Paso 3. Humos con un 50 % de exceso de aire</b> (P2, diap. 4). A los 33,57 mol anteriores se suman el O<sub>2</sub> y el N<sub>2</sub> del exceso, que no reaccionan:</p>
+<p><b>Paso 3. Humos con un 50 % de exceso de aire</b> (P2, diap. 4). A los 33,57 mol anteriores se suman el $\\mathrm{O_2}$ y el $\\mathrm{N_2}$ del exceso, que no reaccionan:</p>
 <div class="formula">$$n_{O_2,\\,\\text{exceso}}=0{,}5\\cdot6=3\\ \\text{mol}$$ $$ n_{N_2,\\,\\text{exceso}}=0{,}5\\cdot6\\cdot\\tfrac{79}{21}=11{,}28\\ \\text{mol}\\ \\Rightarrow\\ n_{N_2}=22{,}57+11{,}28=33{,}85\\ \\text{mol}$$</div>
-<table class="tbl"><thead><tr><th>Gas</th><th>n<sub>i</sub> (mol)</th><th>X<sub>i</sub> = n<sub>i</sub>/47,85</th><th>M<sub>i</sub> (g/mol)</th><th>X<sub>i</sub>·M<sub>i</sub></th></tr></thead><tbody>
-<tr><td>CO<sub>2</sub></td><td>6</td><td>0,125</td><td>44</td><td>5,50</td></tr>
-<tr><td>H<sub>2</sub>O</td><td>5</td><td>0,105</td><td>18</td><td>1,89</td></tr>
-<tr><td>N<sub>2</sub></td><td>33,85</td><td>0,707</td><td>28</td><td>19,80</td></tr>
-<tr><td>O<sub>2</sub></td><td>3</td><td>0,063</td><td>32</td><td>2,02</td></tr>
+<table class="tbl"><thead><tr><th>Gas</th><th>$n_i$ (mol)</th><th>$X_i=n_i/47{,}85$</th><th>$M_i$ (g/mol)</th><th>$X_i\\cdot M_i$</th></tr></thead><tbody>
+<tr><td>$\\mathrm{CO_2}$</td><td>6</td><td>0,125</td><td>44</td><td>5,50</td></tr>
+<tr><td>$\\mathrm{H_2O}$</td><td>5</td><td>0,105</td><td>18</td><td>1,89</td></tr>
+<tr><td>$\\mathrm{N_2}$</td><td>33,85</td><td>0,707</td><td>28</td><td>19,80</td></tr>
+<tr><td>$\\mathrm{O_2}$</td><td>3</td><td>0,063</td><td>32</td><td>2,02</td></tr>
 <tr><td><b>Total</b></td><td><b>47,85</b></td><td><b>1</b></td><td></td><td><b>29,21</b></td></tr>
 </tbody></table>
 <div class="formula">$$\\bar M_{50\\,\\%}=0{,}125\\cdot44+0{,}105\\cdot18+0{,}707\\cdot28+0{,}063\\cdot32=\\mathbf{29{,}21\\ g/mol}$$</div>
-<p>La masa molecular baja ligeramente porque el exceso de aire (M ≈ 28,8 g/mol) diluye el CO<sub>2</sub>, que es el gas más pesado.</p>
+<p>La masa molecular baja ligeramente porque el exceso de aire ($M\\approx28{,}8\\ \\text{g/mol}$) diluye el $\\mathrm{CO_2}$, que es el gas más pesado.</p>
 <p><b>Erratas de la resolución oficial del problema 2</b>: no hay errores de planteamiento; solo redondeos. Con las fracciones molares redondeadas a dos cifras sale 29,38 g/mol, frente a 986/33,57 = 29,37 g/mol sin redondear; y 22,57 + 11,28 = 33,85 (33,86 sin redondear, 79/21 · 9 = 33,857). Los resultados oficiales, 5,1 kg/kg, 29,38 y 29,21 g/mol, no cambian a efectos prácticos.</p>
 <h4>Problema 3: biogás teórico con la ecuación de Buswell</h4>
 <p><b>Enunciado</b>: se dispone de 50.000 t/año de biomasa vegetal cuya materia volátil tiene C 50 %, H 8 %, O 35 %, N 6 % y S 1 %. Con la ecuación de Buswell, calcular (a) la composición teórica del biogás y (b) la producción específica de metano, si se biodegrada el <b>75 %</b> de la materia volátil.</p>
@@ -387,38 +387,38 @@ THEORY.B2 = {
 <div class="formula">$$n_{CO_2}=\\tfrac{c}{2}-\\tfrac{h}{8}+\\tfrac{o}{4}+\\tfrac{3n}{8}+\\tfrac{s}{4}=66{,}5-32+17{,}5+5{,}25+0{,}25=57{,}5$$</div>
 <div class="formula">$$\\mathrm{C_{133}H_{256}O_{70}N_{14}S}+45\\,\\mathrm{H_2O}\\rightarrow57{,}5\\,\\mathrm{CO_2}+75{,}5\\,\\mathrm{CH_4}+14\\,\\mathrm{NH_3}+\\mathrm{H_2S}$$</div>
 <p>Por cada mol de biomasa (3200 g) se forman, con 22,4 L/mol en condiciones normales (P3, diap. 2):</p>
-<table class="tbl"><thead><tr><th>Compuesto</th><th>mol / mol de biomasa</th><th>Volumen (L, c.n.)</th><th>M (g/mol)</th><th>Masa (g)</th><th>Fracción en volumen Y<sub>i</sub></th><th>Fracción másica X<sub>i</sub></th></tr></thead><tbody>
-<tr><td>CO<sub>2</sub></td><td>57,5</td><td>1288</td><td>44</td><td>2530</td><td>0,388</td><td>0,631</td></tr>
-<tr><td>CH<sub>4</sub></td><td>75,5</td><td>1691,2</td><td>16</td><td>1208</td><td><b>0,51</b></td><td><b>0,301</b></td></tr>
-<tr><td>NH<sub>3</sub></td><td>14</td><td>313,6</td><td>17</td><td>238</td><td>0,0946</td><td>0,059</td></tr>
-<tr><td>H<sub>2</sub>S</td><td>1</td><td>22,4</td><td>34</td><td>34</td><td>0,00676</td><td>0,0085</td></tr>
+<table class="tbl"><thead><tr><th>Compuesto</th><th>mol / mol de biomasa</th><th>Volumen (L, c.n.)</th><th>M (g/mol)</th><th>Masa (g)</th><th>Fracción en volumen $Y_i$</th><th>Fracción másica $X_i$</th></tr></thead><tbody>
+<tr><td>$\\mathrm{CO_2}$</td><td>57,5</td><td>1288</td><td>44</td><td>2530</td><td>0,388</td><td>0,631</td></tr>
+<tr><td>$\\mathrm{CH_4}$</td><td>75,5</td><td>1691,2</td><td>16</td><td>1208</td><td><b>0,51</b></td><td><b>0,301</b></td></tr>
+<tr><td>$\\mathrm{NH_3}$</td><td>14</td><td>313,6</td><td>17</td><td>238</td><td>0,0946</td><td>0,059</td></tr>
+<tr><td>$\\mathrm{H_2S}$</td><td>1</td><td>22,4</td><td>34</td><td>34</td><td>0,00676</td><td>0,0085</td></tr>
 <tr><td><b>Total</b></td><td><b>148</b></td><td><b>3315,2</b></td><td></td><td><b>4010</b></td><td><b>1</b></td><td><b>1</b></td></tr>
 </tbody></table>
 <div class="formula">$$Y_i=\\frac{n_i}{\\sum n_i}=\\frac{V_i}{\\sum V_i}$$ $$ X_i=\\frac{m_i}{\\sum m_i}$$ $$ Y_{CH_4}=\\frac{75{,}5}{148}=0{,}51$$ $$ X_{CH_4}=\\frac{1208}{4010}=0{,}301$$</div>
-<p>Comprobación del balance de masa: $3200\\ \\text{g de biomasa}+45\\cdot18=810\\ \\text{g de agua}\\Rightarrow4010$ g de productos. El metano es la mitad del biogás en volumen, pero solo el 30 % en masa, porque el CO<sub>2</sub> pesa casi el triple (44 frente a 16 g/mol).</p>
+<p>Comprobación del balance de masa: $3200\\ \\text{g de biomasa}+45\\cdot18=810\\ \\text{g de agua}\\Rightarrow4010$ g de productos. El metano es la mitad del biogás en volumen, pero solo el 30 % en masa, porque el $\\mathrm{CO_2}$ pesa casi el triple (44 frente a 16 g/mol).</p>
 <p><b>(b) Producción específica de metano</b> (P3, diap. 3), por kg de biomasa (se toma toda como materia volátil, igual que en la resolución oficial):</p>
 <div class="formula">$$n_{\\text{biomasa}}=\\frac{1000\\ \\text{g}}{3200\\ \\text{g/mol}}=0{,}3125\\ \\text{mol/kg}$$ $$ n_{\\text{degradada}}=0{,}75\\cdot0{,}3125=0{,}234\\ \\text{mol/kg}$$</div>
 <div class="formula">$$n_{CH_4}=0{,}234\\cdot75{,}5=17{,}67\\ \\text{mol/kg}$$ $$ V_{CH_4}=17{,}67\\cdot22{,}4=395{,}8\\ \\text{L/kg}$$</div>
 <div class="formula">$$\\boxed{\\text{Producción específica}\\approx0{,}4\\ \\text{Nm}^3\\ \\text{CH}_4/\\text{kg de biomasa}}$$</div>
-<p>Dato complementario (no está en la resolución oficial): con las 50.000 t/año del enunciado, y suponiendo como en ella que toda la biomasa es materia volátil, se obtendrían unos $5\\cdot10^{7}\\ \\text{kg}\\cdot0{,}396\\ \\text{Nm}^3/\\text{kg}\\approx2\\cdot10^{7}$ Nm³ de CH<sub>4</sub> al año.</p>
+<p>Dato complementario (no está en la resolución oficial): con las 50.000 t/año del enunciado, y suponiendo como en ella que toda la biomasa es materia volátil, se obtendrían unos $5\\cdot10^{7}\\ \\text{kg}\\cdot0{,}396\\ \\text{Nm}^3/\\text{kg}\\approx2\\cdot10^{7}$ Nm³ de $\\mathrm{CH_4}$ al año.</p>
 <p><b>Erratas de la resolución oficial del problema 3</b></p>
 <ul><li>Diap. 1, fila del N: escribe «<b>0,248</b> / 0,03125 → 14»; el cociente correcto es 0,428 / 0,03125 = 13,7 → 14 (el 0,428 está bien en la columna anterior).</li>
-<li>Diap. 1: la cabecera dice «redondeando al entero superior», pero el C se redondea hacia abajo (133,3 → 133). Con el entero superior saldrían 134 átomos de C (M = 3212 g/mol); los resultados oficiales usan 133.</li>
-<li>Diap. 3: 0,3125 · 0,75 = 0,2344 mol (no 0,234 exacto); sin ese redondeo salen 17,70 mol y 396,4 L de CH<sub>4</sub> por kg, frente a 17,67 mol y 395,8 L. El resultado final, ≈ 0,4 Nm³/kg, no cambia.</li>
+<li>Diap. 1: la cabecera dice «redondeando al entero superior», pero el C se redondea hacia abajo (133,3 → 133). Con el entero superior saldrían 134 átomos de C ($M=3212\\ \\text{g/mol}$); los resultados oficiales usan 133.</li>
+<li>Diap. 3: 0,3125 · 0,75 = 0,2344 mol (no 0,234 exacto); sin ese redondeo salen 17,70 mol y 396,4 L de $\\mathrm{CH_4}$ por kg, frente a 17,67 mol y 395,8 L. El resultado final, ≈ 0,4 Nm³/kg, no cambia.</li>
 <li>Diap. 1: 35/16 = 2,1875 aparece como 2,18 (redondeo); el cociente exacto, 2,1875/0,03125 = 70, es el que se usa.</li></ul>
 ` }
   ],
   confusions: [
     ["<b>Gasificación</b> vs <b>pirólisis</b>", "La gasificación es una <b>oxidación parcial</b> con un agente gasificante que aporta oxígeno en defecto (subestequiométrico). La pirólisis es descomposición térmica (&gt; 400 ºC) <b>en ausencia de oxígeno</b>. La combustión, en cambio, trabaja con oxígeno suficiente o en exceso."],
     ["<b>Pirólisis rápida</b> vs <b>lenta</b>", "Rápida: segundos, ≈ 700 ºC, mayoría de instalaciones, <b>60 % líquido</b>, 20 % coque y 20 % gas. Lenta (carbonización): horas, ≈ 400 ºC, <b>80 % coque</b> y 20 % gas. El esquema de la diap. 26 indica 500 ºC y &lt; 2 s para el reactor de pirólisis rápida."],
-    ["<b>Water-gas</b> vs <b>water-gas shift</b>", "<i>Water-gas</i>: C + H<sub>2</sub>O → H<sub>2</sub> + CO, <b>endotérmica</b> (+118,5 kJ/mol). <i>Water-gas shift</i>: CO + H<sub>2</sub>O → H<sub>2</sub> + CO<sub>2</sub>, <b>exotérmica</b> (−40,9 kJ/mol). La «shift» parte de CO, no de C."],
-    ["<b>O<sub>s</sub></b> vs <b>O<sub>m</sub></b> en la corrección por oxígeno", "En $E_s = \\frac{21-O_s}{21-O_m}E_m$, O<sub>s</sub> es el oxígeno de <b>referencia</b> (numerador) y O<sub>m</sub> el <b>medido</b> (denominador). Si se mide más O<sub>2</sub> que el de referencia, la concentración corregida es mayor que la medida."],
+    ["<b>Water-gas</b> vs <b>water-gas shift</b>", "<i>Water-gas</i>: C + $\\mathrm{H_2O}$ → $\\mathrm{H_2}$ + CO, <b>endotérmica</b> (+118,5 kJ/mol). <i>Water-gas shift</i>: CO + $\\mathrm{H_2O}$ → $\\mathrm{H_2}$ + $\\mathrm{CO_2}$, <b>exotérmica</b> (−40,9 kJ/mol). La «shift» parte de CO, no de C."],
+    ["<b>$O_s$</b> vs <b>$O_m$</b> en la corrección por oxígeno", "En $E_s = \\frac{21-O_s}{21-O_m}E_m$, $O_s$ es el oxígeno de <b>referencia</b> (numerador) y $O_m$ el <b>medido</b> (denominador). Si se mide más $\\mathrm{O_2}$ que el de referencia, la concentración corregida es mayor que la medida."],
     ["Oxígeno de referencia: <b>6 %, 3 %, 11 %, 15 %, 10 %, 13 %</b>", "6 %: combustibles sólidos y coincineración con biomasa o sólidos. 3 %: líquidos y gases. 11 %: incineración de residuos. 15 %: turbinas y motores de gas. 10 %: calderas ≤ 500 kW (2015/1189). 13 %: calefacción local ≤ 50 kW (2015/1185)."],
     ["<b>0,60</b> vs <b>0,65</b> de eficiencia energética", "0,60 para incineradoras en funcionamiento y autorizadas <b>antes del 1 de enero de 2009</b>; 0,65 para las autorizadas <b>después del 31 de diciembre de 2008</b>. La electricidad se multiplica por <b>2,6</b> y el calor por <b>1,1</b>; el 0,97 recoge pérdidas por cenizas de fondo y radiación."],
     ["<b>RD 815/2013</b> vs <b>RD 1042/2017</b>", "El RD 815/2013 (emisiones industriales) cubre la combustión ≥ 50 MW térmicos, la gasificación ≥ 20 MW y la incineración y coincineración de residuos. El RD 1042/2017 cubre las instalaciones <b>medianas</b>, ≥ 1 MW y &lt; 50 MW."],
     ["Bioetanol de <b>1.ª</b> vs <b>2.ª generación</b>", "Primera: biomasa <b>azucarada</b> (extracción por presión o difusión) y <b>amilácea</b> (hidrólisis enzimática). Segunda: <b>lignocelulósica</b> (hidrólisis ácida o enzimática). En biodiésel hay tercera generación (algas)."],
     ["<b>DDGS</b> vs <b>vinazas</b>", "Ambos salen de la destilación del bioetanol: los DDGS (granos secos de destilería con solubles) van a <b>alimentación del ganado</b>; las vinazas, a <b>depuración y reciclado</b>. La glicerina es el subproducto del biodiésel, no del bioetanol."],
-    ["Fracción en <b>volumen</b> vs fracción <b>másica</b> del biogás", "En el problema 3 el CH<sub>4</sub> es el <b>51 % en volumen</b> (moles) pero solo el <b>30 % en masa</b>, porque su masa molecular (16) es mucho menor que la del CO<sub>2</sub> (44), que es el 39 % en volumen y el 63 % en masa."]
+    ["Fracción en <b>volumen</b> vs fracción <b>másica</b> del biogás", "En el problema 3 el $\\mathrm{CH_4}$ es el <b>51 % en volumen</b> (moles) pero solo el <b>30 % en masa</b>, porque su masa molecular (16) es mucho menor que la del $\\mathrm{CO_2}$ (44), que es el 39 % en volumen y el 63 % en masa."]
   ]
 };
 
@@ -726,27 +726,27 @@ L("B2", "b2-problemas", "P3 · Producción específica", 3, "Si en el problema 3
 
 /* ---------- Tarjetas B2 ---------- */
 C("B2", "b2-alternativas", "¿Qué se obtiene al valorizar biomasa y residuos?", "<b>Electricidad</b>, <b>calor</b>, <b>combustibles para el transporte</b> y <b>materias primas para la industria química</b>.");
-C("B2", "b2-alternativas", "Diagrama de van Krevelen: ejes y posición de la biomasa", "H/C frente a O/C. Biomasa: O/C ≈ 0,55-0,75 y H/C ≈ 1,3-1,7; diésel y gasolinas: O/C ≈ 0 y H/C ≈ 2.");
+C("B2", "b2-alternativas", "Diagrama de van Krevelen: ejes y posición de la biomasa", "$H/C$ frente a $O/C$. Biomasa: $O/C\\approx0{,}55\\text{–}0{,}75$ y $H/C\\approx1{,}3\\text{–}1{,}7$; diésel y gasolinas: $O/C\\approx0$ y $H/C\\approx2$.");
 C("B2", "b2-alternativas", "Parque español de biomasa y residuos por tamaño (2019)", "El <b>72 %</b> de las plantas (<b>187</b>) tiene ≤ 5 MW: el tamaño lo limita la disponibilidad de recurso.");
 C("B2", "b2-combustion", "Tamaño de partícula: lecho fluidizado y cocombustión", "Lecho fluidizado: <b>3-4 cm</b> como máximo. Cocombustión en horno de carbón: <b>&lt; 1 mm</b>.");
 C("B2", "b2-combustion", "Humedad de la biomasa antes de quemarla", "&lt; <b>10 %</b> combustión industrial; &lt; <b>30 %</b> combustión doméstica.");
 C("B2", "b2-combustion", "Intervalos de potencia: Rankine, ORC, máquina de vapor, Stirling, TG ciclo cerrado", "500 kWe-500 MWe · 400 kWe-1,5 MWe · 25 kWe-1,5 MWe · 1-100 kWe · 500 kWe-500 MWe.");
 C("B2", "b2-combustion", "Horno de parrillas de RSU: cifras clave", "Parrillas a <b>25º</b>; gases &gt; <b>850 ºC</b> durante <b>2 s</b>; quemadores auxiliares de gas natural y gasóleo; escape a 160-220 ºC.");
 C("B2", "b2-combustion", "Incinerador rotatorio", "8-20 m de largo, Ø 1-5 m, 0,1-20 t/h, <b>500-1450 ºC</b>, residencia <b>30-90 min</b>. Muy adecuado para residuos peligrosos.");
-C("B2", "b2-gasificacion", "Poder calorífico del gas según el agente gasificante", "Aire <b>4-7</b> · oxígeno <b>10-20</b> · aire u O<sub>2</sub> + vapor <b>15-20</b> MJ/Nm³.");
+C("B2", "b2-gasificacion", "Poder calorífico del gas según el agente gasificante", "Aire <b>4-7</b> · oxígeno <b>10-20</b> · aire u $\\mathrm{O_2}$ + vapor <b>15-20</b> MJ/Nm³.");
 C("B2", "b2-gasificacion", "Reacciones endotérmicas de la gasificación", "Boudouard (+159,9), water-gas (+118,5 kJ/mol), reformado con vapor y reformado seco.");
 C("B2", "b2-gasificacion", "¿Cómo se eliminan los alquitranes?", "Eliminación de partículas (filtros, ciclones, lavadores), <b>craqueo térmico &gt; 1100 ºC</b> y catalizadores.");
 C("B2", "b2-gasificacion", "Gasificación por plasma", "<b>3000-20000 ºC</b> convirtiendo energía eléctrica en calor; el plasma aporta especies reactivas.");
 C("B2", "b2-pirolisis", "Pirólisis rápida frente a lenta", "Rápida: segundos, ≈ 700 ºC, 20 % coque, 20 % gas, <b>60 % líquido</b>. Lenta (carbonización): horas, ≈ 400 ºC, <b>80 % coque</b>, 20 % gas.");
-C("B2", "b2-pirolisis", "Composición y PCI del gas de pirólisis", "48 % CO, 20 % H<sub>2</sub>, 13 % CH<sub>4</sub>, 6,5 % CO<sub>2</sub>, 6 % insaturados; PCI ≈ <b>4500 kcal/Nm³</b>.");
-C("B2", "b2-emisiones", "¿Cuándo es valorización una incineradora de residuos domésticos?", "Eficiencia ≥ <b>0,60</b> (autorizada antes de 2009) o ≥ <b>0,65</b> (después del 31-12-2008). E<sub>p</sub> = 2,6·electricidad + 1,1·calor.");
-C("B2", "b2-emisiones", "Fórmula de corrección por oxígeno", "$E_s=\\frac{21-O_s}{21-O_m}E_m$, con O<sub>s</sub> de referencia y O<sub>m</sub> medido (gas seco).");
-C("B2", "b2-emisiones", "Límites de la incineración de residuos (O<sub>2</sub> 11 %): partículas, SO<sub>2</sub>, NO<sub>x</sub>", "Partículas 30 (½ h) / 10 (24 h); SO<sub>2</sub> 200 / 50; NO<sub>x</sub> 400 / 400 mg/Nm³; dioxinas 0,1 ng TEQ/Nm³.");
-C("B2", "b2-limites", "Ámbitos: RD 815/2013, RD 1042/2017, Reglamentos 2015/1189 y 2015/1185", "≥ 50 MW · 1-50 MW · calderas ≤ 500 kW (O<sub>2</sub> 10 %) · calefacción local ≤ 50 kW (O<sub>2</sub> 13 %).");
+C("B2", "b2-pirolisis", "Composición y PCI del gas de pirólisis", "48 % CO, 20 % $\\mathrm{H_2}$, 13 % $\\mathrm{CH_4}$, 6,5 % $\\mathrm{CO_2}$, 6 % insaturados; PCI ≈ <b>4500 kcal/Nm³</b>.");
+C("B2", "b2-emisiones", "¿Cuándo es valorización una incineradora de residuos domésticos?", "Eficiencia ≥ <b>0,60</b> (autorizada antes de 2009) o ≥ <b>0,65</b> (después del 31-12-2008). $E_p=2{,}6$·electricidad + 1,1·calor.");
+C("B2", "b2-emisiones", "Fórmula de corrección por oxígeno", "$E_s=\\frac{21-O_s}{21-O_m}E_m$, con $O_s$ de referencia y $O_m$ medido (gas seco).");
+C("B2", "b2-emisiones", "Límites de la incineración de residuos ($\\mathrm{O_2}$ 11 %): partículas, $\\mathrm{SO_2}$, $\\mathrm{NO_x}$", "Partículas 30 (½ h) / 10 (24 h); $\\mathrm{SO_2}$ 200 / 50; $\\mathrm{NO_x}$ 400 / 400 mg/Nm³; dioxinas 0,1 ng TEQ/Nm³.");
+C("B2", "b2-limites", "Ámbitos: RD 815/2013, RD 1042/2017, Reglamentos 2015/1189 y 2015/1185", "≥ 50 MW · 1-50 MW · calderas ≤ 500 kW ($\\mathrm{O_2}$ 10 %) · calefacción local ≤ 50 kW ($\\mathrm{O_2}$ 13 %).");
 C("B2", "b2-biocarburantes", "Subproductos del bioetanol", "<b>DDGS</b> (alimentación del ganado) y <b>vinazas</b> (depuración y reciclado), ambos de la destilación.");
 C("B2", "b2-biocarburantes", "Balance de la transesterificación", "100 kg de triglicérido + 11 kg de metanol → 100 kg de metiléster + <b>11 kg de glicerina</b>.");
-C("B2", "b2-problemas", "P1: fórmula, aire, PCS y PCI", "C<sub>78</sub>H<sub>120</sub>O<sub>20</sub>N<sub>5</sub>S (1478 g/mol), 99 O<sub>2</sub>; aire 9438 kg/h; PCS 7146 kcal/kg MSC; residuo PCS 1222 y <b>PCI 768 kcal/kg</b>.");
-C("B2", "b2-problemas", "P2 y P3: resultados", "Celulosa: <b>5,1 kg aire/kg</b>; M humos 29,38 (esteq.) y 29,21 g/mol (50 % exceso). Buswell: CH<sub>4</sub> 51 % vol., <b>≈ 0,4 Nm³ CH<sub>4</sub>/kg</b>.");
+C("B2", "b2-problemas", "P1: fórmula, aire, PCS y PCI", "$\\mathrm{C_{78}H_{120}O_{20}N_5S}$ (1478 g/mol), 99 $\\mathrm{O_2}$; aire 9438 kg/h; PCS 7146 kcal/kg MSC; residuo PCS 1222 y <b>PCI 768 kcal/kg</b>.");
+C("B2", "b2-problemas", "P2 y P3: resultados", "Celulosa: <b>5,1 kg aire/kg</b>; M humos 29,38 (esteq.) y 29,21 g/mol (50 % exceso). Buswell: $\\mathrm{CH_4}$ 51 % vol., <b>≈ 0,4 Nm³ $\\mathrm{CH_4}$/kg</b>.");
 
 /* ---------- Ejercicios B2 ---------- */
 DRILLS.push({ id: "b2-c-reacciones", type: "classify", tema: "B2", sec: "b2-gasificacion", title: "Reacciones de gasificación: ¿exotérmica o endotérmica?", cats: ["Exotérmica", "Endotérmica"], items: [
@@ -767,14 +767,14 @@ DRILLS.push({ id: "b2-c-biocarb", type: "classify", tema: "B2", sec: "b2-biocarb
   ["Transesterificación con metanol", 1], ["Glicerina como subproducto", 1], ["Esterificación previa si FFA &gt; 5 %", 1], ["Tercera generación: algas", 1], ["Jatropha (≈ 4,2 t/t)", 1] ] });
 
 /* ---------- Trucos de memoria B2 ---------- */
-MNEMO["b2-alternativas"] = ["Van Krevelen: la biomasa «tiene oxígeno de sobra»; para llegar al diésel (O/C ≈ 0, H/C ≈ 2) la flecha va hacia la izquierda y hacia arriba.", "«72 % pequeñitas»: 187 plantas de ≤ 5 MW, porque el recurso manda.", "Curtis Teixeiro, la reina de la tabla: 50 MW y 500.000 t/año."];
+MNEMO["b2-alternativas"] = ["Van Krevelen: la biomasa «tiene oxígeno de sobra»; para llegar al diésel ($O/C\\approx0$, $H/C\\approx2$) la flecha va hacia la izquierda y hacia arriba.", "«72 % pequeñitas»: 187 plantas de ≤ 5 MW, porque el recurso manda.", "Curtis Teixeiro, la reina de la tabla: 50 MW y 500.000 t/año."];
 MNEMO["b2-combustion"] = ["Partículas «de mayor a menor»: lecho fluidizado 3-4 <b>cm</b>, cocombustión &lt; 1 <b>mm</b>.", "Secado «10 en la fábrica, 30 en casa».", "Horno de parrillas «25-850-2»: 25º de inclinación, 850 ºC, 2 segundos.", "Rotatorio «8-20 de largo, 1-5 de ancho, 30-90 minutos»: largo, lento y para peligrosos."];
-MNEMO["b2-gasificacion"] = ["Agente gasificante «4-7, 10-20, 15-20»: el aire diluye con nitrógeno, el oxígeno concentra y el vapor remata.", "Las reacciones que <b>rompen</b> C con CO₂ o H₂O (Boudouard, water-gas, reformados) piden calor: endotérmicas. La «shift» parte de CO y desprende calor.", "Up draft: el aire «sube» desde abajo y el gas sale arriba; down draft: el gas «baja» y sale abajo."];
-MNEMO["b2-pirolisis"] = ["Rápida «20-20-60»: el líquido gana. Lenta «80-20»: el carbón gana (carbonización).", "«Sin oxígeno, piro; con poco, gasifico; con mucho, quemo».", "Gas de pirólisis «48-20-13»: CO, H₂ y CH₄; 4500 kcal/Nm³."];
-MNEMO["b2-emisiones"] = ["Valorización «60 los viejos, 65 los nuevos» (frontera: 2009). Electricidad ×2,6, calor ×1,1, pérdidas 0,97.", "Corrección: «21 menos la referencia arriba, 21 menos lo medido abajo». Más oxígeno medido ⇒ concentración corregida mayor.", "Incineración «al 11»: media de 24 h de SO₂ = 50 y de partículas = 10."];
-MNEMO["b2-limites"] = ["Biomasa en grandes instalaciones: SO₂ «200 siempre».", "RD 1042 «1-5 se suaviza»: entre 1 y 5 MW, NOₓ 500 y partículas 50.", "Ecodiseño «1189-500-10» (calderas) y «1185-50-13» (calefacción local)."];
+MNEMO["b2-gasificacion"] = ["Agente gasificante «4-7, 10-20, 15-20»: el aire diluye con nitrógeno, el oxígeno concentra y el vapor remata.", "Las reacciones que <b>rompen</b> C con $\\mathrm{CO_2}$ o $\\mathrm{H_2O}$ (Boudouard, water-gas, reformados) piden calor: endotérmicas. La «shift» parte de CO y desprende calor.", "Up draft: el aire «sube» desde abajo y el gas sale arriba; down draft: el gas «baja» y sale abajo."];
+MNEMO["b2-pirolisis"] = ["Rápida «20-20-60»: el líquido gana. Lenta «80-20»: el carbón gana (carbonización).", "«Sin oxígeno, piro; con poco, gasifico; con mucho, quemo».", "Gas de pirólisis «48-20-13»: CO, $\\mathrm{H_2}$ y $\\mathrm{CH_4}$; 4500 kcal/Nm³."];
+MNEMO["b2-emisiones"] = ["Valorización «60 los viejos, 65 los nuevos» (frontera: 2009). Electricidad ×2,6, calor ×1,1, pérdidas 0,97.", "Corrección: «21 menos la referencia arriba, 21 menos lo medido abajo». Más oxígeno medido ⇒ concentración corregida mayor.", "Incineración «al 11»: media de 24 h de $\\mathrm{SO_2}=50$ y de partículas = 10."];
+MNEMO["b2-limites"] = ["Biomasa en grandes instalaciones: $\\mathrm{SO_2}$ «200 siempre».", "RD 1042 «1-5 se suaviza»: entre 1 y 5 MW, NOₓ 500 y partículas 50.", "Ecodiseño «1189-500-10» (calderas) y «1185-50-13» (calefacción local)."];
 MNEMO["b2-biocarburantes"] = ["Bioetanol «azúcar y almidón primero, madera después»: 1.ª azucarada y amilácea, 2.ª lignocelulósica.", "«DDGS al ganado, vinazas a depurar».", "Transesterificación «100 + 11 = 100 + 11»: triglicérido + metanol = metiléster + glicerina."];
-MNEMO["b2-problemas"] = ["Cadena del P1: residuo × (1 − humedad) = seco; seco × (1 − cenizas) = combustible. El PCS se reduce con los mismos factores.", "PCI = PCS − 550·(humedad + agua formada): no olvides el agua que forma el hidrógeno.", "Aire: por cada mol de O₂, 79/21 = 3,76 mol de N₂. Celulosa: 824 g de aire por mol ⇒ 5,1 kg/kg.", "Buswell (P3): 51 % de CH₄ en volumen, pero solo 30 % en masa; ≈ 0,4 Nm³ CH₄/kg."];
+MNEMO["b2-problemas"] = ["Cadena del P1: residuo × (1 − humedad) = seco; seco × (1 − cenizas) = combustible. El PCS se reduce con los mismos factores.", "PCI = PCS − 550·(humedad + agua formada): no olvides el agua que forma el hidrógeno.", "Aire: por cada mol de $\\mathrm{O_2}$, 79/21 = 3,76 mol de $\\mathrm{N_2}$. Celulosa: 824 g de aire por mol ⇒ 5,1 kg/kg.", "Buswell (P3): 51 % de $\\mathrm{CH_4}$ en volumen, pero solo 30 % en masa; ≈ 0,4 Nm³ $\\mathrm{CH_4}$/kg."];
 
 /* ---------- Diagramas B2 ---------- */
 DIAGRAMS.push({ sec: "b2-alternativas", h4: "Diagrama de van Krevelen", cap: "Diagrama de van Krevelen simplificado (valores leídos de la diap. 3): la biomasa tiene mucho más oxígeno que los combustibles de transporte; convertirla en diésel o gasolina exige desplazarla hacia O/C ≈ 0 y H/C ≈ 2.", svg: `<svg class="dg" viewBox="0 0 520 292" role="img" aria-label="Diagrama de van Krevelen con la posición de biomasa, celulosa, lignina y combustibles">

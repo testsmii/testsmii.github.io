@@ -6,26 +6,26 @@
    ===================================================================== */
 THEORY.B3 = {
   summary: [
-    "<b>Metanización</b> = transformación biológica en la que microorganismos descomponen la materia orgánica y generan un gas (<b>biogás</b>) compuesto mayoritariamente por <b>CH<sub>4</sub> y CO<sub>2</sub></b>.",
-    "Tres etapas: <b>hidrólisis</b> (fase limitante en sólidos) → <b>fermentación o acidogénesis</b> (acetato, H<sub>2</sub> y CO<sub>2</sub>) → <b>metanogénesis</b> (CH<sub>4</sub> y CO<sub>2</sub>). El <b>72 %</b> del metano procede del <b>ácido acético</b> y el <b>28 %</b> del <b>H<sub>2</sub></b>.",
+    "<b>Metanización</b> = transformación biológica en la que microorganismos descomponen la materia orgánica y generan un gas (<b>biogás</b>) compuesto mayoritariamente por <b>$\\mathrm{CH_4}$ y $\\mathrm{CO_2}$</b>.",
+    "Tres etapas: <b>hidrólisis</b> (fase limitante en sólidos) → <b>fermentación o acidogénesis</b> (acetato, $\\mathrm{H_2}$ y $\\mathrm{CO_2}$) → <b>metanogénesis</b> ($\\mathrm{CH_4}$ y $\\mathrm{CO_2}$). El <b>72 %</b> del metano procede del <b>ácido acético</b> y el <b>28 %</b> del <b>$\\mathrm{H_2}$</b>.",
     "Fuentes de biogás: <b>vertederos</b>, <b>EDAR</b> (líneas de agua y de fangos), <b>agricultura y ganadería</b>, <b>biorresiduos</b> urbanos e industriales y <b>codigestión</b>. Europa: <b>1.322</b> plantas de biometano en abril de 2023 (483 en 2018, 729 en 2020, 1.023 en 2021).",
-    "En la línea de agua conviene el tratamiento <b>anaerobio</b> para aguas industriales de <b>alta carga</b> (DQO ≥ <b>2.000 mg/L</b>). Cargas: laguna 0,1-2; contacto 1-5,5; filtro 10-15; UASB 15-25; lecho fluidificado e <b>IC 30-40 kg DQO/m<sup>3</sup>·d</b>.",
-    "Producción teórica de metano: <b>0,35 L CH<sub>4</sub>/g DQO</b> (0,27 g CH<sub>4</sub>/g glucosa = 0,38 L, dividido entre 1,06 g O<sub>2</sub>/g glucosa). Modelo de Tchobanoglous: $M=0{,}35\\,(nQC_i-1{,}42\\,v_gV)$.",
-    "Proceso anaerobio: bajo consumo energético, poca producción de fangos, DBO<sub>5</sub>/N/P = <b>100/0,5/0,1</b>; pero necesita temperatura mesófila o termófila, arranque lento y elevada inversión, y a menudo un postratamiento aerobio.",
+    "En la línea de agua conviene el tratamiento <b>anaerobio</b> para aguas industriales de <b>alta carga</b> (DQO ≥ <b>2.000 mg/L</b>). Cargas: laguna 0,1-2; contacto 1-5,5; filtro 10-15; UASB 15-25; lecho fluidificado e <b>IC 30-40 kg DQO/m³·d</b>.",
+    "Producción teórica de metano: <b>0,35 L $\\mathrm{CH_4}$/g DQO</b> (0,27 g $\\mathrm{CH_4}$/g glucosa = 0,38 L, dividido entre 1,06 g $\\mathrm{O_2}$/g glucosa). Modelo de Tchobanoglous: $M=0{,}35\\,(nQC_i-1{,}42\\,v_gV)$.",
+    "Proceso anaerobio: bajo consumo energético, poca producción de fangos, $\\mathrm{DBO_5}$/N/P = <b>100/0,5/0,1</b>; pero necesita temperatura mesófila o termófila, arranque lento y elevada inversión, y a menudo un postratamiento aerobio.",
     "En la <b>línea de fangos</b> el digestor tiene como objetivo <b>estabilizar el fango</b> (disminuir su materia orgánica) y <b>generar biogás</b>, que puede aprovecharse en <b>cogeneración</b>.",
-    "Residuos <b>fermentables</b> → tratamiento biológico: <b>metanización</b> o <b>compostaje</b>. Ecuación de <b>Buswell</b> para estimar CH<sub>4</sub>, CO<sub>2</sub>, NH<sub>3</sub> y H<sub>2</sub>S a partir de C<sub>x</sub>H<sub>y</sub>O<sub>z</sub>N<sub>w</sub>S.",
+    "Residuos <b>fermentables</b> → tratamiento biológico: <b>metanización</b> o <b>compostaje</b>. Ecuación de <b>Buswell</b> para estimar $\\mathrm{CH_4}$, $\\mathrm{CO_2}$, $\\mathrm{NH_3}$ y $\\mathrm{H_2S}$ a partir de $\\mathrm{C_xH_yO_zN_wS}$.",
     "Digestión <b>húmeda</b> (sólidos ≤ 20 %) o <b>seca</b> (sólidos ≤ 40 %); temperatura <b>mesófila 35-40 ºC</b> o <b>termófila 55-60 ºC</b>; tiempo de reacción <b>8-25 días</b>; pH neutro y sin sales inhibidoras.",
-    "En el vertedero el <b>único aprovechamiento</b> es el biogás de la materia orgánica cuando los residuos se cubren con tierra. Barrera natural: <b>K ≤ 10<sup>−9</sup> m/s</b> y espesor <b>≥ 1 m</b> (no peligrosos) o <b>≥ 5 m</b> (peligrosos).",
-    "Modelo IPCC de vertedero: $k = 0{,}1$ año<sup>−1</sup>, $L_0 = COD\\cdot COD_F\\cdot F\\cdot 16/12$ con COD = 0,15 (materia orgánica) o 0,4 (papel y cartón), COD<sub>F</sub> = 0,55 y F = 0,5.",
-    "Composición orientativa: gas de <b>digestor</b> 35-65 % CH<sub>4</sub> y PCI <b>22-26 MJ/Nm<sup>3</sup></b>; gas de <b>vertedero</b> 25-55 % CH<sub>4</sub> y <b>18-22 MJ/Nm<sup>3</sup></b>; gas natural 93,2 % CH<sub>4</sub> y 31-35 MJ/Nm<sup>3</sup>.",
-    "Tratamiento del biogás: soplantes, compresores, <b>depuración</b> (partículas, humedad, H<sub>2</sub>S, CO<sub>2</sub>, haluros, NH<sub>3</sub>, siloxanos), <b>antorcha</b> (seguridad) y <b>gasómetro</b> (almacenamiento).",
+    "En el vertedero el <b>único aprovechamiento</b> es el biogás de la materia orgánica cuando los residuos se cubren con tierra. Barrera natural: <b>$K\\le10^{-9}\\ \\text{m/s}$</b> y espesor <b>≥ 1 m</b> (no peligrosos) o <b>≥ 5 m</b> (peligrosos).",
+    "Modelo IPCC de vertedero: $k = 0{,}1$ año⁻¹, $L_0 = COD\\cdot COD_F\\cdot F\\cdot 16/12$ con COD = 0,15 (materia orgánica) o 0,4 (papel y cartón), $\\text{COD}_F=0{,}55$ y $F=0{,}5$.",
+    "Composición orientativa: gas de <b>digestor</b> 35-65 % $\\mathrm{CH_4}$ y PCI <b>22-26 MJ/Nm³</b>; gas de <b>vertedero</b> 25-55 % $\\mathrm{CH_4}$ y <b>18-22 MJ/Nm³</b>; gas natural 93,2 % $\\mathrm{CH_4}$ y 31-35 MJ/Nm³.",
+    "Tratamiento del biogás: soplantes, compresores, <b>depuración</b> (partículas, humedad, $\\mathrm{H_2S}$, $\\mathrm{CO_2}$, haluros, $\\mathrm{NH_3}$, siloxanos), <b>antorcha</b> (seguridad) y <b>gasómetro</b> (almacenamiento).",
     "Fuentes de <b>biometano</b>: <b>digestión anaerobia</b> + <i>upgrading</i>, y <b>gasificación</b> + limpieza + <b>metanación</b> (200-450 ºC, 30-70 bar) + <i>upgrading</i>."
   ],
   sections: [
     { id: "b3-fundamentos", title: "1. Fundamentos de la metanización", slides: ["B3", 1, 3], html: `
 <p>El tema estudia la generación de biogás en la depuración del agua (líneas de agua y de fangos), en la gestión de residuos (valorización y eliminación), el tratamiento del biogás y las fuentes de biometano (diap. 1).</p>
 <h4>Definición de metanización</h4>
-<p><b>Metanización</b>: transformación biológica con microorganismos que descomponen la materia orgánica (MO) y generan gas. Este gas, el <b>biogás</b>, está compuesto <b>mayoritariamente por CO<sub>2</sub> y CH<sub>4</sub></b> (diap. 2).</p>
+<p><b>Metanización</b>: transformación biológica con microorganismos que descomponen la materia orgánica (MO) y generan gas. Este gas, el <b>biogás</b>, está compuesto <b>mayoritariamente por $\\mathrm{CO_2}$ y $\\mathrm{CH_4}$</b> (diap. 2).</p>
 <h4>Etapas: hidrólisis, fermentación y metanogénesis</h4>
 <table class="tbl cmp"><thead><tr><th>Etapa</th><th>Qué ocurre</th></tr></thead><tbody>
 <tr><td>1º Hidrólisis</td><td>Lípidos, polisacáridos, proteínas, ácidos nucleicos y otros orgánicos se transforman en <b>compuestos sencillos</b>. Es la <b>fase limitante en sólidos</b>.</td></tr>
@@ -33,7 +33,7 @@ THEORY.B3 = {
 <tr><td>3º Metanogénesis</td><td>Se forman <b>metano y dióxido de carbono</b>.</td></tr>
 </tbody></table>
 <h4>Rutas del carbono hasta el metano</h4>
-<p>Según el esquema de la diap. 2, de los <b>orgánicos complejos</b>: el <b>76 %</b> pasa a ácidos orgánicos, el <b>20 %</b> directamente a ácido acético y el <b>4 %</b> a H<sub>2</sub>. De los ácidos orgánicos, el <b>52 %</b> va a ácido acético y el <b>24 %</b> a H<sub>2</sub>. Finalmente, el metano procede en un <b>72 %</b> del <b>ácido acético</b> y en un <b>28 %</b> del <b>H<sub>2</sub></b>.</p>
+<p>Según el esquema de la diap. 2, de los <b>orgánicos complejos</b>: el <b>76 %</b> pasa a ácidos orgánicos, el <b>20 %</b> directamente a ácido acético y el <b>4 %</b> a $\\mathrm{H_2}$. De los ácidos orgánicos, el <b>52 %</b> va a ácido acético y el <b>24 %</b> a $\\mathrm{H_2}$. Finalmente, el metano procede en un <b>72 %</b> del <b>ácido acético</b> y en un <b>28 %</b> del <b>$\\mathrm{H_2}$</b>.</p>
 <div class="formula">$$\\mathrm{CH_3COOH \\rightarrow CH_4 + CO_2}\\qquad \\mathrm{CO_2 + 4H_2 \\rightarrow CH_4 + 2H_2O}$$</div>
 <h4>Crecimiento microbiano y obtención de energía</h4>
 <p>Materia orgánica + microorganismos + nutrientes dan <b>simultáneamente</b> nuevos microorganismos y energía (diap. 3). La curva de log(concentración de células) frente al tiempo muestra una fase inicial lenta, un crecimiento rápido, una meseta y un declive final.</p>
@@ -58,7 +58,7 @@ THEORY.B3 = {
 <h4>Cuándo conviene el tratamiento anaerobio</h4>
 <p>Es recomendable el tratamiento <b>anaeróbico frente al aeróbico</b> cuando hay que depurar <b>aguas residuales industriales con alta carga orgánica</b> (recomendable una <b>DQO ≥ 2.000 mg/L</b>). Como las <b>retenciones hidráulica y celular</b> son, generalmente, <b>mayores</b> en los procesos anaerobios que en los aerobios convencionales, la biomasa está adaptada a la contaminación entrante y degrada más eficazmente los compuestos complejos de lenta biodegradación. También es recomendable cuando el biogás se usa para generar energía eléctrica (tamaño de instalación adecuado) (diap. 6).</p>
 <h4>Sistemas y cargas orgánicas</h4>
-<table class="tbl"><thead><tr><th>Sistema</th><th>Carga (kg DQO/m<sup>3</sup>·d)</th></tr></thead><tbody>
+<table class="tbl"><thead><tr><th>Sistema</th><th>Carga (kg DQO/m³·d)</th></tr></thead><tbody>
 <tr><td>Laguna anaeróbica</td><td>0,1 - 2</td></tr><tr><td>Reactor anaeróbico de contacto</td><td>1 - 5,5</td></tr>
 <tr><td>Filtro anaeróbico</td><td>10 - 15</td></tr><tr><td>UASB</td><td>15 - 25</td></tr>
 <tr><td>Lecho fluidificado</td><td>30 - 40</td></tr><tr><td>IC (<i>Internal Circulation</i>)</td><td>30 - 40</td></tr>
@@ -69,9 +69,9 @@ THEORY.B3 = {
 <tr><td>Bajo consumo energético y producción de biogás</td><td>Necesidad de temperatura mesófila o termófila</td></tr>
 <tr><td>Pequeña producción de fangos</td><td>Arranque lento y complejo</td></tr>
 <tr><td>Costes de operación bajos</td><td>Elevada inversión</td></tr>
-<tr><td>Nutrientes DBO<sub>5</sub>/N/P = 100/0,5/0,1; permite desnitrificación simultánea</td><td>En muchos casos se necesita un tratamiento posterior para conseguir la calidad de vertido</td></tr>
+<tr><td>Nutrientes $\\mathrm{DBO_5}/N/P=100/0{,}5/0{,}1$; permite desnitrificación simultánea</td><td>En muchos casos se necesita un tratamiento posterior para conseguir la calidad de vertido</td></tr>
 </tbody></table>
-<p>Ejemplo (diap. 8): tanque de recogida → <i>buffer tank</i> (670 m<sup>3</sup>) → tanque de preacidificación (670 m<sup>3</sup>) → <b>reactor IC</b> (500 m<sup>3</sup>, D = 6,5 m, H = 19,6 m, Q<sub>máx</sub> = 250 m<sup>3</sup>/h) → reactor aerobio <b>CIRCOX</b> (140 m<sup>3</sup>): una etapa anaerobia seguida de otra aerobia.</p>
+<p>Ejemplo (diap. 8): tanque de recogida → <i>buffer tank</i> (670 m³) → tanque de preacidificación (670 m³) → <b>reactor IC</b> (500 m³, $D=6{,}5\\ \\text{m}$, $H=19{,}6\\ \\text{m}$, $Q_{\\text{máx}}=250\\ \\text{m}^3\\text{/h}$) → reactor aerobio <b>CIRCOX</b> (140 m³): una etapa anaerobia seguida de otra aerobia.</p>
 <h4>Producción de metano</h4>
 <p>Se estima de forma <b>experimental</b> (laboratorio y planta piloto) o <b>teórica</b> (diap. 9):</p>
 <div class="formula">$$\\mathrm{C_6H_{12}O_6 \\rightarrow 3CO_2 + 3CH_4}:\\ \\frac{48}{180}=0{,}27\\ \\mathrm{g\\,CH_4/g\\ glucosa}\\ (=0{,}38\\ \\mathrm{L})$$</div>
@@ -79,7 +79,7 @@ THEORY.B3 = {
 <p>16 g de metano ocupan 22,4 L en condiciones normales. Por tanto: $\\dfrac{0{,}38\\ \\text{L CH}_4/\\text{g glucosa}}{1{,}06\\ \\text{g DQO/g glucosa}}=\\mathbf{0{,}35}$ <b>L de metano por g de DQO</b>.</p>
 <h4>Modelo de Tchobanoglous para mezcla completa</h4>
 <div class="formula">$$M = 0{,}35\\,(n\\,Q\\,C_i - 1{,}42\\,v_g\\,V)$$</div>
-<p>M: metano producido (m<sup>3</sup>/d); n: fracción de DQO transformada; Q: caudal tratado (m<sup>3</sup>/d); C<sub>i</sub>: DQO entrante (kg/m<sup>3</sup>); v<sub>g</sub>: velocidad de generación de biomasa (kg/m<sup>3</sup>·d); V: volumen de agua en el reactor (m<sup>3</sup>). El término 1,42·v<sub>g</sub>·V descuenta la DQO que se convierte en nueva biomasa en lugar de en metano.</p>
+<p>M: metano producido (m³/d); n: fracción de DQO transformada; Q: caudal tratado (m³/d); $C_i$: DQO entrante (kg/m³); $v_g$: velocidad de generación de biomasa (kg/m³·d); V: volumen de agua en el reactor (m³). El término $1{,}42\\cdot v_g\\cdot V$ descuenta la DQO que se convierte en nueva biomasa en lugar de en metano.</p>
 ` },
     { id: "b3-fangos", title: "4. Biogás en la línea de fangos", slides: ["B3", 10, 12], html: `
 <h4>Esquema de la línea de fangos</h4>
@@ -110,36 +110,36 @@ THEORY.B3 = {
 <tr><td>Químico</td><td>Ácidos, bases, ozono</td></tr>
 <tr><td>Biológico</td><td>Bacterias, enzimas</td></tr>
 </tbody></table>
-<p>Reactores: temperatura <b>35-40 ºC</b> (mesófila) o <b>55-60 ºC</b> (termófila); volúmenes de ejemplo <b>2.500 m<sup>3</sup></b> y <b>1.000 m<sup>3</sup></b> (fotos de digestores verticales y de un digestor horizontal KOMPOGAS).</p>
+<p>Reactores: temperatura <b>35-40 ºC</b> (mesófila) o <b>55-60 ºC</b> (termófila); volúmenes de ejemplo <b>2.500 m³</b> y <b>1.000 m³</b> (fotos de digestores verticales y de un digestor horizontal KOMPOGAS).</p>
 <h4>Balance de masa de una fermentación seca</h4>
-<p>Ejemplo de la diap. 16 (kg; digestión <b>mesófila</b>; sólidos totales a la entrada del reactor <b>25 %</b>): 1.000 kg de frutas, verduras y residuos de jardinería (600 agua, 400 ST, 200 SV) + 570 kg de agua recirculada → pretratamiento (salen 50 kg de impurezas) → <b>1.520 kg</b> al fermentador (1.140 agua, 380 ST, 190 SV) → <b>100 kg de biogás</b> → 1.420 kg → deshidratación (770 kg de agua a tratamiento) → 650 kg → postratamiento <b>aerobio</b> (160 kg de CO<sub>2</sub> + H<sub>2</sub>O) → <b>400 kg de compost</b>. Del tratamiento de aguas salen 200 kg de agua.</p>
+<p>Ejemplo de la diap. 16 (kg; digestión <b>mesófila</b>; sólidos totales a la entrada del reactor <b>25 %</b>): 1.000 kg de frutas, verduras y residuos de jardinería (600 agua, 400 ST, 200 SV) + 570 kg de agua recirculada → pretratamiento (salen 50 kg de impurezas) → <b>1.520 kg</b> al fermentador (1.140 agua, 380 ST, 190 SV) → <b>100 kg de biogás</b> → 1.420 kg → deshidratación (770 kg de agua a tratamiento) → 650 kg → postratamiento <b>aerobio</b> (160 kg de $\\mathrm{CO_2}$ + $\\mathrm{H_2O}$) → <b>400 kg de compost</b>. Del tratamiento de aguas salen 200 kg de agua.</p>
 ` },
     { id: "b3-vertedero", title: "6. Biogás en la eliminación: vertederos", slides: ["B3", 17, 20], html: `
 <h4>El vertedero como eliminación</h4>
 <p>En los vertederos los residuos se depositan en superficie o cubriéndolos con tierra <b>sin que se aproveche su materia ni su contenido energético</b>. El <b>único aprovechamiento</b> es el del biogás generado en la metanización de la materia orgánica <b>cuando los residuos se cubren con tierra</b>. Tipos de vertedero: <b>peligrosos</b>, <b>no peligrosos</b> e <b>inertes</b> (diap. 17).</p>
 <h4>Fases del metabolismo de un vertedero</h4>
-<p>Las curvas de la diap. 17 muestran cuatro fases: al principio desaparecen el <b>O<sub>2</sub></b> y el <b>N<sub>2</sub></b> del aire atrapado; en la fase ácida suben el <b>CO<sub>2</sub></b> (máximo cercano al 90 %) y aparece <b>H<sub>2</sub></b>, mientras en el lixiviado se disparan la <b>DQO</b> y los <b>ácidos grasos volátiles (VFA)</b>; en la fase metanogénica estable el <b>CH<sub>4</sub></b> supera al CO<sub>2</sub> y el pH del lixiviado se estabiliza en <b>6-7</b>.</p>
+<p>Las curvas de la diap. 17 muestran cuatro fases: al principio desaparecen el <b>$\\mathrm{O_2}$</b> y el <b>$\\mathrm{N_2}$</b> del aire atrapado; en la fase ácida suben el <b>$\\mathrm{CO_2}$</b> (máximo cercano al 90 %) y aparece <b>$\\mathrm{H_2}$</b>, mientras en el lixiviado se disparan la <b>DQO</b> y los <b>ácidos grasos volátiles (VFA)</b>; en la fase metanogénica estable el <b>$\\mathrm{CH_4}$</b> supera al $\\mathrm{CO_2}$ y el pH del lixiviado se estabiliza en <b>6-7</b>.</p>
 <h4>Diseño, captación de gas e impermeabilización</h4>
 <p>La gestión integral incluye diseño del vertedero y de la cubierta final, drenaje de aguas superficiales, sistema de recogida de gas (pozos, tuberías horizontales, colector principal, cabeceras de pozo), conversión del gas a electricidad o <b>antorcha</b>, recogida y tratamiento de <b>lixiviados</b> (sistema con terrazas, tubería perforada, geotextil, geomembrana) y control del medio ambiente (diap. 17-18).</p>
 <table class="tbl"><thead><tr><th>Capa (de arriba abajo, diap. 19)</th><th>Requisito</th></tr></thead><tbody>
 <tr><td>Capa de drenaje</td><td><b>≥ 0,5 m</b>, para recogida de lixiviados</td></tr>
 <tr><td>Revestimiento artificial impermeable</td><td>Lámina bajo el drenaje</td></tr>
 <tr><td>Barrera geológica artificial</td><td><b>≥ 0,5 m</b> (cuando la barrera natural no cumple)</td></tr>
-<tr><td>Barrera geológica natural</td><td><b>K ≤ 10<sup>−9</sup> m/s</b>; espesor <b>≥ 1 m</b> en no peligrosos y <b>≥ 5 m</b> en peligrosos</td></tr>
+<tr><td>Barrera geológica natural</td><td><b>$K\\le10^{-9}\\ \\text{m/s}$</b>; espesor <b>≥ 1 m</b> en no peligrosos y <b>≥ 5 m</b> en peligrosos</td></tr>
 </tbody></table>
 <h4>Cálculo del metano generado (IPCC)</h4>
 <div class="formula">$$G_t = \\frac{(1-e^{-k})^2}{k}\\sum_{i=t_0}^{t} R_i\\,L_0\\,e^{-k(t-i)}\\qquad L_0 = COD\\cdot COD_F\\cdot F\\cdot\\frac{16}{12}$$</div>
-<p>G<sub>t</sub>: metano generado en el año t (t); t<sub>0</sub>: año de inicio de la actividad; <b>k = 0,1 año<sup>−1</sup></b>; R<sub>i</sub>: residuos depositados en el año i (t); L<sub>0</sub>: potencial de generación (t CH<sub>4</sub>/t residuo); <b>COD = 0,15</b> para la materia orgánica y <b>0,4</b> para papel y cartón (t C biodegradable/t residuo); <b>COD<sub>F</sub> = 0,55</b> (fracción del COD que se descompone en biogás); <b>F = 0,5</b> (fracción en volumen de CH<sub>4</sub> en el biogás). Fuente: IPCC <i>Good Practice Guidance</i>.</p>
-<p>Ejemplo: materia orgánica → $L_0 = 0{,}15\\cdot0{,}55\\cdot0{,}5\\cdot16/12 = 0{,}055$ t CH<sub>4</sub>/t; papel y cartón → 0,147 t CH<sub>4</sub>/t.</p>
+<p>$G_t$: metano generado en el año t (t); $t_0$: año de inicio de la actividad; <b>$k=0{,}1\\ \\text{año}^{-1}$</b>; $R_i$: residuos depositados en el año i (t); $L_0$: potencial de generación (t $\\mathrm{CH_4}$/t residuo); <b>COD = 0,15</b> para la materia orgánica y <b>0,4</b> para papel y cartón (t C biodegradable/t residuo); <b>$\\text{COD}_F=0{,}55$</b> (fracción del COD que se descompone en biogás); <b>$F=0{,}5$</b> (fracción en volumen de $\\mathrm{CH_4}$ en el biogás). Fuente: IPCC <i>Good Practice Guidance</i>.</p>
+<p>Ejemplo: materia orgánica → $L_0 = 0{,}15\\cdot0{,}55\\cdot0{,}5\\cdot16/12 = 0{,}055$ t $\\mathrm{CH_4}$/t; papel y cartón → 0,147 t $\\mathrm{CH_4}$/t.</p>
 ` },
     { id: "b3-tratamiento", title: "7. Composición y tratamiento del biogás", slides: ["B3", 20, 21], html: `
 <h4>Composición orientativa de gases para motores</h4>
-<table class="tbl cmp"><thead><tr><th>Gas</th><th>% S</th><th>% CH<sub>4</sub></th><th>% CO<sub>2</sub></th><th>% H<sub>2</sub></th><th>% HC C2-C4</th><th>PCI (MJ/Nm<sup>3</sup>)</th></tr></thead><tbody>
+<table class="tbl cmp"><thead><tr><th>Gas</th><th>% S</th><th>% $\\mathrm{CH_4}$</th><th>% $\\mathrm{CO_2}$</th><th>% $\\mathrm{H_2}$</th><th>% HC C2-C4</th><th>PCI (MJ/Nm³)</th></tr></thead><tbody>
 <tr><td>Natural</td><td>&lt; 0,001</td><td>93,2</td><td>-</td><td>&lt; 0,1</td><td>4,9</td><td>31-35</td></tr>
 <tr><td>Digestor</td><td>0,01-0,04</td><td>35-65</td><td>30-40</td><td>-</td><td>-</td><td>22-26</td></tr>
 <tr><td>Vertedero</td><td>0-0,02</td><td>25-55</td><td>45-75</td><td>-</td><td>-</td><td>18-22</td></tr>
 </tbody></table>
-<p>Fuente: <i>Lubricación y mantenimiento de los motores de gas</i>, Tekniker (diap. 20). El gas de vertedero tiene <b>menos metano y más CO<sub>2</sub></b> que el de digestor y, por eso, menor PCI.</p>
+<p>Fuente: <i>Lubricación y mantenimiento de los motores de gas</i>, Tekniker (diap. 20). El gas de vertedero tiene <b>menos metano y más $\\mathrm{CO_2}$</b> que el de digestor y, por eso, menor PCI.</p>
 <h4>Equipos de la instalación</h4>
 <ol type="a"><li><b>Soplantes</b> (desplazamiento positivo o centrífugas) → aspiración/impulsión.</li>
 <li><b>Compresores</b>.</li>
@@ -150,10 +150,10 @@ THEORY.B3 = {
 <table class="tbl cmp"><thead><tr><th>Contaminante</th><th>Tratamiento (diap. 21)</th></tr></thead><tbody>
 <tr><td>Partículas</td><td>Ciclones o filtros</td></tr>
 <tr><td>Humedad</td><td>Cambiadores de calor (placas o tubulares), adsorción</td></tr>
-<tr><td>H<sub>2</sub>S</td><td>Tratamientos biológicos, filtros de <b>Fe<sub>2</sub>O<sub>3</sub></b> (&lt; 2.500 ppm), absorción química (<b>FeCl<sub>3</sub> y NaOH</b>)</td></tr>
-<tr><td>CO<sub>2</sub></td><td>Absorción química con soluciones, adsorción y membranas</td></tr>
+<tr><td>$\\mathrm{H_2S}$</td><td>Tratamientos biológicos, filtros de <b>$\\mathrm{Fe_2O_3}$</b> (&lt; 2.500 ppm), absorción química (<b>$\\mathrm{FeCl_3}$ y NaOH</b>)</td></tr>
+<tr><td>$\\mathrm{CO_2}$</td><td>Absorción química con soluciones, adsorción y membranas</td></tr>
 <tr><td>Haluros</td><td>Absorción química con soluciones <b>alcalinas</b></td></tr>
-<tr><td>NH<sub>3</sub></td><td>Absorción química con soluciones <b>ácidas</b></td></tr>
+<tr><td>$\\mathrm{NH_3}$</td><td>Absorción química con soluciones <b>ácidas</b></td></tr>
 <tr><td>Siloxanos</td><td>Adsorción con carbón activo o con gel de sílice, absorción química con disolventes orgánicos, refrigeración</td></tr>
 </tbody></table>
 ` },
@@ -174,16 +174,16 @@ THEORY.B3 = {
 ` }
   ],
   confusions: [
-    ["<b>Hidrólisis</b> vs <b>metanogénesis</b> como etapa limitante", "En residuos <b>sólidos</b> la etapa limitante es la <b>hidrólisis</b> (romper polímeros en compuestos sencillos). La metanogénesis es la última etapa, la que produce CH<sub>4</sub> y CO<sub>2</sub>."],
-    ["Metano desde <b>acético (72 %)</b> vs desde <b>H<sub>2</sub> (28 %)</b>", "La vía mayoritaria es la acetoclástica (CH<sub>3</sub>COOH → CH<sub>4</sub> + CO<sub>2</sub>). Los porcentajes 76 / 20 / 4 son los repartos de los orgánicos complejos, no del metano."],
-    ["<b>0,27 g CH<sub>4</sub>/g glucosa</b> vs <b>0,35 L CH<sub>4</sub>/g DQO</b>", "0,27 g (= 0,38 L) es por gramo de <b>glucosa</b>; al dividir entre 1,06 g O<sub>2</sub>/g glucosa se pasa a gramo de <b>DQO</b>: 0,35 L CH<sub>4</sub>/g DQO."],
-    ["<b>UASB</b> (15-25) vs <b>IC</b> (30-40 kg DQO/m<sup>3</sup>·d)", "El IC y el lecho fluidificado soportan las mayores cargas (30-40); el filtro anaerobio 10-15; el reactor de contacto 1-5,5 y la laguna solo 0,1-2."],
+    ["<b>Hidrólisis</b> vs <b>metanogénesis</b> como etapa limitante", "En residuos <b>sólidos</b> la etapa limitante es la <b>hidrólisis</b> (romper polímeros en compuestos sencillos). La metanogénesis es la última etapa, la que produce $\\mathrm{CH_4}$ y $\\mathrm{CO_2}$."],
+    ["Metano desde <b>acético (72 %)</b> vs desde <b>$\\mathrm{H_2}$ (28 %)</b>", "La vía mayoritaria es la acetoclástica ($\\mathrm{CH_3COOH}$ → $\\mathrm{CH_4}$ + $\\mathrm{CO_2}$). Los porcentajes 76 / 20 / 4 son los repartos de los orgánicos complejos, no del metano."],
+    ["<b>0,27 g $\\mathrm{CH_4}$/g glucosa</b> vs <b>0,35 L $\\mathrm{CH_4}$/g DQO</b>", "0,27 g (= 0,38 L) es por gramo de <b>glucosa</b>; al dividir entre 1,06 g $\\mathrm{O_2}$/g glucosa se pasa a gramo de <b>DQO</b>: 0,35 L $\\mathrm{CH_4}$/g DQO."],
+    ["<b>UASB</b> (15-25) vs <b>IC</b> (30-40 kg DQO/m³·d)", "El IC y el lecho fluidificado soportan las mayores cargas (30-40); el filtro anaerobio 10-15; el reactor de contacto 1-5,5 y la laguna solo 0,1-2."],
     ["Digestión <b>húmeda</b> (≤ 20 % sólidos) vs <b>seca</b> (≤ 40 %)", "Ambas se definen por la concentración de sólidos. Ojo: el balance de fermentación seca de los apuntes entra al reactor con 25 % de ST, que supera el límite de la húmeda."],
     ["<b>Mesófila</b> (35-40 ºC) vs <b>termófila</b> (55-60 ºC)", "KOMPOGAS, BIOCELL y VAGRON son solo termófilos; VALORGA, BIGADAN, HAASE y ENVITAL/ROS ROCA solo mesófilos; LINDE, DRANCO, AVECON y BTA, ambos."],
-    ["Gas de <b>digestor</b> vs gas de <b>vertedero</b>", "Digestor: 35-65 % CH<sub>4</sub>, 30-40 % CO<sub>2</sub>, PCI 22-26 MJ/Nm<sup>3</sup>. Vertedero: 25-55 % CH<sub>4</sub>, 45-75 % CO<sub>2</sub>, PCI 18-22 MJ/Nm<sup>3</sup>."],
-    ["<b>Barrera natural</b> vs <b>artificial</b> del vertedero", "Natural: K ≤ 10<sup>−9</sup> m/s y ≥ 1 m (no peligrosos) o ≥ 5 m (peligrosos). Artificial: ≥ 0,5 m, solo cuando la natural no cumple. El drenaje de lixiviados también es ≥ 0,5 m."],
-    ["<b>COD</b> vs <b>COD<sub>F</sub></b> vs <b>F</b>", "COD = carbono orgánico degradable del residuo (0,15 MO; 0,4 papel). COD<sub>F</sub> = fracción del COD que pasa a biogás (0,55). F = fracción en volumen de CH<sub>4</sub> en el biogás (0,5)."],
-    ["Haluros (soluciones <b>alcalinas</b>) vs NH<sub>3</sub> (soluciones <b>ácidas</b>)", "Los haluros son ácidos y se absorben con álcalis; el amoniaco es básico y se absorbe con ácidos. El H<sub>2</sub>S usa Fe<sub>2</sub>O<sub>3</sub>, FeCl<sub>3</sub> y NaOH; los siloxanos, carbón activo o gel de sílice."],
+    ["Gas de <b>digestor</b> vs gas de <b>vertedero</b>", "Digestor: 35-65 % $\\mathrm{CH_4}$, 30-40 % $\\mathrm{CO_2}$, PCI 22-26 MJ/Nm³. Vertedero: 25-55 % $\\mathrm{CH_4}$, 45-75 % $\\mathrm{CO_2}$, PCI 18-22 MJ/Nm³."],
+    ["<b>Barrera natural</b> vs <b>artificial</b> del vertedero", "Natural: $K\\le10^{-9}\\ \\text{m/s}$ y ≥ 1 m (no peligrosos) o ≥ 5 m (peligrosos). Artificial: ≥ 0,5 m, solo cuando la natural no cumple. El drenaje de lixiviados también es ≥ 0,5 m."],
+    ["<b>COD</b> vs <b>$\\text{COD}_F$</b> vs <b>F</b>", "COD = carbono orgánico degradable del residuo (0,15 MO; 0,4 papel). $\\text{COD}_F$ = fracción del COD que pasa a biogás (0,55). $F$ = fracción en volumen de $\\mathrm{CH_4}$ en el biogás (0,5)."],
+    ["Haluros (soluciones <b>alcalinas</b>) vs $\\mathrm{NH_3}$ (soluciones <b>ácidas</b>)", "Los haluros son ácidos y se absorben con álcalis; el amoniaco es básico y se absorbe con ácidos. El $\\mathrm{H_2S}$ usa $\\mathrm{Fe_2O_3}$, $\\mathrm{FeCl_3}$ y NaOH; los siloxanos, carbón activo o gel de sílice."],
     ["<b>Metanación</b> vs <b>Fischer-Tropsch</b> vs <b>metanol</b>", "Metanación 200-450 ºC y 30-70 bar; FT 150-350 ºC y 10-40 bar; metanol 250-400 ºC y 50-350 bar; WGS 200-500 ºC (sin presión indicada)."]
   ]
 };
@@ -462,24 +462,24 @@ L("B3", "b3-biometano", "Digestión y biometano", 3, "En el esquema de obtenció
   3, "En el esquema, el tanque de digestión produce biogás y fertilizante (digestato); el biogás puede dar electricidad y calor o pasar por el gas upgrading para obtener biometano (red de gas o combustible). La metanación es propia de la ruta de gasificación.", "Apuntes B3, diap. 22");
 
 /* ---------- B3 · tarjetas ---------- */
-C("B3", "b3-fundamentos", "¿Cuáles son las tres etapas de la metanización y cuál limita en sólidos?", "<b>Hidrólisis</b> (limitante en sólidos) → <b>fermentación/acidogénesis</b> (acetato, H<sub>2</sub>, CO<sub>2</sub>) → <b>metanogénesis</b> (CH<sub>4</sub> + CO<sub>2</sub>).");
-C("B3", "b3-fundamentos", "¿De dónde procede el metano en la metanización?", "<b>72 %</b> del ácido acético (CH<sub>3</sub>COOH → CH<sub>4</sub> + CO<sub>2</sub>) y <b>28 %</b> del H<sub>2</sub> (CO<sub>2</sub> + 4H<sub>2</sub> → CH<sub>4</sub> + 2H<sub>2</sub>O).");
+C("B3", "b3-fundamentos", "¿Cuáles son las tres etapas de la metanización y cuál limita en sólidos?", "<b>Hidrólisis</b> (limitante en sólidos) → <b>fermentación/acidogénesis</b> (acetato, $\\mathrm{H_2}$, $\\mathrm{CO_2}$) → <b>metanogénesis</b> ($\\mathrm{CH_4}$ + $\\mathrm{CO_2}$).");
+C("B3", "b3-fundamentos", "¿De dónde procede el metano en la metanización?", "<b>72 %</b> del ácido acético ($\\mathrm{CH_3COOH}$ → $\\mathrm{CH_4}$ + $\\mathrm{CO_2}$) y <b>28 %</b> del $\\mathrm{H_2}$ ($\\mathrm{CO_2}$ + $4\\mathrm{H_2}$ → $\\mathrm{CH_4}$ + $2\\mathrm{H_2O}$).");
 C("B3", "b3-fuentes", "Plantas de biometano en Europa (EBA)", "<b>1.322</b> en abril de 2023 (1.174 en el mapa); 483 (2018), 729 (2020), 1.023 (2021); +299 (≈ 30 %).");
 C("B3", "b3-fuentes", "¿Qué fuentes alimentan la codigestión?", "Lodos de <b>EDAR</b>, residuos <b>ganaderos y agrícolas</b> y <b>biorresiduos</b> urbanos e industriales (no el vertedero).");
 C("B3", "b3-agua", "¿Cuándo conviene el tratamiento anaerobio de aguas?", "Aguas industriales de alta carga: <b>DQO ≥ 2.000 mg/L</b>, y cuando el biogás se usa para generar electricidad.");
-C("B3", "b3-agua", "Cargas de los reactores anaerobios (kg DQO/m<sup>3</sup>·d)", "Laguna 0,1-2 · contacto 1-5,5 · filtro 10-15 · UASB 15-25 · lecho fluidificado 30-40 · <b>IC 30-40</b>.");
-C("B3", "b3-agua", "Producción teórica de metano por DQO", "<b>0,35 L CH<sub>4</sub>/g DQO</b> = (0,27 g CH<sub>4</sub>/g glucosa = 0,38 L) / (1,06 g O<sub>2</sub>/g glucosa).");
-C("B3", "b3-agua", "Modelo de Tchobanoglous", "$M = 0{,}35\\,(nQC_i - 1{,}42\\,v_gV)$, M en m<sup>3</sup> CH<sub>4</sub>/d; el segundo término descuenta la DQO que pasa a biomasa.");
+C("B3", "b3-agua", "Cargas de los reactores anaerobios (kg DQO/m³·d)", "Laguna 0,1-2 · contacto 1-5,5 · filtro 10-15 · UASB 15-25 · lecho fluidificado 30-40 · <b>IC 30-40</b>.");
+C("B3", "b3-agua", "Producción teórica de metano por DQO", "<b>0,35 L $\\mathrm{CH_4}$/g DQO</b> = (0,27 g $\\mathrm{CH_4}$/g glucosa = 0,38 L) / (1,06 g $\\mathrm{O_2}$/g glucosa).");
+C("B3", "b3-agua", "Modelo de Tchobanoglous", "$M = 0{,}35\\,(nQC_i - 1{,}42\\,v_gV)$, M en m³ $\\mathrm{CH_4}$/d; el segundo término descuenta la DQO que pasa a biomasa.");
 C("B3", "b3-fangos", "Objetivo del digestor de fangos", "<b>Estabilizar</b> el fango (reducir su materia orgánica) y <b>generar biogás</b> combustible.");
 C("B3", "b3-valorizacion", "Digestión húmeda frente a seca", "Húmeda: sólidos <b>≤ 20 %</b>. Seca: sólidos <b>≤ 40 %</b>. Mesófila 35-40 ºC; termófila 55-60 ºC; 8-25 días.");
-C("B3", "b3-valorizacion", "Requisitos de la digestión anaerobia", "Poco O<sub>2</sub>, T estable, pH neutro, carga de sólidos constante, 8-25 días, agitación, alcalinidad adecuada, sin sales inhibidoras.");
+C("B3", "b3-valorizacion", "Requisitos de la digestión anaerobia", "Poco $\\mathrm{O_2}$, T estable, pH neutro, carga de sólidos constante, 8-25 días, agitación, alcalinidad adecuada, sin sales inhibidoras.");
 C("B3", "b3-valorizacion", "Balance de fermentación seca (1.000 kg)", "<b>100 kg de biogás</b> y <b>400 kg de compost</b>; 25 % de ST a la entrada del reactor; digestión mesófila.");
-C("B3", "b3-vertedero", "Barrera geológica natural del vertedero", "<b>K ≤ 10<sup>−9</sup> m/s</b>; espesor ≥ <b>1 m</b> (no peligrosos) y ≥ <b>5 m</b> (peligrosos). Artificial y drenaje: ≥ 0,5 m.");
-C("B3", "b3-vertedero", "Parámetros del modelo IPCC de vertedero", "k = 0,1 año<sup>−1</sup>; L<sub>0</sub> = COD·COD<sub>F</sub>·F·16/12; COD 0,15 (MO) o 0,4 (papel); COD<sub>F</sub> 0,55; F 0,5.");
-C("B3", "b3-tratamiento", "PCI del gas natural, de digestor y de vertedero", "Natural <b>31-35</b>, digestor <b>22-26</b>, vertedero <b>18-22</b> MJ/Nm<sup>3</sup>.");
-C("B3", "b3-tratamiento", "¿Cómo se elimina el H<sub>2</sub>S del biogás?", "Tratamientos biológicos, filtros de <b>Fe<sub>2</sub>O<sub>3</sub></b> (&lt; 2.500 ppm) y absorción química con <b>FeCl<sub>3</sub> y NaOH</b>.");
+C("B3", "b3-vertedero", "Barrera geológica natural del vertedero", "<b>$K\\le10^{-9}\\ \\text{m/s}$</b>; espesor ≥ <b>1 m</b> (no peligrosos) y ≥ <b>5 m</b> (peligrosos). Artificial y drenaje: ≥ 0,5 m.");
+C("B3", "b3-vertedero", "Parámetros del modelo IPCC de vertedero", "$k=0{,}1\\ \\text{año}^{-1}$; $L_0=\\text{COD}\\cdot\\text{COD}_F\\cdot F\\cdot16/12$; COD 0,15 (MO) o 0,4 (papel); $\\text{COD}_F$ 0,55; F 0,5.");
+C("B3", "b3-tratamiento", "PCI del gas natural, de digestor y de vertedero", "Natural <b>31-35</b>, digestor <b>22-26</b>, vertedero <b>18-22</b> MJ/Nm³.");
+C("B3", "b3-tratamiento", "¿Cómo se elimina el $\\mathrm{H_2S}$ del biogás?", "Tratamientos biológicos, filtros de <b>$\\mathrm{Fe_2O_3}$</b> (&lt; 2.500 ppm) y absorción química con <b>$\\mathrm{FeCl_3}$ y NaOH</b>.");
 C("B3", "b3-biometano", "Dos rutas al biometano", "<b>Digestión anaerobia</b> → biogás → <i>upgrading</i>; <b>gasificación</b> → enfriamiento → limpieza → metanación → <i>upgrading</i>.");
-C("B3", "b3-biometano", "Condiciones de la metanación", "Catalizadores metálicos, <b>200-450 ºC</b> y <b>30-70 bar</b>: CO + 3H<sub>2</sub> → CH<sub>4</sub> + H<sub>2</sub>O.");
+C("B3", "b3-biometano", "Condiciones de la metanación", "Catalizadores metálicos, <b>200-450 ºC</b> y <b>30-70 bar</b>: CO + $3\\mathrm{H_2}$ → $\\mathrm{CH_4}$ + $\\mathrm{H_2O}$.");
 
 /* ---------- B3 · ejercicios ---------- */
 DRILLS.push({ id: "b3-c-reactores", type: "classify", tema: "B3", sec: "b3-agua", title: "Carga orgánica del sistema anaerobio", cats: ["≤ 5,5 kg DQO/m³·d", "10-25 kg DQO/m³·d", "30-40 kg DQO/m³·d"], items: [
@@ -496,13 +496,13 @@ DRILLS.push({ id: "b3-m-syngas", type: "match", tema: "B3", sec: "b3-biometano",
   ["Metanación", "200-450 ºC, 30-70 bar"], ["Fischer-Tropsch", "150-350 ºC, 10-40 bar"], ["Metanol", "250-400 ºC, 50-350 bar"], ["Water-Gas Shift", "200-500 ºC, reactores en serie"], ["Digestión mesófila", "35-40 ºC"], ["Digestión termófila", "55-60 ºC"] ] });
 
 /* ---------- B3 · reglas mnemotécnicas ---------- */
-MNEMO["b3-fundamentos"] = ["«<b>H-A-M</b>»: Hidrólisis, Acidogénesis, Metanogénesis; la H va primero y es la que «frena» en sólidos.", "Metano «<b>72-28</b>»: casi tres cuartos del acético; el resto, del hidrógeno.", "Orgánicos complejos «<b>76-20-4</b>»: ácidos orgánicos, acético directo y H<sub>2</sub> (suman 100)."];
+MNEMO["b3-fundamentos"] = ["«<b>H-A-M</b>»: Hidrólisis, Acidogénesis, Metanogénesis; la H va primero y es la que «frena» en sólidos.", "Metano «<b>72-28</b>»: casi tres cuartos del acético; el resto, del hidrógeno.", "Orgánicos complejos «<b>76-20-4</b>»: ácidos orgánicos, acético directo y $\\mathrm{H_2}$ (suman 100)."];
 MNEMO["b3-fuentes"] = ["Biometano en Europa «<b>483 → 729 → 1.023 → 1.322</b>»: casi se triplica de 2018 a 2023.", "Codigestión = «todo menos el vertedero»: lodos, estiércoles y biorresiduos."];
 MNEMO["b3-agua"] = ["«<b>Dos mil</b> para pasarse al anaerobio»: DQO ≥ 2.000 mg/L.", "Escalera de cargas: Laguna &lt; Contacto &lt; Filtro &lt; UASB &lt; Lecho/IC («<b>La Casa Fría Usa Leña</b>»).", "«0,27 g → 0,38 L → ÷1,06 → <b>0,35</b>»: tres pasos de la glucosa a la DQO."];
 MNEMO["b3-fangos"] = ["El espesador quita <b>agua</b>; el digestor quita <b>materia orgánica</b> (y da biogás).", "Diap. 11 = fangos «al aire» (aerobio, sin biogás); diap. 12 = fangos «a oscuras» (digestión + cogeneración)."];
 MNEMO["b3-valorizacion"] = ["Húmeda «<b>20</b>», seca «<b>40</b>»: la seca admite el doble de sólidos.", "Temperaturas «<b>35-40 / 55-60</b>»: mesófila como el cuerpo humano; termófila, 20 ºC más.", "Balance «<b>1.000 → 100 + 400</b>»: una tonelada da 100 kg de biogás y 400 kg de compost."];
-MNEMO["b3-vertedero"] = ["Barrera natural «<b>9-1-5</b>»: K ≤ 10<sup>−9</sup>, 1 m no peligrosos, 5 m peligrosos; lo artificial y el drenaje, «medio metro».", "IPCC «<b>0,1 · 0,15 · 0,55 · 0,5</b>»: k, COD, COD<sub>F</sub> y F (la F, de «fracción de metano», es la mitad).", "16/12 pasa del carbono (12) al metano (16)."];
-MNEMO["b3-tratamiento"] = ["PCI «<b>33 · 24 · 20</b>» (centros de 31-35, 22-26 y 18-22): natural, digestor, vertedero.", "«Lo ácido se lava con base y lo básico con ácido»: haluros con álcalis, NH<sub>3</sub> con ácidos.", "Antorcha = <b>A</b>larma/seguridad; Gasómetro = <b>G</b>uardar."];
+MNEMO["b3-vertedero"] = ["Barrera natural «<b>9-1-5</b>»: $K\\le10^{-9}$, 1 m no peligrosos, 5 m peligrosos; lo artificial y el drenaje, «medio metro».", "IPCC «<b>0,1 · 0,15 · 0,55 · 0,5</b>»: k, COD, $\\text{COD}_F$ y F (la F, de «fracción de metano», es la mitad).", "16/12 pasa del carbono (12) al metano (16)."];
+MNEMO["b3-tratamiento"] = ["PCI «<b>33 · 24 · 20</b>» (centros de 31-35, 22-26 y 18-22): natural, digestor, vertedero.", "«Lo ácido se lava con base y lo básico con ácido»: haluros con álcalis, $\\mathrm{NH_3}$ con ácidos.", "Antorcha = <b>A</b>larma/seguridad; Gasómetro = <b>G</b>uardar."];
 MNEMO["b3-biometano"] = ["Gasificación al biometano «<b>G-E-L-M-U</b>»: Gasificar, Enfriar, Limpiar, Metanar, Upgrading.", "Presiones «<b>30-70 metano, 10-40 FT, 50-350 metanol</b>»: el metanol es el que más aprieta."];
 
 /* ---------- B3 · diagramas ---------- */
@@ -671,19 +671,19 @@ DIAGRAMS.push({ sec: "b3-biometano", h4: "Biometano por gasificación", cap: "La
 THEORY.B4 = {
   summary: [
     "Factores <b>sociales, económicos y medioambientales</b> afectan a la salud; interaccionan con la edad, el sexo y la dotación genética. El <b>objetivo fundamental de la calidad del ambiente es no poner en riesgo la salud</b>.",
-    "Calidad del aire: fundamentalmente <b>partículas (PM), ozono troposférico, SO<sub>2</sub>, NO<sub>2</sub> e hidrocarburos aromáticos policíclicos</b>. El <b>radón</b> es la <b>segunda causa de cáncer pulmonar en Europa</b>.",
+    "Calidad del aire: fundamentalmente <b>partículas (PM), ozono troposférico, $\\mathrm{SO_2}$, $\\mathrm{NO_2}$ e hidrocarburos aromáticos policíclicos</b>. El <b>radón</b> es la <b>segunda causa de cáncer pulmonar en Europa</b>.",
     "El biogás y el biometano cierran ciclos en la <b>economía circular</b> (Hoja de ruta del biogás, MITERD 2022): residuos → planta de biogás → calor, electricidad, carburante y digestato a la agricultura.",
-    "La valorización de biomasa y residuos incide en el <b>aire</b> (NO<sub>x</sub>, SO<sub>2</sub>, partículas), el <b>agua</b> (pesticidas, materia en suspensión, consumo de los cultivos), el <b>cambio climático</b> (menor incidencia por el CO<sub>2</sub> que consumen los cultivos) y el <b>suelo</b> (ocupación, residuos).",
-    "Oxígeno estequiométrico de C<sub>x</sub>H<sub>y</sub>S<sub>z</sub>O<sub>w</sub>: <b>x + y/4 + z − w/2</b>; con aire se añaden (0,79/0,21) moles de N<sub>2</sub> por mol de O<sub>2</sub>. La combustión real no es estequiométrica y da CO, NO, NO<sub>2</sub>, N<sub>2</sub>O, C<sub>p</sub>H<sub>q</sub> y O<sub>2</sub>.",
-    "Tres mecanismos de NO<sub>x</sub>: <b>térmico</b> (Zeldovich, N<sub>2</sub> y O<sub>2</sub> del aire, importante a <b>T &gt; 1.300 ºC</b>), <b>del nitrógeno del combustible</b> (a cualquier temperatura y régimen de mezcla) y <b>por radicales</b> de la combustión (zonas ricas en combustible).",
+    "La valorización de biomasa y residuos incide en el <b>aire</b> ($\\mathrm{NO_x}$, $\\mathrm{SO_2}$, partículas), el <b>agua</b> (pesticidas, materia en suspensión, consumo de los cultivos), el <b>cambio climático</b> (menor incidencia por el $\\mathrm{CO_2}$ que consumen los cultivos) y el <b>suelo</b> (ocupación, residuos).",
+    "Oxígeno estequiométrico de $\\mathrm{C_xH_yS_zO_w}$: <b>$x+y/4+z-w/2$</b>; con aire se añaden (0,79/0,21) moles de $\\mathrm{N_2}$ por mol de $\\mathrm{O_2}$. La combustión real no es estequiométrica y da CO, NO, $\\mathrm{NO_2}$, $\\mathrm{N_2O}$, $\\mathrm{C_pH_q}$ y $\\mathrm{O_2}$.",
+    "Tres mecanismos de $\\mathrm{NO_x}$: <b>térmico</b> (Zeldovich, $\\mathrm{N_2}$ y $\\mathrm{O_2}$ del aire, importante a <b>$T\\gt1.300^\\circ\\text{C}$</b>), <b>del nitrógeno del combustible</b> (a cualquier temperatura y régimen de mezcla) y <b>por radicales</b> de la combustión (zonas ricas en combustible).",
     "Relación de equivalencia $\\lambda=(A/F)_{actual}/(A/F)_{esteq}$ y dosado relativo $F_R$. El NO del combustible alcanza ≈ <b>500 ppm</b> en ≈ 0,5 ms; el NO térmico crece casi linealmente (≈ 200 ppm a 1,5 ms).",
-    "<b>Lluvia ácida</b>: el radical <b>OH</b> (de O + H<sub>2</sub>O) oxida NO<sub>2</sub> a <b>HNO<sub>3</sub></b> y SO<sub>2</sub> a SO<sub>3</sub> → <b>H<sub>2</sub>SO<sub>4</sub></b>; con partículas minerales forma sulfatos (<b>deposición seca</b>).",
-    "<b>Ozono troposférico</b>: NO<sub>2</sub> + hν (λ ≤ <b>420 nm</b>) → NO + O; O + O<sub>2</sub> → O<sub>3</sub>; O<sub>3</sub> + NO → NO<sub>2</sub> + O<sub>2</sub>. Los hidrocarburos generan radicales peroxiacilo que producen O<sub>3</sub> y <b>PAN</b>.",
-    "<b>Forzamiento radiativo</b>: cambio del flujo neto de energía radiativa hacia la superficie medido en el borde superior de la troposfera (≈ <b>12.000 m</b>), en <b>W/m<sup>2</sup></b>; positivo calienta, negativo enfría.",
-    "GWP (IPCC 2001): CO<sub>2</sub> <b>1</b>, CH<sub>4</sub> <b>23</b>, N<sub>2</sub>O <b>296</b>, HFC-23 <b>12.000</b>, CF<sub>4</sub> 5.700, C<sub>2</sub>F<sub>6</sub> 11.900 y SF<sub>6</sub> <b>22.200</b> (el mayor).",
-    "Balance de CO<sub>2</sub>: CO<sub>2</sub> + H<sub>2</sub>O → CH<sub>2</sub>O + O<sub>2</sub>; <b>masa de CO<sub>2</sub>/masa de biomasa ≈ 1,5</b>.",
-    "Partículas: sedimentables <b>&gt; 20 µm</b>; <b>PM10</b> &lt; 10 µm (generalmente naturales); <b>PM2,5</b> &lt; 2,5 µm (combustión y polvo del viento); ultrafinas &lt; 0,1 µm. Modas: nucleación &lt; 0,02; Aitken 0,02-0,1; acumulación 0,1-1; gruesa &gt; 1 µm.",
-    "Todas las partículas son peligrosas para la salud, <b>especialmente las PM2,5</b>. Las arrastradas por los gases son <b>cenizas volantes</b>; parte es <b>hollín</b> (C, sales inorgánicas y carbono orgánico con HPA como el <b>benzo(a)pireno</b>); el BC contribuye al calentamiento."
+    "<b>Lluvia ácida</b>: el radical <b>OH</b> (de O + $\\mathrm{H_2O}$) oxida $\\mathrm{NO_2}$ a <b>$\\mathrm{HNO_3}$</b> y $\\mathrm{SO_2}$ a $\\mathrm{SO_3}$ → <b>$\\mathrm{H_2SO_4}$</b>; con partículas minerales forma sulfatos (<b>deposición seca</b>).",
+    "<b>Ozono troposférico</b>: $\\mathrm{NO_2}+h\\nu$ ($\\lambda$ ≤ <b>420 nm</b>) → NO + O; O + $\\mathrm{O_2}$ → $\\mathrm{O_3}$; $\\mathrm{O_3}$ + NO → $\\mathrm{NO_2}$ + $\\mathrm{O_2}$. Los hidrocarburos generan radicales peroxiacilo que producen $\\mathrm{O_3}$ y <b>PAN</b>.",
+    "<b>Forzamiento radiativo</b>: cambio del flujo neto de energía radiativa hacia la superficie medido en el borde superior de la troposfera (≈ <b>12.000 m</b>), en <b>W/m²</b>; positivo calienta, negativo enfría.",
+    "GWP (IPCC 2001): $\\mathrm{CO_2}$ <b>1</b>, $\\mathrm{CH_4}$ <b>23</b>, $\\mathrm{N_2O}$ <b>296</b>, HFC-23 <b>12.000</b>, $\\mathrm{CF_4}$ 5.700, $\\mathrm{C_2F_6}$ 11.900 y $\\mathrm{SF_6}$ <b>22.200</b> (el mayor).",
+    "Balance de $\\mathrm{CO_2}$: $\\mathrm{CO_2}$ + $\\mathrm{H_2O}$ → $\\mathrm{CH_2O}$ + $\\mathrm{O_2}$; <b>masa de $\\mathrm{CO_2}$/masa de biomasa ≈ 1,5</b>.",
+    "Partículas: sedimentables <b>&gt; 20 µm</b>; <b>$\\text{PM}_{10}$</b> &lt; 10 µm (generalmente naturales); <b>$\\text{PM}_{2{,}5}$</b> &lt; 2,5 µm (combustión y polvo del viento); ultrafinas &lt; 0,1 µm. Modas: nucleación &lt; 0,02; Aitken 0,02-0,1; acumulación 0,1-1; gruesa &gt; 1 µm.",
+    "Todas las partículas son peligrosas para la salud, <b>especialmente las $\\text{PM}_{2{,}5}$</b>. Las arrastradas por los gases son <b>cenizas volantes</b>; parte es <b>hollín</b> (C, sales inorgánicas y carbono orgánico con HPA como el <b>benzo(a)pireno</b>); el BC contribuye al calentamiento."
   ],
   sections: [
     { id: "b4-calidad", title: "1. Calidad ambiental y salud", slides: ["B4", 1, 3], html: `
@@ -697,7 +697,7 @@ THEORY.B4 = {
 <p>El <b>objetivo fundamental de la calidad del ambiente es no poner en riesgo la salud</b> (diap. 3).</p>
 <table class="tbl cmp"><thead><tr><th>Parámetro</th><th>Detalle de los apuntes</th></tr></thead><tbody>
 <tr><td>Productos químicos</td><td>Medicamentos, productos de higiene personal y limpieza</td></tr>
-<tr><td>Calidad del aire</td><td>Fundamentalmente partículas (PM), ozono troposférico, SO<sub>2</sub>, NO<sub>2</sub>, hidrocarburos aromáticos policíclicos</td></tr>
+<tr><td>Calidad del aire</td><td>Fundamentalmente partículas (PM), ozono troposférico, $\\mathrm{SO_2}$, $\\mathrm{NO_2}$, hidrocarburos aromáticos policíclicos</td></tr>
 <tr><td>Aire interior</td><td>Productos químicos, partículas (mohos y otros microorganismos)</td></tr>
 <tr><td>Radón</td><td><b>Segunda causa de cáncer pulmonar en Europa</b></td></tr>
 <tr><td>Calidad del agua</td><td>Pesticidas, medicamentos, productos de higiene y limpieza</td></tr>
@@ -712,14 +712,14 @@ THEORY.B4 = {
     { id: "b4-incidencia", title: "2. Incidencia de la valorización de biomasa y residuos", slides: ["B4", 4, 4], html: `
 <h4>Medios afectados</h4>
 <table class="tbl cmp"><thead><tr><th>Medio</th><th>Incidencia (diap. 4)</th></tr></thead><tbody>
-<tr><td>Calidad del aire</td><td>Emisiones de <b>NO<sub>x</sub></b>, de <b>SO<sub>2</sub></b> y de <b>partículas</b></td></tr>
+<tr><td>Calidad del aire</td><td>Emisiones de <b>$\\mathrm{NO_x}$</b>, de <b>$\\mathrm{SO_2}$</b> y de <b>partículas</b></td></tr>
 <tr><td>Calidad del agua</td><td>Vertidos con <b>pesticidas</b> y con <b>materia en suspensión</b></td></tr>
 <tr><td>Disponibilidad del agua</td><td><b>Consumo para el crecimiento de los cultivos</b></td></tr>
-<tr><td>Cambio climático</td><td><b>Menor incidencia</b> por el consumo de CO<sub>2</sub> que hacen los cultivos</td></tr>
+<tr><td>Cambio climático</td><td><b>Menor incidencia</b> por el consumo de $\\mathrm{CO_2}$ que hacen los cultivos</td></tr>
 <tr><td>Suelo</td><td><b>Ocupación del suelo</b> por cultivos y <b>generación de residuos</b> en la valorización</td></tr>
 </tbody></table>
 <h4>Lectura del cuadro</h4>
-<p>El único efecto que los apuntes presentan como <b>favorable</b> es el del cambio climático: el CO<sub>2</sub> emitido en la valorización lo han consumido antes los cultivos. Los demás medios (aire, agua, disponibilidad de agua y suelo) reciben impactos que hay que controlar; los de la calidad del aire se desarrollan en el resto del tema (NO<sub>x</sub>, SO<sub>2</sub> → lluvia ácida, ozono, partículas).</p>
+<p>El único efecto que los apuntes presentan como <b>favorable</b> es el del cambio climático: el $\\mathrm{CO_2}$ emitido en la valorización lo han consumido antes los cultivos. Los demás medios (aire, agua, disponibilidad de agua y suelo) reciben impactos que hay que controlar; los de la calidad del aire se desarrollan en el resto del tema ($\\mathrm{NO_x}$, $\\mathrm{SO_2}$ → lluvia ácida, ozono, partículas).</p>
 ` },
     { id: "b4-nox", title: "3. Combustión y formación de NOx", slides: ["B4", 5, 6], html: `
 <h4>Combustión estequiométrica y real</h4>
@@ -727,16 +727,16 @@ THEORY.B4 = {
 <div class="formula">$$\\mathrm{C_xH_yS_zO_w} + \\left(x+\\tfrac{y}{4}+z-\\tfrac{w}{2}\\right)\\mathrm{O_2} + \\tfrac{0{,}79}{0{,}21}\\left(x+\\tfrac{y}{4}+z-\\tfrac{w}{2}\\right)\\mathrm{N_2} \\rightarrow x\\,\\mathrm{CO_2} + \\tfrac{y}{2}\\mathrm{H_2O} + z\\,\\mathrm{SO_2} + \\tfrac{0{,}79}{0{,}21}\\left(x+\\tfrac{y}{4}+z-\\tfrac{w}{2}\\right)\\mathrm{N_2}$$</div>
 <p>La combustión <b>no se realiza en condiciones estequiométricas</b>. El esquema real es:</p>
 <div class="formula">$$a\\,\\mathrm{C_vH_wO_xN_yS_z} + n\\left(\\mathrm{O_2}+\\tfrac{0{,}79}{0{,}21}\\mathrm{N_2}\\right) \\rightarrow b\\,\\mathrm{CO_2}+c\\,\\mathrm{H_2O}+d\\,\\mathrm{SO_2}+e\\,\\mathrm{N_2}+f\\,\\mathrm{CO}+g\\,\\mathrm{NO}+h\\,\\mathrm{NO_2}+i\\,\\mathrm{C_pH_q}+j\\,\\mathrm{N_2O}+k\\,\\mathrm{O_2}$$</div>
-<h4>Mecanismos de formación de NOx</h4>
+<h4>Mecanismos de formación de $\\mathrm{NO_x}$</h4>
 <table class="tbl cmp"><thead><tr><th>Mecanismo</th><th>Origen del N y condiciones</th><th>Reacciones</th></tr></thead><tbody>
-<tr><td>Térmico (Zeldovich)</td><td>N<sub>2</sub> y O<sub>2</sub> del aire a alta temperatura; <b>importante a T &gt; 1.300 ºC</b></td><td>$\\mathrm{N_{2} + O = NO + N}$; $\\mathrm{O_{2} + N = NO + O}$; $\\mathrm{OH^{\\bullet} + N = NO + H}$</td></tr>
+<tr><td>Térmico (Zeldovich)</td><td>$\\mathrm{N_2}$ y $\\mathrm{O_2}$ del aire a alta temperatura; <b>importante a $T\\gt1.300^\\circ\\text{C}$</b></td><td>$\\mathrm{N_{2} + O = NO + N}$; $\\mathrm{O_{2} + N = NO + O}$; $\\mathrm{OH^{\\bullet} + N = NO + H}$</td></tr>
 <tr><td>Del combustible</td><td>Nitrógeno contenido en el combustible; <b>a cualquier temperatura y régimen de mezcla</b></td><td>—</td></tr>
 <tr><td>Por radicales</td><td>Radicales derivados de la combustión; <b>importante en zonas ricas en combustible</b></td><td>$\\mathrm{CH^{\\bullet} + N_{2} \\rightarrow  HCN + N}$; $\\mathrm{N + OH^{\\bullet} \\rightarrow  NO + H}$; $\\mathrm{N + O_{2} \\rightarrow  NO + O}$; $\\mathrm{HCN + O_{2} \\rightarrow  NO + CO + H}$</td></tr>
 </tbody></table>
 <h4>Influencia del tiempo de reacción</h4>
-<p>En la gráfica de NO<sub>x</sub> (ppm) frente al <b>tiempo de residencia</b> (ms) de la diap. 6, el <b>NO del combustible</b> sube muy deprisa (≈ 290 ppm a 0,14 ms; ≈ 460 ppm a 0,43 ms) y se estabiliza en torno a <b>490-500 ppm</b>, mientras que el <b>NO térmico</b> crece casi <b>linealmente</b> y lentamente (≈ 75 ppm a 0,5 ms; ≈ 215 ppm a 1,45 ms).</p>
+<p>En la gráfica de $\\mathrm{NO_x}$ (ppm) frente al <b>tiempo de residencia</b> (ms) de la diap. 6, el <b>NO del combustible</b> sube muy deprisa (≈ 290 ppm a 0,14 ms; ≈ 460 ppm a 0,43 ms) y se estabiliza en torno a <b>490-500 ppm</b>, mientras que el <b>NO térmico</b> crece casi <b>linealmente</b> y lentamente (≈ 75 ppm a 0,5 ms; ≈ 215 ppm a 1,45 ms).</p>
 <h4>Influencia de la concentración de oxígeno</h4>
-<p>La gráfica de la combustión <b>propano-aire</b> da la fracción molar (ppm, escala logarítmica) de CO, O<sub>2</sub>, H<sub>2</sub>, NO, OH, O y H frente a la relación de equivalencia (0,7-1,3). Al aumentar la proporción de combustible, el <b>O<sub>2</sub> cae</b> y <b>CO y H<sub>2</sub> suben</b>; el <b>NO</b> es máximo (≈ 3.000 ppm) en torno a 0,9-0,95, es decir, ligeramente <b>pobre</b>, y cae con fuerza en mezclas ricas.</p>
+<p>La gráfica de la combustión <b>propano-aire</b> da la fracción molar (ppm, escala logarítmica) de CO, $\\mathrm{O_2}$, $\\mathrm{H_2}$, NO, OH, O y H frente a la relación de equivalencia (0,7-1,3). Al aumentar la proporción de combustible, el <b>$\\mathrm{O_2}$ cae</b> y <b>CO y $\\mathrm{H_2}$ suben</b>; el <b>NO</b> es máximo (≈ 3.000 ppm) en torno a 0,9-0,95, es decir, ligeramente <b>pobre</b>, y cae con fuerza en mezclas ricas.</p>
 <div class="formula">$$F_R=\\left(\\frac{m_f}{m_a}\\right)\\Big/\\left(\\frac{m_f}{m_a}\\right)_{esteq}\\qquad \\lambda=\\frac{(A/F)_{actual}}{(A/F)_{esteq}}$$</div>
 <div class="gen"><b>Ampliación (conocimiento general, no está en los apuntes):</b> $F_R$ (dosado relativo, combustible/aire) y $\\lambda$ (aire/combustible) son inversos: $F_R = 1/\\lambda$. Una mezcla pobre tiene $F_R\\lt 1$ y $\\lambda\\gt 1$.</div>
 ` },
@@ -756,7 +756,7 @@ THEORY.B4 = {
 <h4>Ozono troposférico: ciclo fotoquímico</h4>
 <div class="formula">$$\\mathrm{NO_2} + h\\nu \\rightarrow \\mathrm{NO} + \\mathrm{O}\\ \\ (\\lambda \\le 420\\ \\mathrm{nm});\\quad \\mathrm{O}+\\mathrm{O_2}\\rightarrow\\mathrm{O_3};\\quad \\mathrm{O_3}+\\mathrm{NO}\\rightarrow\\mathrm{NO_2}+\\mathrm{O_2}$$</div>
 <p>Además, $\\mathrm{N_{2}O + O \\rightarrow  2NO}$ (diap. 8).</p>
-<div class="gen"><b>Ampliación (conocimiento general, no está en los apuntes):</b> el ciclo NO<sub>2</sub>/NO/O<sub>3</sub> por sí solo no acumula ozono, porque el NO formado lo vuelve a destruir; los hidrocarburos rompen ese equilibrio al convertir NO en NO<sub>2</sub> sin gastar O<sub>3</sub>.</div>
+<div class="gen"><b>Ampliación (conocimiento general, no está en los apuntes):</b> el ciclo $\\mathrm{NO_2}$/NO/$\\mathrm{O_3}$ por sí solo no acumula ozono, porque el NO formado lo vuelve a destruir; los hidrocarburos rompen ese equilibrio al convertir NO en $\\mathrm{NO_2}$ sin gastar $\\mathrm{O_3}$.</div>
 <h4>Papel de los hidrocarburos y el PAN</h4>
 <p>Los hidrocarburos (HC) reaccionan con el O atómico: $\\mathrm{HC + O \\rightarrow  RCO^{*}}$ (radical), p. ej. el propeno $\\mathrm{CH_{3}{-}CH=CH_{2} + O \\rightarrow  \\ldots  \\rightarrow  CH_{3}^{*} + CH_{3}{-}C=O^{*}}$. <b>Reacciones en cadena</b>:</p>
 <ul><li>$\\mathrm{RCO^{*} + O_{2} \\rightarrow  RCO_{3}^{*}}$ (radical <b>peroxiacilo</b>)</li>
@@ -765,46 +765,46 @@ THEORY.B4 = {
 <li>$\\mathrm{RCO_{3}^{*} + NO \\rightarrow  RCO_{2}^{*} + NO_{2}}$</li>
 <li>$\\mathrm{CH_{3}CO_{3}^{*} + NO_{2} \\rightarrow  RCO_{3}NO_{2}}$ (<b>peroxiacetilnitrato, PAN</b>; «peroxiacetilnitrilo» en los apuntes)</li></ul>
 <h4>Diagrama de isopletas de ozono</h4>
-<p>El diagrama de la diap. 8 da las isopletas de O<sub>3</sub> (0,08 a 0,40 ppm) en función de NO<sub>x</sub> (ppm, 0-0,28) y VOC (ppmC, 0-2,0), con rectas VOC/NO<sub>x</sub> = 4/1, 8/1 y 15/1. Distingue una región <b>limitada por VOC</b> (punto A, mucho NO<sub>x</sub> y pocos VOC) y otra <b>limitada por NO<sub>x</sub></b> (punto C). Las fotos muestran Madrid con y sin contaminación fotoquímica.</p>
+<p>El diagrama de la diap. 8 da las isopletas de $\\mathrm{O_3}$ (0,08 a 0,40 ppm) en función de $\\mathrm{NO_x}$ (ppm, 0-0,28) y VOC (ppmC, 0-2,0), con rectas VOC/$\\mathrm{NO_x}=4/1$, 8/1 y 15/1. Distingue una región <b>limitada por VOC</b> (punto A, mucho $\\mathrm{NO_x}$ y pocos VOC) y otra <b>limitada por $\\mathrm{NO_x}$</b> (punto C). Las fotos muestran Madrid con y sin contaminación fotoquímica.</p>
 ` },
     { id: "b4-invernadero", title: "5. Efecto invernadero y balance de CO2", slides: ["B4", 9, 11], html: `
 <h4>Forzamiento radiativo</h4>
-<p>Se denomina <b>forzamiento radiativo</b> al cambio en el flujo neto de energía radiativa hacia la superficie de la Tierra, medido en el <b>borde superior de la troposfera (a unos 12.000 m)</b>, como resultado de cambios internos en la composición de la atmósfera o de cambios en el aporte externo de energía solar. Se expresa en <b>W/m<sup>2</sup></b>. Positivo → calienta la superficie; negativo → la enfría (diap. 9).</p>
-<p>La gráfica de la EPA muestra el forzamiento de los gases de larga vida entre 1980 y ≈ 2013: crece de ≈ 1,7 a ≈ 2,9 W/m<sup>2</sup>, dominado por el <b>CO<sub>2</sub></b>, seguido del <b>metano</b>, el óxido nitroso, el CFC-12, el CFC-11 y otros 15 gases. El eje derecho es el <i>Annual Greenhouse Gas Index</i>, con <b>1990 = 1</b>.</p>
+<p>Se denomina <b>forzamiento radiativo</b> al cambio en el flujo neto de energía radiativa hacia la superficie de la Tierra, medido en el <b>borde superior de la troposfera (a unos 12.000 m)</b>, como resultado de cambios internos en la composición de la atmósfera o de cambios en el aporte externo de energía solar. Se expresa en <b>W/m²</b>. Positivo → calienta la superficie; negativo → la enfría (diap. 9).</p>
+<p>La gráfica de la EPA muestra el forzamiento de los gases de larga vida entre 1980 y ≈ 2013: crece de ≈ 1,7 a ≈ 2,9 W/m², dominado por el <b>$\\mathrm{CO_2}$</b>, seguido del <b>metano</b>, el óxido nitroso, el CFC-12, el CFC-11 y otros 15 gases. El eje derecho es el <i>Annual Greenhouse Gas Index</i>, con <b>1990 = 1</b>.</p>
 <h4>Por qué atrapa calor la atmósfera</h4>
-<p>Las curvas de emisión de cuerpo negro de la diap. 9 corresponden al <b>Sol (T ≈ 6.000 K)</b>, con máximo en torno a 0,5 µm, y a la <b>Tierra (T ≈ 288 K)</b>, con máximo en el infrarrojo (≈ 10 µm). La atmósfera deja pasar buena parte de la radiación visible, pero absorbe gran parte del infrarrojo terrestre (bandas de H<sub>2</sub>O, CO<sub>2</sub>, CH<sub>4</sub>, N<sub>2</sub>O, O<sub>3</sub>), como el vidrio de un invernadero o de un coche: «la luz visible atraviesa el vidrio; la emisión infrarroja queda bloqueada».</p>
+<p>Las curvas de emisión de cuerpo negro de la diap. 9 corresponden al <b>Sol ($T\\approx6.000\\ \\text{K}$)</b>, con máximo en torno a 0,5 µm, y a la <b>Tierra ($T\\approx288\\ \\text{K}$)</b>, con máximo en el infrarrojo (≈ 10 µm). La atmósfera deja pasar buena parte de la radiación visible, pero absorbe gran parte del infrarrojo terrestre (bandas de $\\mathrm{H_2O}$, $\\mathrm{CO_2}$, $\\mathrm{CH_4}$, $\\mathrm{N_2O}$, $\\mathrm{O_3}$), como el vidrio de un invernadero o de un coche: «la luz visible atraviesa el vidrio; la emisión infrarroja queda bloqueada».</p>
 <h4>Potencial de calentamiento global (GWP)</h4>
 <table class="tbl"><thead><tr><th>Gas</th><th>Fórmula</th><th>GWP (IPCC 2001)</th></tr></thead><tbody>
-<tr><td>Dióxido de carbono</td><td>CO<sub>2</sub></td><td>1</td></tr><tr><td>Metano</td><td>CH<sub>4</sub></td><td><b>23</b></td></tr>
-<tr><td>Óxido nitroso</td><td>N<sub>2</sub>O</td><td><b>296</b></td></tr><tr><td>HFC-23</td><td>CHF<sub>3</sub></td><td>12.000</td></tr>
-<tr><td>HFC-32 / HFC-41</td><td>CH<sub>2</sub>F<sub>2</sub> / CH<sub>3</sub>F</td><td>550 / 97</td></tr>
-<tr><td>HFC-125 / HFC-134a / HFC-152a</td><td>C<sub>2</sub>HF<sub>5</sub> / CH<sub>2</sub>FCF<sub>3</sub> / CH<sub>3</sub>CHF<sub>2</sub></td><td>3.400 / 1.300 / 120</td></tr>
-<tr><td>HFC-143a / HFC-236fa</td><td>CF<sub>3</sub>CH<sub>3</sub> / C<sub>3</sub>H<sub>2</sub>F<sub>6</sub></td><td>4.300 / 9.400</td></tr>
-<tr><td>Perfluorometano / perfluoroetano</td><td>CF<sub>4</sub> / C<sub>2</sub>F<sub>6</sub></td><td>5.700 / 11.900</td></tr>
-<tr><td>Perfluorociclobutano</td><td>c-C<sub>4</sub>F<sub>8</sub></td><td>10.000</td></tr>
-<tr><td>Hexafluoruro de azufre</td><td>SF<sub>6</sub></td><td><b>22.200</b></td></tr>
+<tr><td>Dióxido de carbono</td><td>$\\mathrm{CO_2}$</td><td>1</td></tr><tr><td>Metano</td><td>$\\mathrm{CH_4}$</td><td><b>23</b></td></tr>
+<tr><td>Óxido nitroso</td><td>$\\mathrm{N_2O}$</td><td><b>296</b></td></tr><tr><td>HFC-23</td><td>$\\mathrm{CHF_3}$</td><td>12.000</td></tr>
+<tr><td>HFC-32 / HFC-41</td><td>$\\mathrm{CH_2F_2}$ / $\\mathrm{CH_3F}$</td><td>550 / 97</td></tr>
+<tr><td>HFC-125 / HFC-134a / HFC-152a</td><td>$\\mathrm{C_2HF_5}$ / $\\mathrm{CH_2FCF_3}$ / $\\mathrm{CH_3CHF_2}$</td><td>3.400 / 1.300 / 120</td></tr>
+<tr><td>HFC-143a / HFC-236fa</td><td>$\\mathrm{CF_3CH_3}$ / $\\mathrm{C_3H_2F_6}$</td><td>4.300 / 9.400</td></tr>
+<tr><td>Perfluorometano / perfluoroetano</td><td>$\\mathrm{CF_4}$ / $\\mathrm{C_2F_6}$</td><td>5.700 / 11.900</td></tr>
+<tr><td>Perfluorociclobutano</td><td>c-$\\mathrm{C_4F_8}$</td><td>10.000</td></tr>
+<tr><td>Hexafluoruro de azufre</td><td>$\\mathrm{SF_6}$</td><td><b>22.200</b></td></tr>
 </tbody></table>
 <p>La tabla completa (diap. 10) incluye además HFC-43-10mee (1.500), HFC-134 (1.100), HFC-143 (330), HFC-227ea (3.500), HFC-245ca (640), perfluoropropano y perfluorobutano (8.600), perfluoropentano (8.900) y perfluorohexano (9.000).</p>
-<h4>Balance de CO2 de la biomasa</h4>
-<p>El esquema de la diap. 11 (C. Mota) muestra cuatro flujos: <b>1</b> fotosíntesis (la atmósfera cede CO<sub>2</sub> a la biomasa), <b>2</b> respiración y compost, <b>3</b> quemas, tala y pestes (devuelven CO<sub>2</sub>), y <b>4</b> energía fósil (emisión a la atmósfera desde un carbono almacenado fuera del ciclo de la biomasa). La fotosíntesis combina la fotofosforilación con el ciclo de Calvin-Benson:</p>
+<h4>Balance de $\\mathrm{CO_2}$ de la biomasa</h4>
+<p>El esquema de la diap. 11 (C. Mota) muestra cuatro flujos: <b>1</b> fotosíntesis (la atmósfera cede $\\mathrm{CO_2}$ a la biomasa), <b>2</b> respiración y compost, <b>3</b> quemas, tala y pestes (devuelven $\\mathrm{CO_2}$), y <b>4</b> energía fósil (emisión a la atmósfera desde un carbono almacenado fuera del ciclo de la biomasa). La fotosíntesis combina la fotofosforilación con el ciclo de Calvin-Benson:</p>
 <div class="formula">$$\\mathrm{CO_2 + H_2O \\rightarrow CH_2O + O_2}\\qquad \\frac{\\text{masa CO}_2}{\\text{masa biomasa}} \\approx 1{,}5$$</div>
-<p>Por tanto, cada tonelada de biomasa ha retirado de la atmósfera ≈ 1,5 t de CO<sub>2</sub> (44/30 ≈ 1,47).</p>
+<p>Por tanto, cada tonelada de biomasa ha retirado de la atmósfera ≈ 1,5 t de $\\mathrm{CO_2}$ (44/30 ≈ 1,47).</p>
 ` },
     { id: "b4-particulas", title: "6. Material particulado: definición y tamaños", slides: ["B4", 12, 13], html: `
 <h4>Definiciones y clasificaciones</h4>
 <p>El <b>material particulado</b> está constituido por partículas <b>sólidas o líquidas</b>. Se clasifica según su <b>origen</b> (natural o antropogénico), su <b>mecanismo de producción</b> (primario o secundario) o su <b>tamaño</b> (diap. 12).</p>
-<p><b>Diámetro aerodinámico</b>: diámetro de una esfera hipotética de <b>densidad 1 g/cm<sup>3</sup></b> que tenga la misma velocidad final debida a la fuerza gravitatoria, en aire en calma, que la partícula, bajo las condiciones existentes de temperatura, presión y humedad relativa.</p>
+<p><b>Diámetro aerodinámico</b>: diámetro de una esfera hipotética de <b>densidad 1 g/cm³</b> que tenga la misma velocidad final debida a la fuerza gravitatoria, en aire en calma, que la partícula, bajo las condiciones existentes de temperatura, presión y humedad relativa.</p>
 <p><b>Aerosol</b>: mezcla de partículas (sólidas o líquidas) en suspensión en el aire o en otro gas.</p>
 <h4>Clasificación según tamaño</h4>
 <table class="tbl cmp"><thead><tr><th>Tipo</th><th>Diámetro aerodinámico</th><th>Origen según los apuntes</th></tr></thead><tbody>
 <tr><td>Sedimentables</td><td>&gt; 20 µm</td><td>—</td></tr>
-<tr><td>En suspensión gruesas (PM10)</td><td>&lt; 10 µm</td><td><b>Generalmente origen natural</b></td></tr>
-<tr><td>En suspensión finas (PM2,5)</td><td>&lt; 2,5 µm</td><td>Suelen proceder de <b>procesos de combustión</b> (transporte, generación de energía, plantas industriales) y del <b>polvo que transporta el viento</b></td></tr>
+<tr><td>En suspensión gruesas ($\\text{PM}_{10}$)</td><td>&lt; 10 µm</td><td><b>Generalmente origen natural</b></td></tr>
+<tr><td>En suspensión finas ($\\text{PM}_{2{,}5}$)</td><td>&lt; 2,5 µm</td><td>Suelen proceder de <b>procesos de combustión</b> (transporte, generación de energía, plantas industriales) y del <b>polvo que transporta el viento</b></td></tr>
 <tr><td>Ultrafinas</td><td>&lt; 0,1 µm</td><td>Proceden de <b>emisiones gaseosas</b>, como las finas</td></tr>
 </tbody></table>
 <p>Modas de tamaño: <b>nucleación</b> (&lt; 0,02 µm), <b>Aitken</b> (0,02-0,1 µm), <b>acumulación</b> (0,1-1 µm) y <b>gruesa</b> (&gt; 1 µm).</p>
 <h4>Tamaños típicos y penetración en el organismo</h4>
-<p>La diap. 13 compara intervalos de tamaño (0,001-100 µm) de partículas naturales (verde: núcleos de combustión, polvo del viento, emisiones volcánicas, sal marina, polen, hollín, virus, bacterias) y antropogénicas o de lugar de trabajo (rojo: humos de soldadura, escape diésel, cenizas volantes, pigmentos, negro de carbono, humo de tabaco, polvo de carbón, construcción). En el cuerpo humano: las partículas gruesas (<b>Dp &lt; 10 µm</b>) quedan en las vías respiratorias superiores; las finas (<b>Dp &lt; 2,5 µm</b>) llegan a las inferiores; las inhalables <b>&lt; 1 µm</b> alcanzan los alvéolos y las ultrafinas (<b>&lt; 100 nm</b>) pasan a la sangre.</p>
+<p>La diap. 13 compara intervalos de tamaño (0,001-100 µm) de partículas naturales (verde: núcleos de combustión, polvo del viento, emisiones volcánicas, sal marina, polen, hollín, virus, bacterias) y antropogénicas o de lugar de trabajo (rojo: humos de soldadura, escape diésel, cenizas volantes, pigmentos, negro de carbono, humo de tabaco, polvo de carbón, construcción). En el cuerpo humano: las partículas gruesas (<b>$D_p\\lt10\\ \\mu\\text{m}$</b>) quedan en las vías respiratorias superiores; las finas (<b>$D_p\\lt2{,}5\\ \\mu\\text{m}$</b>) llegan a las inferiores; las inhalables <b>&lt; 1 µm</b> alcanzan los alvéolos y las ultrafinas (<b>&lt; 100 nm</b>) pasan a la sangre.</p>
 ` },
     { id: "b4-formacion", title: "7. Partículas en la atmósfera y en la combustión de biomasa", slides: ["B4", 14, 15], html: `
 <h4>Evolución de las modas en la atmósfera</h4>
@@ -815,25 +815,25 @@ THEORY.B4 = {
 <tr><td>Gruesa</td><td>&gt; 1 µm</td><td>Fundamentalmente de <b>origen primario</b>; las secundarias se forman por reacciones entre aerosoles marinos y gases ($\\mathrm{HNO_{3} + NaCl \\rightarrow  NaNO_{3}}$)</td></tr>
 </tbody></table>
 <h4>Fuentes de las partículas atmosféricas</h4>
-<p>El esquema de Lazaridis (2011) muestra que una partícula recibe aportes primarios (sal marina, emisiones de partículas inorgánicas como polvo y cenizas volantes, partículas orgánicas primarias OC y EC) y secundarios: vapores de compuestos orgánicos semivolátiles (de la fotoquímica de gases orgánicos primarios), HNO<sub>3</sub> (de las emisiones de NO<sub>x</sub>), NH<sub>3</sub>, H<sub>2</sub>O y H<sub>2</sub>SO<sub>4</sub> (de las emisiones de SO<sub>2</sub> o directamente emitido).</p>
+<p>El esquema de Lazaridis (2011) muestra que una partícula recibe aportes primarios (sal marina, emisiones de partículas inorgánicas como polvo y cenizas volantes, partículas orgánicas primarias OC y EC) y secundarios: vapores de compuestos orgánicos semivolátiles (de la fotoquímica de gases orgánicos primarios), $\\mathrm{HNO_3}$ (de las emisiones de $\\mathrm{NO_x}$), $\\mathrm{NH_3}$, $\\mathrm{H_2O}$ y $\\mathrm{H_2SO_4}$ (de las emisiones de $\\mathrm{SO_2}$ o directamente emitido).</p>
 <h4>Formación de partículas en la combustión de biomasa</h4>
 <p>Según Van Loo y Koppejan (<i>The handbook of biomass combustion and co-firing</i>), en la parrilla se distinguen el <b>carbonizado (<i>char</i>)</b> y los <b>inquemados</b> (diap. 15):</p>
 <ul><li><b>Partículas gruesas de cenizas volantes</b> (<b>10-200 µm</b>): cenizas arrastradas desde el lecho (Ca, Mg, Si, K, Al), sobre las que además condensan compuestos.</li>
-<li><b>Aerosoles (partículas finas)</b> (<b>0,01-10 µm</b>): los vapores de K, Na, S, Cl y metales pesados liberados del combustible reaccionan en fase gas (KCl, K<sub>2</sub>SO<sub>4</sub>, compuestos de metales pesados), y en la fase de enfriamiento <b>nuclean y condensan</b> (también sobre núcleos de CaO) y aglomeran.</li></ul>
+<li><b>Aerosoles (partículas finas)</b> (<b>0,01-10 µm</b>): los vapores de K, Na, S, Cl y metales pesados liberados del combustible reaccionan en fase gas (KCl, $\\mathrm{K_2SO_4}$, compuestos de metales pesados), y en la fase de enfriamiento <b>nuclean y condensan</b> (también sobre núcleos de CaO) y aglomeran.</li></ul>
 <h4>Cenizas volantes, hollín y salud</h4>
 <p>Las partículas arrastradas por los gases se denominan <b>cenizas volantes</b>. Parte de ellas son <b>hollín (<i>soot</i>)</b>, que contiene carbono, sales inorgánicas y <b>carbono orgánico (OC)</b>, que incluye los <b>hidrocarburos poliaromáticos (HPA, PAH)</b>; uno de los más peligrosos es el <b>benzo(a)pireno</b>. El <b>BC</b> (<i>black carbon</i>) presente en el hollín contribuye al <b>calentamiento global</b>.</p>
-<p><b>Partículas peligrosas para la salud: TODAS. Especialmente peligrosas: PM2,5.</b></p>
+<p><b>Partículas peligrosas para la salud: TODAS. Especialmente peligrosas: $\\text{PM}_{2{,}5}$.</b></p>
 ` }
   ],
   confusions: [
-    ["Ozono <b>troposférico</b> vs ozono <b>estratosférico</b>", "El troposférico es un <b>contaminante</b> de la calidad del aire (fotoquímica NO<sub>2</sub> + hν). La <b>disminución</b> del estratosférico es la que deja pasar más radiación UV."],
-    ["NO<sub>x</sub> <b>térmico</b> vs NO<sub>x</sub> <b>del combustible</b>", "Térmico (Zeldovich): N<sub>2</sub> del aire, importante a T &gt; 1.300 ºC y crece lentamente con el tiempo. Del combustible: N del combustible, a cualquier temperatura y régimen de mezcla; en la gráfica, ≈ 500 ppm en 0,5 ms."],
-    ["NO<sub>x</sub> <b>por radicales</b> vs <b>térmico</b>", "El de radicales (CH• + N<sub>2</sub> → HCN + N) es importante en zonas <b>ricas en combustible</b>; el térmico, a alta temperatura con O<sub>2</sub> disponible."],
-    ["$F_R$ vs $\\lambda$", "$F_R$ compara combustible/aire con el estequiométrico; $\\lambda$ compara aire/combustible (A/F). Son inversos."],
-    ["<b>HNO<sub>3</sub></b> vs <b>H<sub>2</sub>SO<sub>4</sub></b> en la lluvia ácida", "OH + NO<sub>2</sub> → HNO<sub>3</sub> directamente; el SO<sub>2</sub> necesita dos pasos (OH + SO<sub>2</sub> + O<sub>2</sub> → SO<sub>3</sub> + HO<sub>2</sub>; SO<sub>3</sub> + H<sub>2</sub>O → H<sub>2</sub>SO<sub>4</sub>) o la vía del H<sub>2</sub>O<sub>2</sub>."],
-    ["Radical <b>peroxiacilo</b> (RCO<sub>3</sub>*) vs <b>aciloxi</b> (RCO<sub>2</sub>*)", "RCO* + O<sub>2</sub> da el peroxiacilo; este, al ceder un O (a HC, O<sub>2</sub> o NO), pasa a aciloxi y genera aldehído, O<sub>3</sub> o NO<sub>2</sub>. Con NO<sub>2</sub> forma PAN."],
-    ["<b>GWP del CH<sub>4</sub></b> (23) vs <b>N<sub>2</sub>O</b> (296) vs <b>SF<sub>6</sub></b> (22.200)", "Valores del IPCC 2001 de los apuntes. HFC-23 = 12.000 y C<sub>2</sub>F<sub>6</sub> = 11.900 son los siguientes más altos tras el SF<sub>6</sub>."],
-    ["<b>PM10</b> vs <b>PM2,5</b>", "PM10 &lt; 10 µm, generalmente de origen natural. PM2,5 &lt; 2,5 µm, de combustión y polvo del viento, y las especialmente peligrosas."],
+    ["Ozono <b>troposférico</b> vs ozono <b>estratosférico</b>", "El troposférico es un <b>contaminante</b> de la calidad del aire (fotoquímica $\\mathrm{NO_2}+h\\nu$). La <b>disminución</b> del estratosférico es la que deja pasar más radiación UV."],
+    ["$\\mathrm{NO_x}$ <b>térmico</b> vs $\\mathrm{NO_x}$ <b>del combustible</b>", "Térmico (Zeldovich): $\\mathrm{N_2}$ del aire, importante a $T\\gt1.300^\\circ\\text{C}$ y crece lentamente con el tiempo. Del combustible: N del combustible, a cualquier temperatura y régimen de mezcla; en la gráfica, ≈ 500 ppm en 0,5 ms."],
+    ["$\\mathrm{NO_x}$ <b>por radicales</b> vs <b>térmico</b>", "El de radicales (CH• + $\\mathrm{N_2}$ → HCN + N) es importante en zonas <b>ricas en combustible</b>; el térmico, a alta temperatura con $\\mathrm{O_2}$ disponible."],
+    ["$F_R$ vs $\\lambda$", "$F_R$ compara combustible/aire con el estequiométrico; $\\lambda$ compara aire/combustible ($A/F$). Son inversos."],
+    ["<b>$\\mathrm{HNO_3}$</b> vs <b>$\\mathrm{H_2SO_4}$</b> en la lluvia ácida", "OH + $\\mathrm{NO_2}$ → $\\mathrm{HNO_3}$ directamente; el $\\mathrm{SO_2}$ necesita dos pasos (OH + $\\mathrm{SO_2}$ + $\\mathrm{O_2}$ → $\\mathrm{SO_3}$ + $\\mathrm{HO_2}$; $\\mathrm{SO_3}$ + $\\mathrm{H_2O}$ → $\\mathrm{H_2SO_4}$) o la vía del $\\mathrm{H_2O_2}$."],
+    ["Radical <b>peroxiacilo</b> ($\\text{RCO}_3$*) vs <b>aciloxi</b> ($\\text{RCO}_2$*)", "RCO* + $\\mathrm{O_2}$ da el peroxiacilo; este, al ceder un O (a HC, $\\mathrm{O_2}$ o NO), pasa a aciloxi y genera aldehído, $\\mathrm{O_3}$ o $\\mathrm{NO_2}$. Con $\\mathrm{NO_2}$ forma PAN."],
+    ["<b>GWP del $\\mathrm{CH_4}$</b> (23) vs <b>$\\mathrm{N_2O}$</b> (296) vs <b>$\\mathrm{SF_6}$</b> (22.200)", "Valores del IPCC 2001 de los apuntes. HFC-23 = 12.000 y $\\mathrm{C_2F_6}=11.900$ son los siguientes más altos tras el $\\mathrm{SF_6}$."],
+    ["<b>$\\text{PM}_{10}$</b> vs <b>$\\text{PM}_{2{,}5}$</b>", "$\\text{PM}_{10}\\lt10\\ \\mu\\text{m}$, generalmente de origen natural. $\\text{PM}_{2{,}5}\\lt2{,}5\\ \\mu\\text{m}$, de combustión y polvo del viento, y las especialmente peligrosas."],
     ["Moda de <b>acumulación</b> vs moda de <b>Aitken</b>", "Aitken (0,02-0,1 µm) vive horas e incluye el soot; acumulación (0,1-1 µm) se forma desde las Aitken en el agua de las nubes y dura semanas o meses."],
     ["<b>Cenizas volantes gruesas</b> (10-200 µm) vs <b>aerosoles</b> (0,01-10 µm)", "Las gruesas son ceniza arrastrada del lecho (Ca, Mg, Si, K, Al); los aerosoles nacen de vapores de K, Na, S, Cl y metales pesados por nucleación y condensación."]
   ]
@@ -1075,21 +1075,21 @@ L("B4", "b4-formacion", "Peligrosidad", 1, "Según los apuntes, ¿qué partícul
 
 /* ---------- B4 · tarjetas ---------- */
 C("B4", "b4-calidad", "Objetivo fundamental de la calidad del ambiente", "<b>No poner en riesgo la salud.</b>");
-C("B4", "b4-calidad", "Contaminantes fundamentales de la calidad del aire", "<b>PM</b>, <b>ozono troposférico</b>, <b>SO<sub>2</sub></b>, <b>NO<sub>2</sub></b> e <b>hidrocarburos aromáticos policíclicos</b>.");
+C("B4", "b4-calidad", "Contaminantes fundamentales de la calidad del aire", "<b>PM</b>, <b>ozono troposférico</b>, <b>$\\mathrm{SO_2}$</b>, <b>$\\mathrm{NO_2}$</b> e <b>hidrocarburos aromáticos policíclicos</b>.");
 C("B4", "b4-calidad", "¿Qué dicen los apuntes del radón?", "Es la <b>segunda causa de cáncer pulmonar en Europa</b>.");
-C("B4", "b4-incidencia", "Incidencia de la valorización en el cambio climático", "<b>Menor incidencia</b>, por el consumo de CO<sub>2</sub> que hacen los cultivos.");
+C("B4", "b4-incidencia", "Incidencia de la valorización en el cambio climático", "<b>Menor incidencia</b>, por el consumo de $\\mathrm{CO_2}$ que hacen los cultivos.");
 C("B4", "b4-incidencia", "Incidencia de la valorización en el suelo", "<b>Ocupación</b> del suelo por cultivos y <b>generación de residuos</b> en la valorización.");
-C("B4", "b4-nox", "O<sub>2</sub> estequiométrico de C<sub>x</sub>H<sub>y</sub>S<sub>z</sub>O<sub>w</sub>", "$x + y/4 + z - w/2$ moles; el aire aporta además $0{,}79/0{,}21$ mol de N<sub>2</sub> por mol de O<sub>2</sub>.");
-C("B4", "b4-nox", "Tres mecanismos de formación de NO<sub>x</sub>", "<b>Térmico</b> (Zeldovich, T &gt; 1.300 ºC), <b>del combustible</b> (cualquier T y mezcla) y <b>por radicales</b> (zonas ricas en combustible).");
+C("B4", "b4-nox", "$\\mathrm{O_2}$ estequiométrico de $\\mathrm{C_xH_yS_zO_w}$", "$x + y/4 + z - w/2$ moles; el aire aporta además $0{,}79/0{,}21$ mol de $\\mathrm{N_2}$ por mol de $\\mathrm{O_2}$.");
+C("B4", "b4-nox", "Tres mecanismos de formación de $\\mathrm{NO_x}$", "<b>Térmico</b> (Zeldovich, $T\\gt1.300^\\circ\\text{C}$), <b>del combustible</b> (cualquier T y mezcla) y <b>por radicales</b> (zonas ricas en combustible).");
 C("B4", "b4-nox", "NO del combustible frente a NO térmico con el tiempo de residencia", "Combustible: ≈ <b>500 ppm</b> en ≈ 0,5 ms y meseta. Térmico: crecimiento casi lineal, ≈ 215 ppm a 1,45 ms.");
-C("B4", "b4-acida", "¿Cómo se forman los ácidos de la lluvia ácida?", "OH + NO<sub>2</sub> → <b>HNO<sub>3</sub></b>; OH + SO<sub>2</sub> + O<sub>2</sub> → SO<sub>3</sub> + HO<sub>2</sub> y SO<sub>3</sub> + H<sub>2</sub>O → <b>H<sub>2</sub>SO<sub>4</sub></b>; también H<sub>2</sub>O<sub>2</sub> + SO<sub>2</sub> → H<sub>2</sub>SO<sub>4</sub>.");
-C("B4", "b4-acida", "Ciclo fotoquímico del ozono troposférico", "NO<sub>2</sub> + hν (λ ≤ <b>420 nm</b>) → NO + O; O + O<sub>2</sub> → O<sub>3</sub>; O<sub>3</sub> + NO → NO<sub>2</sub> + O<sub>2</sub>.");
-C("B4", "b4-acida", "¿Qué es el PAN y cómo se forma?", "Peroxiacetilnitrato (RCO<sub>3</sub>NO<sub>2</sub>): CH<sub>3</sub>CO<sub>3</sub>* + NO<sub>2</sub>.");
-C("B4", "b4-invernadero", "Forzamiento radiativo", "Cambio del flujo neto radiativo hacia la superficie, medido en el borde superior de la troposfera (≈ <b>12.000 m</b>), en <b>W/m<sup>2</sup></b>; positivo calienta.");
-C("B4", "b4-invernadero", "GWP (IPCC 2001) de CO<sub>2</sub>, CH<sub>4</sub>, N<sub>2</sub>O y SF<sub>6</sub>", "<b>1</b>, <b>23</b>, <b>296</b> y <b>22.200</b>.");
-C("B4", "b4-invernadero", "Masa de CO<sub>2</sub> por masa de biomasa", "≈ <b>1,5</b> (CO<sub>2</sub> + H<sub>2</sub>O → CH<sub>2</sub>O + O<sub>2</sub>; 44/30).");
-C("B4", "b4-particulas", "Diámetro aerodinámico", "Diámetro de una esfera de <b>1 g/cm<sup>3</sup></b> con la misma velocidad final por gravedad, en aire en calma, que la partícula.");
-C("B4", "b4-particulas", "Límites de tamaño de las partículas", "Sedimentables &gt; 20 µm · PM10 &lt; 10 µm · PM2,5 &lt; 2,5 µm · ultrafinas &lt; 0,1 µm.");
+C("B4", "b4-acida", "¿Cómo se forman los ácidos de la lluvia ácida?", "OH + $\\mathrm{NO_2}$ → <b>$\\mathrm{HNO_3}$</b>; OH + $\\mathrm{SO_2}$ + $\\mathrm{O_2}$ → $\\mathrm{SO_3}$ + $\\mathrm{HO_2}$ y $\\mathrm{SO_3}$ + $\\mathrm{H_2O}$ → <b>$\\mathrm{H_2SO_4}$</b>; también $\\mathrm{H_2O_2}$ + $\\mathrm{SO_2}$ → $\\mathrm{H_2SO_4}$.");
+C("B4", "b4-acida", "Ciclo fotoquímico del ozono troposférico", "$\\mathrm{NO_2}+h\\nu$ ($\\lambda$ ≤ <b>420 nm</b>) → NO + O; O + $\\mathrm{O_2}$ → $\\mathrm{O_3}$; $\\mathrm{O_3}$ + NO → $\\mathrm{NO_2}$ + $\\mathrm{O_2}$.");
+C("B4", "b4-acida", "¿Qué es el PAN y cómo se forma?", "Peroxiacetilnitrato ($\\text{RCO}_3\\mathrm{NO_2}$): $\\mathrm{CH_3CO_3}$* + $\\mathrm{NO_2}$.");
+C("B4", "b4-invernadero", "Forzamiento radiativo", "Cambio del flujo neto radiativo hacia la superficie, medido en el borde superior de la troposfera (≈ <b>12.000 m</b>), en <b>W/m²</b>; positivo calienta.");
+C("B4", "b4-invernadero", "GWP (IPCC 2001) de $\\mathrm{CO_2}$, $\\mathrm{CH_4}$, $\\mathrm{N_2O}$ y $\\mathrm{SF_6}$", "<b>1</b>, <b>23</b>, <b>296</b> y <b>22.200</b>.");
+C("B4", "b4-invernadero", "Masa de $\\mathrm{CO_2}$ por masa de biomasa", "≈ <b>1,5</b> ($\\mathrm{CO_2}$ + $\\mathrm{H_2O}$ → $\\mathrm{CH_2O}$ + $\\mathrm{O_2}$; 44/30).");
+C("B4", "b4-particulas", "Diámetro aerodinámico", "Diámetro de una esfera de <b>1 g/cm³</b> con la misma velocidad final por gravedad, en aire en calma, que la partícula.");
+C("B4", "b4-particulas", "Límites de tamaño de las partículas", "Sedimentables &gt; 20 µm · $\\text{PM}_{10}\\lt10\\ \\mu\\text{m}$ · $\\text{PM}_{2{,}5}\\lt2{,}5\\ \\mu\\text{m}$ · ultrafinas &lt; 0,1 µm.");
 C("B4", "b4-formacion", "Modas de partículas y su vida media", "Nucleación &lt; 0,02 µm y Aitken 0,02-0,1 µm: <b>horas</b>. Acumulación 0,1-1 µm: <b>semanas y meses</b>. Gruesa &gt; 1 µm: sobre todo primaria.");
 C("B4", "b4-formacion", "Composición del hollín", "Carbono, sales inorgánicas y <b>carbono orgánico</b> (HPA, p. ej. <b>benzo(a)pireno</b>); su BC contribuye al calentamiento.");
 
@@ -1107,12 +1107,12 @@ DRILLS.push({ id: "b4-m-modas", type: "match", tema: "B4", sec: "b4-particulas",
   ["PM2,5", "< 2,5 µm"], ["Cenizas volantes gruesas", "10-200 µm"], ["Aerosoles de combustión", "0,01-10 µm"] ] });
 
 /* ---------- B4 · reglas mnemotécnicas ---------- */
-MNEMO["b4-calidad"] = ["Aire «<b>P-O-S-N-H</b>»: Partículas, Ozono troposférico, SO<sub>2</sub>, NO<sub>2</sub>, HAP.", "Radón = «medalla de <b>plata</b>»: segunda causa de cáncer de pulmón en Europa.", "UV ↑ cuando el ozono de <b>arriba</b> (estratosférico) ↓."];
+MNEMO["b4-calidad"] = ["Aire «<b>P-O-S-N-H</b>»: Partículas, Ozono troposférico, $\\mathrm{SO_2}$, $\\mathrm{NO_2}$, HAP.", "Radón = «medalla de <b>plata</b>»: segunda causa de cáncer de pulmón en Europa.", "UV ↑ cuando el ozono de <b>arriba</b> (estratosférico) ↓."];
 MNEMO["b4-incidencia"] = ["Cinco medios «<b>A-A-D-C-S</b>»: Aire, Agua, Disponibilidad de agua, Clima, Suelo; solo el Clima sale «ganando».", "Agua: lo que se <b>vierte</b> (calidad) frente a lo que se <b>bebe</b> el cultivo (disponibilidad)."];
-MNEMO["b4-nox"] = ["«<b>Zeldovich</b> = calor»: NO térmico, T &gt; 1.300 ºC; «combustible = siempre»; «radicales = rico».", "O<sub>2</sub> estequiométrico: «<b>x + y/4 + z − w/2</b>»: el carbono pide 1, el hidrógeno ¼, el azufre 1 y el oxígeno propio descuenta ½.", "Gráfica de tiempo: el NO del combustible «<b>sprinta</b>» a 500 ppm; el térmico «<b>camina</b>» en línea recta."];
-MNEMO["b4-acida"] = ["«OH es la llave»: OH + NO<sub>2</sub> → nítrico; OH + SO<sub>2</sub> → SO<sub>3</sub> → sulfúrico.", "Fotólisis del NO<sub>2</sub> por debajo de <b>420 nm</b>: «4-2-0, la luz azul rompe el NO<sub>2</sub>».", "Peroxi<b>acilo</b> tiene <b>3</b> O (RCO<sub>3</sub>*); aciloxi tiene <b>2</b> (RCO<sub>2</sub>*)."];
-MNEMO["b4-invernadero"] = ["GWP «<b>1 - 23 - 296 - 22.200</b>»: CO<sub>2</sub>, CH<sub>4</sub>, N<sub>2</sub>O, SF<sub>6</sub>.", "Forzamiento a «<b>12 km</b>», techo de la troposfera, en W/m<sup>2</sup>.", "Biomasa «<b>uno y medio</b>»: 1 t de biomasa ≈ 1,5 t de CO<sub>2</sub>."];
-MNEMO["b4-particulas"] = ["Escalera «<b>20 - 10 - 2,5 - 0,1</b>»: sedimentables, PM10, PM2,5, ultrafinas.", "PM<b>10</b> natural, PM<b>2,5</b> de combustión: cuanto más pequeña, más «humo».", "Diámetro aerodinámico = la esfera «de agua» (1 g/cm<sup>3</sup>) que cae igual."];
+MNEMO["b4-nox"] = ["«<b>Zeldovich</b> = calor»: NO térmico, $T\\gt1.300^\\circ\\text{C}$; «combustible = siempre»; «radicales = rico».", "$\\mathrm{O_2}$ estequiométrico: «<b>$x+y/4+z-w/2$</b>»: el carbono pide 1, el hidrógeno ¼, el azufre 1 y el oxígeno propio descuenta ½.", "Gráfica de tiempo: el NO del combustible «<b>sprinta</b>» a 500 ppm; el térmico «<b>camina</b>» en línea recta."];
+MNEMO["b4-acida"] = ["«OH es la llave»: OH + $\\mathrm{NO_2}$ → nítrico; OH + $\\mathrm{SO_2}$ → $\\mathrm{SO_3}$ → sulfúrico.", "Fotólisis del $\\mathrm{NO_2}$ por debajo de <b>420 nm</b>: «4-2-0, la luz azul rompe el $\\mathrm{NO_2}$».", "Peroxi<b>acilo</b> tiene <b>3</b> O ($\\text{RCO}_3$*); aciloxi tiene <b>2</b> ($\\text{RCO}_2$*)."];
+MNEMO["b4-invernadero"] = ["GWP «<b>1 - 23 - 296 - 22.200</b>»: $\\mathrm{CO_2}$, $\\mathrm{CH_4}$, $\\mathrm{N_2O}$, $\\mathrm{SF_6}$.", "Forzamiento a «<b>12 km</b>», techo de la troposfera, en W/m².", "Biomasa «<b>uno y medio</b>»: 1 t de biomasa ≈ 1,5 t de $\\mathrm{CO_2}$."];
+MNEMO["b4-particulas"] = ["Escalera «<b>20 - 10 - 2,5 - 0,1</b>»: sedimentables, PM10, PM2,5, ultrafinas.", "PM<b>10</b> natural, PM<b>2,5</b> de combustión: cuanto más pequeña, más «humo».", "Diámetro aerodinámico = la esfera «de agua» (1 g/cm³) que cae igual."];
 MNEMO["b4-formacion"] = ["Modas «<b>N-A-A-G</b>» (Nucleación, Aitken, Acumulación, Gruesa): las dos primeras viven horas; la de acumulación, semanas.", "Combustión de biomasa: «<b>gruesas = lecho</b> (Ca, Mg, Si, K, Al); <b>finas = vapor</b> (K, Na, S, Cl)».", "Peligrosas: «<b>TODAS</b>, y sobre todo las 2,5»."];
 
 /* ---------- B4 · diagramas ---------- */

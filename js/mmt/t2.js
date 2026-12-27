@@ -5,17 +5,17 @@ THEORY.T2 = {
   summary: [
     "En un MCIA el <b>mecanismo biela-manivela</b> convierte la traslación del pistón en rotación del cigüeñal. Son máquinas <b>alternativas</b> de flujo <b>discontinuo</b> (por eso se usan varios cilindros) y <b>no adiabáticas</b>. El trabajo indicado es $W_i=\\oint p\\,dV$ sobre el <b>diagrama del indicador</b>.",
     "Distingue el <b>ciclo de trabajo</b> (compresión-combustión-expansión, produce trabajo) del <b>ciclo de renovación de la carga</b> (escape y admisión, lazo de bombeo que <b>consume</b> trabajo).",
-    "<b>MEP</b>: mezcla premezclada, encendido por chispa, <b>deflagración</b> subsónica, combustibles ligeros volátiles (alto octano), r = 9-11. <b>MEC</b>: admite solo aire, inyección directa a alta presión al final de la compresión, <b>autoinflamación</b>, combustibles pesados (alto cetano), r = 15-18.",
-    "MEP de carga <b>homogénea</b>: dosado ≈ estequiométrico (F<sub>R</sub> = 1 con catalizador de tres vías) y regulación <b>cuantitativa</b> con la mariposa (se varía η<sub>v</sub>). MEP <b>estratificado</b> y MEC: regulación <b>cualitativa</b> (se varía F<sub>R</sub>).",
+    "<b>MEP</b>: mezcla premezclada, encendido por chispa, <b>deflagración</b> subsónica, combustibles ligeros volátiles (alto octano), $r=9\\text{–}11$. <b>MEC</b>: admite solo aire, inyección directa a alta presión al final de la compresión, <b>autoinflamación</b>, combustibles pesados (alto cetano), $r=15\\text{–}18$.",
+    "MEP de carga <b>homogénea</b>: dosado ≈ estequiométrico ($F_R=1$ con catalizador de tres vías) y regulación <b>cuantitativa</b> con la mariposa (se varía $\\eta_v$). MEP <b>estratificado</b> y MEC: regulación <b>cualitativa</b> (se varía $F_R$).",
     "El <b>picado</b> (knock) es la autoinflamación de la mezcla final sin quemar en un MEP: onda de choque sónica, ruido y daño térmico. Se combate con combustible de <b>mayor número de octano</b> (más T de autoinflamación y más tiempo de retraso).",
     "Fases de la combustión en el MEC: <b>tiempo de retraso</b> → <b>combustión premezclada</b> (muy rápida) → <b>combustión por difusión</b> (final impreciso).",
     "4T: un ciclo cada <b>dos vueltas</b> ($i=1/2$); 2T: uno por vuelta ($i=1$). El diagrama de distribución real adelanta las aperturas y retrasa los cierres (AAA, RCA, AAE, RCE) y crea el <b>cruce de válvulas</b>. El Wankel es rotativo: relación cigüeñal-rotor 3:1 y un ciclo por vuelta del cigüeñal.",
-    "Geometría: $V_D=\\frac{\\pi D^2}{4}S$, $V_T=Z\\,V_D$, $r=\\frac{V_D+V_c}{V_c}$ y $c_m=2Sn$. Turismos: S/D ≈ 0,95-1,05; c<sub>m</sub> hasta ≈ 20 m/s en MEP y 15 m/s en MEC de automóvil.",
+    "Geometría: $V_D=\\frac{\\pi D^2}{4}S$, $V_T=Z\\,V_D$, $r=\\frac{V_D+V_c}{V_c}$ y $c_m=2Sn$. Turismos: $S/D\\approx0{,}95\\text{–}1{,}05$; $c_m$ hasta ≈ 20 m/s en MEP y 15 m/s en MEC de automóvil.",
     "$pmi=\\frac{\\dot W_i}{V_T\\,n\\,i}$ y $pme=\\frac{\\dot W_e}{V_T\\,n\\,i}=\\frac{2\\pi M_e}{V_T\\,i}$; pme típicas: MEP 13-17 bar, MEC ≈ 23 bar. $\\eta_e=\\eta_i\\,\\eta_m$ y $g_{ef}=\\frac{1}{\\eta_e H_c}$ (MEP 210-350, MEC 180-300 g/kWh).",
     "$\\eta_v=\\frac{\\dot m_a}{n\\,i\\,Z\\,V_D\\,\\rho_{a,ref}}$: referencia <b>ambiente</b> en aspiración natural y <b>salida del compresor/postenfriador</b> en sobrealimentados. Solo en 4T; máximos de 0,9-0,95.",
     "Cadena de la potencia: $\\dot W_e=\\eta_v\\,V_T\\,\\rho_{a,ref}\\,\\frac n2\\,F_R\\,F_e\\,H_c\\,\\eta_i\\,\\eta_m$ (4T).",
-    "Balance energético: P<sub>e</sub> 30-40 %, refrigeración 25-35 %, gases de escape 20-35 %, aceite 6-10 %, convección/radiación 5-8 %, auxiliares 2-4 %, inquemados 1-4 %. En cogeneración se recupera calor de escape, agua de camisas, aceite y aire de sobrealimentación.",
-    "Ciclos teóricos: <b>Otto</b> (calor a v = cte, MEP) $\\eta=1-\\frac1{r^{\\gamma-1}}$; <b>Diesel</b> (p = cte, MEC lentos); <b>presión limitada</b> (mixto, MEC rápidos, misma p<sub>máx</sub> que el motor real). Coeficiente de calidad = η<sub>e</sub>/η<sub>ciclo teórico</sub>.",
+    "Balance energético: $P_e$ 30-40 %, refrigeración 25-35 %, gases de escape 20-35 %, aceite 6-10 %, convección/radiación 5-8 %, auxiliares 2-4 %, inquemados 1-4 %. En cogeneración se recupera calor de escape, agua de camisas, aceite y aire de sobrealimentación.",
+    "Ciclos teóricos: <b>Otto</b> (calor a $v$ = cte, MEP) $\\eta=1-\\frac1{r^{\\gamma-1}}$; <b>Diesel</b> ($p$ = cte, MEC lentos); <b>presión limitada</b> (mixto, MEC rápidos, misma $p_{\\text{máx}}$ que el motor real). Coeficiente de calidad = $\\eta_e/\\eta_{\\text{ciclo teórico}}$.",
     "Escalera de rendimientos: Carnot ≈ 0,85 → ciclo teórico 0,55 (MEP)-0,68 (MEC) → indicado 0,40-0,57 (pérdidas de calor, de tiempo y de escape) → efectivo 0,30-0,52 (rozamiento, bombeo y auxiliares)."
   ],
   sections: [
@@ -48,7 +48,7 @@ THEORY.T2 = {
 </tbody></table>
 <h4>Retos y competidores</h4>
 <ul>
-<li><b>Retos</b>: emisiones (CO<sub>2</sub> y contaminantes), ruido, dependencia de combustibles fósiles y búsqueda de nuevos combustibles sintéticos.</li>
+<li><b>Retos</b>: emisiones ($\\mathrm{CO_2}$ y contaminantes), ruido, dependencia de combustibles fósiles y búsqueda de nuevos combustibles sintéticos.</li>
 <li><b>Competidores</b>: turbina de gas, motores eléctricos, pila de combustible y motores de aire comprimido (diap. 7).</li>
 </ul>
 <h4>Elementos constructivos</h4>
@@ -131,7 +131,7 @@ THEORY.T2 = {
 <tr><td>RCE</td><td>Retraso al cierre de escape (después del PMS)</td><td>Barrer mejor los gases quemados</td></tr>
 </tbody></table>
 <p>Entre AAA y RCE, alrededor del PMS, están abiertas <b>las dos válvulas</b>: es el <b>cruce de válvulas</b>, un <b>cortocircuito</b> entre admisión y escape. En el diagrama del indicador la combustión se inicia <b>antes del PMS</b>, durante la carrera de compresión (diap. 21).</p>
-<h4>Diagrama p-α del 4T</h4>
+<h4>Diagrama $p\\text{-}\\alpha$ del 4T</h4>
 <p>La diap. 22 representa la presión frente al ángulo de cigüeñal en 720º: admisión (de −360º a −180º), compresión, combustión alrededor del PMS (0º; la <b>chispa</b> salta antes), expansión y escape. Debajo, el volumen del cilindro y la <b>fracción de masa quemada</b> $x_b$, que pasa de 0 a 1 en pocas decenas de grados en torno al PMS. La curva de puntos es la presión <b>sin combustión</b> (arrastre).</p>
 <h4>Dos tiempos: barrido por cárter (MEP)</h4>
 <p>En el 2T el ciclo se completa en <b>una vuelta</b> ($i=1$). La renovación de la carga se hace a la vez que el final de la expansión y el principio de la compresión: el <b>barrido</b> (diap. 23).</p>
@@ -210,10 +210,10 @@ THEORY.T2 = {
 <li><b>Carrera</b> $S$: recorrido del pistón entre PMS y PMI ($S=2R$, con $R$ el radio de la manivela).</li>
 <li><b>Número de cilindros</b> $Z$ y <b>volumen final de compresión</b> $V_c$ (el que queda con el pistón en el PMS) (diap. 47).</li>
 </ul>
-<h4>Relaciones: S/D, cilindrada y relación de compresión</h4>
+<h4>Relaciones: $S/D$, cilindrada y relación de compresión</h4>
 <div class="formula">$$V_D=\\frac{\\pi D^2}{4}\\,S$$ $$V_T=Z\\,V_D$$ $$r=\\frac{V_D+V_c}{V_c}$$</div>
 <table class="tbl"><thead><tr><th>Parámetro</th><th>Valores típicos</th></tr></thead><tbody>
-<tr><td>S/D</td><td>Deportivos 0,8-0,9 · turismos 0,95-1,05 · industriales 1,1-1,2</td></tr>
+<tr><td>$S/D$</td><td>Deportivos 0,8-0,9 · turismos 0,95-1,05 · industriales 1,1-1,2</td></tr>
 <tr><td>r</td><td>MEP 9-11 · MEC 15-18</td></tr>
 </tbody></table>
 <p>Ojo: $r$ es el cociente de volúmenes <b>máximo/mínimo</b> de un cilindro: se usa la cilindrada <b>unitaria</b> $V_D$, no la total.</p>
@@ -223,15 +223,15 @@ THEORY.T2 = {
 <div class="formula">$$c(\\alpha)=\\frac{dS(\\alpha)}{dt}\\approx 2\\pi n R\\left(\\sin\\alpha+\\frac{\\lambda}{2}\\sin 2\\alpha\\right)$$</div>
 <p>Es nula en PMS y PMI y su máximo ($\\approx 1{,}6\\,c_m$) aparece algo <b>antes de los 90º</b> por el término de la biela. La <b>velocidad media del pistón</b> mide la velocidad relativa entre piezas del motor:</p>
 <div class="formula">$$c_m=2\\,S\\,n$$ $$(n\\ \\text{en s}^{-1})$$</div>
-<p>Relaciona <b>potencia ↔ desgaste</b> y explica el efecto de S/D: a igual $c_m$ (desgaste), una carrera corta permite girar más rápido.</p>
-<table class="tbl"><thead><tr><th colspan="2">MEP</th><th>n [rpm]</th><th>c<sub>m</sub> [m/s]</th><th>MEC</th><th>n [rpm]</th><th>c<sub>m</sub> [m/s]</th></tr></thead><tbody>
+<p>Relaciona <b>potencia ↔ desgaste</b> y explica el efecto de $S/D$: a igual $c_m$ (desgaste), una carrera corta permite girar más rápido.</p>
+<table class="tbl"><thead><tr><th colspan="2">MEP</th><th>n [rpm]</th><th>$c_m$ [m/s]</th><th>MEC</th><th>n [rpm]</th><th>$c_m$ [m/s]</th></tr></thead><tbody>
 <tr><td rowspan="3">4T</td><td>Automóvil</td><td>7500</td><td>20</td><td>Automóvil</td><td>5000</td><td>15</td></tr>
 <tr><td>Motocicletas</td><td>13 500</td><td>19</td><td rowspan="2">Industrial / vehículo pesado</td><td rowspan="2">2200</td><td rowspan="2">13</td></tr>
 <tr><td>Competición (F1)</td><td>18 000</td><td>25</td></tr>
 <tr><td>2T</td><td>2T pequeños</td><td>20 000</td><td>19</td><td>2T grandes</td><td>200</td><td>8</td></tr>
 </tbody></table>
 <h4>Tendencias del parque de motores</h4>
-<p>Las gráficas de las diap. 48 y 50 (1993-2025) muestran: cilindrada unitaria en torno a <b>400-500 cm³</b>; predominio de los <b>4 cilindros</b> (con MEP sobrealimentados de 3); relación de compresión de los MEC sobrealimentados <b>bajando</b> (de ≈ 21 a ≈ 16) y la de los MEP <b>subiendo</b> (≈ 10-13); S/D creciendo hasta ≈ 1,1-1,2 en todos; y $c_m$ a potencia máxima de ≈ 16-18 m/s en MEP frente a ≈ 12 m/s en MEC.</p>
+<p>Las gráficas de las diap. 48 y 50 (1993-2025) muestran: cilindrada unitaria en torno a <b>400-500 cm³</b>; predominio de los <b>4 cilindros</b> (con MEP sobrealimentados de 3); relación de compresión de los MEC sobrealimentados <b>bajando</b> (de ≈ 21 a ≈ 16) y la de los MEP <b>subiendo</b> (≈ 10-13); $S/D$ creciendo hasta ≈ 1,1-1,2 en todos; y $c_m$ a potencia máxima de ≈ 16-18 m/s en MEP frente a ≈ 12 m/s en MEC.</p>
 ` },
     { id: "t2-parametros", title: "6. Parámetros indicados y efectivos, consumo específico y rendimiento volumétrico", slides: ["T2", 51, 54], html: `
 <h4>Trabajo indicado y presión media indicada</h4>
@@ -239,7 +239,7 @@ THEORY.T2 = {
 <div class="formula">$$pmi=\\frac{W_i}{V_D}=\\frac{Z\\,W_i}{V_T}=\\frac{\\dot W_i}{V_T\\,n\\,i}$$</div>
 <h4>Potencia y rendimiento indicados</h4>
 <div class="formula">$$\\dot W_i=Z\\,W_i\\,n\\,i$$ $$i=\\begin{cases}1 & \\text{2T}\\\\ 1/2 & \\text{4T}\\end{cases}$$ $$\\eta_i=\\frac{\\dot W_i}{\\dot m_f\\,H_c}$$</div>
-<p>$i$ es el número de ciclos por vuelta: un 4T hace un ciclo cada dos vueltas. Con $n$ en s<sup>−1</sup> (rpm/60), presiones en Pa y volúmenes en m³ la potencia sale en W.</p>
+<p>$i$ es el número de ciclos por vuelta: un 4T hace un ciclo cada dos vueltas. Con $n$ en s⁻¹ (rpm/60), presiones en Pa y volúmenes en m³ la potencia sale en W.</p>
 <h4>Pérdidas mecánicas y potencia efectiva</h4>
 <p>La <b>potencia efectiva</b> es la que se transmite por el eje: $\\dot W_e=M_e\\,\\omega=M_e\\,2\\pi n$. La diferencia con la indicada son las <b>pérdidas mecánicas</b>, debidas a (diap. 52):</p>
 <ul>
@@ -308,7 +308,7 @@ THEORY.T2 = {
 </tbody></table>
 <p>El calor de <b>rozamiento</b> $\\dot Q_{roz}$ no es un término aparte: se reparte entre refrigerante y aceite (y en muchos motores el aceite se enfría a su vez con el refrigerante) (diap. 58).</p>
 <h4>Cogeneración con MCIA</h4>
-<p>Los <b>grandes motores de gas</b> han ganado mucho terreno en cogeneración: se recupera calor de los <b>gases de escape</b> y del <b>líquido refrigerante</b>. Hoy son los grandes protagonistas de la cogeneración industrial, con unidades desde kW<sub>e</sub> hasta <b>20 MW<sub>e</sub></b> (diap. 59).</p>
+<p>Los <b>grandes motores de gas</b> han ganado mucho terreno en cogeneración: se recupera calor de los <b>gases de escape</b> y del <b>líquido refrigerante</b>. Hoy son los grandes protagonistas de la cogeneración industrial, con unidades desde $\\text{kW}_e$ hasta <b>$20\\ \\text{MW}_e$</b> (diap. 59).</p>
 <p>Fuentes de calor: gases de escape, agua de refrigeración de cilindros, aceite de lubricación y aire de sobrealimentación. El esquema incluye intercambiador de gases de escape, intercambiador del refrigerante, radiador (para disipar el sobrante) y el fluido caliente para su uso.</p>
 ` },
     { id: "t2-ciclos", title: "8. Ciclos teóricos de aire, comparación con el ciclo real y aprovechamiento energético", slides: ["T2", 61, 65], html: `
@@ -336,10 +336,10 @@ THEORY.T2 = {
 <p>Asociado a <b>MEC rápidos</b> (automóviles, camiones). Parte del calor se aporta a volumen constante (2→3) hasta la presión máxima del motor real y el resto a presión constante (3→3A). Con $\\alpha=p_3/p_2$ y $\\beta=v_{3A}/v_2$:</p>
 <div class="formula">$$\\eta_{CT,p\\,lim}=1-\\frac{1}{r^{\\gamma-1}}\\,\\frac{\\alpha\\beta^{\\gamma}-1}{\\alpha-1+\\gamma\\alpha(\\beta-1)}$$</div>
 <p>Con $\\beta=1$ se reduce al Otto y con $\\alpha=1$ al Diesel. Su presión máxima es <b>la misma que la del MEC que simula</b> (diap. 62).</p>
-<h4>Influencia de γ, del dosado y de la presión máxima</h4>
+<h4>Influencia de $\\gamma$, del dosado y de la presión máxima</h4>
 <ul>
 <li><b>Coeficiente adiabático</b>: con gases de combustión ($\\gamma=1{,}3$) el rendimiento del Otto es claramente menor que con aire ($\\gamma=1{,}4$).</li>
-<li><b>MEC frente a MEP</b>: el MEC rinde menos ante la <b>misma $r$</b>; en el Diesel, un dosado relativo <b>menor</b> (β menor) da <b>más</b> rendimiento. El modelo no tiene en cuenta que mayores dosados implican $\\gamma$ medios menores.</li>
+<li><b>MEC frente a MEP</b>: el MEC rinde menos ante la <b>misma $r$</b>; en el Diesel, un dosado relativo <b>menor</b> ($\\beta$ menor) da <b>más</b> rendimiento. El modelo no tiene en cuenta que mayores dosados implican $\\gamma$ medios menores.</li>
 <li><b>Presión limitada</b>: el efecto de $r$ sobre $\\eta$ es menos acusado (la curva se aplana) y mayores presiones máximas dan <b>ligeras mejoras</b> de rendimiento (diap. 63).</li>
 </ul>
 <h4>Comparación ciclo teórico-ciclo real</h4>
@@ -365,8 +365,8 @@ THEORY.T2 = {
     ["Parámetros indicados: los del fluido sobre el pistón ($W_i$, pmi, $\\eta_i$)", "Parámetros efectivos: los del eje, tras pérdidas mecánicas (pme, $M_e$, $\\eta_e=\\eta_i\\eta_m$)"],
     ["4T: $i=1/2$, un ciclo cada dos vueltas, válvulas y lazo de bombeo", "2T: $i=1$, un ciclo por vuelta, lumbreras y barrido"],
     ["$\\eta_v$ en aspiración natural: p y T ambientales", "$\\eta_v$ sobrealimentado: p y T tras el compresor o el postenfriador"],
-    ["Sobrealimentación mecánica: compresor volumétrico movido por el cigüeñal, respuesta inmediata, ↓ η<sub>m</sub>", "Turbosobrealimentación: turbina de escape, ↑↑ rendimiento, turbolag"],
-    ["Ciclo Diesel: todo el calor a p = cte; MEC lentos", "Ciclo de presión limitada: parte a v = cte y parte a p = cte; MEC rápidos, misma p<sub>máx</sub> que el motor"],
+    ["Sobrealimentación mecánica: compresor volumétrico movido por el cigüeñal, respuesta inmediata, ↓ $\\eta_m$", "Turbosobrealimentación: turbina de escape, ↑↑ rendimiento, turbolag"],
+    ["Ciclo Diesel: todo el calor a $p$ = cte; MEC lentos", "Ciclo de presión limitada: parte a $v$ = cte y parte a $p$ = cte; MEC rápidos, misma $p_{\\text{máx}}$ que el motor"],
     ["Pérdidas del ciclo real (bajan de teórico a indicado): calor, tiempo, escape", "Pérdidas mecánicas (bajan de indicado a efectivo): rozamiento, bombeo, auxiliares"]
   ]
 };
@@ -591,24 +591,24 @@ C("T2", "t2-intro", "Trabajo indicado y presión que actúa sobre el pistón", "
 C("T2", "t2-intro", "Las cuatro partes de la estructura de un MCIA", "Cadena cinemática (pistón, biela, cigüeñal) · sistema de distribución (colectores, válvulas, árbol de levas) · bloque y culatas · elementos auxiliares (bombas, alternador, ventiladores).");
 C("T2", "t2-intro", "Cifras de los MCIA (diap. 7)", "Rendimiento térmico hasta el 52 % con poca variación fuera de diseño; potencias de 100 W a 80 MW. Competidores: turbina de gas, motor eléctrico, pila de combustible, aire comprimido.");
 C("T2", "t2-combustion", "MEP frente a MEC en una línea", "MEP: premezcla + chispa + deflagración + combustible volátil + r 9-11. MEC: solo aire + inyección a alta presión al final de la compresión + autoinflamación + combustible pesado + r 15-18.");
-C("T2", "t2-combustion", "Carga homogénea frente a estratificada (MEP)", "Homogénea: inyección en admisión, F<sub>R</sub> ≈ 1, regulación cuantitativa (mariposa). Estratificada: inyección directa al final de la compresión, F<sub>R</sub> medio pobre, regulación cualitativa, bajas cargas.");
-C("T2", "t2-combustion", "Picado (knock)", "Autoinflamación de la mezcla final sin quemar tras el tiempo de retraso → onda de choque sónica, ruido y daño térmico. Remedio: ↑ número de octano (↑ T de autoinflamación y ↑ τ<sub>r</sub>).");
+C("T2", "t2-combustion", "Carga homogénea frente a estratificada (MEP)", "Homogénea: inyección en admisión, $F_R\\approx1$, regulación cuantitativa (mariposa). Estratificada: inyección directa al final de la compresión, $F_R$ medio pobre, regulación cualitativa, bajas cargas.");
+C("T2", "t2-combustion", "Picado (knock)", "Autoinflamación de la mezcla final sin quemar tras el tiempo de retraso → onda de choque sónica, ruido y daño térmico. Remedio: ↑ número de octano (↑ T de autoinflamación y ↑ $\\tau_r$).");
 C("T2", "t2-combustion", "Fases de la combustión en el MEC", "1) Tiempo de retraso (cinética de precombustión). 2) Combustión premezclada (muy rápida, lo mezclado durante el retraso). 3) Combustión por difusión (final impreciso).");
 C("T2", "t2-renovacion", "AAA, RCA, AAE, RCE", "Avance a la apertura de admisión, retraso al cierre de admisión, avance a la apertura de escape, retraso al cierre de escape. Entre AAA y RCE: cruce de válvulas (cortocircuito).");
 C("T2", "t2-renovacion", "2T por cárter frente a 2T uniflujo", "Cárter (MEP): lumbreras, simple y ligero, aceite perdido, motores pequeños. Uniflujo (MEC): lumbreras de admisión + válvula de escape + compresor de barrido, grandes motores lentos.");
 C("T2", "t2-renovacion", "Motor Wankel", "Rotativo, pistón triangular en una trocoide, piñón central fijo al cárter, relación cigüeñal-rotor 3:1, un ciclo por vuelta del cigüeñal, lumbreras.");
-C("T2", "t2-config", "Sobrealimentación mecánica frente a turbo", "Mecánica: compresor volumétrico movido por el cigüeñal, respuesta inmediata, ↓ η<sub>m</sub>. Turbo: turbina de escape, ↑↑ rendimiento, turbolag.");
+C("T2", "t2-config", "Sobrealimentación mecánica frente a turbo", "Mecánica: compresor volumétrico movido por el cigüeñal, respuesta inmediata, ↓ $\\eta_m$. Turbo: turbina de escape, ↑↑ rendimiento, turbolag.");
 C("T2", "t2-config", "Objetivos del postenfriador", "↑ densidad → ↑ potencia; ↓ problemas térmicos; ↓ picado en MEP. Aire/aire en automoción, aire/agua en marinos.");
 C("T2", "t2-geometria", "Fórmulas geométricas", "$V_D=\\frac{\\pi D^2}{4}S$ · $V_T=Z\\,V_D$ · $r=\\frac{V_D+V_c}{V_c}$ · $c_m=2Sn$ · $c(\\alpha)\\approx2\\pi nR(\\sin\\alpha+\\frac{\\lambda}{2}\\sin2\\alpha)$, $\\lambda=R/L$.");
-C("T2", "t2-geometria", "Valores típicos de S/D y c<sub>m</sub>", "S/D: deportivos 0,8-0,9; turismos 0,95-1,05; industriales 1,1-1,2. c<sub>m</sub>: MEP automóvil 20 m/s (7500 rpm), F1 25 m/s; MEC automóvil 15 m/s, pesado 13 m/s, 2T grandes 8 m/s (200 rpm).");
+C("T2", "t2-geometria", "Valores típicos de $S/D$ y $c_m$", "$S/D$: deportivos 0,8-0,9; turismos 0,95-1,05; industriales 1,1-1,2. $c_m$: MEP automóvil 20 m/s (7500 rpm), F1 25 m/s; MEC automóvil 15 m/s, pesado 13 m/s, 2T grandes 8 m/s (200 rpm).");
 C("T2", "t2-parametros", "pmi y pme", "$pmi=\\frac{\\dot W_i}{V_T\\,n\\,i}$ · $pme=\\frac{\\dot W_e}{V_T\\,n\\,i}=\\frac{2\\pi M_e}{V_T\\,i}$ · $i=1$ (2T), $1/2$ (4T). pme típica: MEP 13-17 bar, MEC ≈ 23 bar.");
 C("T2", "t2-parametros", "Rendimientos y consumo específico", "$\\eta_i=\\frac{\\dot W_i}{\\dot m_fH_c}$ · $\\eta_m=\\frac{\\dot W_e}{\\dot W_i}$ · $\\eta_e=\\eta_i\\eta_m$ · $g_{ef}=\\frac{1}{\\eta_eH_c}$ (MEP 210-350, MEC 180-300 g/kWh).");
 C("T2", "t2-parametros", "Rendimiento volumétrico: fórmula y referencia", "$\\eta_v=\\frac{\\dot m_a}{n\\,i\\,Z\\,V_D\\,\\rho_{a,ref}}$. Referencia: ambiente (aspiración natural) o salida del compresor/postenfriador (sobrealimentado). Solo 4T; máximo 0,9-0,95.");
-C("T2", "t2-regulacion", "Cadena de la potencia efectiva (4T)", "$\\dot W_e=\\eta_v\\,V_T\\,\\rho_{a,ref}\\,\\frac n2\\,F_R\\,F_e\\,H_c\\,\\eta_i\\,\\eta_m$. MEP homogéneo regula con η<sub>v</sub>; MEC y MEP estratificado con F<sub>R</sub>.");
-C("T2", "t2-regulacion", "Balance energético típico", "P<sub>e</sub> 30-40 · refrigeración 25-35 · escape 20-35 · aceite 6-10 · convección 5-8 · auxiliares 2-4 · inquemados 1-4 (%). El rozamiento se reparte entre refrigerante y aceite.");
+C("T2", "t2-regulacion", "Cadena de la potencia efectiva (4T)", "$\\dot W_e=\\eta_v\\,V_T\\,\\rho_{a,ref}\\,\\frac n2\\,F_R\\,F_e\\,H_c\\,\\eta_i\\,\\eta_m$. MEP homogéneo regula con $\\eta_v$; MEC y MEP estratificado con $F_R$.");
+C("T2", "t2-regulacion", "Balance energético típico", "$P_e$ 30-40 · refrigeración 25-35 · escape 20-35 · aceite 6-10 · convección 5-8 · auxiliares 2-4 · inquemados 1-4 (%). El rozamiento se reparte entre refrigerante y aceite.");
 C("T2", "t2-ciclos", "Rendimientos de los ciclos teóricos", "Otto: $1-\\frac1{r^{\\gamma-1}}$. Diesel: $1-\\frac1{r^{\\gamma-1}}\\frac{\\beta^\\gamma-1}{\\gamma(\\beta-1)}$. Presión limitada: $1-\\frac1{r^{\\gamma-1}}\\frac{\\alpha\\beta^\\gamma-1}{\\alpha-1+\\gamma\\alpha(\\beta-1)}$.");
 C("T2", "t2-ciclos", "Escalera de rendimientos", "Carnot ≈ 0,85 → teórico 0,55 (MEP)-0,68 (MEC) → indicado 0,40-0,57 (calor, tiempo, escape) → efectivo 0,30-0,52 (rozamiento, bombeo, auxiliares).");
-C("T2", "t2-ciclos", "Calor aportado y coeficiente de calidad", "$q_{ap}=\\frac{F\\,H_c}{1+F}$ (sin variación de masa). Coeficiente de calidad = η<sub>e</sub>/η<sub>ciclo teórico</sub>.");
+C("T2", "t2-ciclos", "Calor aportado y coeficiente de calidad", "$q_{ap}=\\frac{F\\,H_c}{1+F}$ (sin variación de masa). Coeficiente de calidad = $\\eta_e/\\eta_{\\text{ciclo teórico}}$.");
 
 /* ===================== EJERCICIOS ===================== */
 DRILLS.push({ id: "t2-c-mepmec", type: "classify", tema: "T2", sec: "t2-combustion", title: "¿MEP o MEC? (diap. 15-19)", cats: ["MEP", "MEC"], items: [
@@ -631,10 +631,10 @@ MNEMO["t2-intro"] = ["«<b>C-C-E</b> trabaja, <b>E-A</b> respira»: compresión-
 MNEMO["t2-combustion"] = ["MEP = «<b>chispa y paciencia</b>» (resiste la autoinflamación: octano). MEC = «<b>se enciende solo</b>» (se autoinflama fácil: cetano).", "MEC en tres tiempos: «<b>espera, explota, difunde</b>» (retraso, premezclada, difusión).", "Homogénea = cantidad (mariposa); estratificada y MEC = calidad (dosado)."];
 MNEMO["t2-renovacion"] = ["Las siglas se leen «<b>A</b>vance <b>A</b>pertura <b>A</b>dmisión»: A-A-A; el cruce va de AAA a RCE, «abro admisión antes, cierro escape después».", "Wankel «<b>3 a 1</b>»: tres vueltas del cigüeñal por vuelta del rotor, y un ciclo por vuelta del cigüeñal."];
 MNEMO["t2-config"] = ["Líquido = «<b>lento y fuerte</b>» (más inercia, más potencia); aire = «<b>ruidoso y robusto</b>».", "Turbo «<b>gratis pero tarde</b>» (energía de escape, turbolag); mecánico «<b>inmediato pero caro</b>» (roba potencia al cigüeñal)."];
-MNEMO["t2-geometria"] = ["r: «<b>diez</b> para la gasolina, <b>dieciséis</b> para el diésel» (9-11 y 15-18).", "c<sub>m</sub> = 2Sn: «dos carreras por vuelta»."];
-MNEMO["t2-parametros"] = ["El <b>i</b> es «ciclos por vuelta»: 4T hace medio ciclo por vuelta (i = 1/2). Si te sale el doble o la mitad, revisa el i.", "pme: «<b>15 la gasolina, 23 el diésel</b>». g<sub>ef</sub> en g/kWh = 3,6·10<sup>9</sup>/(η<sub>e</sub>·H<sub>c</sub>[J/kg]).", "η<sub>v</sub>: «la densidad de <b>la puerta</b> del cilindro»: ambiente si no hay compresor; tras el compresor o el postenfriador si lo hay."];
-MNEMO["t2-regulacion"] = ["Cadena «<b>V-T-ρ-n/2-F<sub>R</sub>-F<sub>e</sub>-H<sub>c</sub>-η<sub>i</sub>-η<sub>m</sub></b>»: aire que entra × combustible por kg de aire × energía × rendimientos.", "Balance «<b>un tercio, un tercio, un tercio</b>»: eje, refrigeración y escape (≈ 30-40, 25-35, 20-35 %)."];
-MNEMO["t2-ciclos"] = ["Otto «<b>v</b>», Diesel «<b>p</b>», presión limitada «<b>v + p</b>»; con β = 1 vuelve a Otto, con α = 1 vuelve a Diesel.", "Escalera «<b>85-60-50-40</b>»: Carnot, teórico, indicado y efectivo (cifras redondas)."];
+MNEMO["t2-geometria"] = ["r: «<b>diez</b> para la gasolina, <b>dieciséis</b> para el diésel» (9-11 y 15-18).", "$c_m=2$Sn: «dos carreras por vuelta»."];
+MNEMO["t2-parametros"] = ["El <b>i</b> es «ciclos por vuelta»: 4T hace medio ciclo por vuelta ($i=1/2$). Si te sale el doble o la mitad, revisa el i.", "pme: «<b>15 la gasolina, 23 el diésel</b>». $g_{ef}$ en g/kWh = $3{,}6\\cdot10^9/(\\eta_e\\cdot H_c\\,[\\text{J/kg}])$.", "$\\eta_v$: «la densidad de <b>la puerta</b> del cilindro»: ambiente si no hay compresor; tras el compresor o el postenfriador si lo hay."];
+MNEMO["t2-regulacion"] = ["Cadena «<b>$V\\text{-}T\\text{-}\\rho\\text{-}n/2\\text{-}F_R\\text{-}F_e\\text{-}H_c\\text{-}\\eta_i\\text{-}\\eta_m$</b>»: aire que entra × combustible por kg de aire × energía × rendimientos.", "Balance «<b>un tercio, un tercio, un tercio</b>»: eje, refrigeración y escape (≈ 30-40, 25-35, 20-35 %)."];
+MNEMO["t2-ciclos"] = ["Otto «<b>v</b>», Diesel «<b>p</b>», presión limitada «<b>v + p</b>»; con $\\beta=1$ vuelve a Otto, con $\\alpha=1$ vuelve a Diesel.", "Escalera «<b>85-60-50-40</b>»: Carnot, teórico, indicado y efectivo (cifras redondas)."];
 
 /* ===================== ESQUEMAS PROPIOS ===================== */
 DIAGRAMS.push({ sec: "t2-combustion", h4: "Criterios de clasificación", cap: "Los cinco criterios de clasificación de los MCIA de la diap. 13, con sus tipos. El primero (combustión y formación de la mezcla) es el que separa MEP de MEC y, dentro del MEP, carga homogénea de estratificada.", svg: `<svg class="dg" viewBox="0 0 560 260" role="img" aria-label="Árbol de clasificación de los motores de combustión interna alternativos">

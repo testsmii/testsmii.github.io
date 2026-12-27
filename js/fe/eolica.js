@@ -4,15 +4,15 @@
 THEORY.EOL = {
   summary: [
     "Escalas del viento: <b>macroescala</b> (≈ 1000 km, hasta 12-15 km de altura, alisios y polares; calentamiento desigual + Coriolis + rozamiento), <b>mesoescala</b> (10-500 km, brisas y vientos de valle; 1-1,5 km de altura) y <b>microescala</b> (viento local, obstáculos y colinas).",
-    "Perfil de velocidades (capa límite): ley potencial $v=v_{ref}(z/z_{ref})^n$ con <b>n = 0,1-0,13</b> (mar, playa) hasta <b>0,27-0,4</b> (edificios), o ley logarítmica con la longitud de rugosidad <b>z<sub>0</sub></b> (0,0002 m en el mar; 1,6 m en ciudades con rascacielos).",
+    "Perfil de velocidades (capa límite): ley potencial $v=v_{ref}(z/z_{ref})^n$ con <b>$n=0{,}1\\text{–}0{,}13$</b> (mar, playa) hasta <b>0,27-0,4</b> (edificios), o ley logarítmica con la longitud de rugosidad <b>$z_0$</b> (0,0002 m en el mar; 1,6 m en ciudades con rascacielos).",
     "Para caracterizar un emplazamiento se usan datos de los <b>últimos 4 o 5 años</b> a una altura determinada: velocidad media y varianza diaria, mensual y anual, <b>histograma</b> y <b>rosa de los vientos</b>.",
-    "La frecuencia de velocidades se ajusta a una <b>Weibull</b> con forma <b>k (1,3-3)</b> y escala <b>c</b>; se obtienen linealizando la acumulada: $\\ln(-\\ln(1-F))=k\\ln v-k\\ln c$. Con k = 2, $v_{ave}=0{,}886\\,c$.",
+    "La frecuencia de velocidades se ajusta a una <b>Weibull</b> con forma <b>k (1,3-3)</b> y escala <b>c</b>; se obtienen linealizando la acumulada: $\\ln(-\\ln(1-F))=k\\ln v-k\\ln c$. Con $k=2$, $v_{ave}=0{,}886\\,c$.",
     "Ventajas: renovable, sin emisiones en operación, autóctona, construcción en <b>menos de 6 meses</b>, parques de <b>600 kW a 200 MW</b>, desmantelable. Inconvenientes: impacto visual, sombra, avifauna, ruido (vivienda a ≥ <b>200 m, 43 dB(A)</b>) y, sobre todo, la <b>intermitencia</b>.",
     "Mundo 2025: <b>1299 GW</b> eólicos (1206,5 onshore + 92,5 offshore) frente a un máximo teórico de <b>72 TW</b>. China lidera onshore (49,1 %) y offshore (52,3 %); en 2020 lideraba el Reino Unido en offshore.",
     "España 2025: <b>33,3 GW</b> eólicos, <b>segunda</b> tecnología en potencia tras la fotovoltaica (41,7 GW), pero <b>primera productora</b> de electricidad: 58 801 GWh (21,6 %) sin contar el autoconsumo.",
-    "Potencia: $W=\\tfrac12\\rho C_pV^3\\,\\pi D^2/4$ → crece <b>linealmente con ρ</b>, con el <b>cubo de la velocidad</b> y con el <b>cuadrado del diámetro</b>.",
-    "<b>Límite de Betz</b>: con la hipótesis de velocidad en el rotor igual a la media de entrada y salida, el óptimo es <b>a = 1/3</b> y $C_{p,max}=16/27\\approx0{,}593$.",
-    "<b>Velocidad específica</b> λ = ΩR/U (punta de pala / viento). El tripala de eje horizontal da el mayor C<sub>p</sub> (≈ 0,49); menos palas → más velocidad de giro.",
+    "Potencia: $W=\\tfrac12\\rho C_pV^3\\,\\pi D^2/4$ → crece <b>linealmente con $\\rho$</b>, con el <b>cubo de la velocidad</b> y con el <b>cuadrado del diámetro</b>.",
+    "<b>Límite de Betz</b>: con la hipótesis de velocidad en el rotor igual a la media de entrada y salida, el óptimo es <b>$a=1/3$</b> y $C_{p,max}=16/27\\approx0{,}593$.",
+    "<b>Velocidad específica</b> $\\lambda=\\Omega R/U$ (punta de pala / viento). El tripala de eje horizontal da el mayor $C_p$ (≈ 0,49); menos palas → más velocidad de giro.",
     "Curva de potencia: nada por debajo de la <b>velocidad de arranque</b>, crece con V³ hasta la <b>nominal</b> y se para por encima de la de <b>corte</b>. <b>Factor de carga</b> = producción anual / producción teórica a potencia nominal.",
     "Pala: resina con fibra de vidrio o carbono (infusión), <b>baja reciclabilidad</b>. Generador <b>síncrono</b> (más rendimiento, autónomo, control complejo) frente a <b>asíncrono</b> (barato, robusto, necesita red y condensadores).",
     "Offshore: más recurso y máquinas mayores, pero más caro (CAPEX 2010 ≈ <b>2845 k€/MW</b> frente a 992-1307 k€/MW en tierra). Cimentación fija hasta ≈ <b>50 m</b>; en España el mar pasa pronto de 60 m → <b>flotante</b> (PLOCAN y BIMEP).",
@@ -43,10 +43,10 @@ THEORY.EOL = {
 <tr><td>Muy rugoso (edificios)</td><td>0,27-0,4</td></tr>
 </tbody></table>
 <p>La diap. 6 también muestra que sobre una <b>colina</b> el perfil se deforma: aparece un incremento de velocidad $\\Delta u_{max}$ cerca de la cima respecto al perfil sin colina.</p>
-<h4>Ley logarítmica y longitud de rugosidad z<sub>0</sub></h4>
+<h4>Ley logarítmica y longitud de rugosidad $z_0$</h4>
 <div class="formula">$$v(h)=v_{ref}\\,\\frac{\\ln\\left(h/z_0\\right)}{\\ln\\left(h_{ref}/z_0\\right)}$$</div>
 <p>Permite extrapolar la velocidad medida en una <b>torre anemométrica</b> (a $h_{ref}$) hasta la altura del buje del aerogenerador (diap. 7). La longitud de rugosidad $z_0$ se toma de la tabla de clases (European Wind Atlas):</p>
-<table class="tbl"><thead><tr><th>Clase</th><th>z<sub>0</sub> (m)</th><th>Tipo de paisaje</th></tr></thead><tbody>
+<table class="tbl"><thead><tr><th>Clase</th><th>$z_0$ (m)</th><th>Tipo de paisaje</th></tr></thead><tbody>
 <tr><td>0</td><td>0,0002</td><td>Superficies de agua: mares y lagos</td></tr>
 <tr><td>0,5</td><td>0,0024</td><td>Terreno abierto liso: hormigón, pistas de aeropuerto, hierba cortada</td></tr>
 <tr><td>1</td><td>0,03</td><td>Tierra agrícola abierta sin vallas ni setos; algunos edificios muy separados, colinas muy suaves</td></tr>
@@ -57,7 +57,7 @@ THEORY.EOL = {
 <tr><td>3,5</td><td>0,6</td><td>Grandes ciudades con edificios altos</td></tr>
 <tr><td>4</td><td>1,6</td><td>Grandes ciudades con edificios altos y rascacielos</td></tr>
 </tbody></table>
-<div class="gen"><b>Ampliación (conocimiento general, no está en los apuntes):</b> las dos leyes son aproximaciones del mismo fenómeno. La potencial usa un exponente adimensional n; la logarítmica, una longitud z<sub>0</sub>. Ambas dan $v=v_{ref}$ en la altura de referencia, y con la logarítmica la velocidad se anula en $h=z_0$.</div>
+<div class="gen"><b>Ampliación (conocimiento general, no está en los apuntes):</b> las dos leyes son aproximaciones del mismo fenómeno. La potencial usa un exponente adimensional n; la logarítmica, una longitud $z_0$. Ambas dan $v=v_{ref}$ en la altura de referencia, y con la logarítmica la velocidad se anula en $h=z_0$.</div>
 ` },
     { id: "eol-estad", title: "2. Caracterización estadística del viento", slides: ["EOL1", 8, 17], html: `
 <h4>Muestreo y datos en crudo</h4>
@@ -72,15 +72,15 @@ THEORY.EOL = {
 <p>La frecuencia de las horas contabilizadas se caracteriza con la función de densidad de Weibull, y la <b>distribución acumulada o curva de duración del viento</b> da la probabilidad de que la velocidad sea menor que un valor límite $v_0$ (diap. 14):</p>
 <div class="formula">$$f(v)=\\frac{k}{c}\\left(\\frac{v}{c}\\right)^{k-1}\\exp\\left[-\\left(\\frac{v}{c}\\right)^{k}\\right]\\qquad F(v_0)=P(v\\lt v_0)=1-\\exp\\left[-\\left(\\frac{v_0}{c}\\right)^{k}\\right]$$</div>
 <p><b>k</b> (factor de forma, entre <b>1,3 y 3</b>) y <b>c</b> (factor de escala, en m/s) dependen de la <b>ubicación</b> y del <b>periodo</b> observado. Al aumentar k la densidad se estrecha y su pico crece (diap. 16).</p>
-<p>La <b>velocidad media</b> se aproxima en la mayoría de los casos (k = 2) como:</p>
+<p>La <b>velocidad media</b> se aproxima en la mayoría de los casos ($k=2$) como:</p>
 <div class="formula">$$v_{ave}=\\frac{\\sqrt{\\pi}}{2}\\,c=0{,}886\\,c$$</div>
 <h4>Ajuste por linealización</h4>
 <p>Se trabaja con la frecuencia <b>acumulada</b> del histograma (diap. 13 y 15) tomando dos veces logaritmos:</p>
 <div class="formula">$$\\ln\\left(-\\ln(1-F)\\right)=k\\ln v-k\\ln c$$</div>
-<p>Representando $q=\\ln(-\\ln(1-F))$ frente a $p=\\ln v$ sale una recta de <b>pendiente k</b> y <b>ordenada en el origen $-k\\ln c$</b> (Guion del trabajo de eólica, pág. 3-4). En el ejemplo de la diap. 15 la recta es $y=1{,}9566x-4{,}1623$ (R² = 0,9935): k ≈ 1,96 y $c=e^{4{,}1623/1{,}9566}\\approx 8{,}4$ m/s.</p>
+<p>Representando $q=\\ln(-\\ln(1-F))$ frente a $p=\\ln v$ sale una recta de <b>pendiente k</b> y <b>ordenada en el origen $-k\\ln c$</b> (Guion del trabajo de eólica, pág. 3-4). En el ejemplo de la diap. 15 la recta es $y=1{,}9566x-4{,}1623$ ($R^2=0{,}9935$): $k\\approx1{,}96$ y $c=e^{4{,}1623/1{,}9566}\\approx 8{,}4$ m/s.</p>
 <h4>Bases de datos y trabajo de eólica</h4>
 <p>Fuentes de datos (diap. 17): <b>NOAA</b> (NNCD Climate Data Online, datos horarios), <b>The POWER Project de la NASA</b> (datos solares y meteorológicos), <b>Puertos del Estado</b> y el <b>Atlas eólico del IDAE</b>.</p>
-<p>En el trabajo de la asignatura se usan datos de NASA POWER con un periodo mínimo de <b>4 años</b> hasta 2025 o 2026, evaluando los datos erróneos de cada año y eligiendo el año más reciente de buena calidad (Guion del trabajo de eólica, pág. 1-2). Se calculan media y varianza por años, por meses y separando <b>periodo diurno (10:00-18:00)</b> y <b>nocturno (22:00-6:00)</b>, histogramas, rosa de los vientos, perfil hasta <b>200 m</b>, ajuste de Weibull a la altura del buje y, con la curva de potencia de un aerogenerador genérico de <b>1600 kW</b> (D = 100 m, buje a 95 m), la energía anual y el factor de carga (Guion del trabajo de eólica, pág. 2 y 4).</p>
+<p>En el trabajo de la asignatura se usan datos de NASA POWER con un periodo mínimo de <b>4 años</b> hasta 2025 o 2026, evaluando los datos erróneos de cada año y eligiendo el año más reciente de buena calidad (Guion del trabajo de eólica, pág. 1-2). Se calculan media y varianza por años, por meses y separando <b>periodo diurno (10:00-18:00)</b> y <b>nocturno (22:00-6:00)</b>, histogramas, rosa de los vientos, perfil hasta <b>200 m</b>, ajuste de Weibull a la altura del buje y, con la curva de potencia de un aerogenerador genérico de <b>1600 kW</b> ($D=100\\ \\text{m}$, buje a 95 m), la energía anual y el factor de carga (Guion del trabajo de eólica, pág. 2 y 4).</p>
 ` },
     { id: "eol-ventajas", title: "3. Ventajas, inconvenientes y potencia instalada", slides: ["EOL2", 3, 11], html: `
 <h4>Ventajas de la energía eólica</h4>
@@ -97,7 +97,7 @@ THEORY.EOL = {
 <li><b>Impacto sonoro</b>: el roce de las palas produce un ruido constante; la casa más cercana debe estar a <b>al menos 200 m (43 dB(A))</b>. En la tabla de decibelios la turbina eólica se sitúa en torno a <b>50 dB</b>, entre la caída de hojas y los ruidos domésticos (diap. 5).</li>
 <li>Posible zona de interés arqueológico; instalación en zonas remotas de difícil acceso.</li>
 <li>La <b>principal desventaja técnica</b>: la <b>no disponibilidad cuando se desee</b> (fuente <b>intermitente</b>) (diap. 4).</li></ul>
-<p>La diap. 6 compara la <b>intensidad de uso del suelo</b> (ha/TWh/año) frente a las <b>emisiones de GEI en el ciclo de vida</b> (t CO<sub>2</sub>-eq/TWh): la eólica está entre las de <b>menores emisiones</b> (≈ 10<sup>4</sup> t CO<sub>2</sub>-eq/TWh), pero si se cuenta el <b>espaciado</b> entre aerogeneradores su ocupación de suelo es de las mayores (≈ 10<sup>4</sup> ha/TWh/año), frente a solo ≈ 10<sup>2</sup> si se cuenta la huella física.</p>
+<p>La diap. 6 compara la <b>intensidad de uso del suelo</b> (ha/TWh/año) frente a las <b>emisiones de GEI en el ciclo de vida</b> (t $\\mathrm{CO_2}$-eq/TWh): la eólica está entre las de <b>menores emisiones</b> (≈ $10^4\\ \\text{t}$ $\\mathrm{CO_2}$-eq/TWh), pero si se cuenta el <b>espaciado</b> entre aerogeneradores su ocupación de suelo es de las mayores (≈ $10^4$ ha/TWh/año), frente a solo ≈ $10^2$ si se cuenta la huella física.</p>
 <h4>Potencia instalada en el mundo</h4>
 <ul><li>En <b>2025</b>: <b>1299 GW</b> (<b>1206,5 GW onshore</b> y <b>92,5 GW offshore</b>), de un <b>máximo teórico de 72 TW</b>. Los últimos aumentos se deben a China y EE. UU. (diap. 7).</li>
 <li>Nueva potencia anual: <b>164,6 GW en 2025</b> (155,3 onshore + 9,3 offshore). Desde 2019 el offshore es un porcentaje relevante (<b>≈ 10 %</b>) de lo instalado cada año (diap. 8).</li></ul>
@@ -115,7 +115,7 @@ THEORY.EOL = {
 ` },
     { id: "eol-principio", title: "4. Principio de funcionamiento: Betz, Cp y tipos de rotor", slides: ["EOL2", 12, 22], html: `
 <h4>Potencia del viento</h4>
-<p>El aerogenerador transforma la <b>energía cinética del viento en energía mecánica</b>. La potencia es el producto de la energía cinética por unidad de masa, el flujo másico que atraviesa el rotor y un coeficiente $C_p$ que corrige la energía residual que se lleva el aire de salida (V<sub>2</sub>) y el área cubierta (diap. 12):</p>
+<p>El aerogenerador transforma la <b>energía cinética del viento en energía mecánica</b>. La potencia es el producto de la energía cinética por unidad de masa, el flujo másico que atraviesa el rotor y un coeficiente $C_p$ que corrige la energía residual que se lleva el aire de salida ($V_2$) y el área cubierta (diap. 12):</p>
 <div class="formula">$$W=C_p\\left(\\tfrac12V_1^2\\right)\\left(\\rho V_1\\frac{\\pi D^2}{4}\\right)=\\frac12\\rho C_pV_1^3\\frac{\\pi D^2}{4}$$</div>
 <p>La máxima potencia utilizable aumenta <b>linealmente con la densidad</b>, con el <b>cubo de la velocidad</b> y con el <b>área barrida</b> (cuadrado del diámetro). Duplicar la velocidad de 8 a 16 m/s multiplica por 8 la potencia por m² (de ≈ 300 a ≈ 2500 W/m² en la gráfica de la diap. 20).</p>
 <h4>Límite de Betz</h4>
@@ -125,14 +125,14 @@ THEORY.EOL = {
 <p>Hay un compromiso: <b>al aumentar a</b> se frena más el aire (se extrae más energía cinética de cada kilo), pero <b>baja la velocidad de paso y el flujo másico</b>. Derivando, $dW/da=0\\Rightarrow a=1/3$:</p>
 <div class="formula">$$C_{p,max}=\\frac{16}{27}\\approx0{,}593$$</div>
 <h4>Aerodinámica de la pala</h4>
-<p>La pala ve la composición de la velocidad del viento V<sub>1</sub> y la velocidad de arrastre debida a la rotación, perpendicular a V<sub>1</sub>: $\\vec V=\\vec V_1+\\vec V_t=\\vec V_1-\\vec\\Omega r$ (diap. 15). En la <b>teoría del elemento de pala</b>, la velocidad relativa combina la incidente <b>V(1−a)</b> y la de rotación <b>rΩ<sub>r</sub>(1+a′)</b>; sobre el perfil actúan sustentación f<sub>L</sub> y arrastre f<sub>D</sub>, con el ángulo de ataque α y el de paso β (diap. 16).</p>
+<p>La pala ve la composición de la velocidad del viento $V_1$ y la velocidad de arrastre debida a la rotación, perpendicular a $V_1$: $\\vec V=\\vec V_1+\\vec V_t=\\vec V_1-\\vec\\Omega r$ (diap. 15). En la <b>teoría del elemento de pala</b>, la velocidad relativa combina la incidente <b>$V(1-a)$</b> y la de rotación <b>$r\\Omega_r(1+a')$</b>; sobre el perfil actúan sustentación $f_L$ y arrastre $f_D$, con el ángulo de ataque $\\alpha$ y el de paso $\\beta$ (diap. 16).</p>
 <h4>Coeficiente de potencia y velocidad específica</h4>
 <div class="formula">$$\\lambda=\\frac{\\Omega R}{U}$$</div>
-<ul><li><b>Velocidad específica λ</b> (TSR): velocidad de punta de pala dividida por la velocidad del viento.</li>
-<li>La turbina ideal (infinitas palas) sigue el <b>límite de Glauert</b>, que considera las pérdidas por velocidad tangencial y tiende al de Betz al crecer λ.</li>
-<li>La turbina real <b>ajusta su velocidad de rotación</b> a la del viento para trabajar con el <b>C<sub>p</sub> máximo</b> (diap. 17).</li></ul>
+<ul><li><b>Velocidad específica $\\lambda$</b> (TSR): velocidad de punta de pala dividida por la velocidad del viento.</li>
+<li>La turbina ideal (infinitas palas) sigue el <b>límite de Glauert</b>, que considera las pérdidas por velocidad tangencial y tiende al de Betz al crecer $\\lambda$.</li>
+<li>La turbina real <b>ajusta su velocidad de rotación</b> a la del viento para trabajar con el <b>$C_p$ máximo</b> (diap. 17).</li></ul>
 <h4>Tipos de aerogeneradores y número de palas</h4>
-<p>Dos familias: <b>eje vertical</b> (Savonius, Darrieus) y <b>eje horizontal</b> (tripala, bipala, monopala) (diap. 18). <b>Menos palas permiten mayor velocidad de giro</b>, y en los diseños actuales el <b>tripala</b> de eje horizontal consigue mayor C<sub>p</sub> que con 2 o 1 pala (diap. 19).</p>
+<p>Dos familias: <b>eje vertical</b> (Savonius, Darrieus) y <b>eje horizontal</b> (tripala, bipala, monopala) (diap. 18). <b>Menos palas permiten mayor velocidad de giro</b>, y en los diseños actuales el <b>tripala</b> de eje horizontal consigue mayor $C_p$ que con 2 o 1 pala (diap. 19).</p>
 <table class="tbl cmp"><thead><tr><th>Tabla 1.1</th><th>2 palas</th><th>3 palas</th></tr></thead><tbody>
 <tr><td>Ventaja 1</td><td>Menor coste del rotor (menor peso)</td><td>Mayor compensación de las fuerzas aerodinámicas</td></tr>
 <tr><td>Ventaja/inconv. 2</td><td>Más ruidoso (velocidad periférica mayor)</td><td>Mayor estabilidad mecánica (fuerzas giroscópicas equilibradas)</td></tr>
@@ -162,7 +162,7 @@ THEORY.EOL = {
 ` },
     { id: "eol-aerogen", title: "6. Descripción del aerogenerador", slides: ["EOL2", 28, 35], html: `
 <h4>Esquema y características típicas</h4>
-<p>Partes principales: <b>palas</b>, <b>góndola</b> y <b>torre</b>; giros de <b>orientación</b> (ángulo de guiñada, de la góndola) y de <b>pala</b> (θ, ángulo de paso) (diap. 28).</p>
+<p>Partes principales: <b>palas</b>, <b>góndola</b> y <b>torre</b>; giros de <b>orientación</b> (ángulo de guiñada, de la góndola) y de <b>pala</b> ($\\theta$, ángulo de paso) (diap. 28).</p>
 <table class="tbl"><thead><tr><th>Tabla 1.3 · ejemplo</th><th>Valor</th></tr></thead><tbody>
 <tr><td>Potencia nominal</td><td>4,5 MW</td></tr><tr><td>Número de palas</td><td>3</td></tr><tr><td>Diámetro del rotor</td><td>120 m</td></tr>
 <tr><td>Control</td><td>Inclinación de la pala y velocidad variable</td></tr>
@@ -255,11 +255,11 @@ THEORY.EOL = {
 ` }
   ],
   confusions: [
-    ["<b>Ley potencial</b> (n) vs <b>ley logarítmica</b> (z<sub>0</sub>)", "La potencial usa un exponente adimensional <b>n</b> (0,1 en el mar a 0,4 con edificios) y la altura de referencia; la logarítmica usa la <b>longitud de rugosidad z<sub>0</sub></b> en metros (0,0002 m en el mar a 1,6 m con rascacielos). En ambas, más rugosidad → menos velocidad cerca del suelo."],
-    ["Factor de forma <b>k</b> vs factor de escala <b>c</b> de Weibull", "<b>k</b> (adimensional, 1,3-3) da la forma: más k, curva más estrecha y picuda (viento más regular). <b>c</b> (m/s) da la escala: con k = 2, la media es 0,886·c. En la linealización, k es la pendiente y −k·ln c la ordenada."],
-    ["Densidad <b>f(v)</b> vs acumulada <b>F(v)</b>", "f(v) es la frecuencia normalizada (histograma); F(v₀) = P(v &lt; v₀) es la <b>curva de duración</b>. El ajuste de k y c se hace con la acumulada linealizada, no con la densidad."],
-    ["<b>Coeficiente de velocidad inducida a</b> vs <b>C<sub>p</sub></b>", "a es la fracción de velocidad que se pierde en el rotor (V = V₁(1−a), V₂ = V₁(1−2a)); C<sub>p</sub> es la fracción de potencia del viento que se extrae. El óptimo a = <b>1/3</b> da C<sub>p</sub> = <b>16/27 ≈ 0,593</b>. No confundir 1/3 con 0,593."],
-    ["<b>Límite de Betz</b> vs <b>límite de Glauert</b>", "Betz (16/27) es la cota absoluta con flujo axial. Glauert añade las pérdidas por velocidad tangencial (rotación de la estela): queda por debajo de Betz a λ bajos y tiende a él al crecer λ."],
+    ["<b>Ley potencial</b> (n) vs <b>ley logarítmica</b> ($z_0$)", "La potencial usa un exponente adimensional <b>n</b> (0,1 en el mar a 0,4 con edificios) y la altura de referencia; la logarítmica usa la <b>longitud de rugosidad $z_0$</b> en metros (0,0002 m en el mar a 1,6 m con rascacielos). En ambas, más rugosidad → menos velocidad cerca del suelo."],
+    ["Factor de forma <b>k</b> vs factor de escala <b>c</b> de Weibull", "<b>k</b> (adimensional, 1,3-3) da la forma: más k, curva más estrecha y picuda (viento más regular). <b>c</b> (m/s) da la escala: con $k=2$, la media es $0{,}886\\cdot c$. En la linealización, k es la pendiente y $-k\\cdot\\ln c$ la ordenada."],
+    ["Densidad <b>f(v)</b> vs acumulada <b>F(v)</b>", "f(v) es la frecuencia normalizada (histograma); $F(v_0)=P(v\\lt v_0)$ es la <b>curva de duración</b>. El ajuste de k y c se hace con la acumulada linealizada, no con la densidad."],
+    ["<b>Coeficiente de velocidad inducida a</b> vs <b>$C_p$</b>", "a es la fracción de velocidad que se pierde en el rotor ($V=V_1(1-a)$, $V_2=V_1(1-2a)$); $C_p$ es la fracción de potencia del viento que se extrae. El óptimo $a$ = <b>1/3</b> da $C_p$ = <b>16/27 ≈ 0,593</b>. No confundir 1/3 con 0,593."],
+    ["<b>Límite de Betz</b> vs <b>límite de Glauert</b>", "Betz (16/27) es la cota absoluta con flujo axial. Glauert añade las pérdidas por velocidad tangencial (rotación de la estela): queda por debajo de Betz a $\\lambda$ bajos y tiende a él al crecer $\\lambda$."],
     ["<b>Velocidad nominal</b> vs <b>velocidad de corte</b>", "En la nominal se alcanza la potencia nominal (≈ 12 m/s en la Tabla 1.3) y a partir de ahí se limita; en la de corte (≈ 25 m/s) la máquina se para y desconecta. La de arranque (≈ 4 m/s) es el umbral inferior."],
     ["<b>Potencia instalada</b> vs <b>energía producida</b> en España", "En potencia (2025) la eólica es <b>segunda</b> (33,3 GW) tras la fotovoltaica (41,7 GW); en energía es <b>primera</b> (21,6 %) si no se cuenta el autoconsumo. Con autoconsumo, la FV la supera también en energía."],
     ["Generador <b>síncrono</b> vs <b>asíncrono</b>", "Síncrono: más rendimiento, vierte reactiva, autónomo, pero control y conexión complejos. Asíncrono: barato, robusto, control sencillo, pero necesita estar conectado a la red y condensadores (consume reactiva)."],
@@ -581,18 +581,18 @@ L("EOL", "eol-futuro", "Producción en España", 3, "Según los apuntes, ¿en qu
 C("EOL", "eol-recurso", "Escalas del viento: tamaño y altura", "Macro ≈ 1000 km, hasta 12-15 km (alisios, polares). Meso 10-500 km, 1-1,5 km (brisas, valles). Micro: viento local (obstáculos, colinas).");
 C("EOL", "eol-recurso", "Anabático vs catabático", "<b>Anabático</b> = brisa de valle, diurna (sube). <b>Catabático</b> = brisa de montaña, nocturna (baja).");
 C("EOL", "eol-recurso", "Exponente n de la ley potencial", "Mar/playa 0,1-0,13 · rural 0,13-0,2 · bosque 0,2-0,27 · edificios 0,27-0,4.");
-C("EOL", "eol-recurso", "Ley logarítmica del perfil", "$v(h)=v_{ref}\\ln(h/z_0)/\\ln(h_{ref}/z_0)$; z<sub>0</sub> de 0,0002 m (mar) a 1,6 m (rascacielos).");
-C("EOL", "eol-estad", "Weibull: densidad y acumulada", "$f=\\frac{k}{c}(v/c)^{k-1}e^{-(v/c)^k}$; $F(v_0)=1-e^{-(v_0/c)^k}$. k = 1,3-3.");
-C("EOL", "eol-estad", "¿Cómo se obtienen k y c?", "Linealizando la acumulada: $\\ln(-\\ln(1-F))=k\\ln v-k\\ln c$ → pendiente k, ordenada −k·ln c.");
-C("EOL", "eol-estad", "Velocidad media con k = 2", "$v_{ave}=\\frac{\\sqrt\\pi}{2}c=0{,}886\\,c$.");
+C("EOL", "eol-recurso", "Ley logarítmica del perfil", "$v(h)=v_{ref}\\ln(h/z_0)/\\ln(h_{ref}/z_0)$; $z_0$ de 0,0002 m (mar) a 1,6 m (rascacielos).");
+C("EOL", "eol-estad", "Weibull: densidad y acumulada", "$f=\\frac{k}{c}(v/c)^{k-1}e^{-(v/c)^k}$; $F(v_0)=1-e^{-(v_0/c)^k}$. $k=1{,}3\\text{–}3$.");
+C("EOL", "eol-estad", "¿Cómo se obtienen k y c?", "Linealizando la acumulada: $\\ln(-\\ln(1-F))=k\\ln v-k\\ln c$ → pendiente k, ordenada $-k\\cdot\\ln c$.");
+C("EOL", "eol-estad", "Velocidad media con $k=2$", "$v_{ave}=\\frac{\\sqrt\\pi}{2}c=0{,}886\\,c$.");
 C("EOL", "eol-ventajas", "Potencia eólica mundial 2025", "<b>1299 GW</b>: 1206,5 onshore + 92,5 offshore (máximo teórico 72 TW). Nueva en 2025: 164,6 GW.");
 C("EOL", "eol-ventajas", "España 2025: potencia instalada", "Eólica <b>33,3 GW</b> (2.ª) tras la fotovoltaica <b>41,7 GW</b> (1.ª).");
 C("EOL", "eol-ventajas", "Distancia mínima a viviendas por ruido", "Al menos <b>200 m</b> (43 dB(A)).");
-C("EOL", "eol-principio", "Potencia extraída del viento", "$W=\\frac12\\rho C_pV^3\\pi D^2/4$: lineal en ρ, cúbica en V, cuadrática en D.");
-C("EOL", "eol-principio", "Límite de Betz", "Óptimo con a = 1/3 → $C_{p,max}=16/27\\approx0{,}593$. V = V₁(1−a), V₂ = V₁(1−2a).");
-C("EOL", "eol-principio", "Velocidad específica λ", "λ = ΩR/U: velocidad de punta de pala / velocidad del viento. Tripala: C<sub>p</sub> máx ≈ 0,49 a λ ≈ 7.");
+C("EOL", "eol-principio", "Potencia extraída del viento", "$W=\\frac12\\rho C_pV^3\\pi D^2/4$: lineal en $\\rho$, cúbica en V, cuadrática en D.");
+C("EOL", "eol-principio", "Límite de Betz", "Óptimo con $a=1/3$ → $C_{p,max}=16/27\\approx0{,}593$. $V=V_1(1-a)$, $V_2=V_1(1-2a)$.");
+C("EOL", "eol-principio", "Velocidad específica $\\lambda$", "$\\lambda=\\Omega R/U$: velocidad de punta de pala / velocidad del viento. Tripala: $C_p$ máx ≈ 0,49 a $\\lambda\\approx7$.");
 C("EOL", "eol-curva", "Tres velocidades de la curva de potencia", "Arranque (≈ 4 m/s), nominal (≈ 12 m/s) y corte/desconexión (≈ 25 m/s) en la máquina de 4,5 MW.");
-C("EOL", "eol-curva", "Factor de carga del ejemplo de clase", "3000 kW y 10⁷ kWh/año → 10⁷ / (3000 · 8760) ≈ <b>38 %</b>.");
+C("EOL", "eol-curva", "Factor de carga del ejemplo de clase", "3000 kW y $10^7\\ \\text{kWh/año}$ → $10^7/(3000\\cdot8760)$ ≈ <b>38 %</b>.");
 C("EOL", "eol-aerogen", "Síncrono vs asíncrono (en una línea)", "Síncrono: rendimiento, reactiva, autónomo / control complejo. Asíncrono: barato, robusto, sencillo / necesita red y condensadores.");
 C("EOL", "eol-offshore", "Profundidad máxima para cimentar", "≈ <b>50 m</b>. En España se superan los 60 m cerca de costa → flotante (PLOCAN, BIMEP).");
 C("EOL", "eol-costes", "CAPEX 2010: tierra vs mar", "Onshore 992-1307 k€/MW; offshore ≈ 2845 k€/MW (1,8 M€/MW a 2 km; 3,9 M€/MW a 100 km).");
@@ -619,10 +619,10 @@ DRILLS.push({ id: "eol-c-barreras", type: "classify", tema: "EOL", sec: "eol-cos
   ["Migraciones de aves", 3], ["Rutas marítimas y zonas de pesca", 3] ] });
 
 /* ===================== MNEMOTECNIA ===================== */
-MNEMO["eol-recurso"] = ["Macro «mil y doce»: ≈ 1000 km y hasta 12-15 km de altura; meso «de 10 a 500», hasta 1,5 km.", "<b>Ana</b>bático <b>a</b>sciende (de día); <b>cata</b>bático <b>cae</b> (de noche).", "n «0,1 – 0,4»: del mar a la ciudad; z<sub>0</sub> «de 2 diezmilésimas a 1,6 m»."];
-MNEMO["eol-estad"] = ["Weibull «k da la forma, c da la escala»: k entre 1,3 y 3.", "Con k = 2, «la media es el 89 % de c» (0,886·c).", "Doble logaritmo, línea recta: pendiente = k; ordenada = −k·ln c."];
+MNEMO["eol-recurso"] = ["Macro «mil y doce»: ≈ 1000 km y hasta 12-15 km de altura; meso «de 10 a 500», hasta 1,5 km.", "<b>Ana</b>bático <b>a</b>sciende (de día); <b>cata</b>bático <b>cae</b> (de noche).", "n «0,1 – 0,4»: del mar a la ciudad; $z_0$ «de 2 diezmilésimas a 1,6 m»."];
+MNEMO["eol-estad"] = ["Weibull «k da la forma, c da la escala»: k entre 1,3 y 3.", "Con $k=2$, «la media es el 89 % de c» ($0{,}886\\cdot c$).", "Doble logaritmo, línea recta: pendiente = $k$; ordenada = $-k\\cdot\\ln c$."];
 MNEMO["eol-ventajas"] = ["«Seis meses y de 600 kW a 200 MW»: rapidez y versatilidad de la eólica.", "«200 metros, 43 decibelios»: la casa más cercana.", "2025: «1299 = 1206,5 + 92,5»; España «33,3 eólica frente a 41,7 FV»."];
-MNEMO["eol-principio"] = ["«Un tercio frena, dieciséis veintisieteavos gana»: a = 1/3 → C<sub>p</sub> = 16/27 ≈ 0,59.", "ρ·V³·D²: «densidad una vez, velocidad tres, diámetro dos».", "Menos palas, más rápido giran: Savonius y multipala a λ ≈ 1; tripala a λ ≈ 7; monopala a λ ≈ 15."];
+MNEMO["eol-principio"] = ["«Un tercio frena, dieciséis veintisieteavos gana»: $a=1/3$ → $C_p=16/27\\approx0{,}59$.", "$\\rho\\cdot V^3\\cdot D^2$: «densidad una vez, velocidad tres, diámetro dos».", "Menos palas, más rápido giran: Savonius y multipala a $\\lambda\\approx1$; tripala a $\\lambda\\approx7$; monopala a $\\lambda\\approx15$."];
 MNEMO["eol-curva"] = ["«4-12-25»: arranque, nominal y corte de la máquina de 4,5 MW.", "Factor de carga = lo que produce / (potencia nominal · 8760 h).", "Estela «5 y 7»: 5 diámetros en la fila, 7 entre filas."];
 MNEMO["eol-aerogen"] = ["Tabla 1.3 «120-58-18»: diámetro, longitud de pala y toneladas de pala; «9-15 rpm y 100 a 1».", "El síncrono es «independiente» (autónomo, da reactiva); el asíncrono «necesita» (red y condensadores)."];
 MNEMO["eol-offshore"] = ["«50 se cimenta, 60 en España»: por eso aquí toca flotar (PLOCAN en Canarias, BIMEP en el País Vasco).", "Flotantes «TSS»: TLP, Semisumergible, Spar. Fijas «MGJ»: Monopilote, Gravedad, Jacket."];

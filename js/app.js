@@ -314,7 +314,7 @@ function viewGlossary(tab) {
     body = TOPICS.filter(t => tOk(t.id)).map(t => { const ds = list.filter(d => d.tema === t.id), ts = tbs.filter(d => d.tema === t.id); if (!ds.length && !ts.length) return "";
       return `<section class="card gl-sec" style="--c:${t.color}"><h3>Tema ${t.num} · ${esc(t.short)}</h3>
       ${ds.map(d => `<div class="conf"><div>${d.a}</div><div>${d.b}</div></div>`).join("")}
-      ${ts.map(d => `<div class="gl-cmp"><div class="card-h"><b>${esc(d.title)}</b><a class="small no-print" href="#/ejercicio/${d.id}">Ponerte a prueba</a></div><div class="cmp-grid" style="--n:${d.cats.length}">${d.cats.map((c, ci) => `<div class="cmp-col"><div class="cmp-h">${esc(c)}</div><ul>${d.items.filter(it => it[1] === ci).map(it => `<li>${esc(it[0])}</li>`).join("")}</ul></div>`).join("")}</div></div>`).join("")}</section>`; }).join("") || `<div class="card empty">No hay diferencias con «${esc(GL.q)}».</div>`;
+      ${ts.map(d => `<div class="gl-cmp"><div class="card-h"><b>${esc(d.title)}</b><a class="small no-print" href="#/ejercicio/${d.id}">Ponerte a prueba</a></div><div class="cmp-grid" style="--n:${d.cats.length}">${d.cats.map((c, ci) => `<div class="cmp-col"><div class="cmp-h">${esc(c)}</div><ul>${d.items.filter(it => it[1] === ci).map(it => `<li>${escF(it[0])}</li>`).join("")}</ul></div>`).join("")}</div></div>`).join("")}</section>`; }).join("") || `<div class="card empty">No hay diferencias con «${esc(GL.q)}».</div>`;
   }
   app.innerHTML = `<h1>Aprendizaje</h1>${learnTabs("definiciones")}
   <div class="card gl-bar no-print">
@@ -640,9 +640,9 @@ function viewTopic(tid, tab) {
     <div class="gallery">${th.sections.map(sct => { const ds = DIAGRAMS.filter(d => d.sec === sct.id); return ds.length ? `<h3 class="gal-h">${esc(sct.title)}</h3>${ds.map(figHtml).join("")}` : ""; }).join("")}</div>
     <div class="section-title"><h2>Cuadros comparativos</h2></div>
     ${DRILLS.filter(d => d.tema === tid && d.type === "classify").map(d => `<div class="card mt"><div class="card-h"><h3>${esc(d.title)}</h3><a class="small" href="#/ejercicio/${d.id}">Ponerte a prueba</a></div>
-      <div class="cmp-grid" style="--n:${d.cats.length}">${d.cats.map((c, ci) => `<div class="cmp-col"><div class="cmp-h">${esc(c)}</div><ul>${d.items.filter(it => it[1] === ci).map(it => `<li>${esc(it[0])}</li>`).join("")}</ul></div>`).join("")}</div></div>`).join("")}
+      <div class="cmp-grid" style="--n:${d.cats.length}">${d.cats.map((c, ci) => `<div class="cmp-col"><div class="cmp-h">${esc(c)}</div><ul>${d.items.filter(it => it[1] === ci).map(it => `<li>${escF(it[0])}</li>`).join("")}</ul></div>`).join("")}</div></div>`).join("")}
     ${DRILLS.filter(d => d.tema === tid && d.type === "match").map(d => `<div class="card mt"><div class="card-h"><h3>${esc(d.title)}</h3><a class="small" href="#/ejercicio/${d.id}">Ponerte a prueba</a></div>
-      <table class="tbl" style="display:table"><tbody>${d.pairs.map(pr => `<tr><td><b>${esc(pr[0])}</b></td><td>${esc(pr[1])}</td></tr>`).join("")}</tbody></table></div>`).join("")}
+      <table class="tbl" style="display:table"><tbody>${d.pairs.map(pr => `<tr><td><b>${escF(pr[0])}</b></td><td>${escF(pr[1])}</td></tr>`).join("")}</tbody></table></div>`).join("")}
     <div class="card mt"><div class="card-h"><h3>Trucos para recordar</h3></div>${ls.map(l => MNEMO[l.id] ? `<div class="mn-sec"><b>${esc(l.title.replace(/^[\d.]+\s*/, ""))}</b>${mnemoBox(MNEMO[l.id], true)}</div>` : "").join("")}</div>`;
   } else if (tab === "resumen") {
     body = topicSummaryHtml(t) + `<div class="row mt"><a class="btn soft" href="#/temario/${t.id}">📖 Leer el temario del tema seguido</a><a class="btn soft" href="#/dominio/tema:${t.id}">Ver qué no domino</a></div>`;
@@ -781,14 +781,14 @@ function runClassify(d, head) {
     app.innerHTML = `${head}<div class="card center-card">${donut(sc, "aciertos", "", sc >= 80 ? "#0f8a5f" : "#2563eb", 130)}<h2>${ok} de ${total}</h2>
     <div class="row center"><button class="btn primary big" id="d-again">Repetir</button><a class="btn ghost" href="#/diferenciar">Otros ejercicios</a></div></div>
     <div class="card mt"><div class="card-h"><h3>Tabla comparativa</h3><span class="small muted">✗ = la que fallaste</span></div>
-    <div class="cmp-grid" style="--n:${d.cats.length}">${d.cats.map((c, ci) => `<div class="cmp-col"><div class="cmp-h">${esc(c)}</div><ul>${d.items.map((it, k) => it[1] === ci ? `<li class="${R.ans[k] && !R.ans[k].ok ? "miss" : ""}">${esc(it[0])}${R.ans[k] && !R.ans[k].ok ? " ✗" : ""}</li>` : "").join("")}</ul></div>`).join("")}</div>
+    <div class="cmp-grid" style="--n:${d.cats.length}">${d.cats.map((c, ci) => `<div class="cmp-col"><div class="cmp-h">${esc(c)}</div><ul>${d.items.map((it, k) => it[1] === ci ? `<li class="${R.ans[k] && !R.ans[k].ok ? "miss" : ""}">${escF(it[0])}${R.ans[k] && !R.ans[k].ok ? " ✗" : ""}</li>` : "").join("")}</ul></div>`).join("")}</div>
     ${d.general ? `<p class="tiny muted mb0">La clasificación de acciones procede de la normativa (tema 4, sin apuntes adjuntos): conocimiento general.</p>` : ""}</div>`;
     $("#d-again").onclick = () => { DR.fresh = true; viewDrill(d.id); };
     return;
   }
   const k = R.order[R.i], it = d.items[k], a = R.ans[k];
   app.innerHTML = `${head}<div class="quiz-head"><a class="small muted" href="#/diferenciar">✕ Salir</a><div class="bar"><i style="width:${pct(R.i + (a ? 1 : 0), total)}%"></i></div><span class="small muted">${R.i + 1}/${total}</span></div>
-  <div class="qcard cls-card"><div class="eyebrow">¿A qué corresponde?</div><div class="cls-stmt">${esc(it[0])}</div>
+  <div class="qcard cls-card"><div class="eyebrow">¿A qué corresponde?</div><div class="cls-stmt">${escF(it[0])}</div>
   <div class="cls-cats" style="--n:${d.cats.length}">${d.cats.map((c, ci) => `<button class="cls-btn ${a ? (ci === it[1] ? "correct" : ci === a.pick ? "wrong" : "dim") : ""}" data-c="${ci}" ${a ? "disabled" : ""}>${esc(c)}</button>`).join("")}</div>
   ${a ? `<div class="feedback ${a.ok ? "ok" : "ko"}">${a.ok ? "¡Correcto!" : "Es: " + esc(d.cats[it[1]])}</div>` : ""}</div>
   ${a ? `<div class="lesson-nav"><span></span><button class="btn primary big" id="d-next">Siguiente ${ic("arrow")}</button></div>` : ""}`;
@@ -805,15 +805,15 @@ function runMatch(d, head) {
     if (!R.saved) { finishDrill(d, sc); R.saved = true; }
     app.innerHTML = `${head}<div class="card center-card">${donut(sc, "precisión", "", sc >= 80 ? "#0f8a5f" : "#2563eb", 130)}<h2>${R.err ? R.err + " error" + (R.err > 1 ? "es" : "") : "¡Sin errores!"}</h2>
     <div class="row center"><button class="btn primary big" id="d-again">Repetir</button><a class="btn ghost" href="#/diferenciar">Otros ejercicios</a></div></div>
-    <div class="card mt"><div class="card-h"><h3>Resumen</h3></div><table class="tbl" style="display:table"><tbody>${d.pairs.map(p => `<tr><td><b>${esc(p[0])}</b></td><td>${esc(p[1])}</td></tr>`).join("")}</tbody></table></div>`;
+    <div class="card mt"><div class="card-h"><h3>Resumen</h3></div><table class="tbl" style="display:table"><tbody>${d.pairs.map(p => `<tr><td><b>${escF(p[0])}</b></td><td>${escF(p[1])}</td></tr>`).join("")}</tbody></table></div>`;
     $("#d-again").onclick = () => { DR.fresh = true; viewDrill(d.id); };
     return;
   }
   app.innerHTML = `${head}<p class="muted small">Toca un término de la izquierda y después su pareja de la derecha.</p>
   <div class="quiz-head"><a class="small muted" href="#/diferenciar">✕ Salir</a><div class="bar"><i style="width:${pct(nDone, n)}%"></i></div><span class="small muted">${nDone}/${n} · ${R.err} errores</span></div>
   <div class="match">
-    <div class="m-col">${R.left.map(k => `<button class="m-item ${R.done[k] ? "ok" : R.sel === k ? "sel" : ""}" data-l="${k}" ${R.done[k] ? "disabled" : ""}>${esc(d.pairs[k][0])}</button>`).join("")}</div>
-    <div class="m-col">${R.right.map(k => `<button class="m-item r ${R.done[k] ? "ok" : R.bad === k ? "bad" : ""}" data-r="${k}" ${R.done[k] ? "disabled" : ""}>${esc(d.pairs[k][1])}</button>`).join("")}</div>
+    <div class="m-col">${R.left.map(k => `<button class="m-item ${R.done[k] ? "ok" : R.sel === k ? "sel" : ""}" data-l="${k}" ${R.done[k] ? "disabled" : ""}>${escF(d.pairs[k][0])}</button>`).join("")}</div>
+    <div class="m-col">${R.right.map(k => `<button class="m-item r ${R.done[k] ? "ok" : R.bad === k ? "bad" : ""}" data-r="${k}" ${R.done[k] ? "disabled" : ""}>${escF(d.pairs[k][1])}</button>`).join("")}</div>
   </div>`;
   $$("[data-l]").forEach(b => b.onclick = () => { R.sel = +b.dataset.l; R.bad = null; runMatch(d, head); });
   $$("[data-r]").forEach(b => b.onclick = () => {

@@ -17,9 +17,9 @@ THEORY.GEN = {
 <table class="tbl cmp"><tbody>
 <tr><td>Intensidad energética</td><td>Energía consumida / PIB. Mide la eficiencia energética de una economía. En España ha bajado en la última década.</td></tr>
 <tr><td>Consumo per cápita</td><td>Energía / población.</td></tr>
-<tr><td>Intensidad de carbono</td><td>Emisiones de CO<sub>2</sub> / energía consumida.</td></tr></tbody></table>
+<tr><td>Intensidad de carbono</td><td>Emisiones de $\\mathrm{CO_2}$ / energía consumida.</td></tr></tbody></table>
 <h4>Órdenes de magnitud</h4>
-<p>Potencia solar interceptada por la Tierra: ≈ 1361 W/m² × π R<sub>T</sub>² ≈ <b>1,7·10<sup>17</sup> W ≈ 175 000 TW</b>. Potencia media consumida por la humanidad: ≈ 18-19 TW, del orden de <b>2 kW por persona</b>.</p>
+<p>Potencia solar interceptada por la Tierra: ≈ 1361 W/m² × $\\pi R_T^2$ ≈ <b>$1{,}7\\cdot10^{17}\\ \\text{W}$ ≈ 175 000 TW</b>. Potencia media consumida por la humanidad: ≈ 18-19 TW, del orden de <b>2 kW por persona</b>.</p>
 <h4>Recursos y reservas</h4>
 <p>Los <b>recursos</b> son todo lo que existe; las <b>reservas</b>, la parte que se puede explotar de forma rentable con la tecnología y los precios actuales. Por eso las reservas cambian con <b>nuevos descubrimientos</b>, <b>nuevas tecnologías</b> y el <b>precio de mercado</b>. Tienes los datos de reservas de petróleo, gas y carbón en el tema 5.</p>` },
     { id: "gen-sistema", title: "2. Sistema eléctrico español", html: `

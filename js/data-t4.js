@@ -17,14 +17,14 @@ THEORY.T4 = {
     "<b>ELS</b>: comportamiento adecuado ante combinaciones <b>frecuentes</b>; no afectan a la integridad estructural. El CTE contempla <b>deformaciones</b> (flechas, asientos, desplomes), <b>vibraciones</b> y <b>daños o deterioro</b>. Ejemplo: Millennium Bridge, cerrado dos días después de inaugurarse.",
     "<b>ELU</b>: seguridad de usuarios y de personas en espacios públicos cercanos. El CTE contempla la <b>pérdida de equilibrio</b> como cuerpo rígido, el <b>fallo</b> por deformación excesiva, mecanismo o rotura (incluidos apoyos, cimentación y uniones) y la <b>inestabilidad</b> (también por corrosión o fatiga).",
     "Fallo <b>dúctil</b> (gran deformación, capacidad de aviso) frente a <b>frágil</b> (poca o nula; las normas insisten en evitarlo). Fallo <b>parcial</b> frente a <b>global</b>: para impedir la propagación hace falta <b>redundancia</b>. Ronan Point (1968) obligó a dar <b>continuidad a la armadura de forjados adyacentes</b>.",
-    "Comprobaciones <b>deterministas</b>, <b>probabilistas</b> (dan P<sub>f</sub>) y <b>semi-probabilistas</b> (valores nominales y coeficientes parciales). Los probabilistas sirven para <b>calibrar</b> los coeficientes de los semi-probabilistas.",
+    "Comprobaciones <b>deterministas</b>, <b>probabilistas</b> (dan $P_f$) y <b>semi-probabilistas</b> (valores nominales y coeficientes parciales). Los probabilistas sirven para <b>calibrar</b> los coeficientes de los semi-probabilistas.",
     "<b>Tensión admisible</b>: $\\sigma\\le\\sigma_y/1{,}5$ (estado de carga I) o $\\sigma_y/1{,}33$ (estado II, con viento, térmicos, puentes grúa y sismo). <b>Estados límite</b>: $S(\\gamma_S F_k)\\le R(f_k/\\gamma_R)$.",
-    "Fiabilidad: <b>$R=1-P_f$</b> durante un periodo de referencia. Niveles 1 (característicos + factores parciales), 2 (distribuciones → P<sub>f</sub>) y 3 (distribuciones conjuntas y superficies de fallo exactas → P<sub>f</sub>).",
-    "Caso fundamental: $P_f=\\int F_R(x)f_S(x)\\,dx$. Con R y S normales e independientes, $M=R-S$, <b>$\\beta=\\mu_M/\\sigma_M$</b> (Cornell) y $P_f=\\Phi(-\\beta)$. Cornell depende de cómo se escribe la superficie de fallo; <b>Hasofer-Lind</b> no: β es la distancia mínima al origen en variables normalizadas.",
-    "β ↔ P<sub>f</sub>: 1,3 → 10⁻¹, 2,3 → 10⁻², 3,1 → 10⁻³, 3,7 → 10⁻⁴, 4,3 → 10⁻⁵, 4,8 → 10⁻⁶, 5,2 → 10⁻⁷. El CTE pide β de 0 a 4,3 según consecuencias y coste, <b>referidos a todo el periodo de servicio</b>. Vida útil nominal: 50 años en edificación y 100 en monumentales y puentes.",
+    "Fiabilidad: <b>$R=1-P_f$</b> durante un periodo de referencia. Niveles 1 (característicos + factores parciales), 2 (distribuciones → $P_f$) y 3 (distribuciones conjuntas y superficies de fallo exactas → $P_f$).",
+    "Caso fundamental: $P_f=\\int F_R(x)f_S(x)\\,dx$. Con R y S normales e independientes, $M=R-S$, <b>$\\beta=\\mu_M/\\sigma_M$</b> (Cornell) y $P_f=\\Phi(-\\beta)$. Cornell depende de cómo se escribe la superficie de fallo; <b>Hasofer-Lind</b> no: $\\beta$ es la distancia mínima al origen en variables normalizadas.",
+    "$\\beta$ ↔ $P_f$: 1,3 → $10^{-1}$, 2,3 → $10^{-2}$, 3,1 → $10^{-3}$, 3,7 → $10^{-4}$, 4,3 → $10^{-5}$, 4,8 → $10^{-6}$, 5,2 → $10^{-7}$. El CTE pide $\\beta$ de 0 a 4,3 según consecuencias y coste, <b>referidos a todo el periodo de servicio</b>. Vida útil nominal: 50 años en edificación y 100 en monumentales y puentes.",
     "Factores parciales de acciones (resistencia): peso propio <b>1,35/0,80</b>, empuje <b>1,35/0,70</b>, agua <b>1,20/0,90</b>, variables <b>1,50/0</b>. Estabilidad: <b>1,10/0,90</b>, 1,35/0,80, 1,05/0,95 y 1,50/0. Resistencia: $\\gamma_{M0}=\\gamma_{M1}=1{,}05$, $\\gamma_{M2}=1{,}25$; $\\gamma_c=1{,}5/1{,}3$ y $\\gamma_s=1{,}15/1{,}0$.",
     "Acciones: <b>permanentes</b> (G), <b>variables</b> (Q) y <b>accidentales</b> (A); fijas o libres; directas o indirectas. Valor <b>característico</b> $F_k$ → <b>representativo</b> $\\psi\\,F_k$ → <b>de cálculo</b> $\\gamma_f\\,F_{rep}$.",
-    "Combinaciones: ELU fundamental $\\sum\\gamma_G G_k+\\gamma_{Q,1}Q_{k,1}+\\sum\\gamma_{Q,i}\\psi_{0,i}Q_{k,i}$; accidental (ψ<sub>1</sub> en la principal, ψ<sub>2</sub> en el resto); sismo (ψ<sub>2</sub> en todas). ELS característica (ψ<sub>0</sub>), frecuente (ψ<sub>1</sub>/ψ<sub>2</sub>) y casi permanente (ψ<sub>2</sub>).",
+    "Combinaciones: ELU fundamental $\\sum\\gamma_G G_k+\\gamma_{Q,1}Q_{k,1}+\\sum\\gamma_{Q,i}\\psi_{0,i}Q_{k,i}$; accidental ($\\psi_1$ en la principal, $\\psi_2$ en el resto); sismo ($\\psi_2$ en todas). ELS característica ($\\psi_0$), frecuente ($\\psi_1/\\psi_2$) y casi permanente ($\\psi_2$).",
     "ELU: estabilidad <b>$E_{d,dst}\\le E_{d,stb}$</b> y resistencia <b>$E_d\\le R_d$</b>. Cada comprobación tiene dos fases: <b>análisis</b> (esfuerzos y desplazamientos) y <b>comprobación</b> (capacidades frente a solicitaciones). En ELS se suelen usar modelos <b>elásticos y lineales</b>."
   ],
   sections: [
@@ -38,7 +38,7 @@ THEORY.T4 = {
 <li>Por tanto, existen <b>múltiples diseños o soluciones aceptables</b> desde el punto de vista normativo: la norma no da una solución única.</li>
 </ul>
 <h4>Hipótesis de carga y coste</h4>
-<p>Las <b>hipótesis de carga</b> tienen un impacto importante en el <b>precio final</b> de la obra. Aunque no debería ser así, en algunos países se ajustan a la baja, lo que <b>reduce el margen de seguridad</b> frente a las acciones sísmicas para abaratar la obra. El ejemplo de los apuntes es <b>Rumanía</b>, con un periodo de retorno del sismo último de <b>T = 225 años</b> (diap. 3).</p>
+<p>Las <b>hipótesis de carga</b> tienen un impacto importante en el <b>precio final</b> de la obra. Aunque no debería ser así, en algunos países se ajustan a la baja, lo que <b>reduce el margen de seguridad</b> frente a las acciones sísmicas para abaratar la obra. El ejemplo de los apuntes es <b>Rumanía</b>, con un periodo de retorno del sismo último de <b>$T=225$ años</b> (diap. 3).</p>
 <h4>Palabras clave y principios generales</h4>
 <p>En el proyecto estructural conviene conocer el significado de estos conceptos (diap. 4); los apuntes remiten a los documentos del módulo en Moodle:</p>
 <table class="tbl"><thead><tr><th>Concepto</th><th>Idea básica</th></tr></thead><tbody>
@@ -140,7 +140,7 @@ THEORY.T4 = {
 </tbody></table>
 <p>Se suelen usar <b>métodos probabilistas para calibrar los coeficientes parciales</b> de los métodos semi-probabilistas.</p>
 <h4>Método clásico o de la tensión admisible</h4>
-<p>Es el primero en la evolución de los conceptos de seguridad (diap. 15). Distingue <b>estados de carga</b>, cada uno con su tensión admisible, siendo σ<sub>y</sub> la tensión de fluencia:</p>
+<p>Es el primero en la evolución de los conceptos de seguridad (diap. 15). Distingue <b>estados de carga</b>, cada uno con su tensión admisible, siendo $\\sigma_y$ la tensión de fluencia:</p>
 <table class="tbl"><thead><tr><th>Estado de carga</th><th>Acciones incluidas</th><th>Tensión admisible</th></tr></thead><tbody>
 <tr><td><b>I</b></td><td>Cargas permanentes, sobrecargas de explotación y de nieve, efectos de asientos o movimientos de apoyos, y sobrecargas de ejecución</td><td>$\\sigma\\le\\sigma_{adm}=\\sigma_y/1{,}5$</td></tr>
 <tr><td><b>II</b></td><td>Las del estado I más viento, efectos térmicos, frenado y empuje lateral de los puentes grúa, y efectos sísmicos</td><td>$\\sigma\\le\\sigma_{adm}=\\sigma_y/1{,}33$</td></tr>
@@ -149,10 +149,10 @@ THEORY.T4 = {
 <h4>Método de los estados límite</h4>
 <p>Se definen <b>estados límite</b>, las <b>situaciones a comprobar</b> y <b>factores parciales de seguridad</b> para <b>mayorar las cargas</b> y <b>minorar las resistencias</b> (diap. 15):</p>
 <div class="formula">$$S(\\gamma_{Si}\\,F_{ki})\\le R\\!\\left(\\frac{f_{kj}}{\\gamma_{Rj}}\\right)$$</div>
-<p>F<sub>ki</sub> son los valores característicos de las acciones y f<sub>kj</sub> los de las resistencias. Es un método semi-probabilista; el CTE lo llama <b>probabilista implícito</b> (diap. 24).</p>
+<p>$F_{ki}$ son los valores característicos de las acciones y $f_{kj}$ los de las resistencias. Es un método semi-probabilista; el CTE lo llama <b>probabilista implícito</b> (diap. 24).</p>
 <table class="tbl cmp"><thead><tr><th></th><th>Tensión admisible</th><th>Estados límite</th></tr></thead><tbody>
-<tr><td>Dónde está la seguridad</td><td>En un único divisor de σ<sub>y</sub> por estado de carga</td><td>En coeficientes parciales sobre acciones (γ<sub>S</sub>) y resistencias (γ<sub>R</sub>)</td></tr>
-<tr><td>Qué se compara</td><td>Tensión σ con σ<sub>adm</sub></td><td>Efecto de las acciones de cálculo con la resistencia de cálculo</td></tr>
+<tr><td>Dónde está la seguridad</td><td>En un único divisor de $\\sigma_y$ por estado de carga</td><td>En coeficientes parciales sobre acciones ($\\gamma_S$) y resistencias ($\\gamma_R$)</td></tr>
+<tr><td>Qué se compara</td><td>Tensión $\\sigma$ con $\\sigma_{adm}$</td><td>Efecto de las acciones de cálculo con la resistencia de cálculo</td></tr>
 <tr><td>Situaciones</td><td>Estados de carga I y II</td><td>Estados límite (ELU, ELS) y situaciones de proyecto</td></tr>
 </tbody></table>` },
 
@@ -161,14 +161,14 @@ THEORY.T4 = {
 <p>La <b>fiabilidad</b> de una estructura es su capacidad de <b>cumplir los objetivos</b> para los que se ha diseñado durante un <b>periodo de referencia</b> (diap. 16):</p>
 <div class="formula">$$R=1-P_f\\qquad P_f:\\ \\text{probabilidad de fallo}$$</div>
 <p>Las distintas formas de fallo son los <b>modos de fallo</b>. Primero se calcula la probabilidad de fallo de cada uno y después la de la estructura (<b>fiabilidad de sistemas</b>).</p>
-<table class="tbl"><thead><tr><th>Nivel</th><th>Qué usa</th><th>¿Da P<sub>f</sub>?</th></tr></thead><tbody>
+<table class="tbl"><thead><tr><th>Nivel</th><th>Qué usa</th><th>¿Da $P_f$?</th></tr></thead><tbody>
 <tr><td><b>1</b></td><td>Valores característicos + factores parciales de «seguridad»</td><td>No</td></tr>
 <tr><td><b>2</b></td><td>Funciones de distribución de las variables de carga y resistencia</td><td>Sí</td></tr>
 <tr><td><b>3</b></td><td>Funciones de distribución conjuntas y superficies de fallo exactas</td><td>Sí</td></tr>
 </tbody></table>
 <h4>Caso fundamental de fiabilidad</h4>
 <p>A veces la fiabilidad de un elemento se describe con solo <b>dos variables aleatorias independientes</b>: una de <b>carga S</b> y otra de <b>resistencia R</b>. El <b>criterio de fallo</b> es <b>$R-S\\lt0$</b> (diap. 17).</p>
-<ul><li>La probabilidad de que la carga esté entre x − dx/2 y x + dx/2 es $f_S(x)\\,dx$.</li>
+<ul><li>La probabilidad de que la carga esté entre $x-dx/2$ y $x+dx/2$ es $f_S(x)\\,dx$.</li>
 <li>La probabilidad de que la resistencia sea menor que esa carga es $F_R(x)$ (función de distribución de R).</li>
 <li>Su producto, integrado sobre x, da la probabilidad de fallo:</li></ul>
 <div class="formula">$$P_f=\\int_{-\\infty}^{\\infty}F_R(x)\\,f_S(x)\\,dx$$</div>
@@ -177,11 +177,11 @@ THEORY.T4 = {
 <div class="formula">$$P_f=\\int_4^5\\Big(\\tfrac{t^2}{8}-t+2\\Big)\\Big(0{,}5-\\tfrac{0{,}5}{2}(t-3)\\Big)dt=\\frac{1}{384}\\approx2{,}6\\cdot10^{-3}$$</div>
 <h4>Índice de fiabilidad de Cornell</h4>
 <p>La integral suele ser muy complicada. Hay solución analítica en casos especiales como este (diap. 19):</p>
-<ul><li>R y S son <b>independientes</b> y <b>normales</b>: N(μ<sub>R</sub>, σ<sub>R</sub>) y N(μ<sub>S</sub>, σ<sub>S</sub>).</li>
+<ul><li>R y S son <b>independientes</b> y <b>normales</b>: N($\\mu_R$, $\\sigma_R$) y N($\\mu_S$, $\\sigma_S$).</li>
 <li>El <b>margen de seguridad</b> $M=R-S$ sigue $N(\\mu_M,\\ \\sigma_M)$, con $\\mu_M=\\mu_R-\\mu_S$ y $\\sigma_M^2=\\sigma_R^2+\\sigma_S^2$.</li>
-<li>P<sub>f</sub> se obtiene con la función de distribución normal estándar Φ.</li></ul>
+<li>$P_f$ se obtiene con la función de distribución normal estándar $\\Phi$.</li></ul>
 <div class="formula">$$P_f=P(M\\le0)=\\Phi\\!\\left(\\frac{0-\\mu_M}{\\sigma_M}\\right)=\\Phi\\!\\left(\\frac{\\mu_S-\\mu_R}{\\sqrt{\\sigma_R^2+\\sigma_S^2}}\\right)=\\Phi(-\\beta)\\ \\Rightarrow\\ \\beta=-\\Phi^{-1}(P_f)$$</div>
-<p>El <b>índice de fiabilidad β de Cornell</b> es el cociente entre el valor esperado del margen de seguridad y su desviación típica: $\\beta=\\mu_M/\\sigma_M$, es decir, $\\mu_M=\\beta\\,\\sigma_M$. La media del margen está β desviaciones típicas por encima de cero.</p>
+<p>El <b>índice de fiabilidad $\\beta$ de Cornell</b> es el cociente entre el valor esperado del margen de seguridad y su desviación típica: $\\beta=\\mu_M/\\sigma_M$, es decir, $\\mu_M=\\beta\\,\\sigma_M$. La media del margen está $\\beta$ desviaciones típicas por encima de cero.</p>
 <p class="note">Ejemplo numérico: $\\mu_R=300$, $\\sigma_R=30$, $\\mu_S=180$ y $\\sigma_S=40$ (mismas unidades):</p>
 <div class="formula">$$\\mu_M=300-180=120,\\qquad\\sigma_M=\\sqrt{30^2+40^2}=50$$
 $$\\beta=\\frac{\\mu_M}{\\sigma_M}=\\frac{120}{50}=2{,}4,\\qquad P_f=\\Phi(-2{,}4)\\approx8\\cdot10^{-3}$$</div>
@@ -190,18 +190,18 @@ $$\\beta=\\frac{\\mu_M}{\\sigma_M}=\\frac{120}{50}=2{,}4,\\qquad P_f=\\Phi(-2{,}
 <p>El índice de Cornell tiene una desventaja: <b>depende de la función que describe la superficie de fallo</b>, y como hay infinitas funciones para describir la misma superficie es un punto débil importante (diap. 20). Por ejemplo, con $M_1=R-S$ y $M_2=1-S/R$ la probabilidad de fallo es la misma, $P_{f,M_1}=P_{f,M_2}$, pero $\\beta_{M_1}\\ne\\beta_{M_2}$.</p>
 <p><b>Hasofer y Lind</b> propusieron una definición sin ese defecto. Usan <b>variables normalizadas</b>:</p>
 <div class="formula">$$\\bar R=\\frac{R-\\mu_R}{\\sigma_R},\\qquad \\bar S=\\frac{S-\\mu_S}{\\sigma_S},\\qquad \\bar M=f(\\bar R,\\bar S)$$</div>
-<p>y definen β como la <b>distancia mínima entre el origen</b> del espacio de coordenadas normalizadas <b>y la superficie de fallo</b>. Esta definición da reglas claras cuando la función de fallo no es lineal y se aproxima por un hiperplano. El punto de la superficie más cercano al origen es el <b>punto de proyecto</b>.</p>
-<h4>β requerido por el CTE y vida útil</h4>
-<p>El DB SE del CTE (tabla C.2) da valores mínimos de β <b>referidos a todo el periodo de servicio</b>, en función de las consecuencias de un fallo y del coste relativo de aumentar la fiabilidad. <b>¡Los valores cambian si el periodo de evaluación es otro, por ejemplo un año!</b> (diap. 21).</p>
+<p>y definen $\\beta$ como la <b>distancia mínima entre el origen</b> del espacio de coordenadas normalizadas <b>y la superficie de fallo</b>. Esta definición da reglas claras cuando la función de fallo no es lineal y se aproxima por un hiperplano. El punto de la superficie más cercano al origen es el <b>punto de proyecto</b>.</p>
+<h4>$\\beta$ requerido por el CTE y vida útil</h4>
+<p>El DB SE del CTE (tabla C.2) da valores mínimos de $\\beta$ <b>referidos a todo el periodo de servicio</b>, en función de las consecuencias de un fallo y del coste relativo de aumentar la fiabilidad. <b>¡Los valores cambian si el periodo de evaluación es otro, por ejemplo un año!</b> (diap. 21).</p>
 <table class="tbl"><thead><tr><th>Coste relativo para incrementar la fiabilidad</th><th>Despreciables</th><th>Pequeñas</th><th>Moderadas</th><th>Grandes</th></tr></thead><tbody>
 <tr><td>Elevado</td><td>0</td><td>1,5</td><td>2,3</td><td>3,1</td></tr>
 <tr><td>Moderado</td><td>1,3</td><td>2,3</td><td>3,1</td><td>3,8</td></tr>
 <tr><td>Bajo</td><td>2,3</td><td>3,1</td><td>3,8</td><td>4,3</td></tr>
 </tbody></table>
-<table class="tbl"><thead><tr><th>β</th><td>1,3</td><td>2,3</td><td>3,1</td><td>3,7</td><td>4,3</td><td>4,8</td><td>5,2</td></tr></thead><tbody>
-<tr><th>P<sub>f</sub></th><td>10⁻¹</td><td>10⁻²</td><td>10⁻³</td><td>10⁻⁴</td><td>10⁻⁵</td><td>10⁻⁶</td><td>10⁻⁷</td></tr>
+<table class="tbl"><thead><tr><th>$\\beta$</th><td>1,3</td><td>2,3</td><td>3,1</td><td>3,7</td><td>4,3</td><td>4,8</td><td>5,2</td></tr></thead><tbody>
+<tr><th>$P_f$</th><td>$10^{-1}$</td><td>$10^{-2}$</td><td>$10^{-3}$</td><td>$10^{-4}$</td><td>$10^{-5}$</td><td>$10^{-6}$</td><td>$10^{-7}$</td></tr>
 </tbody></table>
-<p>Cuanto más graves son las consecuencias y más barato es mejorar la fiabilidad, mayor es el β exigido. Valores orientativos de <b>vida útil nominal</b> (tabla 2.1 del anejo 18 del Código Estructural, diap. 22):</p>
+<p>Cuanto más graves son las consecuencias y más barato es mejorar la fiabilidad, mayor es el $\\beta$ exigido. Valores orientativos de <b>vida útil nominal</b> (tabla 2.1 del anejo 18 del Código Estructural, diap. 22):</p>
 <table class="tbl"><thead><tr><th>Categoría</th><th>Vida útil nominal</th><th>Ejemplos</th></tr></thead><tbody>
 <tr><td>1</td><td>10 años</td><td>Estructuras temporales*</td></tr>
 <tr><td>2</td><td>10 a 25 años</td><td>Partes reemplazables, p. ej. vigas carril y aparatos de apoyo</td></tr>
@@ -217,16 +217,16 @@ $$\\beta=\\frac{\\mu_M}{\\sigma_M}=\\frac{120}{50}=2{,}4,\\qquad P_f=\\Phi(-2{,}
 <li><b>Cornell</b>: cociente entre el valor esperado del margen y su desviación típica. ¡Generalmente <b>depende de la expresión</b> que define el margen!</li>
 <li><b>Hasofer-Lind</b>: distancia mínima entre el origen y la superficie de fallo en coordenadas normalizadas.</li>
 <li>El <b>punto de proyecto</b> puede usarse para <b>calibrar los factores parciales</b> de los métodos de nivel I.</li>
-<li>Con el avance de la informática se recurre cada vez más a la <b>simulación de Monte Carlo</b> para evaluar la integral de P<sub>f</sub> (diap. 23).</li>
+<li>Con el avance de la informática se recurre cada vez más a la <b>simulación de Monte Carlo</b> para evaluar la integral de $P_f$ (diap. 23).</li>
 </ul>` },
 
     { id: "t4-norm", title: "7. Implementación a nivel normativo", slides: ["T4", 24, 34], html: `
 <h4>Métodos probabilistas implícitos</h4>
-<p>El método de los factores parciales es un método <b>semi-probabilista</b>; el CTE lo llama <b>método probabilista implícito</b> (diap. 24). Se fija la probabilidad de fallo admisible mediante β y se admite que:</p>
+<p>El método de los factores parciales es un método <b>semi-probabilista</b>; el CTE lo llama <b>método probabilista implícito</b> (diap. 24). Se fija la probabilidad de fallo admisible mediante $\\beta$ y se admite que:</p>
 <ul><li>las acciones actúan en <b>combinaciones predefinidas</b>;</li><li>la distribución de cada combinación responde a un <b>tipo concreto</b>;</li><li>las <b>relaciones entre acciones y solicitaciones</b> son conocidas.</li></ul>
-<p>Entonces se pueden obtener γ<sub>S</sub> y γ<sub>R</sub> tales que $S(\\gamma_{Si}F_{ki})&lt;R(f_{kj}/\\gamma_{Rj})$. La <b>Administración regula</b> (diap. 25):</p>
+<p>Entonces se pueden obtener $\\gamma_S$ y $\\gamma_R$ tales que $S(\\gamma_{Si}F_{ki})&lt;R(f_{kj}/\\gamma_{Rj})$. La <b>Administración regula</b> (diap. 25):</p>
 <table class="tbl"><thead><tr><th>Qué regula</th><th>Contenido</th></tr></thead><tbody>
-<tr><td>El nivel de seguridad</td><td>Índice de fiabilidad β; factores parciales γ<sub>R</sub> y γ<sub>S</sub>; valores de las acciones F y de las resistencias f</td></tr>
+<tr><td>El nivel de seguridad</td><td>Índice de fiabilidad $\\beta$; factores parciales $\\gamma_R$ y $\\gamma_S$; valores de las acciones F y de las resistencias f</td></tr>
 <tr><td>La definición de fallo</td><td>Estado límite último (ELU) y estado límite de servicio (ELS)</td></tr>
 <tr><td>Las situaciones a comprobar</td><td>Permanente, transitoria, sísmica y accidental</td></tr>
 </tbody></table>
@@ -245,7 +245,7 @@ $$\\beta=\\frac{\\mu_M}{\\sigma_M}=\\frac{120}{50}=2{,}4,\\qquad P_f=\\Phi(-2{,}
 <p>¡Si las acciones actúan de manera <b>favorable o estabilizadora</b>, los factores parciales son <b>menores que 1</b>! (y 0 para las variables).</p>
 <p><b>Resistencias</b> (diap. 27):</p>
 <table class="tbl"><thead><tr><th>Material</th><th>Coeficiente</th><th>Uso</th></tr></thead><tbody>
-<tr><td rowspan="6"><b>Estructuras metálicas</b></td><td>$\\gamma_{M0}=1{,}05$</td><td>Comprobaciones frente a f<sub>y</sub></td></tr>
+<tr><td rowspan="6"><b>Estructuras metálicas</b></td><td>$\\gamma_{M0}=1{,}05$</td><td>Comprobaciones frente a $f_y$</td></tr>
 <tr><td>$\\gamma_{M1}=1{,}05$</td><td>Comprobaciones de estabilidad</td></tr>
 <tr><td>$\\gamma_{M2}=1{,}25$</td><td>Comprobaciones en rotura</td></tr>
 <tr><td>$\\gamma_{M3}=1{,}10$</td><td>Deslizamiento de tornillos en ELS</td></tr>
@@ -267,12 +267,12 @@ $$\\beta=\\frac{\\mu_M}{\\sigma_M}=\\frac{120}{50}=2{,}4,\\qquad P_f=\\Phi(-2{,}
 <h4>Valores característico, representativo y de cálculo</h4>
 <p>Para comprobar los estados límite se modifica el valor característico de la acción según la situación de comprobación (diap. 30):</p>
 <table class="tbl"><thead><tr><th>Valor</th><th>Definición</th></tr></thead><tbody>
-<tr><td><b>Característico</b> F<sub>k</sub></td><td>Se define, según el caso, por su <b>valor medio</b>, por un <b>fractil superior o inferior</b>, o por un <b>valor nominal</b>.</td></tr>
-<tr><td><b>Representativo</b></td><td>Producto del valor característico F<sub>k</sub> por el <b>coeficiente de simultaneidad ψ<sub>i</sub></b>. Evita hipótesis muy improbables o físicamente imposibles, como que nieve y viento alcancen a la vez sus máximos.</td></tr>
-<tr><td><b>De cálculo</b></td><td>Producto del valor característico o representativo por el <b>coeficiente parcial γ<sub>f</sub></b>, que puede ser mayor o menor que 1 según la acción actúe de forma desfavorable o no.</td></tr>
+<tr><td><b>Característico</b> $F_k$</td><td>Se define, según el caso, por su <b>valor medio</b>, por un <b>fractil superior o inferior</b>, o por un <b>valor nominal</b>.</td></tr>
+<tr><td><b>Representativo</b></td><td>Producto del valor característico $F_k$ por el <b>coeficiente de simultaneidad $\\psi_i$</b>. Evita hipótesis muy improbables o físicamente imposibles, como que nieve y viento alcancen a la vez sus máximos.</td></tr>
+<tr><td><b>De cálculo</b></td><td>Producto del valor característico o representativo por el <b>coeficiente parcial $\\gamma_f$</b>, que puede ser mayor o menor que 1 según la acción actúe de forma desfavorable o no.</td></tr>
 </tbody></table>
 <div class="formula">$$F_d=\\gamma_f\\,F_{rep}=\\gamma_f\\,\\psi_i\\,F_k$$</div>
-<div class="gen"><b>Ampliación (CTE DB SE 4.2.2, no está en las diapositivas):</b> el CTE da nombre a cada valor representativo de una acción variable: <b>valor de combinación</b> $\\psi_0 Q_k$, <b>valor frecuente</b> $\\psi_1 Q_k$ y <b>valor casi permanente</b> $\\psi_2 Q_k$, con $\\psi_0\\ge\\psi_1\\ge\\psi_2$. Valores orientativos de su tabla 4.2: uso en viviendas 0,7 / 0,5 / 0,3; nieve por debajo de 1000 m 0,5 / 0,2 / 0; viento 0,6 / 0,5 / 0. En las preguntas de la app, los ψ se dan siempre como dato.</div>
+<div class="gen"><b>Ampliación (CTE DB SE 4.2.2, no está en las diapositivas):</b> el CTE da nombre a cada valor representativo de una acción variable: <b>valor de combinación</b> $\\psi_0 Q_k$, <b>valor frecuente</b> $\\psi_1 Q_k$ y <b>valor casi permanente</b> $\\psi_2 Q_k$, con $\\psi_0\\ge\\psi_1\\ge\\psi_2$. Valores orientativos de su tabla 4.2: uso en viviendas 0,7 / 0,5 / 0,3; nieve por debajo de 1000 m 0,5 / 0,2 / 0; viento 0,6 / 0,5 / 0. En las preguntas de la app, los $\\psi$ se dan siempre como dato.</div>
 <h4>Formato de las comprobaciones y combinaciones</h4>
 <p>Formato de las comprobaciones de ELU (diap. 31):</p>
 <table class="tbl"><thead><tr><th>Comprobación</th><th>Condición</th><th>Significado</th></tr></thead><tbody>
@@ -292,7 +292,7 @@ $$\\beta=\\frac{\\mu_M}{\\sigma_M}=\\frac{120}{50}=2{,}4,\\qquad P_f=\\Phi(-2{,}
 <div class="formula">$$\\text{Uso principal: }1{,}35\\cdot20+1{,}5\\cdot10+1{,}5\\cdot0{,}5\\cdot5=\\boxed{45{,}75\\ \\text{kN/m}}$$
 $$\\text{Nieve principal: }1{,}35\\cdot20+1{,}5\\cdot5+1{,}5\\cdot0{,}7\\cdot10=45{,}0\\ \\text{kN/m}$$</div>
 <p class="note">Se prueban todas las variables como principal y manda la mayor.</p>
-<p>En ELS no hay coeficientes γ en las fórmulas (valen 1): ni siquiera el peso propio se mayora.</p>
+<p>En ELS no hay coeficientes $\\gamma$ en las fórmulas (valen 1): ni siquiera el peso propio se mayora.</p>
 <h4>Organización de las comprobaciones</h4>
 <p>En general, la comprobación de cada estado límite se hace en <b>dos fases</b> (diap. 33):</p>
 <ul><li><b>Análisis</b>: se determinan los esfuerzos y desplazamientos globales. Por ejemplo, con un modelo de elementos finitos se obtienen los desplazamientos nodales y las reacciones; a partir de los desplazamientos se calculan esfuerzos y tensiones.</li>
@@ -305,11 +305,11 @@ $$\\text{Nieve principal: }1{,}35\\cdot20+1{,}5\\cdot5+1{,}5\\cdot0{,}7\\cdot10=
     ["Deformación excesiva: ¿ELS o ELU?", "Las flechas, asientos y desplomes que afectan a la apariencia o la funcionalidad son <b>ELS</b>. El «fallo por deformación excesiva» que compromete la integridad es <b>ELU</b> (diap. 8 y 10)."],
     ["Fallo frágil frente a fallo parcial", "Dúctil/frágil depende de la <b>deformación plástica</b> del material (capacidad de aviso). Parcial/global depende de la <b>extensión</b> del fallo (redundancia)."],
     ["Cornell frente a Hasofer-Lind", "Cornell: $\\beta=\\mu_M/\\sigma_M$, <b>depende</b> de cómo se escriba M. Hasofer-Lind: distancia mínima al origen en variables <b>normalizadas</b>, <b>no depende</b>."],
-    ["Nivel 1, 2 y 3", "Nivel 1: característicos + γ, <b>no</b> da P<sub>f</sub>. Nivel 2: distribuciones de cada variable → P<sub>f</sub>. Nivel 3: distribuciones conjuntas y superficies exactas → P<sub>f</sub>."],
-    ["β por periodo de servicio frente a β anual", "La tabla C.2 del CTE da β para <b>todo el periodo de servicio</b>. Para un año los valores son otros."],
+    ["Nivel 1, 2 y 3", "Nivel 1: característicos + $\\gamma$, <b>no</b> da $P_f$. Nivel 2: distribuciones de cada variable → $P_f$. Nivel 3: distribuciones conjuntas y superficies exactas → $P_f$."],
+    ["$\\beta$ por periodo de servicio frente a $\\beta$ anual", "La tabla C.2 del CTE da $\\beta$ para <b>todo el periodo de servicio</b>. Para un año los valores son otros."],
     ["Valor representativo frente a valor de cálculo", "Representativo = <b>$\\psi\\,F_k$</b> (simultaneidad). De cálculo = <b>$\\gamma_f\\,F_k$</b> o $\\gamma_f\\,F_{rep}$ (seguridad). El característico no se obtiene de ninguno de ellos."],
-    ["γ favorable en resistencia frente a estabilizador", "Peso propio: 0,80 favorable en resistencia y 0,90 estabilizador. Desfavorable: 1,35 en resistencia y 1,10 desestabilizador."],
-    ["ψ<sub>0</sub>, ψ<sub>1</sub> y ψ<sub>2</sub>", "ψ<sub>0</sub>: acompañantes de la fundamental y de la característica. ψ<sub>1</sub>: principal de la frecuente y de la accidental. ψ<sub>2</sub>: el resto de la frecuente y la accidental, y todas en la casi permanente y en el sismo."],
+    ["$\\gamma$ favorable en resistencia frente a estabilizador", "Peso propio: 0,80 favorable en resistencia y 0,90 estabilizador. Desfavorable: 1,35 en resistencia y 1,10 desestabilizador."],
+    ["$\\psi_0$, $\\psi_1$ y $\\psi_2$", "$\\psi_0$: acompañantes de la fundamental y de la característica. $\\psi_1$: principal de la frecuente y de la accidental. $\\psi_2$: el resto de la frecuente y la accidental, y todas en la casi permanente y en el sismo."],
     ["Acción directa frente a indirecta", "Directa: fuerza aplicada. Indirecta: deformación o aceleración impuesta (temperatura, humedad, <b>asientos diferenciales</b>, sismo)."],
     ["Tensión admisible: estado I frente a II", "I: permanentes, uso, nieve, asientos y ejecución → $\\sigma_y/1{,}5$. II: además viento, térmicos, puentes grúa y sismo → $\\sigma_y/1{,}33$ (tensión admisible mayor)."]
   ]
@@ -738,20 +738,20 @@ C("T4","t4-elu","Objetivo de los ELU","Seguridad de los usuarios y de las person
 C("T4","t4-elu","Los tres ELU del CTE","1) <b>Pérdida de equilibrio</b> como cuerpo rígido. 2) <b>Fallo</b> por deformación excesiva, mecanismo o rotura (también apoyos, cimentación y uniones). 3) <b>Inestabilidad</b>, también por corrosión o fatiga.");
 C("T4","t4-elu","Fallo dúctil frente a frágil","Criterio: <b>deformación plástica</b> del material. Dúctil: grandes deformaciones, <b>avisa</b>. Frágil: pocas o nulas, sin aviso. Las normas insisten en <b>evitar el frágil</b>.");
 C("T4","t4-elu","Fallo parcial, global y Ronan Point","Parcial: pocos elementos y redistribución. Global: mecanismo de toda la estructura. Se evita con <b>redundancia</b> (caminos alternativos). Ronan Point (1968): explosión de gas, colapso de una esquina → <b>continuidad de la armadura de forjados adyacentes</b>.");
-C("T4","t4-metodos","Deterministas, probabilistas y semi-probabilistas","Deterministas: valores conocidos. Probabilistas: distribuciones → <b>P<sub>f</sub></b>. Semi-probabilistas: valores nominales + <b>coeficientes parciales</b>. Los probabilistas <b>calibran</b> los coeficientes.");
-C("T4","t4-metodos","Tensión admisible: estados de carga","<b>I</b> (permanentes, uso, nieve, asientos, ejecución): σ<sub>y</sub>/<b>1,5</b>. <b>II</b> (además viento, térmicos, puentes grúa, sismo): σ<sub>y</sub>/<b>1,33</b>.");
-C("T4","t4-fiab","Fiabilidad y probabilidad de fallo","Capacidad de cumplir los objetivos durante un <b>periodo de referencia</b>. $R=1-P_f$. Se calcula P<sub>f</sub> de cada modo de fallo y luego la del sistema.");
-C("T4","t4-fiab","Caso fundamental","Dos variables independientes, carga S y resistencia R; fallo si R − S &lt; 0. $P_f=\\int F_R(x)f_S(x)\\,dx$. Ejemplo triangular: P<sub>f</sub> = 1/384.");
-C("T4","t4-fiab","β de Cornell","Normales e independientes: $\\beta=\\mu_M/\\sigma_M=(\\mu_R-\\mu_S)/\\sqrt{\\sigma_R^2+\\sigma_S^2}$ y $P_f=\\Phi(-\\beta)$. <b>Depende</b> de cómo se escriba M (M = R − S o M = 1 − S/R).");
-C("T4","t4-fiab","β de Hasofer-Lind","Variables normalizadas $\\bar R=(R-\\mu_R)/\\sigma_R$, $\\bar S=(S-\\mu_S)/\\sigma_S$. β = <b>distancia mínima</b> del origen a la superficie de fallo; el punto más cercano es el <b>punto de proyecto</b>.");
-C("T4","t4-fiab","Tabla β ↔ P<sub>f</sub>","1,3 → 10⁻¹ · 2,3 → 10⁻² · 3,1 → 10⁻³ · 3,7 → 10⁻⁴ · 4,3 → 10⁻⁵ · 4,8 → 10⁻⁶ · 5,2 → 10⁻⁷.");
-C("T4","t4-fiab","β requerido por el CTE (tabla C.2)","Coste elevado: 0 / 1,5 / 2,3 / 3,1. Moderado: 1,3 / 2,3 / 3,1 / 3,8. Bajo: 2,3 / 3,1 / 3,8 / 4,3 (consecuencias despreciables / pequeñas / moderadas / grandes). Para <b>todo el periodo de servicio</b>.");
+C("T4","t4-metodos","Deterministas, probabilistas y semi-probabilistas","Deterministas: valores conocidos. Probabilistas: distribuciones → <b>$P_f$</b>. Semi-probabilistas: valores nominales + <b>coeficientes parciales</b>. Los probabilistas <b>calibran</b> los coeficientes.");
+C("T4","t4-metodos","Tensión admisible: estados de carga","<b>I</b> (permanentes, uso, nieve, asientos, ejecución): $\\sigma_y$/<b>1,5</b>. <b>II</b> (además viento, térmicos, puentes grúa, sismo): $\\sigma_y$/<b>1,33</b>.");
+C("T4","t4-fiab","Fiabilidad y probabilidad de fallo","Capacidad de cumplir los objetivos durante un <b>periodo de referencia</b>. $R=1-P_f$. Se calcula $P_f$ de cada modo de fallo y luego la del sistema.");
+C("T4","t4-fiab","Caso fundamental","Dos variables independientes, carga S y resistencia R; fallo si $R-S\\lt0$. $P_f=\\int F_R(x)f_S(x)\\,dx$. Ejemplo triangular: $P_f=1/384$.");
+C("T4","t4-fiab","$\\beta$ de Cornell","Normales e independientes: $\\beta=\\mu_M/\\sigma_M=(\\mu_R-\\mu_S)/\\sqrt{\\sigma_R^2+\\sigma_S^2}$ y $P_f=\\Phi(-\\beta)$. <b>Depende</b> de cómo se escriba M ($M=R-S$ o $M=1-S/R$).");
+C("T4","t4-fiab","$\\beta$ de Hasofer-Lind","Variables normalizadas $\\bar R=(R-\\mu_R)/\\sigma_R$, $\\bar S=(S-\\mu_S)/\\sigma_S$. $\\beta$ = <b>distancia mínima</b> del origen a la superficie de fallo; el punto más cercano es el <b>punto de proyecto</b>.");
+C("T4","t4-fiab","Tabla $\\beta$ ↔ $P_f$","1,3 → $10^{-1}$ · 2,3 → $10^{-2}$ · 3,1 → $10^{-3}$ · 3,7 → $10^{-4}$ · 4,3 → $10^{-5}$ · 4,8 → $10^{-6}$ · 5,2 → $10^{-7}$.");
+C("T4","t4-fiab","$\\beta$ requerido por el CTE (tabla C.2)","Coste elevado: 0 / 1,5 / 2,3 / 3,1. Moderado: 1,3 / 2,3 / 3,1 / 3,8. Bajo: 2,3 / 3,1 / 3,8 / 4,3 (consecuencias despreciables / pequeñas / moderadas / grandes). Para <b>todo el periodo de servicio</b>.");
 C("T4","t4-fiab","Vida útil nominal (Código Estructural)","Temporales 10 · reemplazables 10–25 · agrícolas 15–30 · edificación <b>50</b> · monumentales y puentes <b>100</b> años. Lo desmontable para reutilizar <b>no</b> es temporal.");
-C("T4","t4-norm","Qué regula la Administración","El <b>nivel de seguridad</b> (β, γ<sub>R</sub>, γ<sub>S</sub>, F, f), la <b>definición de fallo</b> (ELU, ELS) y las <b>situaciones</b> (permanente, transitoria, sísmica, accidental).");
-C("T4","t4-norm","Tabla 4.1: γ de las acciones","Resistencia: peso propio 1,35/0,80 · empuje 1,35/0,70 · agua 1,20/0,90 · variable 1,50/0. Estabilidad: 1,10/0,90 · 1,35/0,80 · 1,05/0,95 · 1,50/0.");
-C("T4","t4-norm","γ de las resistencias","Acero: γ<sub>M0</sub> = 1,05 (f<sub>y</sub>), γ<sub>M1</sub> = 1,05 (estabilidad), γ<sub>M2</sub> = 1,25 (rotura), γ<sub>M3</sub> = 1,10/1,25/1,40 (tornillos ELS/ELU/rasgados). Hormigón: γ<sub>c</sub> = 1,5 y γ<sub>s</sub> = 1,15; accidental 1,3 y 1,0.");
-C("T4","t4-norm","Característico, representativo y de cálculo","F<sub>k</sub>: media, fractil o valor nominal. Representativo: <b>ψ·F<sub>k</sub></b>. De cálculo: <b>γ<sub>f</sub>·F<sub>k</sub></b> o γ<sub>f</sub>·F<sub>rep</sub> (γ<sub>f</sub> &lt; 1 si es favorable).");
-C("T4","t4-norm","Las seis combinaciones","ELU fundamental: γG + γQ<sub>1</sub> + γψ<sub>0</sub>Q. Accidental: γG + A<sub>d</sub> + ψ<sub>1</sub>Q<sub>1</sub> + ψ<sub>2</sub>Q. Sismo: G + A<sub>d</sub> + ψ<sub>2</sub>Q. ELS característica: G + Q<sub>1</sub> + ψ<sub>0</sub>Q. Frecuente: G + ψ<sub>1</sub>Q<sub>1</sub> + ψ<sub>2</sub>Q. Casi permanente: G + ψ<sub>2</sub>Q.");
+C("T4","t4-norm","Qué regula la Administración","El <b>nivel de seguridad</b> ($\\beta$, $\\gamma_R$, $\\gamma_S$, F, f), la <b>definición de fallo</b> (ELU, ELS) y las <b>situaciones</b> (permanente, transitoria, sísmica, accidental).");
+C("T4","t4-norm","Tabla 4.1: $\\gamma$ de las acciones","Resistencia: peso propio 1,35/0,80 · empuje 1,35/0,70 · agua 1,20/0,90 · variable 1,50/0. Estabilidad: 1,10/0,90 · 1,35/0,80 · 1,05/0,95 · 1,50/0.");
+C("T4","t4-norm","$\\gamma$ de las resistencias","Acero: $\\gamma_{M0}=1{,}05$ ($f_y$), $\\gamma_{M1}=1{,}05$ (estabilidad), $\\gamma_{M2}=1{,}25$ (rotura), $\\gamma_{M3}=1{,}10/1{,}25/1{,}40$ (tornillos ELS/ELU/rasgados). Hormigón: $\\gamma_c=1{,}5$ y $\\gamma_s=1{,}15$; accidental 1,3 y 1,0.");
+C("T4","t4-norm","Característico, representativo y de cálculo","$F_k$: media, fractil o valor nominal. Representativo: <b>$\\psi\\cdot F_k$</b>. De cálculo: <b>$\\gamma_f\\cdot F_k$</b> o $\\gamma_f\\cdot F_{rep}$ ($\\gamma_f\\lt1$ si es favorable).");
+C("T4","t4-norm","Las seis combinaciones","ELU fundamental: $\\gamma G+\\gamma Q_1+\\gamma\\psi_0Q$. Accidental: $\\gamma G+A_d+\\psi_1Q_1+\\psi_2Q$. Sismo: $G+A_d+\\psi_2Q$. ELS característica: $G+Q_1+\\psi_0Q$. Frecuente: $G+\\psi_1Q_1+\\psi_2Q$. Casi permanente: $G+\\psi_2Q$.");
 
 /* ------------------------------------------------- ejercicios (DRILLS) */
 DRILLS.push(
@@ -771,9 +771,9 @@ Object.assign(MNEMO, {
   "t4-norma": ["<b>«EHE y EAE se van en 2021»</b>: las dos instrucciones de material se funden en el <b>Código Estructural</b>.", "Eurocódigos <b>10 en 58</b>. Truco de números: el <b>7</b> es la tierra (geotecnia), el <b>8</b> el terremoto y el <b>9</b> el aluminio, el último en llegar."],
   "t4-els": ["ELS = <b>«lo que se ve y se nota»</b>: se <b>ve</b> (flechas, desplomes, daños) y se <b>nota</b> (vibraciones).", "<b>Millennium: dos días</b> abierto (10 → 12 de junio de 2000) y cerrado por <b>vibrar</b>, sin caerse."],
   "t4-elu": ["Los ELU del CTE, <b>«E-F-I»</b>: <b>E</b>quilibrio, <b>F</b>allo (deformación, mecanismo, rotura) e <b>I</b>nestabilidad.", "<b>Dúctil = Delata</b> (avisa); <b>frágil = fulminante</b>. Parcial/global va de la <b>extensión</b>, no del material.", "<b>Ronan Point: cerilla → esquina → continuidad</b> de armaduras entre forjados."],
-  "t4-metodos": ["<b>1,5 en tiempo de paz, 1,33 con viento</b>: el estado II admite más tensión porque es menos probable que todo coincida.", "Estados límite: <b>las cargas suben (×γ) y las resistencias bajan (÷γ)</b>."],
-  "t4-fiab": ["<b>Cornell = cociente</b> (μ/σ). <b>Hasofer-Lind = distancia</b> (al origen, normalizado).", "β ↔ P<sub>f</sub>: <b>«1,3 · 2,3 · 3,1 · 3,7 · 4,3»</b> = 10⁻¹ a 10⁻⁵. Truco: β ≈ 3 → <b>1 entre mil</b>.", "Las varianzas se <b>suman</b>, las desviaciones no: $\\sigma_M=\\sqrt{\\sigma_R^2+\\sigma_S^2}$.", "Vida útil: <b>10 · 25 · 30 · 50 · 100</b>. Si se puede desmontar para reutilizar, <b>no es temporal</b>."],
-  "t4-norm": ["<b>ψ0 combina, ψ1 frecuenta, ψ2 permanece</b>. Cuanto más dura la situación, menor es el ψ.", "Peso propio: <b>1,35 para hundir y 0,80 para ayudar</b> en resistencia; <b>1,10 y 0,90</b> en estabilidad. Las variables favorables valen <b>0</b>.", "En la accidental, <b>«uno y dos»</b>: ψ<sub>1</sub> a la principal y ψ<sub>2</sub> al resto. En el sismo, <b>todo ψ<sub>2</sub></b>."]
+  "t4-metodos": ["<b>1,5 en tiempo de paz, 1,33 con viento</b>: el estado II admite más tensión porque es menos probable que todo coincida.", "Estados límite: <b>las cargas suben (×$\\gamma$) y las resistencias bajan (÷$\\gamma$)</b>."],
+  "t4-fiab": ["<b>Cornell = cociente</b> ($\\mu/\\sigma$). <b>Hasofer-Lind = distancia</b> (al origen, normalizado).", "$\\beta$ ↔ $P_f$: <b>«1,3 · 2,3 · 3,1 · 3,7 · 4,3»</b> = $10^{-1}$ a $10^{-5}$. Truco: $\\beta\\approx3$ → <b>1 entre mil</b>.", "Las varianzas se <b>suman</b>, las desviaciones no: $\\sigma_M=\\sqrt{\\sigma_R^2+\\sigma_S^2}$.", "Vida útil: <b>10 · 25 · 30 · 50 · 100</b>. Si se puede desmontar para reutilizar, <b>no es temporal</b>."],
+  "t4-norm": ["<b>$\\psi_0$ combina, $\\psi_1$ frecuenta, $\\psi_2$ permanece</b>. Cuanto más dura la situación, menor es el $\\psi$.", "Peso propio: <b>1,35 para hundir y 0,80 para ayudar</b> en resistencia; <b>1,10 y 0,90</b> en estabilidad. Las variables favorables valen <b>0</b>.", "En la accidental, <b>«uno y dos»</b>: $\\psi_1$ a la principal y $\\psi_2$ al resto. En el sismo, <b>todo $\\psi_2$</b>."]
 });
 
 /* ------------------------------------------- esquemas SVG y figuras originales */

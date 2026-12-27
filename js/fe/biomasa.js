@@ -11,7 +11,7 @@ THEORY.B1 = {
     "<b>Residuo</b> (Ley 7/2022): sustancia u objeto que su poseedor deseche o tenga la intención o la obligación de desechar. La <b>LER</b> (Decisión 2014/955/UE) tiene <b>20 capítulos</b> y marca con <b>asterisco</b> los peligrosos.",
     "Jerarquía europea de residuos: <b>prevención → preparación para la reutilización → reciclado</b> (incluye metanización) <b>→ otra valorización</b> (energética) <b>→ eliminación</b> (gas de vertedero).",
     "<b>Análisis próximo</b>: humedad, materia volátil, carbono fijo, cenizas y poder calorífico. <b>Análisis elemental (último)</b>: C, H, O, N, S y cenizas. La humedad se da en base húmeda; los componentes, respecto a la materia seca.",
-    "El <b>PCS</b> se mide con <b>bomba calorimétrica</b> o se estima (Dulong: kcal/kg = 80,6·C + 339,1·(H−O/8) + 22,22·S + 5,56·N). El <b>PCI</b> descuenta el calor de vaporización del agua (humedad + agua formada).",
+    "El <b>PCS</b> se mide con <b>bomba calorimétrica</b> o se estima (Dulong: kcal/kg = $80{,}6\\cdot C+339{,}1\\cdot(H-O/8)+22{,}22\\cdot S+5{,}56\\cdot N$). El <b>PCI</b> descuenta el calor de vaporización del agua (humedad + agua formada).",
     "Cultivos energéticos: <b>oleaginosos</b> (biodiésel), <b>alcoholígenos</b> (bioetanol) y <b>lignocelulósicos</b> (biomasa sólida). Chopo y eucalipto: turno de corta <b>3-5 años</b>; Quercus: <b>15-18 años</b>.",
     "PCI de cultivos ≈ <b>3.300-4.400 kcal/kg MS</b>: chopo 4.100, eucalipto 4.300, Quercus 4.400, miscanto 4.000. Productividades máximas: caña y miscanto (hasta <b>35 t MS/ha·año</b>).",
     "Pellet <b>ENplus</b>: humedad ≤ 10 %, PCI ≥ <b>4,6 kWh/kg</b> (≥ 16,5 MJ/kg), cenizas ≤ 0,7 % (A1), ≤ 1,2 % (A2), ≤ 2,0 % (B). Precios del pellet con pico en <b>2022</b> (+50,5 % el saco).",
@@ -118,7 +118,7 @@ THEORY.B1 = {
 <p>El Mapa de los Biocombustibles Sólidos 2025 (AVEBIOM, octubre de 2025) recoge <b>65 fábricas de pellet</b>, <b>64 de astilla</b> y <b>30 de hueso de aceituna</b>.</p>
 <h4>Norma ENplus para pellets de madera</h4>
 <table class="tbl"><thead><tr><th>Propiedad</th><th>ENplus A1</th><th>ENplus A2</th><th>ENplus B</th></tr></thead><tbody>
-<tr><td>Diámetro / longitud (mm)</td><td colspan="3">6 ± 1 u 8 ± 1 / 3,15 &lt; L ≤ 40</td></tr>
+<tr><td>Diámetro / longitud (mm)</td><td colspan="3">$6\\pm1$ u $8\\pm1$ / $3{,}15\\lt L\\le40$</td></tr>
 <tr><td>Humedad (% tal cual)</td><td colspan="3">≤ 10</td></tr>
 <tr><td>Cenizas (% s.s.)</td><td>≤ 0,7</td><td>≤ 1,2</td><td>≤ 2,0</td></tr>
 <tr><td>Durabilidad mecánica (%)</td><td>≥ 98,0</td><td colspan="2">≥ 97,5</td></tr>
@@ -186,7 +186,7 @@ THEORY.B1 = {
 <li>Mejora del rendimiento energético: <b>rendimientos 10-90 %</b>.</li></ul>
 <p><b>Criterios de sostenibilidad de biocarburantes</b> (Circular 1/2019 de la CNMC, art. 4 del RD 1597/2011): reducción de GEI (apdo. 1), usos de la tierra (apdos. 2, 3 y 4) y buenas condiciones agrarias y medioambientales (apdo. 5).</p>
 <h4>Aspectos socioeconómicos</h4>
-<p>Valor de las biomasas en España (2017): VAB 2.732 M€, <b>32.945 empleos</b>, recaudación fiscal 1.101 M€; ahorro medioambiental total 484 M€ (334 M€ en CO<sub>2</sub>, 150 M€ en prevención y extinción de incendios). El PNIEC considera pobreza energética, igualdad de género, población rural, empleo (560.000 personas en 2030), salud (muertes prematuras de 11.952 en 2019 a 6.095 en 2030), renta disponible…</p>
+<p>Valor de las biomasas en España (2017): VAB 2.732 M€, <b>32.945 empleos</b>, recaudación fiscal 1.101 M€; ahorro medioambiental total 484 M€ (334 M€ en $\\mathrm{CO_2}$, 150 M€ en prevención y extinción de incendios). El PNIEC considera pobreza energética, igualdad de género, población rural, empleo (560.000 personas en 2030), salud (muertes prematuras de 11.952 en 2019 a 6.095 en 2030), renta disponible…</p>
 <table class="tbl cmp"><thead><tr><th>Contribuyen a la sostenibilidad</th><th>No contribuyen</th></tr></thead><tbody>
 <tr><td>Menor dependencia de fósiles y de importaciones; utilización localizada; valorización de residuos; empleo; mantenimiento de pequeños núcleos de población; reducción de incendios forestales; I+D+i</td><td>Transporte de biomasa y residuos; ocupación del suelo (cultivos no alimentarios e instalaciones); biodiversidad; líneas eléctricas; emisiones atmosféricas; efluentes líquidos; residuos del aprovechamiento energético</td></tr></tbody></table>
 ` }
@@ -463,13 +463,13 @@ C("B1", "b1-definiciones", "¿De dónde salen las materias primas de los biocarb
 C("B1", "b1-definiciones", "Jerarquía europea de residuos", "Prevención → preparación para la reutilización → reciclado (incl. metanización) → otra valorización (energética) → eliminación (gas de vertedero).");
 C("B1", "b1-definiciones", "LER: nº de capítulos y marca de peligrosos", "<b>20 capítulos</b> (Decisión 2014/955/UE); peligrosos con <b>asterisco</b>. Cap. 20 = residuos municipales.");
 C("B1", "b1-definiciones", "Clases de CSR (UNE 15358) por PCI", "Clase 1 ≥ 25, 2 ≥ 20, 3 ≥ 15, 4 ≥ 10, 5 ≥ 3 MJ/kg (tal cual). Cl ≤ 0,2/0,6/1,0/1,5/3 %.");
-C("B1", "b1-composicion", "Fórmula de Dulong", "PCS (kcal/kg) = 80,6·C + 339,1·(H − O/8) + 22,22·S + 5,56·N (en % en masa).");
+C("B1", "b1-composicion", "Fórmula de Dulong", "PCS (kcal/kg) = $80{,}6\\cdot C+339{,}1\\cdot(H-O/8)+22{,}22\\cdot S+5{,}56\\cdot N$ (en % en masa).");
 C("B1", "b1-composicion", "¿Cómo se mide el PCS?", "Con <b>bomba calorimétrica</b> (UNE-EN 14918:2011). Hay más de 20 expresiones para estimarlo.");
 C("B1", "b1-composicion", "Análisis próximo vs elemental", "Próximo: humedad, M. volátil, C fijo, cenizas, PC. Elemental: C, H, O, N, S, cenizas.");
 C("B1", "b1-cultivos", "Turno de corta: chopo, eucalipto, Quercus", "Chopo y eucalipto <b>3-5 años</b>; Quercus <b>15-18 años</b>.");
 C("B1", "b1-cultivos", "PCI de chopo, eucalipto y Quercus", "4.100 / 4.300 / 4.400 kcal/kg MS.");
 C("B1", "b1-cultivos", "Cultivos agrícolas para biodiésel según los apuntes", "<b>Cardo</b> y <b>mostaza etíope</b> (a partir del grano). El sorgo es para bioetanol.");
-C("B1", "b1-mercado", "Requisitos básicos del pellet ENplus", "Humedad ≤ 10 %, PCI ≥ 4,6 kWh/kg (16,5 MJ/kg), Ø 6 u 8 mm, densidad 600-750 kg/m³, cenizas A1 ≤ 0,7 %.");
+C("B1", "b1-mercado", "Requisitos básicos del pellet ENplus", "Humedad ≤ 10 %, PCI ≥ 4,6 kWh/kg (16,5 MJ/kg), Ø 6 u 8 mm, densidad 600-750 kg/m³, cenizas $A1\\le0{,}7\\,\\%$.");
 C("B1", "b1-mercado", "Fábricas de biocombustibles sólidos en España (AVEBIOM 2025)", "65 de pellet, 64 de astilla y 30 de hueso de aceituna.");
 C("B1", "b1-mundo", "Mensaje IEA (WEO 2022) sobre la biomasa", "Crece en todos los escenarios salvo el <b>uso tradicional</b>, que se elimina en NZE.");
 C("B1", "b1-espana", "Biomasa en la primaria renovable española", "≈ <b>30 %</b> (≈ 40 % con biogases, RSU renovables y biocombustibles).");
@@ -491,7 +491,7 @@ DRILLS.push({ id: "b1-c-sosten", type: "classify", tema: "B1", sec: "b1-sostenib
   ["Transporte de biomasa", 1], ["Ocupación del suelo de las instalaciones", 1], ["Emisiones atmosféricas", 1], ["Efluentes líquidos", 1], ["Líneas de transporte eléctrico", 1] ] });
 
 MNEMO["b1-definiciones"] = ["«Bio<b>carb</b>urante = <b>carr</b>etera»: el biocarburante va al transporte; el biolíquido, a la caldera.", "Combustibles de biomasa = «<b>S</b>ólidos y <b>G</b>aseosos» (SG): los líquidos tienen nombre propio.", "Jerarquía «<b>P-P-R-V-E</b>»: Prevenir, Preparar, Reciclar, Valorizar, Eliminar."];
-MNEMO["b1-composicion"] = ["Próximo = lo que «ves» al quemar (humedad, volátiles, carbono fijo, cenizas); elemental = la tabla periódica (C, H, O, N, S).", "Dulong: «80-339-22-5» y el H «paga» O/8 porque ese hidrógeno ya está unido al oxígeno."];
+MNEMO["b1-composicion"] = ["Próximo = lo que «ves» al quemar (humedad, volátiles, carbono fijo, cenizas); elemental = la tabla periódica (C, H, O, N, S).", "Dulong: «80-339-22-5» y el H «paga» $O/8$ porque ese hidrógeno ya está unido al oxígeno."];
 MNEMO["b1-cultivos"] = ["Chopo y eucalipto «de 3 a 5»; el Quercus, lento como una encina: 15-18 años y solo ~3 t MS/ha·año.", "PCI que sube con la dureza de la madera: chopo 4.100 &lt; eucalipto 4.300 &lt; Quercus 4.400.", "Grano → biodiésel (cardo, mostaza); tallo dulce → bioetanol (sorgo)."];
 MNEMO["b1-mercado"] = ["ENplus «10 y 4,6»: humedad ≤ 10 % y PCI ≥ 4,6 kWh/kg.", "Fábricas «65-64-30»: pellet, astilla y hueso, en orden decreciente."];
 MNEMO["b1-mundo"] = ["«Todo crece menos lo tradicional»: el uso tradicional de biomasa se extingue en NZE.", "Bioenergía sólida 2021 = 60 EJ (24 tradicional + 36 moderna)."];

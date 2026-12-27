@@ -27,7 +27,7 @@ T1: {
     "Una estructura debe cumplir requisitos de <b>seguridad y funcionalidad estructural</b>, de <b>seguridad en caso de incendio</b> y de <b>higiene, salud y medio ambiente</b>.",
     "Requisitos de seguridad y funcionalidad: <b>resistencia y estabilidad</b>, <b>aptitud al servicio</b> (rigidez), <b>robustez y redundancia</b> y <b>durabilidad</b>.",
     "<b>Tensiones admisibles</b> (determinista): $\\sigma\\le\\sigma_{adm}=\\sigma_{mat}/FS$. Desaprovecha el material y no informa del margen real de seguridad.",
-    "<b>Estados límite</b> (probabilista de nivel 1): valores característicos más coeficientes parciales γ<sub>m</sub> (minoran resistencias) y γ<sub>f</sub> (mayoran acciones).",
+    "<b>Estados límite</b> (probabilista de nivel 1): valores característicos más coeficientes parciales $\\gamma_m$ (minoran resistencias) y $\\gamma_f$ (mayoran acciones).",
     "Valor característico: un 5 % de probabilidad de que la <b>resistencia</b> sea menor, o de que la <b>acción</b> sea mayor.",
     "<b>ELS</b>: funcionalidad, estética y durabilidad; combinaciones de alta probabilidad; se controlan desplazamientos y aceleraciones; $C_d\\ge E_d$.",
     "<b>ELU</b>: seguridad frente al colapso; combinaciones de baja probabilidad; se controlan esfuerzos y tensiones; $R_d\\ge S_d$. Comprenden equilibrio, agotamiento, pandeo, fatiga y adherencia.",
@@ -90,14 +90,14 @@ T1: {
 <ul><li>Mayor desaprovechamiento del material, porque no se considera su readaptación plástica.</li><li>No da información sobre el margen de seguridad (cuánta carga más admite hasta la rotura).</li><li>Conduce a estructuras <b>más caras e inciertas</b> en cuanto a seguridad.</li></ul>
 <h4>Base probabilista</h4>
 <p>Existe incertidumbre en las propiedades del material, en las cargas, en la idealización y el cálculo, en la geometría real y en la variación temporal de propiedades y acciones. Toda esa variabilidad se estima estadísticamente mediante <b>funciones de densidad de probabilidad</b>. En el ejemplo de los apuntes (ménsula con carga F) se comparan el momento solicitante $M = F\\cdot L$ y la capacidad $M_c=\\sigma_{yd}\\cdot W$.</p>
-<p>La <b>fiabilidad</b> de una estructura se define como $1-p_f$, donde $p_f$ es la probabilidad de fallo. Se obtiene a partir de la distribución de la variable resistencia − solicitación, cuya separación respecto a cero se mide con β·s.</p>
-<p class="note"><b>Desarrollado en el tema 4</b> (T4, diap. 17-19): en el «caso fundamental» con R y S normales e independientes, el margen es $M=R-S$, con $\\mu_M=\\mu_R-\\mu_S$ y $\\sigma_M=\\sqrt{\\sigma_R^2+\\sigma_S^2}$. El índice de fiabilidad es $\\beta=\\mu_M/\\sigma_M$ y $p_f=\\Phi(-\\beta)$. Si β aumenta, p<sub>f</sub> disminuye. Este planteamiento aparece resuelto en la hoja oficial de soluciones de 2024 (ejercicio de fiabilidad: $\\beta=3{,}899$).</p>
+<p>La <b>fiabilidad</b> de una estructura se define como $1-p_f$, donde $p_f$ es la probabilidad de fallo. Se obtiene a partir de la distribución de la variable resistencia − solicitación, cuya separación respecto a cero se mide con $\\beta\\cdot s$.</p>
+<p class="note"><b>Desarrollado en el tema 4</b> (T4, diap. 17-19): en el «caso fundamental» con R y S normales e independientes, el margen es $M=R-S$, con $\\mu_M=\\mu_R-\\mu_S$ y $\\sigma_M=\\sqrt{\\sigma_R^2+\\sigma_S^2}$. El índice de fiabilidad es $\\beta=\\mu_M/\\sigma_M$ y $p_f=\\Phi(-\\beta)$. Si $\\beta$ aumenta, $p_f$ disminuye. Este planteamiento aparece resuelto en la hoja oficial de soluciones de 2024 (ejercicio de fiabilidad: $\\beta=3{,}899$).</p>
 <h4>Métodos probabilistas: niveles</h4>
 <table class="tbl"><thead><tr><th>Nivel</th><th>Descripción</th></tr></thead><tbody>
 <tr><td><b>Nivel 2</b></td><td>Las variables de carga y resistencia se representan por sus funciones estadísticas de distribución.</td></tr>
 <tr><td><b>Nivel 1</b></td><td>Simplificación del nivel 2: agrupa las incertidumbres en <b>R</b> (resistencia) y <b>S</b> (acciones), sustituye las distribuciones por <b>valores característicos</b> y los pondera con <b>coeficientes parciales de seguridad</b> definidos para una fiabilidad dada. En él se basan el CE, el CTE, los EC y casi todos los códigos.</td></tr>
 </tbody></table>
-<p class="note"><b>En el tema 4</b> (T4, diap. 16) se añade el <b>nivel 3</b>: distribuciones conjuntas y superficies de fallo exactas. Los niveles 2 y 3 dan P<sub>f</sub>; un método de nivel 1 <u>no</u> proporciona un valor numérico de la fiabilidad, solo verifica $R_d\\ge S_d$ con coeficientes calibrados.</p>
+<p class="note"><b>En el tema 4</b> (T4, diap. 16) se añade el <b>nivel 3</b>: distribuciones conjuntas y superficies de fallo exactas. Los niveles 2 y 3 dan $P_f$; un método de nivel 1 <u>no</u> proporciona un valor numérico de la fiabilidad, solo verifica $R_d\\ge S_d$ con coeficientes calibrados.</p>
 <h4>Normas: bases de cálculo</h4>
 <ul>
 <li><b>Acciones</b>: cualquier causa (fuerza o deformación) capaz de producir o modificar estados tensionales. Pueden ser <b>permanentes</b>, <b>variables</b> o <b>accidentales</b>, y <b>libres o fijas</b> en el espacio.</li>
@@ -111,9 +111,9 @@ T1: {
 </tbody></table>
 <h4>Coeficientes parciales de seguridad</h4>
 <ul><li>Recogen las incertidumbres de los factores aleatorios del proyecto.</li>
-<li><b>γ<sub>m</sub></b>: coeficiente de <b>minoración de resistencias</b>. <b>γ<sub>f</sub></b>: coeficiente de <b>mayoración de acciones</b>.</li>
+<li><b>$\\gamma_m$</b>: coeficiente de <b>minoración de resistencias</b>. <b>$\\gamma_f$</b>: coeficiente de <b>mayoración de acciones</b>.</li>
 <li>Aplicados sobre los valores característicos dan los <b>valores de cálculo</b>.</li>
-<li>Su elección es un compromiso entre el <b>coste de construcción y conservación</b>, que crece con γ, y el <b>coste de los daños potenciales</b>, que decrece con γ.</li></ul>
+<li>Su elección es un compromiso entre el <b>coste de construcción y conservación</b>, que crece con $\\gamma$, y el <b>coste de los daños potenciales</b>, que decrece con $\\gamma$.</li></ul>
 <div class="formula">$$X_d=\\frac{X_k}{\\gamma_m}\\qquad F_d=\\gamma_f\\,F_k$$</div>` },
     { id: "t1-el", title: "4. Estados límite", html: `
 <p>Los estados límite son la expresión precisa de los conceptos de fallo: son situaciones que, si se superan, implican que la estructura no cumple alguna de sus funciones. Se asocian a <b>situaciones de proyecto</b>:</p>
@@ -131,7 +131,7 @@ T1: {
 <p>Dependen sobre todo de los <b>materiales</b>, de los <b>tipos, formas y dimensiones resistentes</b> y del <b>proceso constructivo</b> (este último no forma parte de la asignatura). Estructura del curso: cap. 2, tipologías; cap. 3, materiales (hormigón, acero y suelo); cap. 4, normativa (prestaciones exigidas a las estructuras: ver el tema 4); cap. 5, cálculo estructural.</p>` }
   ],
   confusions: [
-    ["γ<sub>m</sub> frente a γ<sub>f</sub>", "γ<sub>m</sub> <b>minora resistencias</b> (se divide); γ<sub>f</sub> <b>mayora acciones</b> (se multiplica)."],
+    ["$\\gamma_m$ frente a $\\gamma_f$", "$\\gamma_m$ <b>minora resistencias</b> (se divide); $\\gamma_f$ <b>mayora acciones</b> (se multiplica)."],
     ["Característico de resistencia frente a característico de acción", "Resistencia: 5 % de valores <b>inferiores</b>. Acción: 5 % de valores <b>superiores</b>. Los dos van del lado de la seguridad."],
     ["ELS frente a ELU", "ELS: funcionalidad, combinaciones frecuentes, desplazamientos ($C_d\\ge E_d$). ELU: colapso, combinaciones poco probables, esfuerzos ($R_d\\ge S_d$)."],
     ["Nivel 1 frente a nivel 2", "El nivel 2 usa distribuciones completas. El nivel 1 usa valores característicos y coeficientes parciales y <b>no da un número de fiabilidad</b>."],
@@ -147,11 +147,11 @@ T2: {
     "Tipo estructural (Torroja): «conjunto de elementos resistentes capaz de mantener sus formas y cualidades a lo largo del tiempo». No hay solución única.",
     "<b>Escala</b> (Galileo): el peso crece con $\\lambda^3$ y la resistencia y rigidez con $\\lambda^2$. Con peso propio importante se pierde la semejanza geométrica.",
     "<b>Geometría</b>: la curvatura y el alabeo determinan los mecanismos resistentes. Desarrollable = una curvatura principal nula.",
-    "Losas: Grupo 1 (N<sub>x</sub>, N<sub>y</sub>, N<sub>xy</sub>) y Grupo 2 (M, V). <b>Laja</b>: solo Grupo 1. <b>Placa</b>: solo Grupo 2. <b>Membrana</b>: solo Grupo 1, con curvatura.",
-    "Cable: solo tracción. Polígono funicular. Flecha óptima: D/2 con una carga; D/3 en la parábola y ≈ D/3 en la catenaria.",
+    "Losas: Grupo 1 ($N_x$, $N_y$, $N_{xy}$) y Grupo 2 (M, V). <b>Laja</b>: solo Grupo 1. <b>Placa</b>: solo Grupo 2. <b>Membrana</b>: solo Grupo 1, con curvatura.",
+    "Cable: solo tracción. Polígono funicular. Flecha óptima: $D/2$ con una carga; $D/3$ en la parábola y ≈ $D/3$ en la catenaria.",
     "Viga: acción de viga (flexión + cortante). Con extremos inmovilizados se suma la acción de cable. En el perfil I las alas resisten la flexión y el alma el cortante.",
     "Losa: acción de placa (dos direcciones + torsión; en placa cuadrada la torsión transmite el 50 %). Reservas: redistribución (líneas de articulación) y acción de membrana.",
-    "Acciones horizontales en edificios: pórticos, pantallas, pórtico + pantalla, triangulaciones, pórticos excéntricos, pantallas acopladas, núcleos y tubos; acción diafragma; efectos P-Δ.",
+    "Acciones horizontales en edificios: pórticos, pantallas, pórtico + pantalla, triangulaciones, pórticos excéntricos, pantallas acopladas, núcleos y tubos; acción diafragma; efectos $P\\text{-}\\Delta$.",
     "Puentes: tablero + sistema primario (superestructura) + subestructura. Tipos: arco, tablero sobre pilas, colgante, atirantado y voladizo.",
     "Térmica: en estructuras isostáticas, movimientos sin tensiones; en hiperestáticas, tensiones. $\\Delta L=L\\,\\alpha\\,\\Delta T$.",
     "Túneles: sostenimiento con dovelas, gunita, bulones (bóveda natural) y cerchas. Subsidencia.",
@@ -182,8 +182,8 @@ T2: {
 </tbody></table>
 <h4>Esfuerzos en elementos bidimensionales</h4>
 <table class="tbl"><thead><tr><th>Grupo</th><th>Esfuerzos</th><th>Elemento que solo tiene ese grupo</th></tr></thead><tbody>
-<tr><td>Grupo 1: en el plano medio o tangente</td><td>N<sub>x</sub>, N<sub>y</sub>, N<sub>xy</sub></td><td><b>Laja</b> (sin curvatura) / <b>Membrana</b> (con curvatura)</td></tr>
-<tr><td>Grupo 2: perpendiculares al plano</td><td>M<sub>x</sub>, M<sub>y</sub>, M<sub>xy</sub>, M<sub>yx</sub>, V<sub>x</sub>, V<sub>y</sub></td><td><b>Placa</b> (sin curvatura) / <b>Lámina a flexión pura</b> (con curvatura)</td></tr>
+<tr><td>Grupo 1: en el plano medio o tangente</td><td>$N_x$, $N_y$, $N_{xy}$</td><td><b>Laja</b> (sin curvatura) / <b>Membrana</b> (con curvatura)</td></tr>
+<tr><td>Grupo 2: perpendiculares al plano</td><td>$M_x$, $M_y$, $M_{xy}$, $M_{yx}$, $V_x$, $V_y$</td><td><b>Placa</b> (sin curvatura) / <b>Lámina a flexión pura</b> (con curvatura)</td></tr>
 </tbody></table>
 <h4>Según la dirección de transmisión de la carga</h4>
 <ul><li><b>Unidireccional</b>: de directriz recta (cable, barra a tracción o compresión, viga) o no recta (arco, arco funicular).</li>
@@ -192,11 +192,11 @@ T2: {
 <h4>Cables</h4>
 <ul><li>Dimensión transversal pequeña frente a la longitud; trabajan a <b>tracción</b>.</li>
 <li><b>Ventaja</b>: aprovechan toda la sección, lo que les da eficiencia y economía. <b>Inconveniente</b>: se adaptan a las cargas cambiantes y eso los hace <b>inestables</b>. En los puentes colgantes, las armaduras que cuelgan del cable deben además rigidizarlo frente a cargas móviles.</li>
-<li>Con una carga vertical, el cable debe formar ángulo con la horizontal. La <b>flecha óptima</b> (mínimo volumen de cable para una luz horizontal D) es <b>D/2</b>.</li>
+<li>Con una carga vertical, el cable debe formar ángulo con la horizontal. La <b>flecha óptima</b> (mínimo volumen de cable para una luz horizontal D) es <b>$D/2$</b>.</li>
 <li>Con varias cargas adopta tramos rectos entre ellas: es el <b>polígono funicular</b>. Con muchas cargas se obtiene una <b>curva funicular</b>:</li></ul>
 <table class="tbl"><thead><tr><th>Cargas iguales…</th><th>Curva</th><th>Flecha óptima</th></tr></thead><tbody>
-<tr><td>separadas la misma distancia <b>horizontal</b></td><td><b>Parábola</b></td><td>D/3</td></tr>
-<tr><td>distribuidas a distancias iguales <b>a lo largo del cable</b></td><td><b>Catenaria</b></td><td>≈ D/3</td></tr>
+<tr><td>separadas la misma distancia <b>horizontal</b></td><td><b>Parábola</b></td><td>$D/3$</td></tr>
+<tr><td>distribuidas a distancias iguales <b>a lo largo del cable</b></td><td><b>Catenaria</b></td><td>≈ $D/3$</td></tr>
 </tbody></table>
 <p>Con la flecha óptima, la parábola y la catenaria son muy parecidas.</p>
 <h4>Barras a compresión y arcos funiculares</h4>
@@ -227,7 +227,7 @@ T2: {
 <ul><li>Dos placas en ángulo equivalen a una viga rectangular. La acción de placa plegada combina una <b>viga transversal</b> (franja continua apoyada en los pliegues, con reacciones R) y una <b>viga longitudinal</b> (pares de placas que llevan R a los pórticos o muros extremos).</li>
 <li>Ejemplo de los apuntes: el antiguo canódromo de Madrid.</li></ul>
 <h4>Membranas</h4>
-<ul><li>Elementos curvos de muy poco espesor con esfuerzos solo en el plano tangente (N<sub>x</sub>, N<sub>y</sub>, N<sub>xy</sub>).</li>
+<ul><li>Elementos curvos de muy poco espesor con esfuerzos solo en el plano tangente ($N_x$, $N_y$, $N_{xy}$).</li>
 <li>Dos mecanismos: <b>acción de cable</b> en dos direcciones ortogonales, debida a la curvatura (la dirección con mayor relación flecha/luz absorbe más carga), y <b>acción de corte</b> en la superficie, debida al alabeo.</li>
 <li><b>Membrana cilíndrica</b>: las generatrices rectas no absorben carga, porque no tienen curvatura ni alabeo. Toda la carga va por acción de cable en las líneas perpendiculares al eje.</li></ul>
 <h4>Láminas (cáscaras delgadas)</h4>
@@ -253,17 +253,17 @@ T2: {
 <tr><td>Núcleos, tubos y «tubo en tubo»</td><td>Pantallas unidas por los lados, para edificios altos y esbeltos. El tubo puede ser la propia fachada (framed tube), con pilares separados 1–3 m. Efecto <b>shear lag</b>: concentración de esfuerzos en las esquinas por la deformación a cortante.</td></tr>
 </tbody></table>
 <h4>Diafragma rígido</h4>
-<p>Si la unión es monolítica y el forjado es rígido en su plano, se trata como un sólido rígido que se traslada y gira en su plano (EHE-08: espesor $\\ge50$ mm, mallazo y $L/h\\le4$). Si no es rígido, se calcula como una viga horizontal sobre apoyos elásticos k<sub>i</sub>.</p>
-<h4>Efectos P-Δ</h4>
+<p>Si la unión es monolítica y el forjado es rígido en su plano, se trata como un sólido rígido que se traslada y gira en su plano (EHE-08: espesor $\\ge50$ mm, mallazo y $L/h\\le4$). Si no es rígido, se calcula como una viga horizontal sobre apoyos elásticos $k_i$.</p>
+<h4>Efectos $P\\text{-}\\Delta$</h4>
 <p>Son solicitaciones adicionales que aparecen porque las cargas gravitatorias actúan sobre la estructura desplazada lateralmente:</p>
 <div class="formula">$$M_{ext}=P_{tot}\\,\\Delta=V_i'\\,h\\;\\Rightarrow\\; k'=\\frac{V_i'}{\\Delta}=\\frac{P_{tot}}{h}$$</div>
-<p>k′ es la <b>reserva de rigidez lateral</b> que necesita la estructura para compensar el efecto P-Δ.</p>` },
+<p>k′ es la <b>reserva de rigidez lateral</b> que necesita la estructura para compensar el efecto $P\\text{-}\\Delta$.</p>` },
     { id: "t2-civil", title: "2.3.2 Obras civiles: puentes y túneles", html: `
 <h4>Partes de un puente</h4>
 <ul><li><b>Tablero</b>: recibe directamente las sobrecargas del tráfico.</li><li><b>Sistema primario</b>: soporta el tablero y lleva las cargas a los apoyos (vigas, arcos…).</li><li><b>Subestructura</b>: pilas y estribos con sus cimentaciones.</li><li>Tablero + sistema primario = <b>superestructura</b>.</li></ul>
 <table class="tbl"><thead><tr><th>Tipo</th><th>Sistema primario y claves</th></tr></thead><tbody>
 <tr><td>Tablero sobre pilas o muros</td><td>Viga continua (en I, cajón, artesa) o losa. Apoyos que permiten el desplazamiento horizontal (elastómeros) frente a dilataciones y sismo.</td></tr>
-<tr><td>Arco</td><td>Arco a compresión. En los apoyos la carga se descompone en horizontal y vertical. Tablero inferior, intermedio o superior (p. ej. puente María Pía, Eiffel, 1887, L = 160 m).</td></tr>
+<tr><td>Arco</td><td>Arco a compresión. En los apoyos la carga se descompone en horizontal y vertical. Tablero inferior, intermedio o superior (p. ej. puente María Pía, Eiffel, 1887, $L=160\\ \\text{m}$).</td></tr>
 <tr><td>Colgante</td><td>Cable principal apoyado en torres del que cuelga el tablero con tirantes verticales. El tablero (a menudo reticulado de acero) <b>estabiliza los cables</b>.</td></tr>
 <tr><td>Atirantado</td><td>Tirantes y torres. Los tirantes introducen <b>grandes fuerzas horizontales en el tablero</b>. Variantes: una o dos torres; uno o dos planos; disposición en <b>arpa</b> o en <b>abanico</b>; torres en A, H o Y invertida…</td></tr>
 <tr><td>Voladizo (ménsula)</td><td>Grandes voladizos desde las pilas que pueden soportar tramos suspendidos (puente de Forth, Escocia).</td></tr>
@@ -302,7 +302,7 @@ $$\\varepsilon=\\varepsilon_T+\\varepsilon_m=0\\Rightarrow \\varepsilon_m=-\\alp
   ],
   confusions: [
     ["Laja, placa, membrana y lámina", "Laja: plana, solo esfuerzos en su plano. Placa: plana, solo flexión y cortante. Membrana: curva, solo esfuerzos en su plano. Lámina: curva, ambos grupos."],
-    ["Parábola frente a catenaria", "Parábola: cargas iguales por unidad de <b>longitud horizontal</b>. Catenaria: cargas iguales <b>a lo largo del cable</b>, como el peso propio. Flecha óptima ≈ D/3 en ambas; con una sola carga, D/2."],
+    ["Parábola frente a catenaria", "Parábola: cargas iguales por unidad de <b>longitud horizontal</b>. Catenaria: cargas iguales <b>a lo largo del cable</b>, como el peso propio. Flecha óptima ≈ $D/3$ en ambas; con una sola carga, $D/2$."],
     ["Direcciones principales de curvatura frente a direcciones principales de tensión", "Las primeras dependen solo de la geometría; las segundas, también de las cargas y del contorno."],
     ["Acción de cable frente a acción de membrana", "La acción de membrana es el equivalente <b>bidimensional</b> de la acción de cable."],
     ["Pórtico frente a pantalla bajo carga horizontal", "Pórtico: domina la deformación por cortante. Pantalla: domina la deformación por flexión (voladizo)."],
@@ -317,12 +317,12 @@ $$\\varepsilon=\\varepsilon_T+\\varepsilon_m=0\\Rightarrow \\varepsilon_m=-\\alp
 T23: {
   summary: [
     "Cimentaciones superficiales: zapata aislada, combinada y corrida, pozo, emparrillado y losa. Reparten la carga en un plano horizontal.",
-    "ELS: asiento s, asiento diferencial δs, distorsión angular $\\beta=\\delta_s/L$ e inclinación ω. Límites del CTE en β: 1/300 (isostáticas), 1/500 (reticuladas con tabiquería), 1/700 (paneles prefabricados).",
-    "Bulbo de presiones: las zapatas próximas forman un bulbo conjunto más profundo (isobara 0,1·p).",
+    "ELS: asiento s, asiento diferencial $\\delta s$, distorsión angular $\\beta=\\delta_s/L$ e inclinación $\\omega$. Límites del CTE en $\\beta$: 1/300 (isostáticas), 1/500 (reticuladas con tabiquería), 1/700 (paneles prefabricados).",
+    "Bulbo de presiones: las zapatas próximas forman un bulbo conjunto más profundo (isobara $0{,}1\\cdot p$).",
     "ELU: hundimiento, deslizamiento, vuelco, estabilidad global y capacidad estructural del cimiento.",
     "Coulomb: $\\tau=c+\\sigma\\,\\mathrm{tg}\\,\\varphi$. Círculo de Mohr seguro, límite o imposible.",
     "Zapata rígida: $V_{\\text{máx}}\\le2h$, reparto lineal de presiones y núcleo central $L/6$. Zapata flexible: $V_{\\text{máx}}\\gt2h$, coeficiente de balasto k.",
-    "Deslizamiento y vuelco: γ > 1,5. No se cuenta con el empuje pasivo salvo que esté garantizado.",
+    "Deslizamiento y vuelco: $\\gamma\\gt1{,}5$. No se cuenta con el empuje pasivo salvo que esté garantizado.",
     "Pilotes: $R_{ck}=R_{pk}+R_{fk}$ (punta + fuste). Grupo: $R=\\eta\\,n\\,R_{ck}$, con $\\eta=0{,}7$ si $S=D$ y $\\eta=1$ si $S\\ge3D$.",
     "Rozamiento negativo: el terreno asienta más que el pilote y lo carga.",
     "Pantallas: contención flexible para excavaciones verticales. Muros: mantienen una diferencia de nivel. Empujes activo (mínimo), reposo y pasivo (máximo)."
@@ -333,9 +333,9 @@ T23: {
 <h4>Estados límite de servicio: asientos</h4>
 <table class="tbl"><thead><tr><th>Magnitud</th><th>Definición</th></tr></thead><tbody>
 <tr><td>Asiento s</td><td>Descenso de cualquier punto de la cimentación</td></tr>
-<tr><td>Asiento diferencial δs</td><td>Diferencia de asiento entre dos puntos</td></tr>
-<tr><td>Distorsión angular β</td><td>Asiento diferencial dividido por la distancia entre los dos puntos</td></tr>
-<tr><td>Inclinación ω</td><td>Ángulo girado respecto a la vertical por la línea media de la cimentación deformada</td></tr>
+<tr><td>Asiento diferencial $\\delta s$</td><td>Diferencia de asiento entre dos puntos</td></tr>
+<tr><td>Distorsión angular $\\beta$</td><td>Asiento diferencial dividido por la distancia entre los dos puntos</td></tr>
+<tr><td>Inclinación $\\omega$</td><td>Ángulo girado respecto a la vertical por la línea media de la cimentación deformada</td></tr>
 </tbody></table>
 <p><b>Valores límite de distorsión angular según el CTE (tabla 2.2):</b></p>
 <table class="tbl"><thead><tr><th>Tipo de estructura</th><th>Límite</th></tr></thead><tbody>
@@ -346,20 +346,20 @@ T23: {
 <tr><td>Muros de carga sin armar con flexión cóncava hacia abajo</td><td>1/2000</td></tr>
 </tbody></table>
 <p>Distorsión horizontal (tabla 2.3): muros de carga, 1/2000.</p>
-<p><b>Bulbo de presiones</b>: con zapatas próximas (separaciones de 2B o 1B en los apuntes) los bulbos se superponen y forman un <b>bulbo conjunto</b>, mayor y más profundo que los individuales (se dibuja la isobara 0,1·p). Hay que tenerlo en cuenta en el cálculo.</p>
+<p><b>Bulbo de presiones</b>: con zapatas próximas (separaciones de 2B o 1B en los apuntes) los bulbos se superponen y forman un <b>bulbo conjunto</b>, mayor y más profundo que los individuales (se dibuja la isobara $0{,}1\\cdot p$). Hay que tenerlo en cuenta en el cálculo.</p>
 <h4>Estados límite últimos</h4>
 <p><b>Hundimiento</b>, <b>deslizamiento</b>, <b>vuelco</b>, <b>estabilidad global</b> y <b>capacidad estructural del cimiento</b>.</p>
 <h4>Hundimiento: presión de hundimiento</h4>
 <p>Con una carga V creciente el asiento aumenta. Las curvas presión-asiento dependen de la forma y el tamaño de la zapata, del suelo y del tipo de carga. La carga de hundimiento depende de la resistencia al corte del terreno, de las dimensiones y la forma, de la profundidad, del peso específico y del agua.</p>
 <p><b>Resistencia al corte (modelo de Coulomb):</b></p>
 <div class="formula">$$\\tau=c+\\sigma\\,\\mathrm{tg}\\,\\varphi$$</div>
-<p>c es la cohesión y φ el ángulo de rozamiento interno. Respecto a la curva de resistencia intrínseca, un círculo de Mohr puede ser <b>seguro</b> (A), <b>límite</b> (B, tangente) o <b>imposible</b> (C, la corta).</p>
+<p>$c$ es la cohesión y $\\varphi$ el ángulo de rozamiento interno. Respecto a la curva de resistencia intrínseca, un círculo de Mohr puede ser <b>seguro</b> (A), <b>límite</b> (B, tangente) o <b>imposible</b> (C, la corta).</p>
 <p><b>Presión de hundimiento según el CTE (ec. 4.8):</b></p>
 <div class="formula">$$q_h=c_K N_c d_c s_c i_c t_c+q_{0K}N_q d_q s_q i_q t_q+\\tfrac12 B^*\\gamma_K N_\\gamma d_\\gamma s_\\gamma i_\\gamma t_\\gamma$$</div>
-<p>Los tres términos son cohesión, sobrecarga al nivel de la base y peso propio del terreno. N<sub>c</sub>, N<sub>q</sub> y N<sub>γ</sub> son factores de capacidad de carga que dependen solo de φ. Los factores d (profundidad), s (forma), i (inclinación de la carga) y t (proximidad a talud) los corrigen.</p>
+<p>Los tres términos son cohesión, sobrecarga al nivel de la base y peso propio del terreno. $N_c$, $N_q$ y $N_{\\gamma}$ son factores de capacidad de carga que dependen solo de $\\varphi$. Los factores d (profundidad), s (forma), i (inclinación de la carga) y t (proximidad a talud) los corrigen.</p>
 <h4>Zapatas rígidas y flexibles</h4>
 <table class="tbl cmp"><thead><tr><th></th><th>Rígida</th><th>Flexible</th></tr></thead><tbody>
-<tr><td>Criterio (vuelo V<sub>máx</sub>, canto h)</td><td>$V_{max}\\le 2h$</td><td>$V_{max}>2h$</td></tr>
+<tr><td>Criterio (vuelo $V_{\\text{máx}}$, canto h)</td><td>$V_{max}\\le 2h$</td><td>$V_{max}>2h$</td></tr>
 <tr><td>Reparto de presiones</td><td>Lineal (núcleo central). Distribución real según el suelo sea cohesivo o no</td><td>Coeficiente de balasto k (rigidez por unidad de superficie)</td></tr>
 <tr><td>Armado</td><td>Método de las bielas</td><td>Flexión</td></tr>
 </tbody></table>
@@ -385,7 +385,7 @@ $$\\gamma_t=\\frac{\\sum M_{estab}}{\\sum M_{vuelco}}=\\frac{(N+P)\\,a/2}{M+V\\,
 <h4>ELU</h4>
 <ul><li><b>Hundimiento</b>: la carga en cabeza supera la resistencia del terreno.</li><li><b>Arrancamiento</b>: tracción en cabeza mayor que la resistencia al arranque.</li><li><b>Rotura horizontal</b> del terreno.</li><li><b>Estabilidad global</b>, con superficies de fallo más profundas o que cortan los pilotes.</li><li><b>Capacidad estructural</b> del pilote.</li></ul>
 <div class="formula">$$R_{ck}=R_{pk}+R_{fk},\\quad R_{pk}=q_p\\,A_p,\\quad R_{fk}=\\int_0^L\\tau_f\\,p_f\\,dz$$</div>
-<p>q<sub>p</sub> es la resistencia unitaria por punta, A<sub>p</sub> el área de la punta, τ<sub>f</sub> la resistencia unitaria por fuste y p<sub>f</sub> el perímetro. La zona de influencia de la punta llega a ≈ 6D por encima (zona pasiva) y ≈ 3D por debajo (zona activa).</p>
+<p>$q_p$ es la resistencia unitaria por punta, $A_p$ el área de la punta, $\\tau_f$ la resistencia unitaria por fuste y $p_f$ el perímetro. La zona de influencia de la punta llega a $\\approx6D$ por encima (zona pasiva) y $\\approx3D$ por debajo (zona activa).</p>
 <h4>Efecto grupo</h4>
 <div class="formula">$$R_{ckg}=\\eta\\,n\\,R_{ck}\\qquad \\eta=0{,}7\\ (S=D);\\ \\eta=1{,}0\\ (S\\ge 3D)$$</div>
 <p>Para separaciones intermedias se interpola.</p>
@@ -402,18 +402,18 @@ $$\\gamma_t=\\frac{\\sum M_{estab}}{\\sum M_{vuelco}}=\\frac{(N+P)\\,a/2}{M+V\\,
 <ul><li>Movimientos o deformaciones que afecten al colapso, la apariencia o el uso de la estructura o de las construcciones cercanas.</li><li>Infiltración de agua no admisible (lavado de finos, sifonamiento).</li><li>Afección al nivel freático del entorno.</li></ul>
 <h4>Estados de empuje</h4>
 <table class="tbl"><thead><tr><th>Estado</th><th>Movimiento del elemento</th><th>Empuje</th></tr></thead><tbody>
-<tr><td><b>Activo</b> (K<sub>a</sub>)</td><td>Gira o se desplaza <b>hacia fuera</b> bajo la presión del relleno</td><td><b>Mínimo</b></td></tr>
-<tr><td><b>Reposo</b> (K<sub>0</sub>)</td><td>Estado intermedio, que corresponde al estado tensional inicial</td><td>Intermedio</td></tr>
-<tr><td><b>Pasivo</b> (K<sub>p</sub>)</td><td>Es <b>comprimido contra el terreno</b></td><td><b>Máximo</b></td></tr>
+<tr><td><b>Activo</b> ($K_a$)</td><td>Gira o se desplaza <b>hacia fuera</b> bajo la presión del relleno</td><td><b>Mínimo</b></td></tr>
+<tr><td><b>Reposo</b> ($K_0$)</td><td>Estado intermedio, que corresponde al estado tensional inicial</td><td>Intermedio</td></tr>
+<tr><td><b>Pasivo</b> ($K_p$)</td><td>Es <b>comprimido contra el terreno</b></td><td><b>Máximo</b></td></tr>
 </tbody></table>
 <div class="formula">$$\\sigma_h=K\\,\\sigma_v$$</div>
-<p>El estado activo se alcanza con desplazamientos muy pequeños y el pasivo requiere desplazamientos mucho mayores (gráfico K frente a x/H en terreno granular denso o suelto). También influyen el rozamiento en el trasdós y las sobrecargas.</p>
+<p>El estado activo se alcanza con desplazamientos muy pequeños y el pasivo requiere desplazamientos mucho mayores (gráfico K frente a $x/H$ en terreno granular denso o suelto). También influyen el rozamiento en el trasdós y las sobrecargas.</p>
 <h4>ELU de los muros</h4>
 <p>Hundimiento, deslizamiento, vuelco, estabilidad global y capacidad estructural del muro, de forma análoga a las zapatas.</p>` }
   ],
   confusions: [
     ["Zapata rígida frente a flexible", "Rígida: $V_{\\text{máx}}\\le2h$, presiones lineales, bielas. Flexible: $V_{\\text{máx}}\\gt2h$, balasto k."],
-    ["Asiento diferencial frente a distorsión angular", "δs es una diferencia de asientos (longitud). β = δs/distancia es adimensional y es lo que limita el CTE."],
+    ["Asiento diferencial frente a distorsión angular", "$\\delta s$ es una diferencia de asientos (longitud). $\\beta=\\delta s$/distancia es adimensional y es lo que limita el CTE."],
     ["$e\\le L/6$ frente a $e\\gt L/6$", "Dentro del núcleo central toda la base está comprimida (trapecio). Fuera, una parte se despega y se usa el triángulo, con $\\sigma=\\dfrac{4N}{3(L-2e)}$."],
     ["Peso de la zapata", "Es una <b>carga centradora</b>: reduce la excentricidad ($e^*=\\dfrac{p\\,e}{p+w}$)."],
     ["Pilote flotante frente a columna", "Flotante: trabaja por fuste. Columna: trabaja por punta sobre un estrato firme."],
@@ -428,10 +428,10 @@ T3: {
   summary: [
     "Materiales más usados: acero, hormigón, áridos, fábrica y mezclas bituminosas. También madera, aluminio, vidrio, plásticos, materiales compuestos… y el suelo.",
     "Propiedades mecánicas: resistencia, resistencia a la deformación, dureza y fatiga. Las no mecánicas (densidad, propiedades térmicas, durabilidad…) no influyen en la ley de comportamiento.",
-    "Acero: E ≈ 207 GPa, ν ≈ 0,27. Diagrama con zona elástica, fluencia, endurecimiento y estricción; $\\sigma_r\\lt\\sigma_{max}$ en el diagrama ingenieril.",
+    "Acero: $E\\approx207\\ \\text{GPa}$, $\\nu\\approx0{,}27$. Diagrama con zona elástica, fluencia, endurecimiento y estricción; $\\sigma_r\\lt\\sigma_{max}$ en el diagrama ingenieril.",
     "Perfiles laminados en caliente (los más usados), conformados en frío, cables (acero trefilado) y tornillos (4.6 a 10.9).",
     "Ductilidad: grandes deformaciones sin fractura. Favorece la fatiga y el comportamiento sísmico. La rotura frágil la favorecen entallas, grandes espesores, soldaduras y bajas temperaturas.",
-    "Designación S 355 J2: S (acero) + f<sub>y</sub> mínimo en MPa + grado (JR, J0, J2: tenacidad y soldabilidad crecientes).",
+    "Designación S 355 J2: S (acero) + $f_y$ mínimo en MPa + grado (JR, J0, J2: tenacidad y soldabilidad crecientes).",
     "Hormigón: cemento + áridos + agua (+ aditivos $\\le5$ % del peso del cemento). Árido fino $\\le4$ mm; árido grueso $\\gt4$ mm.",
     "Docilidad (cono de Abrams, 30 cm) y homogeneidad (se pierde por segregación y decantación).",
     "Fluencia: deformación en el tiempo bajo carga constante. Retracción: pérdida de agua (plástica e hidráulica). Cansancio: menor resistencia bajo carga lenta (≈ 0,85).",
@@ -439,7 +439,7 @@ T3: {
     "Designación T-R/C/TM/A, p. ej. HA-30/B/20/XC2. Clases de exposición: X0, XC, XD, XS, XF, XA, XM.",
     "Armaduras pasivas (400 o 500 MPa: B 400 S, B 500 SD, B 500 T) y activas (> 1000 MPa). Adherencia físico-química y mecánica.",
     "Suelos: arenas (alteración física, granulometría) y arcillas (alteración química, límites de Atterberg). Floculada = más huecos; dispersa = preconsolidada.",
-    "Terzaghi: $\\sigma'=\\sigma-u$. El equilibrio se plantea con tensiones totales y el comportamiento con efectivas. Al bajar el nivel freático aumenta σ′.",
+    "Terzaghi: $\\sigma'=\\sigma-u$. El equilibrio se plantea con tensiones totales y el comportamiento con efectivas. Al bajar el nivel freático aumenta $\\sigma'$.",
     "Consolidación: asiento diferido por la permeabilidad. Ensayo edométrico: $m_v=-d\\varepsilon_v/d\\sigma'$."
   ],
   sections: [
@@ -448,8 +448,8 @@ T3: {
 <h4>Propiedades mecánicas</h4>
 <p>Caracterizan la respuesta ante acciones externas:</p>
 <ul><li><b>Resistencia</b>: varía con el tipo de esfuerzo, la edad, la humedad y la temperatura.</li><li><b>Resistencia a la deformación</b>: depende de la rigidez, la ductilidad, la edad y la temperatura.</li><li><b>Dureza</b>: resistencia al corte de la superficie, la abrasión y el desgaste.</li><li><b>Resistencia a la fatiga</b>: pérdida de resistencia con el tiempo ante acciones repetidas.</li></ul>
-<p>La <b>ley de comportamiento</b> es la curva σ-ε del ensayo de caracterización. Los apuntes comparan la del vidrio, el acero, la aleación de aluminio, el hormigón y la goma.</p>
-<table class="tbl"><thead><tr><th>Material</th><th>E (GPa)</th><th>ν</th></tr></thead><tbody>
+<p>La <b>ley de comportamiento</b> es la curva $\\sigma\\text{-}\\varepsilon$ del ensayo de caracterización. Los apuntes comparan la del vidrio, el acero, la aleación de aluminio, el hormigón y la goma.</p>
+<table class="tbl"><thead><tr><th>Material</th><th>E (GPa)</th><th>$\\nu$</th></tr></thead><tbody>
 <tr><td>Acero</td><td>207</td><td>0,27</td></tr><tr><td>Fundición de hierro</td><td>75–169</td><td>0,17</td></tr><tr><td>Cobre</td><td>110</td><td>0,35</td></tr><tr><td>Aluminio</td><td>69–75</td><td>0,33</td></tr><tr><td>Hormigón</td><td>14–40</td><td>0,11–0,21</td></tr><tr><td>Ladrillo</td><td>10–17</td><td>0,23–0,40</td></tr><tr><td>Roca caliza</td><td>58</td><td>—</td></tr><tr><td>Vidrio</td><td>62–70</td><td>0,25</td></tr><tr><td>Madera</td><td>6–15</td><td>—</td></tr><tr><td>Epoxy</td><td>3–140</td><td>—</td></tr><tr><td>Goma blanda</td><td>0,001–0,014</td><td>0,49</td></tr>
 </tbody></table>
 <h4>Propiedades no mecánicas</h4>
@@ -460,14 +460,14 @@ T3: {
 <tr><td><b>Laminados en caliente</b></td><td><b>Los más empleados en construcción.</b> Trenes de laminación a alta temperatura. Series IPN, IPE, HE, chapas, redondos…</td></tr>
 <tr><td>Conformados en frío</td><td>Conformadoras de rodillo a partir de chapa fina. Perfiles en L, U, Z y paneles.</td></tr>
 <tr><td>Cables</td><td>Acero <b>trefilado</b> de alta resistencia, para puentes atirantados y colgantes, grandes cubiertas y hormigón pretensado.</td></tr>
-<tr><td>Tornillos</td><td>De 4.6 (f<sub>y</sub> = 240 MPa) a 10.9 (f<sub>y</sub> = 900 MPa).</td></tr>
+<tr><td>Tornillos</td><td>De 4.6 ($f_y=240\\ \\text{MPa}$) a 10.9 ($f_y=900\\ \\text{MPa}$).</td></tr>
 </tbody></table>
 <h4>Diagrama tensión-deformación (acero de dureza natural)</h4>
-<ul><li>OA: zona elástica lineal (σ<sub>p</sub>, límite de proporcionalidad). AB: zona elástica.</li><li>σ<sub>e</sub>: límite elástico (deformación residual del 2 ‰).</li><li>BCDG: zona plástica, con σ<sub>f</sub> (límite de fluencia) y σ<sub>D</sub> (límite inferior de fluencia).</li><li>σ<sub>max</sub>: resistencia a tracción. GH: estricción y rotura; σ<sub>r</sub> es la tensión de rotura.</li><li>O′F: rama de descarga y recarga, con ε<sub>p</sub> plástica y ε<sub>e</sub> elástica.</li></ul>
-<p>En el diagrama <b>ingenieril</b> la tensión de rotura σ<sub>r</sub> es <b>menor</b> que σ<sub>max</sub> por la estricción. En el diagrama de tensión <b>verdadera</b> la tensión sigue creciendo.</p>
-<div class="gen"><b>Ampliación: otra forma de nombrar las zonas.</b> En muchos libros la misma curva se divide en tres tramos: <b>zona elástica</b> (hasta el límite de fluencia), <b>zona elástico-plástica</b> (el escalón de fluencia, donde la deformación crece casi sin aumentar la tensión) y <b>zona plástica</b> (endurecimiento, carga máxima y estricción hasta la rotura). Es la misma curva con otros nombres. <b>Para el examen, usa la división de los apuntes</b>: elástica OA + AB; <b>zona plástica BCDG</b>, que ya incluye la fluencia C–D y el endurecimiento hasta σ<sub>max</sub>; y estricción y rotura GH.</div>
+<ul><li>OA: zona elástica lineal ($\\sigma_p$, límite de proporcionalidad). AB: zona elástica.</li><li>$\\sigma_e$: límite elástico (deformación residual del 2 ‰).</li><li>BCDG: zona plástica, con $\\sigma_f$ (límite de fluencia) y $\\sigma_D$ (límite inferior de fluencia).</li><li>$\\sigma_{max}$: resistencia a tracción. GH: estricción y rotura; $\\sigma_r$ es la tensión de rotura.</li><li>O′F: rama de descarga y recarga, con $\\varepsilon_p$ plástica y $\\varepsilon_e$ elástica.</li></ul>
+<p>En el diagrama <b>ingenieril</b> la tensión de rotura $\\sigma_r$ es <b>menor</b> que $\\sigma_{max}$ por la estricción. En el diagrama de tensión <b>verdadera</b> la tensión sigue creciendo.</p>
+<div class="gen"><b>Ampliación: otra forma de nombrar las zonas.</b> En muchos libros la misma curva se divide en tres tramos: <b>zona elástica</b> (hasta el límite de fluencia), <b>zona elástico-plástica</b> (el escalón de fluencia, donde la deformación crece casi sin aumentar la tensión) y <b>zona plástica</b> (endurecimiento, carga máxima y estricción hasta la rotura). Es la misma curva con otros nombres. <b>Para el examen, usa la división de los apuntes</b>: elástica OA + AB; <b>zona plástica BCDG</b>, que ya incluye la fluencia C–D y el endurecimiento hasta $\\sigma_{max}$; y estricción y rotura GH.</div>
 <h4>Características mecánicas garantizadas por el fabricante</h4>
-<p>Diagrama σ-ε, resistencia a tracción f<sub>u</sub>, <b>límite elástico f<sub>y</sub></b> (base de los ELU), deformación bajo carga máxima ε<sub>máx</sub>, <b>alargamiento en rotura ε<sub>u</sub></b> (base de la redistribución de esfuerzos), módulo E, estricción Z (%), <b>resiliencia KV</b> (energía absorbida en el ensayo de impacto Charpy) y <b>tenacidad</b> (resistencia a la propagación de grietas).</p>
+<p>Diagrama $\\sigma\\text{-}\\varepsilon$, resistencia a tracción $f_u$, <b>límite elástico $f_y$</b> (base de los ELU), deformación bajo carga máxima $\\varepsilon_{\\text{máx}}$, <b>alargamiento en rotura $\\varepsilon_u$</b> (base de la redistribución de esfuerzos), módulo E, estricción Z (%), <b>resiliencia KV</b> (energía absorbida en el ensayo de impacto Charpy) y <b>tenacidad</b> (resistencia a la propagación de grietas).</p>
 <h4>Ductilidad</h4>
 <p>Es la capacidad de alcanzar grandes deformaciones sin fracturarse. Cuanto mayor es el área de la zona plástica, mayor es la ductilidad. Los aceros dúctiles se comportan mejor a fatiga, y la ductilidad es muy importante en el <b>proyecto sísmico</b>.</p>
 <p><b>Circunstancias que favorecen la rotura frágil</b>: ejecución descuidada (ángulos entrantes, oxicorte manual, entallas), <b>mayores espesores</b>, singularidades (agujeros, taladros), <b>soldaduras</b> (enfriamiento rápido, defectos, cruce de cordones) y <b>baja temperatura de servicio</b>.</p>
@@ -475,14 +475,14 @@ T3: {
 <ul><li><b>Soldabilidad</b>: aptitud para soldarse sin fisuración en frío.</li><li><b>Desgarro laminar</b>: fisuras en piezas soldadas con tracción perpendicular a la superficie. Se evita con aceros de resistencia mejorada en esa dirección y con detalles constructivos adecuados.</li><li><b>Aptitud al doblado</b>: índice de ductilidad. En el doblado de armaduras (ganchos, patillas) se alcanzan deformaciones elevadas:</li></ul>
 <div class="formula">$$L_0=\\tfrac14\\,2\\pi\\,2{,}5\\phi;\\quad L_f=\\tfrac14\\,2\\pi\\,3\\phi;\\quad \\varepsilon=\\frac{L_f-L_0}{L_0}=\\frac{3-2{,}5}{2{,}5}=0{,}2$$</div>
 <h4>Designación: S 355 J2</h4>
-<ul><li><b>S</b>: acero (steel). <b>355</b>: valor mínimo garantizado de f<sub>y</sub> en MPa.</li><li>Grupo 1: <b>JR</b> para construcción ordinaria; <b>J0</b> para altas exigencias de soldabilidad; <b>J2</b> para especiales exigencias de resistencia, resiliencia y soldabilidad.</li><li>Grupo 2: C (conformado en frío), H (perfil hueco), N (normalizado), W (resistente a la corrosión atmosférica)…</li></ul>
-<table class="tbl"><thead><tr><th>Tipo</th><th>f<sub>y</sub> (t ≤ 40)</th><th>f<sub>u</sub> (t ≤ 40)</th><th>f<sub>y</sub> (40 &lt; t ≤ 80)</th><th>f<sub>u</sub> (40 &lt; t ≤ 80)</th></tr></thead><tbody>
+<ul><li><b>S</b>: acero (steel). <b>355</b>: valor mínimo garantizado de $f_y$ en MPa.</li><li>Grupo 1: <b>JR</b> para construcción ordinaria; <b>J0</b> para altas exigencias de soldabilidad; <b>J2</b> para especiales exigencias de resistencia, resiliencia y soldabilidad.</li><li>Grupo 2: C (conformado en frío), H (perfil hueco), N (normalizado), W (resistente a la corrosión atmosférica)…</li></ul>
+<table class="tbl"><thead><tr><th>Tipo</th><th>$f_y$ ($t\\le40$)</th><th>$f_u$ ($t\\le40$)</th><th>$f_y$ ($40\\lt t\\le80$)</th><th>$f_u$ ($40\\lt t\\le80$)</th></tr></thead><tbody>
 <tr><td>S 235</td><td>235</td><td>360–510</td><td>215</td><td>360–510</td></tr>
 <tr><td>S 275</td><td>275</td><td>430–580</td><td>255</td><td>410–560</td></tr>
 <tr><td>S 355</td><td>355</td><td>490–680</td><td>335</td><td>470–630</td></tr>
 <tr><td>S 450</td><td>450</td><td>550–720</td><td>410</td><td>530–700</td></tr>
 </tbody></table>
-<p class="note">Al aumentar el espesor disminuye f<sub>y</sub>. Grados disponibles: S 235 (JR, J0, J2), S 275 (JR, J0, J2), S 355 (JR, J0, J2, K2) y S 450 (J0).</p>` },
+<p class="note">Al aumentar el espesor disminuye $f_y$. Grados disponibles: S 235 (JR, J0, J2), S 275 (JR, J0, J2), S 355 (JR, J0, J2, K2) y S 450 (J0).</p>` },
     { id: "t3-horm", title: "3.3 Hormigón", html: `
 <p>Está formado por <b>cemento, áridos y agua</b> y, a veces, <b>aditivos</b>.</p>
 <ul><li><b>Cemento</b>: calizas + arcillas, mezcladas y calcinadas, dan el clínker. Clínker + yeso pulverizados dan el cemento.</li><li><b>Áridos</b>: arenas, gravas, rocas machacadas o escoria siderúrgica. Áridos finos o arenas, $\\phi\\le4$ mm; áridos gruesos o gravas, $\\phi\\gt4$ mm. La superficie total de los áridos debe ser la menor posible respecto a su volumen, lo que exige una dosificación adecuada.</li><li><b>Agua</b>: en general cualquiera vale, <b>excepto la de mar</b> (cloruros), la de <b>alta montaña</b> (agresividad) y las <b>pantanosas</b> (limos, algas y residuos que dificultan la adherencia pasta-árido).</li><li><b>Aditivos</b>: se incorporan antes o durante el amasado en proporción <b>no superior al 5 % del peso del cemento</b> y modifican alguna característica en estado fresco o endurecido.</li></ul>
@@ -490,25 +490,25 @@ T3: {
 <ul><li><b>Docilidad</b>: capacidad de rellenar el molde sin huecos. Se mide con el asiento del <b>cono de Abrams</b>: molde troncocónico de 30 cm que se llena, se voltea y se mide cuánto asienta la masa.</li><li><b>Homogeneidad</b>: los componentes deben estar distribuidos regularmente. Se consigue con buen amasado, transporte cuidadoso y colocación adecuada. Se pierde por <b>segregación</b> (separación de gruesos y finos) y por <b>decantación</b> (los gruesos caen al fondo en mezclas muy líquidas). Ambos fenómenos aumentan con el contenido de agua, el tamaño del árido, las vibraciones en el transporte y la puesta en obra en caída libre.</li></ul>
 <h4>Características reológicas (comportamiento en el tiempo)</h4>
 <table class="tbl"><thead><tr><th>Fenómeno</th><th>Definición y dependencias</th></tr></thead><tbody>
-<tr><td><b>Fluencia</b></td><td>Deformación a lo largo del tiempo <b>sin incremento de la carga</b>. Depende de la humedad ambiente, de las dimensiones, de la composición, de la <b>edad de puesta en carga t<sub>0</sub></b> y de la magnitud y duración de la carga. A mayor HR, menor fluencia.</td></tr>
+<tr><td><b>Fluencia</b></td><td>Deformación a lo largo del tiempo <b>sin incremento de la carga</b>. Depende de la humedad ambiente, de las dimensiones, de la composición, de la <b>edad de puesta en carga $t_0$</b> y de la magnitud y duración de la carga. A mayor HR, menor fluencia.</td></tr>
 <tr><td><b>Retracción</b></td><td>Deformación en el tiempo por el gradiente de humedad con el ambiente. La armadura se opone a la contracción, lo que causa fisuración superficial y tensiones internas. Tipos: <b>plástica</b> (al inicio del fraguado: asentamiento plástico por exudación y retracción plástica por enfriamiento) e <b>hidráulica</b> (pérdida de agua en el resto del fraguado y curado).</td></tr>
 <tr><td><b>Cansancio</b></td><td>Disminución de la resistencia bajo cargas lentas frente a cargas rápidas (≈ 0,85).</td></tr>
 </tbody></table>
 <div class="formula">$$\\varepsilon_{c\\sigma}(t,t_0)=\\sigma(t_0)\\left[\\frac{1}{E_{0,t_0}}+\\frac{\\varphi(t,t_0)}{E_{0,28}}\\right],\\qquad \\varphi(t,t_0)=\\varphi_0\\,\\beta_c(t-t_0)$$</div>
-<p>El primer término es la deformación instantánea y el segundo la diferida. φ<sub>0</sub> es el coeficiente básico y β<sub>c</sub> describe el desarrollo en el tiempo.</p>
+<p>El primer término es la deformación instantánea y el segundo la diferida. $\\varphi_0$ es el coeficiente básico y $\\beta_c$ describe el desarrollo en el tiempo.</p>
 <h4>Características mecánicas</h4>
-<p>A compresión con carga instantánea, el máximo se alcanza hacia $\\varepsilon\\approx0{,}002$ (curvas para f<sub>ck</sub> = 25 y 50 MPa). En los apuntes se distinguen la curva instantánea, la característica, la de t→∞ y la de cálculo.</p>
+<p>A compresión con carga instantánea, el máximo se alcanza hacia $\\varepsilon\\approx0{,}002$ (curvas para $f_{ck}=25$ y 50 MPa). En los apuntes se distinguen la curva instantánea, la característica, la de t→∞ y la de cálculo.</p>
 <p><b>Diagrama parábola-rectángulo:</b></p>
 <div class="formula">$$f_{cd}=\\alpha_{cc}\\frac{f_{ck}}{\\gamma_c},\\quad 0{,}85\\le\\alpha_{cc}\\le1;\\quad \\gamma_c=1{,}5\\ \\text{(persistente o transitoria)},\\ 1{,}3\\ \\text{(accidental)}$$
 $$\\sigma_c=f_{cd}\\left[1-\\left(1-\\frac{\\varepsilon_c}{\\varepsilon_{c0}}\\right)^n\\right]\\ (0\\le\\varepsilon_c\\le\\varepsilon_{c0});\\qquad \\sigma_c=f_{cd}\\ (\\varepsilon_{c0}\\le\\varepsilon_c\\le\\varepsilon_{cu})$$</div>
-<table class="tbl"><thead><tr><th></th><th>f<sub>ck</sub> ≤ 50 N/mm²</th><th>f<sub>ck</sub> &gt; 50 N/mm²</th></tr></thead><tbody>
+<table class="tbl"><thead><tr><th></th><th>$f_{ck}\\le50\\ \\text{N/mm}^2$</th><th>$f_{ck}\\gt50\\ \\text{N/mm}^2$</th></tr></thead><tbody>
 <tr><td>n</td><td>2</td><td>$1{,}4+9{,}6\\left[(100-f_{ck})/100\\right]^4$</td></tr>
-<tr><td>ε<sub>c0</sub></td><td>0,002</td><td>$0{,}002+0{,}000085(f_{ck}-50)^{0{,}5}$</td></tr>
-<tr><td>ε<sub>cu</sub></td><td>0,0035</td><td>$0{,}0026+0{,}0144\\left[(100-f_{ck})/100\\right]^4$</td></tr>
+<tr><td>$\\varepsilon_{c0}$</td><td>0,002</td><td>$0{,}002+0{,}000085(f_{ck}-50)^{0{,}5}$</td></tr>
+<tr><td>$\\varepsilon_{cu}$</td><td>0,0035</td><td>$0{,}0026+0{,}0144\\left[(100-f_{ck})/100\\right]^4$</td></tr>
 </tbody></table>
 <p><b>Resistencia a tracción</b> (escasa aplicación en proyecto):</p>
 <div class="formula">$$f_{ct,k}=0{,}21\\sqrt[3]{f_{ck}^2}\\ \\text{(característica)};\\quad f_{ct,m}=0{,}30\\sqrt[3]{f_{ck}^2}\\ \\text{(media)};\\quad f_{ct,k,0.95}=0{,}39\\sqrt[3]{f_{ck}^2}$$</div>
-<p><b>Rigidez</b>: depende sobre todo de la dosificación, especialmente de los áridos. La rama elástica es muy corta y se habla de módulo de deformación, que no es constante: <b>tangente</b>, <b>secante</b>, <b>inicial</b> (tangente en el origen) e <b>instantáneo E<sub>c,sec45</sub></b> (secante al 45 % de f<sub>ck</sub>).</p>
+<p><b>Rigidez</b>: depende sobre todo de la dosificación, especialmente de los áridos. La rama elástica es muy corta y se habla de módulo de deformación, que no es constante: <b>tangente</b>, <b>secante</b>, <b>inicial</b> (tangente en el origen) e <b>instantáneo $E_{\\text{c,sec45}}$</b> (secante al 45 % de $f_{ck}$).</p>
 <h4>Designación: T-R/C/TM/A</h4>
 <ul><li><b>T</b>: HM (en masa), HA (armado), HP (pretensado).</li><li><b>R</b>: resistencia característica en N/mm² (20, 25, 30… 100).</li><li><b>C</b>: consistencia, S (seca), P (plástica), B (blanda) o F (fluida).</li><li><b>TM</b>: tamaño máximo del árido en mm.</li><li><b>A</b>: ambiente. X0 sin riesgo; XC1–4 carbonatación; XD1–3 cloruros de origen no marino; XS1–3 cloruros marinos; XF1–4 hielo-deshielo; XA1–3 ataque químico; XM1–3 erosión.</li></ul>
 <p>Ejemplo: <b>HA-30/B/20/XC2</b>.</p>` },
@@ -519,7 +519,7 @@ $$\\sigma_c=f_{cd}\\left[1-\\left(1-\\frac{\\varepsilon_c}{\\varepsilon_{c0}}\\r
 <tr><td>Formatos</td><td>Barras corrugadas o rollos, mallas electrosoldadas (forjados, muros, losas, zapatas, depósitos) y armaduras básicas en celosía (prelosas, viguetas)</td><td>Alambres, cordones y barras</td></tr>
 </tbody></table>
 <h4>Designación de los aceros para armaduras pasivas</h4>
-<ul><li><b>B 400 S</b> / <b>B 500 S</b>: B = acero para hormigón (béton); número = f<sub>y</sub> en MPa; S = barras corrugadas soldables.</li><li><b>B 400 SD</b> / <b>B 500 SD</b>: D = soldable con características especiales de <b>ductilidad</b>.</li><li><b>B 500 T</b>: alambres de acero <b>trefilado</b>, lisos o corrugados (mallas).</li></ul>
+<ul><li><b>B 400 S</b> / <b>B 500 S</b>: $B$ = acero para hormigón (béton); número = $f_y$ en MPa; $S$ = barras corrugadas soldables.</li><li><b>B 400 SD</b> / <b>B 500 SD</b>: $D$ = soldable con características especiales de <b>ductilidad</b>.</li><li><b>B 500 T</b>: alambres de acero <b>trefilado</b>, lisos o corrugados (mallas).</li></ul>
 <p>Diámetros característicos: <b>6, 8, 10, 12, 14, 16, 20, 25, 32 y 40 mm</b>. Las corrugas identifican el tipo (B 400 S o B 500 S), el país (España: 7 corrugas) y el fabricante.</p>
 <h4>Adherencia hormigón-acero</h4>
 <p>Es fundamental para que el hormigón armado funcione: asegura el <b>anclaje</b> de las barras y controla la <b>fisuración</b>. Sus mecanismos son <b>físico-químicos</b> (adhesión por fuerzas capilares en la interfase) y <b>mecánicos</b> (rozamiento por la penetración del cemento en las irregularidades y efecto de cuña de las corrugas). Se caracteriza con el <b>ensayo tipo viga (beam test)</b>.</p>` },
@@ -541,7 +541,7 @@ $$\\sigma_c=f_{cd}\\left[1-\\left(1-\\frac{\\varepsilon_c}{\\varepsilon_{c0}}\\r
 <tr><td>Seco</td><td>$\\gamma_d=W_s/V_m$</td></tr>
 <tr><td>Saturado</td><td>$\\gamma_{sat}=(W_s+V_h\\gamma_w)/V_m$</td></tr>
 <tr><td>Sumergido</td><td>$\\gamma'=\\gamma_{sat}-\\gamma_w$</td></tr>
-<tr><td>Fase sólida</td><td>$\\gamma_s=W_s/V_s=G_s\\gamma_w$, con G<sub>s</sub> ≈ 2,3–2,8</td></tr>
+<tr><td>Fase sólida</td><td>$\\gamma_s=W_s/V_s=G_s\\gamma_w$, con $G_s\\approx2{,}3$–2,8</td></tr>
 </tbody></table>
 <table class="tbl"><thead><tr><th>Índice</th><th>Expresión</th></tr></thead><tbody>
 <tr><td>Índice de huecos</td><td>$e=(V_a+V_w)/V_s$</td></tr>
@@ -555,12 +555,12 @@ $$\\gamma_{sat}=\\frac{(G_s+e)\\,\\gamma_w}{1+e}=\\frac{2{,}7+1{,}5}{2{,}5}=1{,}
 <h4>Principio de Terzaghi (tensiones efectivas)</h4>
 <div class="formula">$$\\sigma'_{ij}=\\sigma_{ij}-u\\,\\delta_{ij}$$</div>
 <p>El <b>equilibrio</b> se plantea con tensiones <b>totales</b> y el <b>comportamiento</b> depende de las <b>efectivas</b>. Los apuntes usan la analogía de una esponja sumergida en una bañera.</p>
-<ul><li><b>Caso 1</b>, lámina de agua h<sub>w</sub> sobre el terreno: $\\sigma=\\gamma_w h_w+\\gamma_{sat}(z-h_w)$ y $u=\\gamma_w z$, así que $\\sigma'=\\gamma'(z-h_w)$. Las tensiones efectivas <b>no dependen de h<sub>w</sub></b> y no hay deformación.</li>
-<li><b>Caso 2</b>, relleno de peso γ<sub>r</sub>: $\\sigma'=\\gamma_r h_w+\\gamma'(z-h_w)$. Las tensiones efectivas <b>sí dependen</b> del relleno y hay deformación.</li>
+<ul><li><b>Caso 1</b>, lámina de agua $h_w$ sobre el terreno: $\\sigma=\\gamma_w h_w+\\gamma_{sat}(z-h_w)$ y $u=\\gamma_w z$, así que $\\sigma'=\\gamma'(z-h_w)$. Las tensiones efectivas <b>no dependen de $h_w$</b> y no hay deformación.</li>
+<li><b>Caso 2</b>, relleno de peso $\\gamma_r$: $\\sigma'=\\gamma_r h_w+\\gamma'(z-h_w)$. Las tensiones efectivas <b>sí dependen</b> del relleno y hay deformación.</li>
 <li><b>Descenso del nivel freático</b> de $H_{W1}$ a $H_{W2}\\gt H_{W1}$: $\\sigma'=(\\gamma-\\gamma')\\,H_W+\\gamma' H$, que <b>aumenta</b> al bajar el nivel freático. Por eso los descensos de nivel producen asientos.</li></ul>
 <div class="gen"><b>Aplicación (examen PA1 2025, resolución oficial):</b> si el nivel freático sube desde H hasta la superficie, $\\Delta\\sigma'=(\\gamma'-\\gamma)\\,z$ para $0\\le z\\le H$ (<b>lineal</b>) y $\\Delta\\sigma'=(\\gamma'-\\gamma)\\,H$ para $z\\ge H$ (<b>constante</b>).</div>
 <h4>ELS del suelo: asientos (CTE)</h4>
-<p>Asiento s, asiento diferencial δs, distorsión angular β e inclinación ω, definidos como en el tema de cimentaciones.</p>
+<p>Asiento s, asiento diferencial $\\delta s$, distorsión angular $\\beta$ e inclinación $\\omega$, definidos como en el tema de cimentaciones.</p>
 <h4>Consolidación</h4>
 <p>Por la coexistencia de fases, la ley de comportamiento debe expresarse en tensiones efectivas y requiere ensayos. La <b>permeabilidad</b> (resistencia al paso del agua) hace que las presiones intersticiales varíen con el tiempo hasta un nuevo equilibrio, lo que produce un <b>asiento diferido</b>: la <b>consolidación</b>.</p>
 <p><b>Ensayo edométrico</b>: terreno homogéneo con carga uniforme y distintas condiciones de drenaje.</p>
@@ -568,7 +568,7 @@ $$\\gamma_{sat}=\\frac{(G_s+e)\\,\\gamma_w}{1+e}=\\frac{2{,}7+1{,}5}{2{,}5}=1{,}
   ],
   confusions: [
     ["Fluencia frente a retracción", "La fluencia la causa una <b>carga mantenida</b>. La retracción, la <b>pérdida de agua</b>, y aparece aunque no haya carga."],
-    ["Fluencia frente a cansancio", "Fluencia: aumento de deformación con el tiempo. Cansancio: <b>menor resistencia</b> ante cargas lentas (≈ 0,85 f<sub>c</sub>)."],
+    ["Fluencia frente a cansancio", "Fluencia: aumento de deformación con el tiempo. Cansancio: <b>menor resistencia</b> ante cargas lentas (≈ 0,85 $f_c$)."],
     ["Segregación frente a decantación", "Segregación: gruesos y finos se separan. Decantación: los gruesos caen al fondo en mezclas muy líquidas."],
     ["Tensión de rotura frente a resistencia a tracción", "En el diagrama ingenieril $\\sigma_r\\lt\\sigma_{max}\\ (=f_u)$ por la estricción."],
     ["Resiliencia frente a tenacidad", "Resiliencia (KV): energía absorbida en el impacto Charpy. Tenacidad: resistencia a la propagación de grietas."],
@@ -576,8 +576,8 @@ $$\\gamma_{sat}=\\frac{(G_s+e)\\,\\gamma_w}{1+e}=\\frac{2{,}7+1{,}5}{2{,}5}=1{,}
     ["B 500 S, B 500 SD y B 500 T", "S: barra corrugada soldable. SD: además, alta ductilidad. T: alambre trefilado (mallas)."],
     ["Armadura pasiva frente a activa", "Pasiva: 400 o 500 MPa, hormigón armado. Activa: más de 1000 MPa, pretensado."],
     ["Floculada frente a dispersa", "Floculada: más huecos. Dispersa: láminas ordenadas por preconsolidación, menor resistencia al corte."],
-    ["Tensión total frente a efectiva", "La total sirve para el equilibrio. La efectiva (σ − u) gobierna el comportamiento: deformación y resistencia."],
-    ["Peso saturado frente a sumergido", "$\\gamma'=\\gamma_{sat}-\\gamma_w$. Es el que aparece en σ′ bajo el nivel freático."]
+    ["Tensión total frente a efectiva", "La total sirve para el equilibrio. La efectiva ($\\sigma-u$) gobierna el comportamiento: deformación y resistencia."],
+    ["Peso saturado frente a sumergido", "$\\gamma'=\\gamma_{sat}-\\gamma_w$. Es el que aparece en $\\sigma'$ bajo el nivel freático."]
   ]
 }
 };

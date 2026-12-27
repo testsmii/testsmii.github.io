@@ -8,23 +8,23 @@ THEORY.FOS = {
   summary: [
     "En 2025 el consumo mundial de energía primaria ronda los <b>180.000 TWh</b> y los fósiles dominan: <b>petróleo ≈ 31-32 %</b>, <b>carbón ≈ 26 %</b> y <b>gas ≈ 23-24 %</b>. En electricidad manda el <b>carbón (≈ 33 %)</b>, seguido del gas (≈ 22 %).",
     "El crudo se clasifica por <b>localización</b> (Brent, Oman…), <b>azufre</b> (<b>dulce &lt; 0,5 %</b>, <b>agrio &gt; 0,5 %</b>) y <b>gravedad API</b> = 141,5/GE(60 ºF) − 131,5: con <b>API &gt; 10º</b> el crudo es <b>menos denso que el agua</b>.",
-    "Relación reservas/producción (R/P, 2020): <b>carbón 139 años</b>, <b>petróleo 56</b> y <b>gas 49</b>. La R/P cambia con nuevos descubrimientos y con la producción anual.",
-    "Reservas probadas de petróleo (31-12-2024): <b>1.852,9·10<sup>9</sup> barriles</b> (R/P 49,2). Lidera <b>Venezuela (18,6 %)</b>, seguida de Arabia Saudí (15,3 %) e Irán (11,2 %); Oriente Medio tiene el <b>47,8 %</b> y la OPEP el <b>70 %</b>.",
+    "Relación reservas/producción ($R/P$, 2020): <b>carbón 139 años</b>, <b>petróleo 56</b> y <b>gas 49</b>. La $R/P$ cambia con nuevos descubrimientos y con la producción anual.",
+    "Reservas probadas de petróleo (31-12-2024): <b>$1.852{,}9\\cdot10^9$ barriles</b> ($R/P$ 49,2). Lidera <b>Venezuela (18,6 %)</b>, seguida de Arabia Saudí (15,3 %) e Irán (11,2 %); Oriente Medio tiene el <b>47,8 %</b> y la OPEP el <b>70 %</b>.",
     "Producción de petróleo 2025: <b>100.590 kb/d</b>. <b>EE. UU. (20,9 %)</b> es el primer productor, por delante de Arabia Saudí (11,3 %) y Rusia (10,7 %). La OPEP aporta el <b>34,2 %</b>.",
     "El refino «ingenuo» es una <b>destilación</b> por puntos de ebullición (cadenas más cortas, ebullición más baja) y el <b>cracking</b> modifica las proporciones. Productos: ligeros (GLP, gasolina, nafta), medios (queroseno, jet fuel, diésel), pesados (fuelóleo) y residuo (parafinas, asfaltos).",
     "España: capacidad de refino autorizada <b>83,9 Mt/año</b> (efectiva 79,2); importó <b>61.423 kt de crudo</b> en 2025, con <b>EE. UU.</b> como primer proveedor y sin crudo ruso desde 2024. Las refinerías producen sobre todo <b>gasóleos</b> (25.303 kt de 61.553).",
-    "Gas natural típico: <b>metano 93,9 %</b> (87-97 %), etano 4,2 %; PCS ≈ <b>38,7 MJ/m³</b> e índice de Wobbe ≈ <b>50,4 MJ/m³</b>. Reservas 2024: <b>205,6·10<sup>3</sup> bcm</b>, con <b>Rusia (23 %)</b>, Irán (16,5 %) y Catar (11,6 %).",
-    "Producción de gas 2025: <b>4.196,5 bcm</b>; <b>EE. UU. 25,6 %</b> y Rusia 14,5 %. Hidrógeno 2025: <b>1.082,3 kt</b>, <b>azul 70,7 %</b> (reformado de gas + captura de CO<sub>2</sub>) y <b>verde 29,3 %</b> (electrólisis con renovables).",
+    "Gas natural típico: <b>metano 93,9 %</b> (87-97 %), etano 4,2 %; PCS ≈ <b>38,7 MJ/m³</b> e índice de Wobbe ≈ <b>50,4 MJ/m³</b>. Reservas 2024: <b>$205{,}6\\cdot10^3$ bcm</b>, con <b>Rusia (23 %)</b>, Irán (16,5 %) y Catar (11,6 %).",
+    "Producción de gas 2025: <b>4.196,5 bcm</b>; <b>EE. UU. 25,6 %</b> y Rusia 14,5 %. Hidrógeno 2025: <b>1.082,3 kt</b>, <b>azul 70,7 %</b> (reformado de gas + captura de $\\mathrm{CO_2}$) y <b>verde 29,3 %</b> (electrólisis con renovables).",
     "Comercio de gas 2025: <b>GNL 578,5 bcm</b> frente a <b>gasoducto 567,6 bcm</b>. Mayor exportador de GNL: <b>EE. UU. (25,4 %)</b>, luego Catar y Australia; mayor importador: <b>Europa (30,1 %)</b>. Por gasoducto lidera <b>Noruega (115 bcm)</b>.",
     "España (gas): 7 plantas de regasificación (Barcelona tiene la mayor capacidad, 544 GWh/día), primer proveedor <b>Argelia</b> (128.502 GWh en 2025), dos tercios importados como <b>GNL</b>, y <b>24.692 MW</b> de ciclos combinados.",
-    "Metano: <b>16 %</b> de los GEI antropogénicos; <b>GWP-20 = 81,2</b> y <b>GWP-100 = 27,9</b>. Los fósiles emiten <b>121 Mt</b> de CH<sub>4</sub> (gas, petróleo e industria 23 %; minería del carbón 12 %).",
-    "Carbón: <b>brown coal</b> (lignito, PCS &lt; 24 GJ/t, C &lt; 70 %, humedad ~40 %), <b>sub-bituminoso</b> (20-24 GJ/t), <b>hard coal</b> (&gt; 24 GJ/t: hulla 60-85 % C y antracita &gt; 85 % C). Reservas: bajo rango 47 %, hard coal 53 %.",
+    "Metano: <b>16 %</b> de los GEI antropogénicos; <b>GWP-20 = 81,2</b> y <b>GWP-100 = 27,9</b>. Los fósiles emiten <b>121 Mt</b> de $\\mathrm{CH_4}$ (gas, petróleo e industria 23 %; minería del carbón 12 %).",
+    "Carbón: <b>brown coal</b> (lignito, PCS &lt; 24 GJ/t, $C\\lt70\\,\\%$, humedad ~40 %), <b>sub-bituminoso</b> (20-24 GJ/t), <b>hard coal</b> (&gt; 24 GJ/t: hulla 60-85 % C y antracita &gt; 85 % C). Reservas: bajo rango 47 %, hard coal 53 %.",
     "Carbón 2025: producción <b>9.052,7 Mt</b>, <b>China 51,5 %</b>; consumo 166 EJ (China 55,6 %); mayores exportadores <b>Indonesia</b> y Australia. España ya no extrae carbón y le quedan <b>1.258 MW</b> peninsulares (Los Barrios, Soto de Ribera 3, Aboño 1).",
-    "Emisiones de CO<sub>2</sub> de la energía 2025: <b>35.806 Mt</b>. Captura: <b>post-combustión</b>, <b>pre-combustión</b> y <b>oxi-combustión</b>; capacidad CCUS 2025 = <b>258,9 Mt/año</b>. Precio del EU ETS 2025: <b>74,91 €/t</b> (máximo de 85,27 €/t en 2023)."
+    "Emisiones de $\\mathrm{CO_2}$ de la energía 2025: <b>35.806 Mt</b>. Captura: <b>post-combustión</b>, <b>pre-combustión</b> y <b>oxi-combustión</b>; capacidad CCUS 2025 = <b>258,9 Mt/año</b>. Precio del EU ETS 2025: <b>74,91 €/t</b> (máximo de 85,27 €/t en 2023)."
   ],
   sections: [
     { id: "fos-intro", title: "1. Los combustibles fósiles en el mix mundial", slides: ["FOS", 1, 6], html: `
-<p>El tema recorre petróleo, gas y carbón con el mismo guion: reservas, producción y comercio, algunos datos de España y, al final, emisiones de CO<sub>2</sub> y mitigación (diap. 2). Casi todos los datos proceden del <i>Statistical Review of World Energy</i> (Energy Institute) y del anuario <i>Energía</i> de Foro Nuclear.</p>
+<p>El tema recorre petróleo, gas y carbón con el mismo guion: reservas, producción y comercio, algunos datos de España y, al final, emisiones de $\\mathrm{CO_2}$ y mitigación (diap. 2). Casi todos los datos proceden del <i>Statistical Review of World Energy</i> (Energy Institute) y del anuario <i>Energía</i> de Foro Nuclear.</p>
 <h4>Energía primaria mundial</h4>
 <p>El uso mundial de energía primaria crece de forma casi continua desde 1800 y en 2025 ronda los <b>180.000 TWh</b> (diap. 4). La biomasa tradicional dominó hasta finales del siglo XIX; después el carbón y, desde mediados del siglo XX, el petróleo y el gas explican la mayor parte del crecimiento.</p>
 <table class="tbl"><thead><tr><th>Fuente</th><th>Cuota aproximada de la energía primaria (2025)</th></tr></thead><tbody>
@@ -50,10 +50,10 @@ THEORY.FOS = {
 <h4>Formación y geología</h4>
 <p>Plantas y animales marinos diminutos murieron hace <b>300-400 millones de años</b> y quedaron cubiertos de limo y arena; enterrados cada vez más profundo, el <b>calor y la presión</b> los transformaron en petróleo y gas (diap. 9). Hoy se perfora a través de capas de arena, limo y roca. El esquema geológico (IEA/IGU) muestra el gas convencional bajo una <b>roca sello</b>, el <i>tight gas</i>, el <b>metano de capas de carbón</b> (<i>coalbed methane</i>, poco profundo) y las <b>pizarras ricas en gas</b> (<i>gas-rich shale</i>, hacia 4.000 m).</p>
 <h4>Relación reservas/producción</h4>
-<p>Las <b>reservas probadas</b> son las que se conocen con certeza razonable y pueden recuperarse de yacimientos conocidos en las condiciones económicas y operativas existentes (diap. 12). La <b>R/P</b> mide los años de producción que quedan con las reservas conocidas y la producción actual; cambia si se descubren reservas o varía la producción. En 2020: <b>carbón 139 años, petróleo 56, gas 49</b> (diap. 11).</p>
+<p>Las <b>reservas probadas</b> son las que se conocen con certeza razonable y pueden recuperarse de yacimientos conocidos en las condiciones económicas y operativas existentes (diap. 12). La <b>$R/P$</b> mide los años de producción que quedan con las reservas conocidas y la producción actual; cambia si se descubren reservas o varía la producción. En 2020: <b>carbón 139 años, petróleo 56, gas 49</b> (diap. 11).</p>
 <p>Las reservas mundiales de crudo han pasado de ≈ 100.000 millones de m³ en 1980 a ≈ 265.000 millones de m³ en 2020, con saltos bruscos (diap. 12). Por países (2021, diap. 13): Venezuela 48.310 millones de m³, Arabia Saudí 41.120, Irán 33.170, Canadá 27.080 e Irak 23.060.</p>
 <h4>Reservas probadas por países (31-12-2024)</h4>
-<table class="tbl"><thead><tr><th>País / zona</th><th>10<sup>9</sup> barriles</th><th>Cuota</th><th>R/P (años)</th></tr></thead><tbody>
+<table class="tbl"><thead><tr><th>País / zona</th><th>$10^9$ barriles</th><th>Cuota</th><th>$R/P$ (años)</th></tr></thead><tbody>
 <tr><td>Venezuela</td><td>345,4</td><td>18,6 %</td><td>986,4</td></tr>
 <tr><td>Arabia Saudí</td><td>283,9</td><td>15,3 %</td><td>71,0</td></tr>
 <tr><td>Irán</td><td>207,2</td><td>11,2 %</td><td>121,6</td></tr>
@@ -100,7 +100,7 @@ THEORY.FOS = {
 <tr><td>Residuo</td><td>Parafinas, asfaltos, aceites lubricantes</td><td>Fondo, ≈ 400 ºC</td></tr>
 </tbody></table>
 <h4>Esquema de una refinería real</h4>
-<p>La diap. 23 muestra que una refinería es mucho más que la columna: destilación <b>atmosférica</b> y <b>a vacío</b>, <b>hidrotratamiento</b> (con H<sub>2</sub>), isomerización, <b>reformado catalítico</b>, <b>craqueo catalítico en lecho fluido (FCC)</b>, <b>hidrocraqueo</b>, alquilación, <b>coquización retardada</b> (coque de petróleo), soplado de asfalto, tratamientos Merox y con aminas y una planta <b>Claus</b> que recupera el <b>azufre</b> del H<sub>2</sub>S. El hidrógeno se sintetiza a partir de <b>gas natural y vapor</b>. Las corrientes de gasolina se mezclan en el <i>gasoline blending pool</i>.</p>
+<p>La diap. 23 muestra que una refinería es mucho más que la columna: destilación <b>atmosférica</b> y <b>a vacío</b>, <b>hidrotratamiento</b> (con $\\mathrm{H_2}$), isomerización, <b>reformado catalítico</b>, <b>craqueo catalítico en lecho fluido (FCC)</b>, <b>hidrocraqueo</b>, alquilación, <b>coquización retardada</b> (coque de petróleo), soplado de asfalto, tratamientos Merox y con aminas y una planta <b>Claus</b> que recupera el <b>azufre</b> del $\\mathrm{H_2S}$. El hidrógeno se sintetiza a partir de <b>gas natural y vapor</b>. Las corrientes de gasolina se mezclan en el <i>gasoline blending pool</i>.</p>
 <h4>Capacidad de refino (crudo procesado, 2025)</h4>
 <table class="tbl"><thead><tr><th>País / zona</th><th>kb/d 2025</th><th>Cuota</th></tr></thead><tbody>
 <tr><td>EE. UU.</td><td>16.371</td><td>19,7 %</td></tr>
@@ -157,10 +157,10 @@ THEORY.FOS = {
 <tr><td>PCS (MJ/m³, base seca)</td><td>38,7</td><td>36,0-40,2</td></tr>
 <tr><td>Índice de Wobbe (MJ/m³)</td><td>50,4</td><td>47,5-51,5</td></tr>
 </tbody></table>
-<p>El <b>PCS</b> (<i>gross heating value</i>) es el calor total de la combustión completa a presión constante de una unidad de volumen de gas, <b>incluido el calor de condensación del vapor de agua</b> de los productos (diap. 37). Del gas bruto se <b>eliminan</b> agua, CO<sub>2</sub>, H<sub>2</sub>S y mercurio. El esquema agrupa las fracciones: <b>GLP</b> = propano + butano; <b>condensado</b> = pentanos y superiores; <b>NGL</b> (líquidos del gas natural) = etano, propano, butano y pentanos; el <b>GNL</b> y el gas de venta son esencialmente metano (con algo de etano, N<sub>2</sub> y CO<sub>2</sub>).</p>
+<p>El <b>PCS</b> (<i>gross heating value</i>) es el calor total de la combustión completa a presión constante de una unidad de volumen de gas, <b>incluido el calor de condensación del vapor de agua</b> de los productos (diap. 37). Del gas bruto se <b>eliminan</b> agua, $\\mathrm{CO_2}$, $\\mathrm{H_2S}$ y mercurio. El esquema agrupa las fracciones: <b>GLP</b> = propano + butano; <b>condensado</b> = pentanos y superiores; <b>NGL</b> (líquidos del gas natural) = etano, propano, butano y pentanos; el <b>GNL</b> y el gas de venta son esencialmente metano (con algo de etano, $\\mathrm{N_2}$ y $\\mathrm{CO_2}$).</p>
 <h4>Reservas de gas</h4>
-<p>R/P del gas en 2020: <b>49 años</b> (diap. 40). Las reservas mundiales pasan de ≈ 73 billones de m³ en 1980 a ≈ 205 billones en 2020-2021, con una caída brusca en 1992 y un salto en 1997 (diap. 41-42), que coinciden con el cambio de la serie «antigua URSS» a la serie «Rusia» en el gráfico.</p>
-<table class="tbl"><thead><tr><th>País / zona (31-12-2024)</th><th>bcm × 1.000</th><th>Cuota</th><th>R/P</th></tr></thead><tbody>
+<p>$R/P$ del gas en 2020: <b>49 años</b> (diap. 40). Las reservas mundiales pasan de ≈ 73 billones de m³ en 1980 a ≈ 205 billones en 2020-2021, con una caída brusca en 1992 y un salto en 1997 (diap. 41-42), que coinciden con el cambio de la serie «antigua URSS» a la serie «Rusia» en el gráfico.</p>
+<table class="tbl"><thead><tr><th>País / zona (31-12-2024)</th><th>bcm × 1.000</th><th>Cuota</th><th>$R/P$</th></tr></thead><tbody>
 <tr><td>Rusia</td><td>47,15</td><td>23,0 %</td><td>66,9</td></tr>
 <tr><td>Irán</td><td>33,99</td><td>16,5 %</td><td>119,2</td></tr>
 <tr><td>Catar</td><td>23,83</td><td>11,6 %</td><td>129,1</td></tr>
@@ -171,14 +171,14 @@ THEORY.FOS = {
 <tr><td>UE-27</td><td>0,42</td><td>0,2 %</td><td>9,8</td></tr>
 <tr><td><b>Mundo</b></td><td><b>205,60</b></td><td>100 %</td><td><b>46,0</b></td></tr>
 </tbody></table>
-<p>(diap. 44). Irak tiene la R/P más alta del cuadro (328,4 años) y Venezuela 243,1, aunque con reservas modestas.</p>
+<p>(diap. 44). Irak tiene la $R/P$ más alta del cuadro (328,4 años) y Venezuela 243,1, aunque con reservas modestas.</p>
 <h4>Producción de gas natural (2025)</h4>
 <p>Total: <b>4.196,5 bcm</b> (+1,6 %). <b>EE. UU. 1.073,7 bcm (25,6 %)</b>, Rusia 609,4 (14,5 %), Irán 264,8 (6,3 %), China 264,1 (6,3 %), Canadá 206,2 (4,9 %), Catar 183,5 (4,4 %), Australia 148,6 y Noruega 120,6 (2,9 %). Oriente Medio aporta el 18,1 % y Norteamérica el 31,3 %. Países Bajos se hunde (−16,3 %/año entre 2015 y 2025). Los datos se normalizan a un PCS de <b>40 MJ/m³</b> (diap. 46).</p>
 <h4>Hidrógeno verde y azul</h4>
 <p>Producción de hidrógeno 2025 (diap. 47): <b>1.082,3 kt/año</b> (+22,9 %), de los que <b>765,2 kt son azules (70,7 %)</b> y <b>317,1 kt verdes (29,3 %, +174 %)</b>. Por zonas: Norteamérica 482,0 kt (44,5 %), Asia-Pacífico 241,1 (22,3 %, casi todo verde), Oriente Medio 240,1 (22,2 %, azul) y Europa 105,2 (9,7 %).</p>
 <table class="tbl cmp"><thead><tr><th>Tipo</th><th>Proceso (diap. 48)</th></tr></thead><tbody>
-<tr><td>Hidrógeno verde</td><td>Electricidad renovable (solar, eólica) → <b>electrolizador</b> (agua → H<sub>2</sub> + O<sub>2</sub>, que se libera) → compresor → tanques</td></tr>
-<tr><td>Hidrógeno azul</td><td>Gas natural (CH<sub>4</sub>) → <b>reformado con vapor</b> → H<sub>2</sub>; el CO<sub>2</sub> se <b>captura, almacena y usa</b></td></tr>
+<tr><td>Hidrógeno verde</td><td>Electricidad renovable (solar, eólica) → <b>electrolizador</b> (agua → $\\mathrm{H_2}$ + $\\mathrm{O_2}$, que se libera) → compresor → tanques</td></tr>
+<tr><td>Hidrógeno azul</td><td>Gas natural ($\\mathrm{CH_4}$) → <b>reformado con vapor</b> → $\\mathrm{H_2}$; el $\\mathrm{CO_2}$ se <b>captura, almacena y usa</b></td></tr>
 </tbody></table>
 <h4>Precios del gas</h4>
 <p>En 2025 (diap. 49, <span>$</span>/MMBtu): <b>Henry Hub (EE. UU.) 3,53</b>, TTF neerlandés 11,89, NBP británico 11,65, GNL Japón 11,12 y JKM 12,16. En <b>2022</b> se dispararon: TTF 37,09 y JKM 33,98, mientras Henry Hub solo llegó a 6,38. El gas estadounidense es estructuralmente el más barato.</p>
@@ -215,9 +215,9 @@ THEORY.FOS = {
 <p>Un <b>VIP</b> (punto virtual de interconexión) no es un punto físico, sino un agrupador comercial de varios puntos físicos; una <b>CI</b> es una conexión internacional física.</p>
 <h4>Importaciones y consumo de gas en España</h4>
 <p>Importaciones 2025 (diap. 63): <b>371.727 GWh</b>, de ellas <b>248.118 como GNL</b> y 123.609 por gasoducto. Proveedores: <b>Argelia 128.502 GWh</b>, EE. UU. 111.696, Rusia 42.629, Nigeria 27.157 y Angola 20.659. EE. UU. duplica su aportación respecto a 2024 (56.899). Saldo importador: 329.992 GWh.</p>
-<p>Consumo 2025 (diap. 64): <b>331.500 GWh</b> (28,4 bcm; +6,3 %): industrial 167.700 (−5,2 %), <b>centrales eléctricas 99.700 (+33,4 %)</b>, doméstico-comercial 51.600 y cisternas 12.500. El máximo reciente de las centrales fue 2022 (138.000 GWh). Equivalencias del autor: 1 bcm = 10<sup>9</sup> m³; <b>$1\\ \\text{GWh}=0{,}858\\cdot10^{6}\\ \\text{termias}=85{,}8\\ \\text{tep}=95.300\\ \\text{m}^3$</b> de gas natural. Potencia de ciclos combinados peninsulares a 1-1-2026: <b>24.692 MW</b> (diap. 65).</p>
+<p>Consumo 2025 (diap. 64): <b>331.500 GWh</b> (28,4 bcm; +6,3 %): industrial 167.700 (−5,2 %), <b>centrales eléctricas 99.700 (+33,4 %)</b>, doméstico-comercial 51.600 y cisternas 12.500. El máximo reciente de las centrales fue 2022 (138.000 GWh). Equivalencias del autor: 1 bcm = $10^9\\ \\text{m}^3$; <b>$1\\ \\text{GWh}=0{,}858\\cdot10^{6}\\ \\text{termias}=85{,}8\\ \\text{tep}=95.300\\ \\text{m}^3$</b> de gas natural. Potencia de ciclos combinados peninsulares a 1-1-2026: <b>24.692 MW</b> (diap. 65).</p>
 <h4>Emisiones de metano</h4>
-<p>Del presupuesto mundial de GEI antropogénicos, el CO<sub>2</sub> supone el <b>76 %</b>, el <b>metano el 16 %</b>, los óxidos de nitrógeno el 6 % y los gases fluorados el 2 % (diap. 67). Fuentes antropogénicas de metano: fermentación entérica y estiércol 31 %, <b>gas, petróleo e industria 23 %</b>, vertederos y residuos 17 %, <b>minería del carbón 12 %</b>, arroz 9 %, quema de biomasa 5 % y de biocombustibles 3 %. Por grupos: <b>combustibles fósiles 121 Mt</b>, agricultura y residuos 195 Mt, biomasa y biocombustibles 30 Mt. Potencial de calentamiento del metano: <b>GWP-20 = 81,2</b>; <b>GWP-100 = 27,9</b>.</p>
+<p>Del presupuesto mundial de GEI antropogénicos, el $\\mathrm{CO_2}$ supone el <b>76 %</b>, el <b>metano el 16 %</b>, los óxidos de nitrógeno el 6 % y los gases fluorados el 2 % (diap. 67). Fuentes antropogénicas de metano: fermentación entérica y estiércol 31 %, <b>gas, petróleo e industria 23 %</b>, vertederos y residuos 17 %, <b>minería del carbón 12 %</b>, arroz 9 %, quema de biomasa 5 % y de biocombustibles 3 %. Por grupos: <b>combustibles fósiles 121 Mt</b>, agricultura y residuos 195 Mt, biomasa y biocombustibles 30 Mt. Potencial de calentamiento del metano: <b>GWP-20 = 81,2</b>; <b>GWP-100 = 27,9</b>.</p>
 ` },
     { id: "fos-carbon", title: "8. Carbón: tipos, reservas, mercado y España", slides: ["FOS", 68, 85], html: `
 <h4>Clasificación del carbón</h4>
@@ -239,8 +239,8 @@ THEORY.FOS = {
 </tbody></table>
 <p>Carbones de bajo rango: <b>47 %</b> de las reservas; hard coal: <b>53 %</b>.</p>
 <h4>Reservas por países</h4>
-<p>R/P del carbón 2020: <b>139 años</b>, la mayor de los tres fósiles (diap. 72). Reservas mundiales a 31-12-2020: <b>1.074.108 Mt</b> (753.639 de hulla y antracita y 320.469 de lignito y carbones pobres) (diap. 74).</p>
-<table class="tbl"><thead><tr><th>País (2020)</th><th>Mt</th><th>Cuota</th><th>R/P</th></tr></thead><tbody>
+<p>$R/P$ del carbón 2020: <b>139 años</b>, la mayor de los tres fósiles (diap. 72). Reservas mundiales a 31-12-2020: <b>1.074.108 Mt</b> (753.639 de hulla y antracita y 320.469 de lignito y carbones pobres) (diap. 74).</p>
+<table class="tbl"><thead><tr><th>País (2020)</th><th>Mt</th><th>Cuota</th><th>$R/P$</th></tr></thead><tbody>
 <tr><td>EE. UU.</td><td>248.941</td><td>23,2 %</td><td>514</td></tr>
 <tr><td>Rusia</td><td>162.166</td><td>15,1 %</td><td>407</td></tr>
 <tr><td>Australia</td><td>150.227</td><td>14,0 %</td><td>315</td></tr>
@@ -263,14 +263,14 @@ THEORY.FOS = {
     { id: "fos-co2", title: "9. Emisiones de CO2 y mitigación: CCS y mercados", slides: ["FOS", 86, 89], html: `
 <h4>Captura y almacenamiento de carbono (CCS)</h4>
 <table class="tbl cmp"><thead><tr><th>Captura</th><th>En qué consiste (diap. 87)</th></tr></thead><tbody>
-<tr><td>Post-combustión</td><td>El CO<sub>2</sub> se extrae de los <b>gases de escape</b></td></tr>
+<tr><td>Post-combustión</td><td>El $\\mathrm{CO_2}$ se extrae de los <b>gases de escape</b></td></tr>
 <tr><td>Pre-combustión</td><td><b>Descarbonización del combustible</b> antes de quemarlo</td></tr>
-<tr><td>Oxi-combustión (<i>oxy-fuel</i>)</td><td>Quemado en <b>atmósfera de oxígeno puro</b>: los humos son CO<sub>2</sub> y H<sub>2</sub>O</td></tr>
+<tr><td>Oxi-combustión (<i>oxy-fuel</i>)</td><td>Quemado en <b>atmósfera de oxígeno puro</b>: los humos son $\\mathrm{CO_2}$ y $\\mathrm{H_2O}$</td></tr>
 </tbody></table>
-<p>El proceso tiene tres pasos: <b>capturar, transportar y almacenar</b>. Almacenamiento: <b>profundo en formaciones geológicas</b> y <b>estimulación de depósitos de petróleo y gas natural</b>. Bajo una roca sello (<i>caprock</i>) el CO<sub>2</sub> queda retenido por <b>trampa estructural</b>, <b>trampa residual</b> (CO<sub>2</sub> atrapado en los poros) y <b>trampa de solubilidad y mineral</b> (CO<sub>2</sub> disuelto en la salmuera que acaba mineralizando).</p>
+<p>El proceso tiene tres pasos: <b>capturar, transportar y almacenar</b>. Almacenamiento: <b>profundo en formaciones geológicas</b> y <b>estimulación de depósitos de petróleo y gas natural</b>. Bajo una roca sello (<i>caprock</i>) el $\\mathrm{CO_2}$ queda retenido por <b>trampa estructural</b>, <b>trampa residual</b> ($\\mathrm{CO_2}$ atrapado en los poros) y <b>trampa de solubilidad y mineral</b> ($\\mathrm{CO_2}$ disuelto en la salmuera que acaba mineralizando).</p>
 <h4>Capacidad de captura (CCUS) y emisiones</h4>
 <p>Capacidad de captura 2025 (diap. 88): <b>258,9 Mt/año</b> (+25,4 %; 180,1 en 2020). EE. UU. 93,9 Mt (36,3 %), Brasil 33,0 (12,8 %), China 28,5 (11,0 %), Australia 22,8, Canadá 19,3; Norteamérica 43,9 %, Europa 28,0 Mt (10,8 %). Las tecnologías incluyen captura directa del aire, oxi-combustión, pre- y post-combustión.</p>
-<p>Emisiones de CO<sub>2</sub> de la energía 2025: <b>35.806,2 Mt</b> (+1,1 %): OCDE 11.161,0 (31,2 %), no OCDE 24.645,2 (68,8 %) y UE 2.480,9 (6,9 %, −2,0 %/año en 2015-2025). La captura instalada equivale a menos del 1 % de lo emitido.</p>
+<p>Emisiones de $\\mathrm{CO_2}$ de la energía 2025: <b>35.806,2 Mt</b> (+1,1 %): OCDE 11.161,0 (31,2 %), no OCDE 24.645,2 (68,8 %) y UE 2.480,9 (6,9 %, −2,0 %/año en 2015-2025). La captura instalada equivale a menos del 1 % de lo emitido.</p>
 <h4>Mercados de carbono</h4>
 <p>Precios de los mercados regulados (diap. 89): el <b>EU ETS</b> pasó de 6,87 €/t (2012) y 5,84 €/t (2017) a 53,52 (2021), <b>85,27 (máximo, 2023)</b>, 66,47 (2024) y <b>74,91 €/t (2025)</b>. Otros en 2025: UK ETS 50,17 £/t, California 29,12 <span>$</span>/t, RGGI 22,37 <span>$</span>/t, Australia 35,7 AUD/t y Corea 9.220 wones/t. En los <b>mercados voluntarios</b> los precios van de &lt; 1 <span>$</span>/t (energía renovable 0,85) hasta ≈ 147 <span>$</span>/t (biochar en EE. UU.).</p>
 ` }
@@ -278,14 +278,14 @@ THEORY.FOS = {
   confusions: [
     ["<b>Crudo dulce</b> vs <b>crudo agrio</b>", "El criterio es el azufre, no la densidad: dulce &lt; 0,5 % S y agrio &gt; 0,5 % S. La densidad la da la gravedad API (liviano, mediano, pesado)."],
     ["<b>Grado API alto</b> vs <b>bajo</b>", "La relación es inversa: más grados API = crudo más ligero. API = 10º equivale a la densidad del agua; por encima flota y por debajo se hunde."],
-    ["<b>Reservas</b> vs <b>R/P</b>", "Venezuela tiene las mayores reservas de petróleo, pero la R/P depende también de la producción: EE. UU. tiene pocas reservas (3,6 %) y una R/P de solo 8,9 años porque es el primer productor."],
+    ["<b>Reservas</b> vs <b>$R/P$</b>", "Venezuela tiene las mayores reservas de petróleo, pero la $R/P$ depende también de la producción: EE. UU. tiene pocas reservas (3,6 %) y una $R/P$ de solo 8,9 años porque es el primer productor."],
     ["<b>Mayor productor</b> vs <b>mayor reserva</b> de petróleo", "Producción 2025: EE. UU. (20,9 %). Reservas 2024: Venezuela (18,6 %). Arabia Saudí es segunda en ambas listas."],
     ["<b>GNL</b> vs <b>GLP</b> vs <b>NGL</b>", "GNL = gas natural (metano) licuado para transportarlo en barco. GLP = propano + butano. NGL = líquidos del gas natural (etano, propano, butano, pentanos)."],
-    ["<b>Hidrógeno azul</b> vs <b>verde</b>", "Azul: reformado con vapor de gas natural y captura del CO<sub>2</sub> (70,7 % del total en 2025). Verde: electrólisis del agua con electricidad renovable (29,3 %, pero crece un 174 %)."],
-    ["<b>GWP-20</b> vs <b>GWP-100</b> del metano", "Con horizonte de 20 años el metano calienta 81,2 veces más que el CO<sub>2</sub>; a 100 años, 27,9 veces. Cuanto más corto el horizonte, mayor el factor, porque el metano dura poco en la atmósfera."],
+    ["<b>Hidrógeno azul</b> vs <b>verde</b>", "Azul: reformado con vapor de gas natural y captura del $\\mathrm{CO_2}$ (70,7 % del total en 2025). Verde: electrólisis del agua con electricidad renovable (29,3 %, pero crece un 174 %)."],
+    ["<b>GWP-20</b> vs <b>GWP-100</b> del metano", "Con horizonte de 20 años el metano calienta 81,2 veces más que el $\\mathrm{CO_2}$; a 100 años, 27,9 veces. Cuanto más corto el horizonte, mayor el factor, porque el metano dura poco en la atmósfera."],
     ["<b>Exportador de GNL</b> vs <b>exportador por gasoducto</b>", "GNL 2025: EE. UU. (147 bcm), Catar, Australia. Gasoducto: Noruega (115 bcm), Rusia (101,7), EE. UU. (94,2, a México y Canadá)."],
-    ["<b>Lignito</b> vs <b>antracita</b>", "Lignito: PCS &lt; 24 GJ/t, C &lt; 70 %, volátiles &gt; 20 %, humedad ~40 %. Antracita: C &gt; 85 %, volátiles &lt; 15 %, apenas ~1 % de las reservas."],
-    ["<b>Post-combustión</b> vs <b>pre-combustión</b> vs <b>oxi-combustión</b>", "Post: se separa el CO<sub>2</sub> de los humos. Pre: se descarboniza el combustible antes de quemarlo. Oxi: se quema con O<sub>2</sub> puro y los humos son solo CO<sub>2</sub> + H<sub>2</sub>O."]
+    ["<b>Lignito</b> vs <b>antracita</b>", "Lignito: PCS &lt; 24 GJ/t, $C\\lt70\\,\\%$, volátiles &gt; 20 %, humedad ~40 %. Antracita: $C\\gt85\\,\\%$, volátiles &lt; 15 %, apenas ~1 % de las reservas."],
+    ["<b>Post-combustión</b> vs <b>pre-combustión</b> vs <b>oxi-combustión</b>", "Post: se separa el $\\mathrm{CO_2}$ de los humos. Pre: se descarboniza el combustible antes de quemarlo. Oxi: se quema con $\\mathrm{O_2}$ puro y los humos son solo $\\mathrm{CO_2}$ + $\\mathrm{H_2O}$."]
   ]
 };
 
@@ -579,8 +579,8 @@ C("FOS", "fos-intro", "Cuotas fósiles de la energía primaria mundial (2025)", 
 C("FOS", "fos-intro", "Primera fuente de electricidad mundial (2025)", "El <b>carbón</b> (≈ 33 %), seguido del gas (≈ 22 %) y la hidráulica (≈ 14 %). Nuclear, solar y eólica ≈ 9 %.");
 C("FOS", "fos-crudo", "Crudo dulce y agrio", "Dulce: &lt; 0,5 % de azufre. Agrio: &gt; 0,5 % de azufre.");
 C("FOS", "fos-crudo", "Gravedad API", "API = 141,5/GE(60 ºF) − 131,5. API &gt; 10º: menos denso que el agua; API &lt; 10º: más denso.");
-C("FOS", "fos-crudo", "R/P de los fósiles (2020)", "Carbón <b>139</b> años, petróleo <b>56</b>, gas <b>49</b>.");
-C("FOS", "fos-crudo", "Reservas probadas de petróleo (2024)", "1.852,9·10<sup>9</sup> barriles (R/P 49,2). Venezuela 18,6 %, Arabia Saudí 15,3 %, Irán 11,2 %. Oriente Medio 47,8 %; OPEP 70 %.");
+C("FOS", "fos-crudo", "$R/P$ de los fósiles (2020)", "Carbón <b>139</b> años, petróleo <b>56</b>, gas <b>49</b>.");
+C("FOS", "fos-crudo", "Reservas probadas de petróleo (2024)", "$1.852{,}9\\cdot10^9$ barriles ($R/P$ 49,2). Venezuela 18,6 %, Arabia Saudí 15,3 %, Irán 11,2 %. Oriente Medio 47,8 %; OPEP 70 %.");
 C("FOS", "fos-crudo", "Fracking: qué se inyecta y por qué es polémico", "Agua, arena y agentes espesantes a alta presión. A favor: independencia energética, sustituir carbón. En contra: contaminación de aguas y pequeños terremotos.");
 C("FOS", "fos-mercado", "Producción de petróleo 2025", "100.590 kb/d. EE. UU. 20,9 %, Arabia Saudí 11,3 %, Rusia 10,7 %. OPEP 34,2 %.");
 C("FOS", "fos-refino", "Fracciones del refino", "Ligeros: GLP, gasolina, nafta. Medios: queroseno, jet fuel, diésel. Pesados: fuelóleo. Residuo: parafinas, asfaltos.");
@@ -588,16 +588,16 @@ C("FOS", "fos-refino", "Comercio de petróleo 2025", "Crudo 2.209 Mt (primer exp
 C("FOS", "fos-petesp", "Refino en España", "Capacidad autorizada 83,9 Mt/año (efectiva 79,2). Producción 2025: 61.553 kt, sobre todo <b>gasóleos</b> (25.303 kt).");
 C("FOS", "fos-petesp", "Crudo importado por España (2025)", "61.423 kt. Primer proveedor <b>EE. UU.</b> (9.334 kt); América aporta más de la mitad; Rusia, 0 desde 2024.");
 C("FOS", "fos-gas", "Gas natural típico", "Metano 93,9 % (87-97 %), etano 4,2 %. PCS 38,7 MJ/m³; Wobbe 50,4 MJ/m³; densidad relativa 0,59.");
-C("FOS", "fos-gas", "Reservas y producción de gas", "Reservas 2024: 205,6·10<sup>3</sup> bcm (Rusia 23 %, Irán 16,5 %, Catar 11,6 %). Producción 2025: 4.196,5 bcm (EE. UU. 25,6 %, Rusia 14,5 %).");
-C("FOS", "fos-gas", "Hidrógeno 2025", "1.082,3 kt: azul 70,7 % (reformado de gas + captura de CO<sub>2</sub>), verde 29,3 % (electrólisis con renovables).");
+C("FOS", "fos-gas", "Reservas y producción de gas", "Reservas 2024: $205{,}6\\cdot10^3$ bcm (Rusia 23 %, Irán 16,5 %, Catar 11,6 %). Producción 2025: 4.196,5 bcm (EE. UU. 25,6 %, Rusia 14,5 %).");
+C("FOS", "fos-gas", "Hidrógeno 2025", "1.082,3 kt: azul 70,7 % (reformado de gas + captura de $\\mathrm{CO_2}$), verde 29,3 % (electrólisis con renovables).");
 C("FOS", "fos-gnl", "GNL frente a gasoducto (2025)", "GNL 578,5 bcm (EE. UU. 25,4 %, Catar 19,2 %, Australia 18,1 %) frente a gasoducto 567,6 bcm (Noruega 115 bcm).");
 C("FOS", "fos-gnl", "Gas en España (2025)", "Importa 371.727 GWh (≈ 2/3 como GNL); primer proveedor Argelia. Consumo 331.500 GWh (28,4 bcm). Ciclos combinados 24.692 MW.");
-C("FOS", "fos-gnl", "Metano: peso en los GEI y GWP", "16 % de los GEI antropogénicos. GWP-20 = 81,2; GWP-100 = 27,9. Fósiles: 121 Mt de CH<sub>4</sub>.");
-C("FOS", "fos-carbon", "Clases de carbón", "Lignito: PCS &lt; 24 GJ/t, C &lt; 70 %. Sub-bituminoso: 20-24 GJ/t. Hulla: C 60-85 %. Antracita: C &gt; 85 %, volátiles &lt; 15 %.");
+C("FOS", "fos-gnl", "Metano: peso en los GEI y GWP", "16 % de los GEI antropogénicos. GWP-20 = 81,2; GWP-100 = 27,9. Fósiles: 121 Mt de $\\mathrm{CH_4}$.");
+C("FOS", "fos-carbon", "Clases de carbón", "Lignito: PCS &lt; 24 GJ/t, $C\\lt70\\,\\%$. Sub-bituminoso: 20-24 GJ/t. Hulla: C 60-85 %. Antracita: $C\\gt85\\,\\%$, volátiles &lt; 15 %.");
 C("FOS", "fos-carbon", "Carbón 2025: producción, comercio y consumo", "Producción 9.052,7 Mt (China 51,5 %). Primer exportador Indonesia (29,6 %); primer importador China. Consumo 166 EJ (China 55,6 %).");
 C("FOS", "fos-carbon", "Centrales de carbón en España (1-1-2026)", "Los Barrios 570 MW, Soto de Ribera 3 346 MW, Aboño 1 342 MW = <b>1.258 MW</b>; además, Alcudia (Baleares), con cierre previsto en 2026.");
-C("FOS", "fos-co2", "Tres técnicas de captura de CO<sub>2</sub>", "Post-combustión (de los humos), pre-combustión (descarbonizar el combustible) y oxi-combustión (O<sub>2</sub> puro → CO<sub>2</sub> + H<sub>2</sub>O).");
-C("FOS", "fos-co2", "CCUS, emisiones y EU ETS (2025)", "Captura 258,9 Mt/año; emisiones de CO<sub>2</sub> de la energía 35.806 Mt; EU ETS 74,91 €/t (máximo 85,27 en 2023).");
+C("FOS", "fos-co2", "Tres técnicas de captura de $\\mathrm{CO_2}$", "Post-combustión (de los humos), pre-combustión (descarbonizar el combustible) y oxi-combustión ($\\mathrm{O_2}$ puro → $\\mathrm{CO_2}$ + $\\mathrm{H_2O}$).");
+C("FOS", "fos-co2", "CCUS, emisiones y EU ETS (2025)", "Captura 258,9 Mt/año; emisiones de $\\mathrm{CO_2}$ de la energía 35.806 Mt; EU ETS 74,91 €/t (máximo 85,27 en 2023).");
 
 DRILLS.push({ id: "fos-c-destilados", type: "classify", tema: "FOS", sec: "fos-refino", title: "¿En qué fracción del refino sale cada producto?", cats: ["Destilado ligero", "Destilado medio", "Pesado / residuo"], items: [
   ["GLP (butano y propano)", 0], ["Gasolina", 0], ["Nafta", 0], ["Queroseno", 1], ["Jet fuel", 1], ["Diésel", 1],
@@ -619,13 +619,13 @@ DRILLS.push({ id: "fos-m-espana", type: "match", tema: "FOS", sec: "fos-petesp",
   ["24.692 MW", "Ciclos combinados peninsulares"], ["1.258 MW", "Carbón peninsular (1-1-2026)"], ["544 GWh/día", "Regasificación de Barcelona"], ["331.500 GWh", "Consumo de gas en 2025"] ] });
 
 MNEMO["fos-intro"] = ["Primaria: «P-C-G = 31-26-23»: Petróleo, Carbón, Gas, en orden decreciente.", "Electricidad: el carbón sigue «en un tercio» (≈ 33 %); nuclear, sol y viento empatan a ≈ 9 %."];
-MNEMO["fos-crudo"] = ["«Dulce hasta medio»: dulce si el azufre no pasa del 0,5 %.", "API: «10 es agua»; más grados = más ligero (flota).", "R/P «139-56-49»: el carbón dura más del doble que petróleo y gas."];
+MNEMO["fos-crudo"] = ["«Dulce hasta medio»: dulce si el azufre no pasa del 0,5 %.", "API: «10 es agua»; más grados = más ligero (flota).", "$R/P$ «139-56-49»: el carbón dura más del doble que petróleo y gas."];
 MNEMO["fos-mercado"] = ["«Venezuela guarda, EE. UU. bombea»: más reservas frente a más producción.", "Precio: «Brent desde el 84»; antes, Arabian Light (1945-1983) y media de EE. UU."];
 MNEMO["fos-refino"] = ["Columna «20-150-200-300-370-400»: GLP, gasolina, queroseno, diésel, fuelóleo, residuo.", "«Claus = azufre» y «Merox = mercaptanos».", "Refino: «EE. UU. un pelo por delante de China» (19,7 frente a 17,8 %)."];
 MNEMO["fos-petesp"] = ["Refino español «84-79-74»: autorizada, efectiva y destilada en 2024 (Mt).", "España: crudo «made in USA» y diésel «made in Spain» (el gasóleo es el primer producto)."];
 MNEMO["fos-gas"] = ["Gas «94-4»: 94 % metano, 4 % etano; PCS ≈ 39 y Wobbe ≈ 50 MJ/m³.", "Reservas «R-I-Q» (Rusia, Irán, Catar = Qatar): 23-16,5-11,6 %.", "Hidrógeno «7 de cada 10 azules»."];
 MNEMO["fos-gnl"] = ["GNL por mar: «EE. UU., Catar, Australia»; por tubo: «Noruega, Rusia».", "Distribución = «baja la presión y huele» (odorizante).", "Metano «81 a 20 años, 28 a 100»."];
-MNEMO["fos-carbon"] = ["«Lignito 24-70-20-40»: PCS &lt; 24 GJ/t, C &lt; 70 %, volátiles &gt; 20 %, humedad ~40 %.", "Reservas «17-30 | 52-1»: lignito, sub-bituminoso | bituminoso, antracita.", "España: «570 + 346 + 342 = 1.258 MW»."];
+MNEMO["fos-carbon"] = ["«Lignito 24-70-20-40»: PCS &lt; 24 GJ/t, $C\\lt70\\,\\%$, volátiles &gt; 20 %, humedad ~40 %.", "Reservas «17-30 | 52-1»: lignito, sub-bituminoso | bituminoso, antracita.", "España: «570 + 346 + 342 = 1.258 MW»."];
 MNEMO["fos-co2"] = ["Captura «antes, después o con oxígeno»: pre, post y oxy-fuel.", "EU ETS: «85 en 2023, 75 en 2025» (€/t)."];
 
 DIAGRAMS.push({ sec: "fos-crudo", h4: "Relación reservas/producción", cap: "Relación reservas/producción (R/P) de los tres combustibles fósiles en 2020: años de producción que quedan con las reservas probadas y la producción actual.", svg: `<svg class="dg" viewBox="0 0 520 200" role="img" aria-label="Relación reservas/producción de los combustibles fósiles">
@@ -763,14 +763,14 @@ THEORY.FIS = {
     "World Nuclear Association: <b>441 reactores operables</b> (404.125 MWe) y <b>79 en construcción</b> (78.211 MWe). Por capacidad lidera <b>EE. UU.</b>, seguido de China y Francia; <b>España es la 10.ª</b>. En construcción, <b>China</b> va muy por delante.",
     "China ha multiplicado su producción nuclear (≈ 490 TWh en 2025) y supera a Rusia y Corea del Sur; Alemania ha llegado a cero; Francia (≈ 400 TWh) es el país con más cuota nuclear (&gt; 60 %).",
     "Uranio de mina: <b>Kazajistán</b> lidera (23.270 tU en 2024, ≈ 40 % del total), seguido de Canadá (14.309) y Namibia (7.333). España compró en 2025 el <b>42 %</b> de sus concentrados a Kazajistán y el <b>32,7 %</b> a Canadá.",
-    "Por TWh, la nuclear es de las fuentes más seguras (<b>0,03 muertes/TWh</b>, frente a 24,6 del carbón) y más limpias (<b>3 t CO<sub>2</sub>-eq/GWh</b> en ciclo de vida, frente a 820 del carbón).",
+    "Por TWh, la nuclear es de las fuentes más seguras (<b>0,03 muertes/TWh</b>, frente a 24,6 del carbón) y más limpias (<b>3 t $\\mathrm{CO_2}$-eq/GWh</b> en ciclo de vida, frente a 820 del carbón).",
     "España tiene <b>7 reactores</b> en 5 emplazamientos: Almaraz I y II, Ascó I y II, Vandellós II, Trillo I (PWR) y <b>Cofrentes (BWR, el único)</b>; ≈ 7.400 MW brutos. Cerradas: Garoña, José Cabrera (Zorita) y Vandellós I.",
-    "Núcleo: Z protones + N neutrones, A = Z + N. Núcleos ligeros estables con Z ≈ N; pesados con Z &lt; N. Desintegraciones α (He-4), β<sup>−</sup> (n → p + e<sup>−</sup> + antineutrino), β<sup>+</sup> (p → n + e<sup>+</sup> + neutrino), γ y emisión de nucleones.",
-    "Actividad: A = λN, en <b>bequerelios</b> (1 Bq = 1 desintegración/s); <b>1 Ci = 3,7·10<sup>10</sup> Bq</b>. Blindaje: α se para con papel, β con poco espesor, γ requiere plomo y los neutrones, hormigón.",
-    "Dosis absorbida D en <b>Gy</b> (1 Gy = 1 J/kg = 100 rad); equivalente H = D·W<sub>R</sub>; efectiva E = H·W<sub>T</sub>, en <b>sievert</b>, la que se usa para fijar límites. Dosis media ≈ <b>3,6 mSv/año</b> (82 % natural, radón 55 %).",
-    "La fisión del U-235 libera ≈ <b>200 MeV</b>: 165 MeV de energía cinética de los productos de fisión, 5 de neutrones, 6 de γ inmediatos, 14 de radiactividad diferida y 10 de neutrinos, que escapan del reactor.",
+    "Núcleo: Z protones + N neutrones, $A=Z+N$. Núcleos ligeros estables con $Z\\approx N$; pesados con $Z\\lt N$. Desintegraciones $\\alpha$ (He-4), $\\beta^-$ (n → $p+e^-$ + antineutrino), $\\beta^+$ (p → $n+e^+$ + neutrino), $\\gamma$ y emisión de nucleones.",
+    "Actividad: $A=\\lambda N$, en <b>bequerelios</b> (1 Bq = 1 desintegración/s); <b>1 Ci = $3{,}7\\cdot10^{10}$ Bq</b>. Blindaje: $\\alpha$ se para con papel, $\\beta$ con poco espesor, $\\gamma$ requiere plomo y los neutrones, hormigón.",
+    "Dosis absorbida D en <b>Gy</b> (1 Gy = 1 J/kg = 100 rad); equivalente $H=D\\cdot W_R$; efectiva $E=H\\cdot W_T$, en <b>sievert</b>, la que se usa para fijar límites. Dosis media ≈ <b>3,6 mSv/año</b> (82 % natural, radón 55 %).",
+    "La fisión del U-235 libera ≈ <b>200 MeV</b>: 165 MeV de energía cinética de los productos de fisión, 5 de neutrones, 6 de $\\gamma$ inmediatos, 14 de radiactividad diferida y 10 de neutrinos, que escapan del reactor.",
     "Criticidad: <b>1 neutrón de cada fisión provoca otra fisión</b>. Lo habitual es moderar los neutrones a energías térmicas. Con uranio natural el moderador debe absorber poco (excluye el agua ligera); con ~5 % de enriquecimiento vale el agua ligera; sin moderador hace falta ~20 %.",
-    "Componentes: combustible (U, Pu, Th), moderador (H, D, C), control (B, Cd, Gd), refrigerante (H<sub>2</sub>O, D<sub>2</sub>O, CO<sub>2</sub>, He), blindaje y reflector. Tipos: GCR/AGR/HTGR (grafito y gas), HWR/CANDU (D<sub>2</sub>O), LWR (PWR y BWR) y rápidos FBR (sin moderador, sodio).",
+    "Componentes: combustible (U, Pu, Th), moderador (H, D, C), control (B, Cd, Gd), refrigerante ($\\mathrm{H_2O}$, $\\mathrm{D_2O}$, $\\mathrm{CO_2}$, He), blindaje y reflector. Tipos: GCR/AGR/HTGR (grafito y gas), HWR/CANDU ($\\mathrm{D_2O}$), LWR (PWR y BWR) y rápidos FBR (sin moderador, sodio).",
     "Residuos: los de <b>baja y media actividad</b> van a <b>El Cabril</b>; el combustible gastado pasa un mínimo de <b>5 años en piscina</b> (calor residual), luego a <b>ATI</b> y, a largo plazo, a <b>AGP</b> con barreras múltiples. Ciclo abierto, cerrado (reproceso) o cerrado avanzado (separación y transmutación)."
   ],
   sections: [
@@ -804,7 +804,7 @@ THEORY.FIS = {
 </tbody></table>
 <p>(diap. 18). En cuota (diap. 17), <b>Kazajistán</b> despega a partir de 2005 y supera el 40 % del uranio de mina (≈ 46 % en 2022, ≈ 38-39 % en 2023), mientras que <b>Canadá</b>, que dominaba en los ochenta y noventa (hasta ≈ 34 %), queda en ≈ 21 %. España produjo uranio hasta principios de los 2000.</p>
 <h4>Seguridad y emisiones por fuente</h4>
-<table class="tbl"><thead><tr><th>Fuente</th><th>Muertes/TWh (accidentes y contaminación)</th><th>t CO<sub>2</sub>-eq/GWh (ciclo de vida)</th></tr></thead><tbody>
+<table class="tbl"><thead><tr><th>Fuente</th><th>Muertes/TWh (accidentes y contaminación)</th><th>t $\\mathrm{CO_2}$-eq/GWh (ciclo de vida)</th></tr></thead><tbody>
 <tr><td>Lignito (brown coal)</td><td>32,72</td><td>—</td></tr>
 <tr><td>Carbón</td><td>24,6</td><td>820</td></tr>
 <tr><td>Petróleo</td><td>18,4</td><td>720</td></tr>
@@ -815,7 +815,7 @@ THEORY.FIS = {
 <tr><td><b>Nuclear</b></td><td><b>0,03</b> (incluye Chernóbil y Fukushima)</td><td><b>3</b></td></tr>
 <tr><td>Solar</td><td>0,02</td><td>5</td></tr>
 </tbody></table>
-<p>(diap. 20-21, Our World in Data). El carbón causa 1.230 veces más muertes por TWh que la solar y emite 273 veces más que la nuclear. La cifra de la hidráulica incluye las 171.000 muertes de la presa de Banqiao (China, 1975). Por sectores (diap. 19), <b>electricidad y calor</b> es el mayor emisor mundial de GEI (≈ 16-17 Gt CO<sub>2</sub>-eq en 2022), por delante del transporte (≈ 8 Gt).</p>
+<p>(diap. 20-21, Our World in Data). El carbón causa 1.230 veces más muertes por TWh que la solar y emite 273 veces más que la nuclear. La cifra de la hidráulica incluye las 171.000 muertes de la presa de Banqiao (China, 1975). Por sectores (diap. 19), <b>electricidad y calor</b> es el mayor emisor mundial de GEI (≈ 16-17 Gt $\\mathrm{CO_2}$-eq en 2022), por delante del transporte (≈ 8 Gt).</p>
 ` },
     { id: "fis-espana", title: "2. La energía nuclear en España", slides: ["FIS", 22, 26], html: `
 <h4>Centrales en funcionamiento y cerradas</h4>
@@ -846,26 +846,26 @@ THEORY.FIS = {
 ` },
     { id: "fis-fisica", title: "3. Conceptos básicos de física nuclear y protección radiológica", slides: ["FIS", 27, 36], html: `
 <h4>Estabilidad nuclear</h4>
-<p>Los núcleos están formados por <b>Z protones</b> y <b>N neutrones</b> (Z = número atómico, N = número neutrónico); a ambos se les llama <b>nucleones</b>, y el número másico es <b>$A = Z + N$</b>. Un nucleido se escribe $^{A}_{Z}X$: por ejemplo $^{12}_{6}C$ o $^{235}_{92}U$ (diap. 28).</p>
+<p>Los núcleos están formados por <b>Z protones</b> y <b>N neutrones</b> ($Z$ = número atómico, $N$ = número neutrónico); a ambos se les llama <b>nucleones</b>, y el número másico es <b>$A = Z + N$</b>. Un nucleido se escribe $^{A}_{Z}X$: por ejemplo $^{12}_{6}C$ o $^{235}_{92}U$ (diap. 28).</p>
 <ul><li>Los protones se repelen (<b>repulsión coulombiana</b>); los nucleones se atraen (<b>interacción fuerte residual</b>).</li>
-<li>Núcleos ligeros estables: <b>Z ≈ N</b>; núcleos pesados: <b>Z &lt; N</b>. Demasiados neutrones hacen el núcleo inestable.</li>
+<li>Núcleos ligeros estables: <b>$Z\\approx N$</b>; núcleos pesados: <b>$Z\\lt N$</b>. Demasiados neutrones hacen el núcleo inestable.</li>
 <li>La estabilidad depende de la <b>energía de ligadura nuclear</b>.</li></ul>
 <h4>Desintegraciones radiactivas</h4>
 <table class="tbl cmp"><thead><tr><th>Tipo</th><th>Qué ocurre (diap. 29)</th></tr></thead><tbody>
-<tr><td>Alfa</td><td>Emisión de una partícula α (He-4): $^{210}_{84}Po \\rightarrow\\,{}^{206}_{82}Pb +\\,{}^{4}_{2}He$ (A baja 4, Z baja 2)</td></tr>
-<tr><td>Beta<sup>−</sup></td><td>Neutrón → protón: $n \\rightarrow p + e^{-} + \\bar{\\nu}_e$ (antineutrino; Z sube 1, A igual)</td></tr>
-<tr><td>Beta<sup>+</sup></td><td>Protón → neutrón: $p \\rightarrow n + e^{+} + \\nu_e$ (neutrino; Z baja 1, A igual)</td></tr>
+<tr><td>Alfa</td><td>Emisión de una partícula $\\alpha$ (He-4): $^{210}_{84}Po \\rightarrow\\,{}^{206}_{82}Pb +\\,{}^{4}_{2}He$ (A baja 4, Z baja 2)</td></tr>
+<tr><td>$\\text{Beta}^-$</td><td>Neutrón → protón: $n \\rightarrow p + e^{-} + \\bar{\\nu}_e$ (antineutrino; Z sube 1, A igual)</td></tr>
+<tr><td>$\\text{Beta}^+$</td><td>Protón → neutrón: $p \\rightarrow n + e^{+} + \\nu_e$ (neutrino; Z baja 1, A igual)</td></tr>
 <tr><td>Gamma</td><td>Emisión de radiación electromagnética</td></tr>
 <tr><td>Emisión de nucleones</td><td>Emisión de protones o neutrones</td></tr>
 </tbody></table>
-<p>En una familia de <b>isóbaros</b> (mismo A) hay uno o dos nucleidos más estables y el resto tiende hacia ellos mediante desintegraciones β. El mapa de nucleidos de la diap. 29 marca los números de protones y neutrones especialmente estables (8, 20, 28, 50, 82 y N = 126).</p>
+<p>En una familia de <b>isóbaros</b> (mismo A) hay uno o dos nucleidos más estables y el resto tiende hacia ellos mediante desintegraciones $\\beta$. El mapa de nucleidos de la diap. 29 marca los números de protones y neutrones especialmente estables (8, 20, 28, 50, 82 y $N=126$).</p>
 <h4>Actividad</h4>
 <p>La actividad se mide en <b>bequerelios</b>: 1 Bq = 1 desintegración por segundo. Otra unidad es el <b>curio</b>: <b>$1\\ \\text{Ci} = 3{,}7\\cdot10^{10}\\ \\text{Bq}$</b> (diap. 30).</p>
 <div class="formula">$$N(t)=N(0)\\,e^{-\\lambda t}\\qquad A(t)=\\left|\\frac{dN(t)}{dt}\\right|=\\lambda N(t)$$</div>
 <h4>Blindaje de radiación</h4>
-<p>Según el esquema de la diap. 32: las partículas <b>α</b> se detienen con una hoja de <b>papel</b>; las <b>β</b> atraviesan el papel pero se detienen en pocos milímetros (en el cuerpo humano, antes del aluminio); los <b>γ</b> atraviesan papel, cuerpo y aluminio y se frenan con <b>plomo</b>; los <b>neutrones</b> atraviesan incluso el plomo y se detienen con <b>hormigón</b>. Las diap. 31 y 33 (<i>What if?</i> de xkcd) plantean dos curiosidades: cuántos plátanos (radiactivos) harían falta para abastecer una casa y qué pasaría al nadar en una piscina de combustible gastado.</p>
+<p>Según el esquema de la diap. 32: las partículas <b>$\\alpha$</b> se detienen con una hoja de <b>papel</b>; las <b>$\\beta$</b> atraviesan el papel pero se detienen en pocos milímetros (en el cuerpo humano, antes del aluminio); los <b>$\\gamma$</b> atraviesan papel, cuerpo y aluminio y se frenan con <b>plomo</b>; los <b>neutrones</b> atraviesan incluso el plomo y se detienen con <b>hormigón</b>. Las diap. 31 y 33 (<i>What if?</i> de xkcd) plantean dos curiosidades: cuántos plátanos (radiactivos) harían falta para abastecer una casa y qué pasaría al nadar en una piscina de combustible gastado.</p>
 <h4>Magnitudes dosimétricas</h4>
-<p>Los efectos de la radiactividad dependen del <b>flujo</b>, del <b>tipo</b> (α, β, γ, neutrones…) y de la <b>energía</b> de las partículas (diap. 34).</p>
+<p>Los efectos de la radiactividad dependen del <b>flujo</b>, del <b>tipo</b> ($\\alpha$, $\\beta$, $\\gamma$, neutrones…) y de la <b>energía</b> de las partículas (diap. 34).</p>
 <table class="tbl cmp"><thead><tr><th>Magnitud</th><th>Definición</th><th>Unidad</th></tr></thead><tbody>
 <tr><td>Dosis absorbida (D)</td><td>Energía depositada en el material por unidad de masa</td><td>Gy: $1\\ \\text{Gy} = 1\\ \\text{J/kg} = 100\\ \\text{rad}$ ($1\\ \\text{rad} = 100\\ \\text{erg/g} = 0{,}01\\ \\text{J/kg}$)</td></tr>
 <tr><td>Dosis equivalente (H)</td><td>$H = D\\cdot W_R$ (factor de calidad de la radiación)</td><td>Sv</td></tr>
@@ -875,30 +875,30 @@ THEORY.FIS = {
 ` },
     { id: "fis-reacciones", title: "4. Reacciones neutrónicas y fisión", slides: ["FIS", 37, 43], html: `
 <h4>Reacciones neutrónicas</h4>
-<p>Dependen de la <b>masa del núcleo blanco</b> y de la <b>energía cinética del neutrón</b>: (n,γ), (n,α), (n,2n), (n,p), (n,fisión)… (diap. 38). Ejemplos del esquema con U-235:</p>
-<ul><li><b>Captura (n,γ)</b>: $^{1}_{0}n + ^{235}_{92}U \\rightarrow ^{236}_{92}U + \\gamma$</li>
-<li><b>(n,α)</b>: $^{1}_{0}n + ^{235}_{92}U \\rightarrow ^{232}_{90}Th + \\alpha$</li>
-<li><b>Fisión</b>: $^{1}_{0}n + ^{235}_{92}U \\rightarrow ^{91}_{36}Kr + ^{142}_{56}Ba + 3\\,{}^{1}_{0}n$ (se conservan A = 236 y Z = 92)</li></ul>
-<p>La tabla de la misma diapositiva sitúa cada reacción según cómo cambian Z y N: (n,2n) deja Z igual y quita un neutrón; (n,p) baja Z en 1; (n,α) baja Z en 2.</p>
+<p>Dependen de la <b>masa del núcleo blanco</b> y de la <b>energía cinética del neutrón</b>: (n,$\\gamma$), (n,$\\alpha$), (n,2n), (n,p), (n,fisión)… (diap. 38). Ejemplos del esquema con U-235:</p>
+<ul><li><b>Captura (n,$\\gamma$)</b>: $^{1}_{0}n + ^{235}_{92}U \\rightarrow ^{236}_{92}U + \\gamma$</li>
+<li><b>(n,$\\alpha$)</b>: $^{1}_{0}n + ^{235}_{92}U \\rightarrow ^{232}_{90}Th + \\alpha$</li>
+<li><b>Fisión</b>: $^{1}_{0}n + ^{235}_{92}U \\rightarrow ^{91}_{36}Kr + ^{142}_{56}Ba + 3\\,{}^{1}_{0}n$ (se conservan $A=236$ y $Z=92$)</li></ul>
+<p>La tabla de la misma diapositiva sitúa cada reacción según cómo cambian Z y N: (n,2n) deja Z igual y quita un neutrón; (n,p) baja Z en 1; (n,$\\alpha$) baja Z en 2.</p>
 <h4>Fisión nuclear</h4>
 <p>La fisión es un proceso en el que un núcleo se divide dando lugar a varios núcleos más ligeros (diap. 39). Puede ser:</p>
 <ul><li><b>Espontánea</b>: el núcleo se divide en dos o más fragmentos sin intervención externa.</li>
 <li><b>Inducida</b>: una partícula (neutrón, protón, fotón…) interacciona con el núcleo y provoca su fisión.</li></ul>
-<p>La <b>fisión inducida por neutrones</b> es, con diferencia, la más estudiada y la de mayor aplicación tecnológica, porque produce energía <b>y más neutrones</b>. En la escala temporal (diap. 40), el U-236 se divide en ≈ 10<sup>−14</sup> s emitiendo <b>neutrones y γ inmediatos</b> y dos fragmentos (p. ej. Cs-141 y Rb-93); después, entre ≈ 1 s y 10<sup>8</sup> s, los fragmentos se desintegran en cadena (<b>β, γ y neutrones diferidos</b>) hasta núcleos estables como Pr-141 y Nb-93.</p>
+<p>La <b>fisión inducida por neutrones</b> es, con diferencia, la más estudiada y la de mayor aplicación tecnológica, porque produce energía <b>y más neutrones</b>. En la escala temporal (diap. 40), el U-236 se divide en ≈ $10^{-14}\\ \\text{s}$ emitiendo <b>neutrones y $\\gamma$ inmediatos</b> y dos fragmentos (p. ej. Cs-141 y Rb-93); después, entre ≈ 1 s y $10^8\\ \\text{s}$, los fragmentos se desintegran en cadena (<b>$\\beta$, $\\gamma$ y neutrones diferidos</b>) hasta núcleos estables como Pr-141 y Nb-93.</p>
 <h4>Energía generada en la fisión</h4>
 <p>La potencia del reactor se debe a las fisiones. En media, cada fisión del U-235 libera unos <b>200 MeV</b> (depende del isótopo, de la energía del neutrón, etc.) (diap. 41):</p>
 <table class="tbl"><thead><tr><th></th><th>Energía</th><th>Forma</th></tr></thead><tbody>
 <tr><td rowspan="3">Inmediatos</td><td>165 MeV</td><td>Energía cinética de los productos de fisión</td></tr>
 <tr><td>5 MeV</td><td>Energía cinética de los neutrones emitidos (≈ 2 por fisión)</td></tr>
-<tr><td>6 MeV</td><td>Fotones (radiación γ)</td></tr>
-<tr><td rowspan="2">Diferidos</td><td>14 MeV</td><td>Radiactividad (β y γ)</td></tr>
+<tr><td>6 MeV</td><td>Fotones (radiación $\\gamma$)</td></tr>
+<tr><td rowspan="2">Diferidos</td><td>14 MeV</td><td>Radiactividad ($\\beta$ y $\\gamma$)</td></tr>
 <tr><td>10 MeV</td><td>Neutrinos (escapan del reactor)</td></tr>
 </tbody></table>
 <p>Del total, ≈ 190 MeV se recuperan como calor en el reactor; los 10 MeV de los neutrinos se pierden. La mayor parte (165 MeV, ≈ 82 %) es energía cinética de los fragmentos.</p>
 <h4>Criticidad</h4>
 <p><b>Criticidad</b>: 1 neutrón de cada reacción genera a su vez otra reacción (diap. 42). La forma más común de alcanzarla es <b>moderar</b> los neutrones de fisión hasta <b>energías térmicas</b> para inducir fisiones en el <b>U-235</b>, con un medio moderador (<b>agua, grafito</b>) en el que los neutrones pierdan rápido su energía y aumente la probabilidad de fisión.</p>
 <h4>Secciones eficaces y enriquecimiento</h4>
-<p>El gráfico de la diap. 43 da la probabilidad de absorción frente a la energía del neutrón: la fisión del U-235 es mucho más probable con neutrones lentos; el U-238 tiene <b>resonancias de captura (n,γ)</b> entre ≈ 10 eV y 1 keV y solo fisiona con neutrones de más de ≈ 1 MeV. Consecuencias:</p>
+<p>El gráfico de la diap. 43 da la probabilidad de absorción frente a la energía del neutrón: la fisión del U-235 es mucho más probable con neutrones lentos; el U-238 tiene <b>resonancias de captura (n,$\\gamma$)</b> entre ≈ 10 eV y 1 keV y solo fisiona con neutrones de más de ≈ 1 MeV. Consecuencias:</p>
 <ul><li>Con <b>uranio natural</b> la probabilidad de fisión es similar a la de absorción, así que el moderador debe <b>absorber mal los neutrones</b> (<b>esto excluye el agua ligera</b>).</li>
 <li>Con <b>uranio enriquecido (~5 %)</b> la probabilidad de fisión aumenta y se puede usar <b>agua ligera</b>.</li>
 <li><b>Sin moderador</b> hace falta un enriquecimiento muy elevado (<b>~20 %</b>).</li></ul>
@@ -909,15 +909,15 @@ THEORY.FIS = {
 <tr><td>Combustible</td><td>Material que sufre fisiones</td><td>U, Pu, Th</td></tr>
 <tr><td>Moderador</td><td>Reduce la energía de los neutrones</td><td>H, D, C</td></tr>
 <tr><td>Control</td><td>Regula el número total de neutrones y, por tanto, de fisiones</td><td>B, Cd, Gd</td></tr>
-<tr><td>Refrigerante</td><td>Recupera la energía térmica generada</td><td>H<sub>2</sub>O, D<sub>2</sub>O, CO<sub>2</sub>, He</td></tr>
-<tr><td>Blindaje</td><td>Barrera de protección frente a la radiación γ y los neutrones</td><td>—</td></tr>
+<tr><td>Refrigerante</td><td>Recupera la energía térmica generada</td><td>$\\mathrm{H_2O}$, $\\mathrm{D_2O}$, $\\mathrm{CO_2}$, He</td></tr>
+<tr><td>Blindaje</td><td>Barrera de protección frente a la radiación $\\gamma$ y los neutrones</td><td>—</td></tr>
 <tr><td>Reflector</td><td>Evita fugas de neutrones</td><td>—</td></tr>
 </tbody></table>
 <h4>Tipos de reactores</h4>
 <table class="tbl"><thead><tr><th>Neutrones</th><th>Moderador</th><th>Refrigerante</th><th>Combustible</th><th>Tipo</th></tr></thead><tbody>
-<tr><td rowspan="3">Térmicos</td><td>Grafito</td><td>Gas (CO<sub>2</sub>, He)</td><td>UN, UE</td><td>GCR, AGR, HTGR</td></tr>
-<tr><td>D<sub>2</sub>O</td><td>Agua pesada</td><td>UN, UE</td><td>HWR</td></tr>
-<tr><td>H<sub>2</sub>O</td><td>Agua ligera</td><td><b>UE</b></td><td>LWR</td></tr>
+<tr><td rowspan="3">Térmicos</td><td>Grafito</td><td>Gas ($\\mathrm{CO_2}$, He)</td><td>UN, UE</td><td>GCR, AGR, HTGR</td></tr>
+<tr><td>$\\mathrm{D_2O}$</td><td>Agua pesada</td><td>UN, UE</td><td>HWR</td></tr>
+<tr><td>$\\mathrm{H_2O}$</td><td>Agua ligera</td><td><b>UE</b></td><td>LWR</td></tr>
 <tr><td>Rápidos</td><td><b>No tiene</b></td><td>Sodio, gas</td><td>UE, MOX</td><td>FBR</td></tr>
 </tbody></table>
 <p>(diap. 46). <b>UN</b>: uranio natural (99,3 % U-238 y 0,7 % U-235). <b>UE</b>: uranio enriquecido (95 % U-238 y 5 % U-235). <b>MOX</b> (<i>mixed oxide fuel</i>): más de un óxido de material fisible, normalmente Pu y U. Los LWR solo pueden usar UE porque el agua ligera absorbe demasiados neutrones para trabajar con UN.</p>
@@ -929,11 +929,11 @@ THEORY.FIS = {
 <tr><td>En España</td><td>Almaraz I-II, Ascó I-II, Vandellós II, Trillo</td><td>Cofrentes</td></tr>
 </tbody></table>
 <h4>Reactores refrigerados por gas y CANDU</h4>
-<p><b>AGR</b> (diap. 49): moderador de <b>grafito</b>, refrigerante <b>CO<sub>2</sub></b> impulsado por soplantes (<i>gas circulators</i>), calderas (<i>boilers</i>) que generan el vapor dentro de una vasija de hormigón pretensado revestida de acero, que actúa también como blindaje biológico.</p>
+<p><b>AGR</b> (diap. 49): moderador de <b>grafito</b>, refrigerante <b>$\\mathrm{CO_2}$</b> impulsado por soplantes (<i>gas circulators</i>), calderas (<i>boilers</i>) que generan el vapor dentro de una vasija de hormigón pretensado revestida de acero, que actúa también como blindaje biológico.</p>
 <p><b>CANDU</b> (<i>Canadian Natural Deuterium Uranium</i>, diap. 50), moderado con agua pesada:</p>
 <ul><li>Usa UN o U ligeramente enriquecido (<b>&lt; 2 %</b>) y necesita fabricar <b>agua pesada</b>.</li>
 <li><b>Recarga continua</b>; elementos combustibles en <b>tubos de presión</b>.</li>
-<li>Consume ≈ <b>50 % del plutonio</b> generado; <b>moderador y refrigerante separados</b> (calandria con D<sub>2</sub>O moderador y D<sub>2</sub>O presurizado como refrigerante).</li>
+<li>Consume ≈ <b>50 % del plutonio</b> generado; <b>moderador y refrigerante separados</b> (calandria con $\\mathrm{D_2O}$ moderador y $\\mathrm{D_2O}$ presurizado como refrigerante).</li>
 <li>Puede usar el <b>ciclo del torio</b>.</li></ul>
 <h4>Reactores rápidos reproductores (FBR)</h4>
 <p>No tienen moderador; combustible enriquecido (<b>&gt; 20 %</b>); pueden usar U y óxidos mixtos U-Pu (MOX); el refrigerante es <b>sodio</b> (en los que están en operación), aunque puede ser gas, plomo-bismuto o plomo. Son muy considerados por el <b>buen aprovechamiento del ciclo del combustible</b> (diap. 51). El esquema muestra el sodio primario en piscina, un intercambiador intermedio con sodio secundario y el generador de vapor.</p>
@@ -967,13 +967,13 @@ THEORY.FIS = {
 ` }
   ],
   confusions: [
-    ["<b>Isótopos</b> vs <b>isóbaros</b>", "Isótopos: mismo Z (mismo elemento), distinto A. Isóbaros: mismo A, distinto Z; dentro de una familia de isóbaros, las desintegraciones β llevan hacia el más estable."],
-    ["<b>β<sup>−</sup></b> vs <b>β<sup>+</sup></b>", "β<sup>−</sup>: un neutrón pasa a protón (n → p + e<sup>−</sup> + antineutrino), Z sube 1. β<sup>+</sup>: un protón pasa a neutrón (p → n + e<sup>+</sup> + neutrino), Z baja 1. En ambos casos A no cambia."],
-    ["<b>Dosis absorbida</b> vs <b>equivalente</b> vs <b>efectiva</b>", "D (Gy) = energía por unidad de masa. H = D·W<sub>R</sub> (tipo de radiación). E = H·W<sub>T</sub> (tejido), en Sv; es la que se usa para los límites."],
-    ["<b>Bequerelio</b> vs <b>curio</b>", "Ambos miden actividad: 1 Bq = 1 desintegración/s; 1 Ci = 3,7·10<sup>10</sup> Bq. No confundir con gray o sievert, que miden dosis."],
-    ["<b>Neutrones inmediatos</b> vs <b>diferidos</b>", "Inmediatos: salen en la propia fisión (≈ 10<sup>−14</sup> s), con los γ inmediatos. Diferidos: los emiten después algunos productos de fisión durante su cadena de desintegración."],
+    ["<b>Isótopos</b> vs <b>isóbaros</b>", "Isótopos: mismo Z (mismo elemento), distinto A. Isóbaros: mismo A, distinto Z; dentro de una familia de isóbaros, las desintegraciones $\\beta$ llevan hacia el más estable."],
+    ["<b>$\\beta^-$</b> vs <b>$\\beta^+$</b>", "$\\beta^-$: un neutrón pasa a protón (n → $p+e^-$ + antineutrino), Z sube 1. $\\beta^+$: un protón pasa a neutrón (p → $n+e^+$ + neutrino), Z baja 1. En ambos casos A no cambia."],
+    ["<b>Dosis absorbida</b> vs <b>equivalente</b> vs <b>efectiva</b>", "D (Gy) = energía por unidad de masa. $H=D\\cdot W_R$ (tipo de radiación). $E=H\\cdot W_T$ (tejido), en Sv; es la que se usa para los límites."],
+    ["<b>Bequerelio</b> vs <b>curio</b>", "Ambos miden actividad: 1 Bq = 1 desintegración/s; 1 Ci = $3{,}7\\cdot10^{10}$ Bq. No confundir con gray o sievert, que miden dosis."],
+    ["<b>Neutrones inmediatos</b> vs <b>diferidos</b>", "Inmediatos: salen en la propia fisión (≈ $10^{-14}\\ \\text{s}$), con los $\\gamma$ inmediatos. Diferidos: los emiten después algunos productos de fisión durante su cadena de desintegración."],
     ["<b>PWR</b> vs <b>BWR</b>", "PWR: dos circuitos, presionador y generador de vapor; barras por arriba. BWR: el agua hierve en la vasija y el vapor va a la turbina; barras por abajo. En España, solo Cofrentes es BWR."],
-    ["<b>Moderador</b> vs <b>refrigerante</b> vs <b>control</b>", "Moderador (H, D, C): frena los neutrones. Refrigerante (H<sub>2</sub>O, D<sub>2</sub>O, CO<sub>2</sub>, He): extrae el calor. Control (B, Cd, Gd): absorbe neutrones para regular las fisiones. En el CANDU, moderador y refrigerante están separados."],
+    ["<b>Moderador</b> vs <b>refrigerante</b> vs <b>control</b>", "Moderador (H, D, C): frena los neutrones. Refrigerante ($\\mathrm{H_2O}$, $\\mathrm{D_2O}$, $\\mathrm{CO_2}$, He): extrae el calor. Control (B, Cd, Gd): absorbe neutrones para regular las fisiones. En el CANDU, moderador y refrigerante están separados."],
     ["<b>Enriquecimiento según el reactor</b>", "CANDU: UN o &lt; 2 %. LWR: UE ~5 % (con UN el agua ligera no sirve). Sin moderador (FBR): &gt; 20 %. UN = 0,7 % de U-235."],
     ["<b>ATI</b> vs <b>AGP</b> vs <b>El Cabril</b>", "El Cabril: baja y media actividad. ATI: almacén temporal en contenedores tras ≥ 5 años de piscina. AGP: solución definitiva a gran profundidad con barreras múltiples."],
     ["<b>Ciclo abierto</b> vs <b>cerrado</b>", "Abierto: el combustible gastado va al almacenamiento final sin tratar. Cerrado: se reprocesa para recuperar U y Pu y se vitrifica el resto; el avanzado añade separación y transmutación."]
@@ -1275,20 +1275,20 @@ L("FIS", "fis-residuos", "Almacenamiento temporal", 2, "En el esquema de alterna
 C("FIS", "fis-mundo", "Parque nuclear mundial (WNA)", "441 reactores operables (404.125 MWe), 79 en construcción (78.211 MWe); 9 % de la electricidad mundial (2.667 TWh en 2024).");
 C("FIS", "fis-mundo", "Top de capacidad y de construcción", "Capacidad: EE. UU., China, Francia… España 10.ª. En construcción: China con muchísima diferencia, luego India y Corea del Sur.");
 C("FIS", "fis-mundo", "Uranio de mina (2024)", "Kazajistán 23.270 tU, Canadá 14.309, Namibia 7.333, Australia 4.598. Kazajistán ≈ 40 % del total.");
-C("FIS", "fis-mundo", "Muertes y emisiones de la nuclear", "<b>0,03 muertes/TWh</b> (incluye Chernóbil y Fukushima) y <b>3 t CO<sub>2</sub>-eq/GWh</b>; carbón: 24,6 y 820.");
+C("FIS", "fis-mundo", "Muertes y emisiones de la nuclear", "<b>0,03 muertes/TWh</b> (incluye Chernóbil y Fukushima) y <b>3 t $\\mathrm{CO_2}$-eq/GWh</b>; carbón: 24,6 y 820.");
 C("FIS", "fis-espana", "Reactores españoles en funcionamiento", "Almaraz I-II, Ascó I-II, Vandellós II, Trillo I (PWR) y Cofrentes (único BWR). ≈ 7.400 MW brutos.");
 C("FIS", "fis-espana", "Centrales españolas cerradas", "Santa María de Garoña (Burgos), José Cabrera-Zorita (Guadalajara) y Vandellós I (Tarragona).");
 C("FIS", "fis-espana", "Uranio comprado por España (2025)", "Kazajistán 42,0 %, Canadá 32,7 %, Namibia 11,4 %, Australia 6,1 %, Rusia 3,3 %. En 2024 el primero fue China (37,5 %).");
-C("FIS", "fis-fisica", "Estabilidad nuclear", "A = Z + N. Ligeros estables: Z ≈ N; pesados: Z &lt; N. Repulsión coulombiana frente a interacción fuerte residual.");
-C("FIS", "fis-fisica", "Desintegraciones β", "β<sup>−</sup>: n → p + e<sup>−</sup> + antineutrino. β<sup>+</sup>: p → n + e<sup>+</sup> + neutrino. A no cambia.");
-C("FIS", "fis-fisica", "Actividad y sus unidades", "A = λN. 1 Bq = 1 desintegración/s; 1 Ci = 3,7·10<sup>10</sup> Bq.");
-C("FIS", "fis-fisica", "Blindaje", "α: papel. β: pocos mm (se paran antes del aluminio). γ: plomo. Neutrones: hormigón.");
-C("FIS", "fis-fisica", "D, H y E", "D en Gy (1 Gy = 1 J/kg = 100 rad); H = D·W<sub>R</sub>; E = H·W<sub>T</sub> en Sv, la magnitud para fijar límites.");
+C("FIS", "fis-fisica", "Estabilidad nuclear", "$A=Z+N$. Ligeros estables: $Z\\approx N$; pesados: $Z\\lt N$. Repulsión coulombiana frente a interacción fuerte residual.");
+C("FIS", "fis-fisica", "Desintegraciones $\\beta$", "$\\beta^-$: n → $p+e^-$ + antineutrino. $\\beta^+$: p → $n+e^+$ + neutrino. A no cambia.");
+C("FIS", "fis-fisica", "Actividad y sus unidades", "$A=\\lambda N$. 1 Bq = 1 desintegración/s; 1 Ci = $3{,}7\\cdot10^{10}$ Bq.");
+C("FIS", "fis-fisica", "Blindaje", "$\\alpha$: papel. $\\beta$: pocos mm (se paran antes del aluminio). $\\gamma$: plomo. Neutrones: hormigón.");
+C("FIS", "fis-fisica", "D, H y E", "D en Gy (1 Gy = 1 J/kg = 100 rad); $H=D\\cdot W_R$; $E=H\\cdot W_T$ en Sv, la magnitud para fijar límites.");
 C("FIS", "fis-fisica", "Dosis media anual", "3,6 mSv/persona·año: 82 % natural (radón 55 %), 18 % artificial (rayos X médicos 11 %).");
-C("FIS", "fis-reacciones", "Reparto de los 200 MeV de la fisión", "Inmediatos: 165 (productos de fisión) + 5 (neutrones) + 6 (γ). Diferidos: 14 (β y γ) + 10 (neutrinos, escapan).");
+C("FIS", "fis-reacciones", "Reparto de los 200 MeV de la fisión", "Inmediatos: 165 (productos de fisión) + 5 (neutrones) + 6 ($\\gamma$). Diferidos: 14 ($\\beta$ y $\\gamma$) + 10 (neutrinos, escapan).");
 C("FIS", "fis-reacciones", "Criticidad", "1 neutrón de cada fisión provoca otra fisión. Se logra moderando los neutrones a energías térmicas para fisionar U-235.");
 C("FIS", "fis-reacciones", "Enriquecimiento y moderador", "UN: el moderador debe absorber poco (no vale agua ligera). ~5 %: vale agua ligera. Sin moderador: ~20 %.");
-C("FIS", "fis-reactores", "Componentes de un reactor", "Combustible (U, Pu, Th), moderador (H, D, C), control (B, Cd, Gd), refrigerante (H<sub>2</sub>O, D<sub>2</sub>O, CO<sub>2</sub>, He), blindaje y reflector.");
+C("FIS", "fis-reactores", "Componentes de un reactor", "Combustible (U, Pu, Th), moderador (H, D, C), control (B, Cd, Gd), refrigerante ($\\mathrm{H_2O}$, $\\mathrm{D_2O}$, $\\mathrm{CO_2}$, He), blindaje y reflector.");
 C("FIS", "fis-reactores", "CANDU", "Agua pesada; UN o &lt; 2 %; recarga continua; tubos de presión; consume ≈ 50 % del Pu; moderador y refrigerante separados; ciclo del torio.");
 C("FIS", "fis-reactores", "FBR", "Sin moderador; combustible &gt; 20 % o MOX; refrigerante sodio (o gas, plomo-bismuto, plomo); buen uso del ciclo del combustible.");
 C("FIS", "fis-residuos", "Ruta del combustible gastado", "Piscina (≥ 5 años, por el calor residual) → ATI (contenedores) → AGP (barreras múltiples).");
@@ -1309,9 +1309,9 @@ DRILLS.push({ id: "fis-m-espana", type: "match", tema: "FIS", sec: "fis-espana",
   ["Cofrentes", "Único BWR (General Electric)"], ["Trillo I", "PWR de Siemens-KWU"], ["Almaraz I", "La más antigua (1983)"],
   ["Ascó I", "100 % Endesa"], ["Vandellós I", "Cerrada (Tarragona)"], ["Garoña", "Cerrada (Burgos)"] ] });
 
-MNEMO["fis-mundo"] = ["WNA «441-9-79»: reactores operables, % de la electricidad y reactores en construcción.", "Uranio «K-C-N»: Kazajistán, Canadá, Namibia.", "Nuclear «0,03 y 3»: muertes por TWh y t CO<sub>2</sub>-eq por GWh."];
+MNEMO["fis-mundo"] = ["WNA «441-9-79»: reactores operables, % de la electricidad y reactores en construcción.", "Uranio «K-C-N»: Kazajistán, Canadá, Namibia.", "Nuclear «0,03 y 3»: muertes por TWh y t $\\mathrm{CO_2}$-eq por GWh."];
 MNEMO["fis-espana"] = ["«Siete reactores, uno hierve»: Cofrentes es el único BWR.", "Tarragona tiene tres (Ascó I, Ascó II y Vandellós II); Cáceres, dos (Almaraz).", "Westinghouse en todas las PWR salvo Trillo (Siemens-KWU)."];
-MNEMO["fis-fisica"] = ["Blindaje «papel, piel, plomo, hormigón»: α, β, γ, neutrones.", "Dosis «D → H → E»: Gy, luego × W<sub>R</sub> y × W<sub>T</sub> hasta el Sv de los límites.", "«3,6 y radón»: 3,6 mSv al año y más de la mitad por radón."];
+MNEMO["fis-fisica"] = ["Blindaje «papel, piel, plomo, hormigón»: $\\alpha$, $\\beta$, $\\gamma$, neutrones.", "Dosis «D → H → E»: Gy, luego × $W_R$ y × $W_T$ hasta el Sv de los límites.", "«3,6 y radón»: 3,6 mSv al año y más de la mitad por radón."];
 MNEMO["fis-reacciones"] = ["Fisión «165-5-6 | 14-10»: inmediatos | diferidos (los neutrinos se escapan).", "Enriquecimiento «0,7 · 5 · 20»: natural, agua ligera, sin moderador."];
 MNEMO["fis-reactores"] = ["Control «B-Cd-Gd» (boro, cadmio, gadolinio); moderador «H-D-C».", "PWR = Presionador; BWR = Boiling (hierve en la vasija).", "CANDU «2-50»: &lt; 2 % de enriquecimiento y consume ≈ 50 % del Pu."];
 MNEMO["fis-residuos"] = ["«P-A-A»: Piscina (5 años), ATI, AGP.", "El Cabril = «Cabe lo bajo y medio».", "Barreras de El Cabril «F-I-G»: físico-química, ingeniería, geológica."];

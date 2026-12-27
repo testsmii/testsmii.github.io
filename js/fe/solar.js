@@ -3,16 +3,16 @@
 
 THEORY.SOL = {
   summary: [
-    "La <b>constante solar</b> es la energía del Sol recibida por unidad de tiempo y de área sobre una superficie <b>perpendicular</b> a la radiación <b>extraterrestre</b>, a la distancia media Tierra-Sol: <b>G<sub>sc</sub> = 1353 W/m²</b>. Se corrige con el día del año: G<sub>on</sub> = G<sub>sc</sub>·(1 + 0,033·cos(360·n/365)).",
-    "La <b>masa de aire</b> es el cociente <b>Y/X</b> entre el camino real de la luz en la atmósfera y el camino vertical: cuanto más largo, más absorción y dispersión. El azul se dispersa (longitud de onda parecida al tamaño de las partículas); el rojo apenas.",
+    "La <b>constante solar</b> es la energía del Sol recibida por unidad de tiempo y de área sobre una superficie <b>perpendicular</b> a la radiación <b>extraterrestre</b>, a la distancia media Tierra-Sol: <b>$G_{sc}=1353\\ \\text{W/m}^2$</b>. Se corrige con el día del año: $G_{on}=G_{sc}\\left(1+0{,}033\\cos\\frac{360\\,n}{365}\\right)$.",
+    "La <b>masa de aire</b> es el cociente <b>$Y/X$</b> entre el camino real de la luz en la atmósfera y el camino vertical: cuanto más largo, más absorción y dispersión. El azul se dispersa (longitud de onda parecida al tamaño de las partículas); el rojo apenas.",
     "Declinación: <b>+23,45º</b> en el solsticio de junio, <b>0º</b> en los equinoccios y <b>−23,45º</b> en el solsticio de diciembre (eje inclinado 23º 27' respecto a la eclíptica).",
     "Inclinación óptima del captador: <b>latitud</b> para todo el año, <b>latitud + 10º</b> para invierno y <b>latitud − 10º</b> para verano.",
     "En España la irradiación anual va de unos <b>1100 kWh/m²·año</b> en la cornisa cantábrica a <b>1940 kWh/m²·año</b> en Canarias; el número de horas de sol llega a ≈ <b>3000 h/año</b> en el sureste.",
     "Solar térmica: <b>baja</b> temperatura (35-90 ºC, paneles, ACS y calefacción), <b>media</b> (90-400 ºC, cilindro-parabólicos y Fresnel, uso industrial) y <b>alta</b> (&gt; 400 ºC, helióstatos y discos, centrales termoeléctricas).",
-    "Colector plano: <b>Q<sub>u</sub> = A<sub>c</sub>·[S − U<sub>l</sub>·(T<sub>pm</sub> − T<sub>a</sub>)]</b> y <b>η = F<sub>R</sub>[G<sub>T</sub>(τα)<sub>av</sub> − U<sub>L</sub>(T<sub>i</sub> − T<sub>a</sub>)]/G<sub>T</sub></b>. El producto <b>(τα) = τα/[1 − (1 − α)ρ<sub>d</sub>]</b> reúne cubierta y placa y tiene dependencia espectral.",
-    "Los <b>absorbentes selectivos</b> combinan alta absortancia solar (α ≈ 0,81-0,96) y baja emitancia (ε ≈ 0,06-0,17); los <b>tubos de vacío</b> reducen las pérdidas por convección y conducción.",
+    "Colector plano: <b>$Q_u=A_c\\cdot[S-U_l\\cdot(T_{pm}-T_a)]$</b> y <b>$\\eta=F_R[G_T(\\tau\\alpha)_{av}-U_L(T_i-T_a)]/G_T$</b>. El producto <b>$(\\tau\\alpha)=\\tau\\alpha/[1-(1-\\alpha)\\rho_d]$</b> reúne cubierta y placa y tiene dependencia espectral.",
+    "Los <b>absorbentes selectivos</b> combinan alta absortancia solar ($\\alpha\\approx0{,}81\\text{–}0{,}96$) y baja emitancia ($\\varepsilon\\approx0{,}06\\text{–}0{,}17$); los <b>tubos de vacío</b> reducen las pérdidas por convección y conducción.",
     "El <b>Código Técnico de la Edificación</b> obliga desde <b>2007</b> a que toda vivienda nueva tenga aporte renovable; lo más habitual es la solar térmica de apoyo a ACS.",
-    "La concentración exige un <b>concentrador</b> que siga al Sol y un <b>receptor</b> bien enfocado. Límites: <b>termodinámico</b> (el Sol es un cuerpo negro a <b>5780 K</b>; c<sub>máx</sub> ≈ <b>46000</b>, en la práctica &lt; 5000) y <b>geométrico</b> (disco solar de <b>32'</b>).",
+    "La concentración exige un <b>concentrador</b> que siga al Sol y un <b>receptor</b> bien enfocado. Límites: <b>termodinámico</b> (el Sol es un cuerpo negro a <b>5780 K</b>; $c_{\\text{máx}}\\approx$ <b>$46\\,000$</b>, en la práctica &lt; 5000) y <b>geométrico</b> (disco solar de <b>32'</b>).",
     "Razones de concentración (Solar II): CCP <b>30-90</b> (450 ºC, agua o aceite), Fresnel <b>20-50</b> (350 ºC), torre <b>200-1000</b> (565 ºC, sales), discos <b>&gt; 2000</b> (650-800 ºC, motor Stirling).",
     "Fotovoltaica 2024: <b>1852,36 GW</b> en el mundo y <b>36,24 GW</b> en España. Vida útil estimada <b>25 años</b>; se puede reciclar más del <b>95 %</b> (vidrio y aluminio).",
     "En c-Si casi el <b>20 %</b> de la energía solar no crea pares (fotones por debajo de la banda prohibida) y casi el <b>30 %</b> se pierde por exceso de energía: la eficiencia teórica máxima <b>no supera el 50 %</b>.",
@@ -24,24 +24,24 @@ THEORY.SOL = {
 <h4>Constante solar</h4>
 <p>Se define la <b>constante solar</b> como la energía procedente del Sol, recibida por unidad de tiempo sobre la unidad de área de una superficie <b>perpendicular</b> a la radiación <b>extraterrestre</b> (que no ha sufrido ninguna atenuación atmosférica), a la <b>distancia media anual</b> Tierra-Sol.</p>
 <div class="formula">$$G_{sc}=1353\\ \\text{W/m}^2 \\qquad G_{on}=G_{sc}\\left(1+0{,}033\\cos\\frac{360\\,n}{365}\\right)$$</div>
-<p>n es el día del año. La irradiancia extraterrestre oscila entre unos <b>1410 W/m²</b> en enero (Tierra más cerca del Sol) y unos <b>1320 W/m²</b> en julio. Datos de la figura: $G_{sc} = 1353\\ \\text{W/m}^2 = 433\\ \\text{Btu/ft}^2\\cdot\\text{h} = 4{,}87\\ \\text{MJ/m}^2\\cdot\\text{h}$; distancia Tierra-Sol 1,495·10<sup>11</sup> m (± 1,7 %); diámetro solar 1,39·10<sup>9</sup> m; diámetro terrestre 1,27·10<sup>7</sup> m; el Sol se ve con un ángulo de <b>32'</b>.</p>
+<p>n es el día del año. La irradiancia extraterrestre oscila entre unos <b>1410 W/m²</b> en enero (Tierra más cerca del Sol) y unos <b>1320 W/m²</b> en julio. Datos de la figura: $G_{sc} = 1353\\ \\text{W/m}^2 = 433\\ \\text{Btu/ft}^2\\cdot\\text{h} = 4{,}87\\ \\text{MJ/m}^2\\cdot\\text{h}$; distancia Tierra-Sol $1{,}495\\cdot10^{11}\\ \\text{m}$ (± 1,7 %); diámetro solar $1{,}39\\cdot10^9\\ \\text{m}$; diámetro terrestre $1{,}27\\cdot10^7\\ \\text{m}$; el Sol se ve con un ángulo de <b>32'</b>.</p>
 <h4>Distribución espectral</h4>
-<p>El espectro solar tiene su máximo hacia <b>0,5 µm</b> (unos 2 kW/m²·µm fuera de la atmósfera). Al nivel del suelo aparecen bandas de absorción del <b>O<sub>3</sub></b> (ultravioleta), del <b>H<sub>2</sub>O</b>, del <b>O<sub>2</sub></b> y del <b>CO<sub>2</sub></b> (infrarrojo).</p>
+<p>El espectro solar tiene su máximo hacia <b>0,5 µm</b> (unos 2 kW/m²·µm fuera de la atmósfera). Al nivel del suelo aparecen bandas de absorción del <b>$\\mathrm{O_3}$</b> (ultravioleta), del <b>$\\mathrm{H_2O}$</b>, del <b>$\\mathrm{O_2}$</b> y del <b>$\\mathrm{CO_2}$</b> (infrarrojo).</p>
 <p>Balance de la figura de la diap. 4 (entrada = 100 %): <b>absorbido 18 %</b> (ozono 2 %, capa de polvo alta 1 %, moléculas de aire 8 %, vapor de agua 6 %, polvo bajo 1 %), <b>dispersado al espacio 3 %</b>, <b>dispersado hacia la Tierra 7 %</b> y <b>directo a la Tierra 70 %</b>.</p>
 <h4>Efecto de la atmósfera: masa de aire</h4>
-<p>Cuanto mayor sea la distancia recorrida por la radiación en la atmósfera, mayor será la probabilidad de que se produzcan procesos de <b>absorción y dispersión</b>. La <b>masa de aire</b> representa la proporción de atmósfera que la luz debe atravesar respecto al camino vertical: <b>$AM = Y/X$</b> (con θ el ángulo cenital, geométricamente $Y/X = 1/\\cos\\theta$).</p>
+<p>Cuanto mayor sea la distancia recorrida por la radiación en la atmósfera, mayor será la probabilidad de que se produzcan procesos de <b>absorción y dispersión</b>. La <b>masa de aire</b> representa la proporción de atmósfera que la luz debe atravesar respecto al camino vertical: <b>$AM = Y/X$</b> (con $\\theta$ el ángulo cenital, geométricamente $Y/X = 1/\\cos\\theta$).</p>
 <p>La luz <b>roja</b> tiene una longitud de onda mayor que la mayoría de las partículas y apenas se ve afectada; la luz <b>azul</b> tiene una longitud de onda similar al tamaño de las partículas y por eso <b>se dispersa</b>.</p>
 ` },
     { id: "sol-geometria", title: "2. Movimiento del Sol, captación y mapas de radiación", slides: ["SOL1", 6, 16], html: `
 <h4>Movimiento del Sol y declinación</h4>
-<p>El eje terrestre forma <b>23º 27'</b> con la perpendicular al plano de la eclíptica. Aunque es la Tierra la que gira alrededor del Sol, es más sencillo imaginar el Sol moviéndose alrededor de una Tierra fija (cambio de coordenadas). La <b>declinación</b> δ es el ángulo entre los rayos solares y el plano del ecuador:</p>
+<p>El eje terrestre forma <b>23º 27'</b> con la perpendicular al plano de la eclíptica. Aunque es la Tierra la que gira alrededor del Sol, es más sencillo imaginar el Sol moviéndose alrededor de una Tierra fija (cambio de coordenadas). La <b>declinación</b> $\\delta$ es el ángulo entre los rayos solares y el plano del ecuador:</p>
 <table class="tbl"><thead><tr><th>Fecha</th><th>Evento (hemisferio norte)</th><th>Declinación</th></tr></thead><tbody>
 <tr><td>21 de junio</td><td>Solsticio de verano</td><td>+23,45º (máxima)</td></tr>
 <tr><td>22 de marzo / 23 de septiembre</td><td>Equinoccios</td><td>0º</td></tr>
 <tr><td>22 de diciembre</td><td>Solsticio de invierno</td><td>−23,45º</td></tr>
 </tbody></table>
 <h4>Ángulos solares</h4>
-<p><b>Ángulo cenital</b>: entre la vertical y la dirección del Sol. <b>Elevación o altitud</b>: entre el horizonte y el Sol (complementario del cenital); al amanecer y al atardecer vale <b>0º</b>. <b>Acimut</b>: medido sobre el horizonte desde el norte (N = 0º, E = 90º, S = 180º, O = 270º).</p>
+<p><b>Ángulo cenital</b>: entre la vertical y la dirección del Sol. <b>Elevación o altitud</b>: entre el horizonte y el Sol (complementario del cenital); al amanecer y al atardecer vale <b>0º</b>. <b>Acimut</b>: medido sobre el horizonte desde el norte ($N=0^\\circ$, $E=90^\\circ$, $S=180^\\circ$, $O=270^\\circ$).</p>
 <h4>Irradiación en día claro a 40º N</h4>
 <table class="tbl"><thead><tr><th>Fecha</th><th>Salida</th><th>Puesta</th><th>Pico de radiación directa</th></tr></thead><tbody>
 <tr><td>21 de marzo</td><td>6:01</td><td>17:58</td><td>≈ 0,9 kW/m²</td></tr>
@@ -49,7 +49,7 @@ THEORY.SOL = {
 <tr><td>21 de diciembre</td><td>7:25</td><td>16:34</td><td>≈ 0,8 kW/m²</td></tr>
 </tbody></table>
 <h4>Optimización de la captación</h4>
-<p>Se comparan la radiación <b>incidente</b> (perpendicular al Sol), la que llega al plano <b>horizontal</b> y la que recibe el <b>módulo</b> inclinado un ángulo β. La potencia sobre una superficie es la incidente por cos θ (θ = ángulo entre el Sol y la normal a la superficie; con θ = 0, cos θ = 1).</p>
+<p>Se comparan la radiación <b>incidente</b> (perpendicular al Sol), la que llega al plano <b>horizontal</b> y la que recibe el <b>módulo</b> inclinado un ángulo $\\beta$. La potencia sobre una superficie es la incidente por $\\cos\\theta$ ($\\theta$ = ángulo entre el Sol y la normal a la superficie; con $\\theta=0$, $\\cos\\theta=1$).</p>
 <table class="tbl cmp"><thead><tr><th>Objetivo</th><th>Inclinación del captador</th><th>Ejemplo a 40º N</th></tr></thead><tbody>
 <tr><td>Todo el año</td><td>= latitud</td><td>40º</td></tr>
 <tr><td>Invierno</td><td>= latitud + 10º</td><td>50º</td></tr>
@@ -70,17 +70,17 @@ THEORY.SOL = {
 <p>El panel <b>sin concentración</b>: aplicaciones de baja temperatura, aprovecha radiación <b>directa y difusa</b>, <b>no requiere seguimiento</b>, escaso mantenimiento y es más sencillo que las instalaciones de concentración. El <b>CTE</b> obliga <b>desde 2007</b> a que toda vivienda nueva tenga aporte de energías renovables, siendo lo más habitual la solar de apoyo a ACS.</p>
 <h4>Componentes del colector de placa plana</h4>
 <p>De arriba abajo: <b>cubierta transparente</b>, cámara de <b>aire</b>, placa <b>absorbente</b>, <b>tubos</b> para la circulación del fluido y <b>aislamiento</b>.</p>
-<h4>Producto transmitancia-absortancia (τα)</h4>
-<p>Recoge en un <b>factor unificado</b> los efectos de cubiertas y placa para evaluar la fuente de calor real que se transmite al fluido, a partir de datos de radiación solar terrestre. La radiación transmitida (τ) se absorbe en parte (α·τ); lo reflejado por la placa vuelve a la cubierta, que devuelve una fracción ρ<sub>d</sub>, y así sucesivamente:</p>
+<h4>Producto transmitancia-absortancia $(\\tau\\alpha)$</h4>
+<p>Recoge en un <b>factor unificado</b> los efectos de cubiertas y placa para evaluar la fuente de calor real que se transmite al fluido, a partir de datos de radiación solar terrestre. La radiación transmitida ($\\tau$) se absorbe en parte ($\\alpha\\cdot\\tau$); lo reflejado por la placa vuelve a la cubierta, que devuelve una fracción $\\rho_d$, y así sucesivamente:</p>
 <div class="formula">$$(\\tau\\alpha)=\\tau\\alpha\\sum_{n=0}^{\\infty}\\left[(1-\\alpha)\\rho_d\\right]^n=\\frac{\\tau\\alpha}{1-(1-\\alpha)\\rho_d}$$</div>
-<p>Tiene <b>dependencia espectral</b> y sirve para evaluar la porción de la radiación incidente que llega al panel absorbente. Como el denominador es menor que 1, (τα) es <b>algo mayor</b> que el simple producto τ·α.</p>
+<p>Tiene <b>dependencia espectral</b> y sirve para evaluar la porción de la radiación incidente que llega al panel absorbente. Como el denominador es menor que 1, $(\\tau\\alpha)$ es <b>algo mayor</b> que el simple producto $\\tau\\cdot\\alpha$.</p>
 <h4>Balance y rendimiento del colector</h4>
 <div class="formula">$$Q_u=A_c\\left[S-U_l\\,(T_{pm}-T_a)\\right]$$</div>
-<p>A<sub>c</sub> = área del colector; S = potencia absorbida por unidad de área; el término U<sub>l</sub>(T<sub>pm</sub> − T<sub>a</sub>) es una ley de tipo Fourier que da la potencia perdida y depende del gradiente de temperatura (T<sub>pm</sub>: temperatura media de placa). La <b>eficiencia</b> es la relación entre la potencia útil y la potencia incidente:</p>
+<p>$A_c$ = área del colector; $S$ = potencia absorbida por unidad de área; el término $U_l(T_{pm}-T_a)$ es una ley de tipo Fourier que da la potencia perdida y depende del gradiente de temperatura ($T_{pm}$: temperatura media de placa). La <b>eficiencia</b> es la relación entre la potencia útil y la potencia incidente:</p>
 <div class="formula">$$\\eta_i=\\frac{Q_u}{A_c\\,G_T}=\\frac{F_R\\left[G_T(\\tau\\alpha)_{av}-U_L\\,(T_i-T_a)\\right]}{G_T}$$</div>
-<p>Con T<sub>i</sub> = temperatura de entrada del fluido y F<sub>R</sub> = factor de evacuación de calor. El rendimiento <b>baja</b> cuando aumenta T<sub>i</sub> − T<sub>a</sub> o cuando disminuye G<sub>T</sub>.</p>
+<p>Con $T_i$ = temperatura de entrada del fluido y $F_R$ = factor de evacuación de calor. El rendimiento <b>baja</b> cuando aumenta $T_i-T_a$ o cuando disminuye $G_T$.</p>
 <h4>Materiales: absorbentes selectivos, tubos de vacío y fluido</h4>
-<table class="tbl"><thead><tr><th>Superficie selectiva</th><th>α</th><th>ε</th></tr></thead><tbody>
+<table class="tbl"><thead><tr><th>Superficie selectiva</th><th>$\\alpha$</th><th>$\\varepsilon$</th></tr></thead><tbody>
 <tr><td>Negro de Ni sobre Ni</td><td>0,93</td><td>0,06</td></tr>
 <tr><td>Ni-Zn-S sobre Ni</td><td>0,96</td><td>0,07</td></tr>
 <tr><td>Negro de Cr sobre Ni</td><td>0,92</td><td>0,10</td></tr>
@@ -99,13 +99,13 @@ THEORY.SOL = {
 <p><b>Convección (circulación) natural</b>: el agua calentada en el colector sube por termosifón al tanque, situado por encima; energía auxiliar en el propio tanque. <b>Convección forzada</b>: una <b>bomba</b> gobernada por un <b>control</b> (que compara temperaturas de colector y tanque) mueve el fluido; la energía auxiliar puede ir a la salida hacia la carga.</p>
 <p><b>Sistemas directos</b>: el agua de consumo pasa por el colector. <b>Sistemas indirectos</b>: un circuito primario cede el calor al agua de consumo mediante un <b>intercambiador</b> (doble envolvente o serpentín). Las cuatro combinaciones (directo/indirecto × natural/forzada) aparecen en la diap. 14.</p>
 <h4>Calefacción solar: sistemas de aire</h4>
-<p>Almacenamiento en un <b>lecho de guijarros</b> con válvulas de 3 vías. Ventajas: se eliminan la <b>ebullición y la congelación</b> en los colectores y se reduce la <b>corrosión</b>. Inconvenientes: <b>altos costes de bombeo</b>, <b>grandes volúmenes</b> de almacenamiento, dificultades estructurales y <b>F<sub>R</sub> más bajo</b> que en colectores de líquido.</p>
+<p>Almacenamiento en un <b>lecho de guijarros</b> con válvulas de 3 vías. Ventajas: se eliminan la <b>ebullición y la congelación</b> en los colectores y se reduce la <b>corrosión</b>. Inconvenientes: <b>altos costes de bombeo</b>, <b>grandes volúmenes</b> de almacenamiento, dificultades estructurales y <b>$F_R$ más bajo</b> que en colectores de líquido.</p>
 <h4>Calefacción solar: sistemas de agua</h4>
-<p>Depósito de agua caliente, bomba, válvulas de 3 vías y by-pass. Ventajas: <b>mayor F<sub>R</sub></b>, <b>menor volumen</b> de almacenamiento y fácil adaptación a acondicionadores que funcionan con aire. Inconvenientes: <b>corrosión y congelación</b>; en verano hay que evitar exceso de presión y ebullición, y en invierno, la congelación.</p>
+<p>Depósito de agua caliente, bomba, válvulas de 3 vías y by-pass. Ventajas: <b>mayor $F_R$</b>, <b>menor volumen</b> de almacenamiento y fácil adaptación a acondicionadores que funcionan con aire. Inconvenientes: <b>corrosión y congelación</b>; en verano hay que evitar exceso de presión y ebullición, y en invierno, la congelación.</p>
 <table class="tbl cmp"><thead><tr><th>Aspecto</th><th>Aire</th><th>Agua</th></tr></thead><tbody>
 <tr><td>Ebullición / congelación</td><td>Se eliminan</td><td>Problemas (verano / invierno)</td></tr>
 <tr><td>Corrosión</td><td>Se reduce</td><td>Problema</td></tr>
-<tr><td>F<sub>R</sub></td><td>Más bajo</td><td>Mayor</td></tr>
+<tr><td>$F_R$</td><td>Más bajo</td><td>Mayor</td></tr>
 <tr><td>Almacenamiento</td><td>Grandes volúmenes (lecho de guijarros)</td><td>Volumen menor (depósito)</td></tr>
 <tr><td>Bombeo</td><td>Costes altos</td><td>—</td></tr>
 </tbody></table>
@@ -114,12 +114,12 @@ THEORY.SOL = {
 <h4>Concentrador y receptor</h4>
 <p>Ejemplos históricos: los espejos de Arquímedes y la lupa. La concentración implica dos elementos: un <b>concentrador</b> que debe <b>seguir la trayectoria del Sol</b> y un <b>receptor</b> sobre el que debe estar bien enfocada la radiación. Se usan <b>medios de reflexión</b> (espejos) móviles: espejos cuasi-planos o <b>helióstatos</b>, espejos <b>cilindro-parabólicos</b> y <b>discos parabólicos</b>.</p>
 <h4>Límites del factor de concentración</h4>
-<ul><li><b>Termodinámicos</b>: el Sol es un cuerpo negro a <b>5780 K</b> y no se puede superar esa temperatura (<b>c = 46000</b>; en la práctica <b>&lt; 5000</b>).</li>
+<ul><li><b>Termodinámicos</b>: el Sol es un cuerpo negro a <b>5780 K</b> y no se puede superar esa temperatura (<b>$c=46000$</b>; en la práctica <b>&lt; 5000</b>).</li>
 <li><b>Geométricos</b>: el Sol es un disco de ángulo de <b>32'</b>, lo que condiciona el punto focal.</li></ul>
 <h4>Razón de concentración y temperatura máxima</h4>
 <p>Razón de concentración superficial: área de apertura del concentrador entre área del receptor. El balance de un colector de concentración en equilibrio (sin extracción de calor) iguala la emisión del receptor con lo absorbido:</p>
 <div class="formula">$$C=\\frac{A_a}{A_r}\\qquad \\varepsilon_{ef}\\,\\sigma\\,T_{\\text{máx}}^4=\\alpha_{ef}\\,c\\,G\\;\\Rightarrow\\;T_{\\text{máx}}=\\left(\\frac{\\alpha_{ef}\\,c\\,G}{\\varepsilon_{ef}\\,\\sigma}\\right)^{0{,}25}$$</div>
-<p>La curva T<sub>máx</sub>(c) crece muy deprisa al principio y luego lentamente (raíz cuarta) hasta <b>5780 K</b> para c ≈ 4,6·10<sup>4</sup>. Con c = 1 es la <b>temperatura de equilibrio</b> de una placa sin concentración: depende del cociente α/ε, por eso las superficies selectivas alcanzan temperaturas mayores.</p>
+<p>La curva $T_{\\text{máx}}(c)$ crece muy deprisa al principio y luego lentamente (raíz cuarta) hasta <b>5780 K</b> para $c\\approx4{,}6\\cdot10^4$. Con $c=1$ es la <b>temperatura de equilibrio</b> de una placa sin concentración: depende del cociente $\\alpha/\\varepsilon$, por eso las superficies selectivas alcanzan temperaturas mayores.</p>
 <h4>Foco lineal y foco puntual</h4>
 <p>Clasificación IEA (2014): <b>foco lineal</b> (Fresnel lineal con receptor fijo, cilindro-parabólico con receptor móvil) y <b>foco puntual</b> (torre central con receptor fijo, disco parabólico con receptor móvil). La eficiencia óptica aumenta hacia el foco puntual y el receptor móvil. Razón de concentración frente a temperatura: CCP ≈ 30 a ~400 ºC, receptor central ≈ 600 a ~800 ºC, disco ≈ 3000-4000 a ~1600 ºC y horno solar ≈ 10000 a ~2300 ºC.</p>
 ` },
@@ -198,8 +198,8 @@ THEORY.SOL = {
 <p>Son materiales del <b>grupo IV</b> o combinaciones <b>III-V</b> o <b>II-VI</b>. El <b>silicio</b> es el más usado (base de los circuitos integrados y de la mayoría de las células); otros comunes son el <b>germanio</b> (Ge), el <b>arseniuro de galio</b> (GaAs) y el <b>teluro de cadmio</b> (CdTe).</p>
 <p>Los electrones ocupan la <b>banda de valencia</b>; separada por la <b>banda prohibida</b> está la <b>banda de conducción</b>. Un fotón con $E_{ph} = hf \\ge E_G$ crea un par electrón-hueco; si $E_{ph} = E_G$ se absorbe eficientemente sin desperdiciar calor.</p>
 <h4>Espectro solar y eficiencia máxima del c-Si</h4>
-<p>A nivel del mar: ≈ <b>2 % ultravioleta</b> (λ ≤ 0,38 µm), <b>47 % visible</b> (0,38-0,78 µm) y <b>51 % infrarrojo</b> (0,78-2,5 µm). Densidad de potencia máxima ≈ <b>1,3 W/m²·nm</b> (1300 W/m²·µm) hacia <b>0,5 µm</b>. El flujo de fotones es la densidad de potencia dividida por la energía del fotón: ≈ 2,0·10<sup>21</sup> fotones/m²·s con la densidad máxima.</p>
-<p>Banda prohibida del silicio: <b>1100 nm ≈ 1,1 eV</b>. Casi el <b>20 %</b> de la energía solar no puede generar pares (fotones con menos energía que la banda prohibida) y casi el <b>30 %</b> se pierde por el exceso de energía de fotones de λ mucho menor que 1,11 µm. Por eso la eficiencia teórica máxima del <b>c-Si no puede superar el 50 %</b>.</p>
+<p>A nivel del mar: ≈ <b>2 % ultravioleta</b> ($\\lambda\\le0{,}38\\ \\mu\\text{m}$), <b>47 % visible</b> (0,38-0,78 µm) y <b>51 % infrarrojo</b> (0,78-2,5 µm). Densidad de potencia máxima ≈ <b>1,3 W/m²·nm</b> (1300 W/m²·µm) hacia <b>0,5 µm</b>. El flujo de fotones es la densidad de potencia dividida por la energía del fotón: ≈ $2{,}0\\cdot10^{21}$ fotones/m²·s con la densidad máxima.</p>
+<p>Banda prohibida del silicio: <b>1100 nm ≈ 1,1 eV</b>. Casi el <b>20 %</b> de la energía solar no puede generar pares (fotones con menos energía que la banda prohibida) y casi el <b>30 %</b> se pierde por el exceso de energía de fotones de $\\lambda$ mucho menor que 1,11 µm. Por eso la eficiencia teórica máxima del <b>c-Si no puede superar el 50 %</b>.</p>
 <h4>Dopado</h4>
 <table class="tbl cmp"><thead><tr><th>Tipo</th><th>Dopante</th><th>Portadores mayoritarios</th><th>Iones fijos</th></tr></thead><tbody>
 <tr><td>n</td><td>Átomo del grupo V (electrón extra)</td><td>Electrones (Negativos)</td><td>Donadores ionizados (+)</td></tr>
@@ -207,17 +207,17 @@ THEORY.SOL = {
 </tbody></table>
 <h4>Unión p-n y efecto fotovoltaico</h4>
 <p>Al unir los materiales p y n, los portadores difunden y se forma una <b>zona de deplexión</b> con un <b>campo eléctrico</b> (que apunta de n a p). En equilibrio, sin tensión aplicada, no hay corriente: la <b>difusión</b> de electrones y huecos se compensa con su <b>deriva</b> por el campo. La unión puede polarizarse en directa o en inversa.</p>
-<p>Con luz, los pares creados cerca de la unión son separados por el campo: con los terminales abiertos aparece la tensión de circuito abierto <b>V<sub>oc</sub></b> y en cortocircuito circula la corriente <b>I<sub>sc</sub></b>.</p>
+<p>Con luz, los pares creados cerca de la unión son separados por el campo: con los terminales abiertos aparece la tensión de circuito abierto <b>$V_{oc}$</b> y en cortocircuito circula la corriente <b>$I_{sc}$</b>.</p>
 ` },
     { id: "sol-curvaiv", title: "9. Curva I-V, máxima potencia y rendimiento", slides: ["SOL3", 18, 20], html: `
 <h4>Curva I-V y punto de máxima potencia</h4>
-<p>La curva I-V de un módulo arranca en $I_{sc}$ ($V = 0$), se mantiene casi plana y cae bruscamente hasta $V_{oc}$ ($I = 0$). La curva P-V ($P = V\\cdot I$) tiene un máximo, el <b>punto de máxima potencia</b>. En el módulo de la diap. 18, a 1000 W/m²: I<sub>sc</sub> ≈ 16 A, V<sub>oc</sub> ≈ 47 V y P<sub>máx</sub> ≈ 600 W hacia 40 V.</p>
-<p>El <b>factor de forma</b> (FF) y el rendimiento (PCE) aparecen en la curva de la célula de perovskita (diap. 24): P<sub>in</sub> = 96,4 mW/cm², J<sub>sc</sub> = 20,0 mA/cm², V<sub>oc</sub> = 993 mV, FF = 0,73 y PCE = 15,0 %, que cumplen:</p>
+<p>La curva I-V de un módulo arranca en $I_{sc}$ ($V = 0$), se mantiene casi plana y cae bruscamente hasta $V_{oc}$ ($I = 0$). La curva P-V ($P = V\\cdot I$) tiene un máximo, el <b>punto de máxima potencia</b>. En el módulo de la diap. 18, a 1000 W/m²: $I_{sc}\\approx16\\ \\text{A}$, $V_{oc}\\approx47\\ \\text{V}$ y $P_{\\text{máx}}\\approx600\\ \\text{W}$ hacia 40 V.</p>
+<p>El <b>factor de forma</b> (FF) y el rendimiento (PCE) aparecen en la curva de la célula de perovskita (diap. 24): $P_{in}=96{,}4\\ \\text{mW/cm}^2$, $J_{sc}=20{,}0\\ \\text{mA/cm}^2$, $V_{oc}=993\\ \\text{mV}$, FF = 0,73 y PCE = 15,0 %, que cumplen:</p>
 <div class="formula">$$\\eta=\\frac{P_{\\text{máx}}}{P_{in}}=\\frac{FF\\cdot J_{sc}\\cdot V_{oc}}{P_{in}}=\\frac{0{,}73\\cdot 20{,}0\\cdot 0{,}993}{96{,}4}\\approx 15\\ \\%$$</div>
 <h4>Influencia de la irradiancia</h4>
-<p>En general la <b>corriente de iluminación es proporcional</b> al nivel de iluminación (≈ 16 A a 1000 W/m², ≈ 12,8 A a 800 W/m², ≈ 3,2 A a 200 W/m²), mientras que V<sub>oc</sub> apenas baja (≈ 47 → 44 V). La potencia máxima pasa de ≈ 600 W (1000 W/m²) a ≈ 115 W (200 W/m²). El rendimiento <b>disminuye a partir de cierto nivel de irradiación</b>.</p>
+<p>En general la <b>corriente de iluminación es proporcional</b> al nivel de iluminación (≈ 16 A a 1000 W/m², ≈ 12,8 A a 800 W/m², ≈ 3,2 A a 200 W/m²), mientras que $V_{oc}$ apenas baja (≈ 47 → 44 V). La potencia máxima pasa de ≈ 600 W (1000 W/m²) a ≈ 115 W (200 W/m²). El rendimiento <b>disminuye a partir de cierto nivel de irradiación</b>.</p>
 <h4>Influencia de la temperatura</h4>
-<p>El rendimiento <b>se reduce con la temperatura</b> por la <b>disminución del potencial entre terminales</b>: V<sub>oc</sub> pasa de ≈ 48 V a 10 ºC a ≈ 41 V a 70 ºC, mientras que la corriente de cortocircuito apenas cambia (aumenta ligeramente).</p>
+<p>El rendimiento <b>se reduce con la temperatura</b> por la <b>disminución del potencial entre terminales</b>: $V_{oc}$ pasa de ≈ 48 V a 10 ºC a ≈ 41 V a 70 ºC, mientras que la corriente de cortocircuito apenas cambia (aumenta ligeramente).</p>
 <h4>Récords de eficiencia (NREL)</h4>
 <p>Gráfico de mejores eficiencias de células de investigación: las <b>multiunión</b> con concentración alcanzan el <b>47,1 %</b> (NREL, 6 uniones, 143 soles); el silicio cristalino ronda el 26-27 %; las capas finas (CIGS, CdTe) ≈ 22-23 %; las emergentes (perovskita, orgánicas, puntos cuánticos) crecen deprisa. Aparece destacado un récord del <b>IES-UPM</b> (1026 soles).</p>
 <div class="gen"><b>Ampliación (conocimiento general, no está en los apuntes):</b> el factor de forma se define como $FF = \\dfrac{P_{\\text{máx}}}{V_{oc}\\,I_{sc}}$; mide lo «cuadrada» que es la curva I-V. Un seguidor del punto de máxima potencia (MPPT) en el inversor ajusta la tensión de trabajo para operar siempre en ese punto.</div>
@@ -232,7 +232,7 @@ THEORY.SOL = {
 <h4>Silicio cristalino, amorfo y perovskitas</h4>
 <p>Célula de c-Si: superficie texturizada con capa antirreflectante (AR), contacto frontal, <b>emisor de Si tipo n</b> fino, <b>base de Si tipo p</b> gruesa y contacto trasero. Puede ser monocristalina o policristalina.</p>
 <p><b>Silicio amorfo</b>: capas finas (&lt; 1 µm) que no absorben suficiente luz; para aumentar la absorción se texturiza el <b>TCO</b> (óxido conductor transparente) y se añade un espejo reflectante. Hay módulos flexibles sobre polímero o láminas metálicas.</p>
-<p>Las <b>perovskitas</b> evolucionaron de la célula sensibilizada por colorante (Dye). Capas: vidrio, FTO, TiO<sub>2</sub>/CH<sub>3</sub>NH<sub>3</sub>PbI<sub>3</sub>, HTM y Au.</p>
+<p>Las <b>perovskitas</b> evolucionaron de la célula sensibilizada por colorante (Dye). Capas: vidrio, FTO, $\\mathrm{TiO_2}$/$\\mathrm{CH_3NH_3PbI_3}$, HTM y Au.</p>
 <h4>Tipos de células y multiuniones</h4>
 <p><b>Silicio cristalino</b> (200-500 µm): coeficiente de absorción reducido; mono o policristalino. <b>Lámina delgada</b>: silicio amorfo, arseniuro de galio, teluro de cadmio y diseleniuro de cobre e indio (≈ <b>1 µm</b>), y silicio cristalino de lámina delgada (10-50 µm).</p>
 <p><b>Multiuniones (tándem)</b>: se apilan materiales con distinta banda prohibida, cada uno con su corte de respuesta espectral: InGaP ≈ 650 nm, GaAs ≈ 870 nm, Si ≈ 1100 nm y GaSb ≈ 1770 nm.</p>
@@ -256,16 +256,16 @@ THEORY.SOL = {
 ` }
   ],
   confusions: [
-    ["<b>Constante solar</b> (1353 W/m²) vs <b>irradiancia en superficie</b> (≈ 1 kW/m²)", "La constante solar es <b>extraterrestre</b>, sobre superficie perpendicular y a la distancia media; varía ± 3,3 % con el día del año (G<sub>on</sub>). En el suelo, tras la atmósfera, los picos de día claro a 40º N son ≈ 0,8-1,05 kW/m²."],
-    ["<b>Ángulo cenital</b> vs <b>elevación</b> vs <b>acimut</b>", "Cenital: desde la vertical. Elevación: desde el horizonte (suman 90º; al orto y al ocaso la elevación es 0º). Acimut: en el plano horizontal desde el norte (S = 180º)."],
+    ["<b>Constante solar</b> (1353 W/m²) vs <b>irradiancia en superficie</b> (≈ 1 kW/m²)", "La constante solar es <b>extraterrestre</b>, sobre superficie perpendicular y a la distancia media; varía ± 3,3 % con el día del año ($G_{on}$). En el suelo, tras la atmósfera, los picos de día claro a 40º N son ≈ 0,8-1,05 kW/m²."],
+    ["<b>Ángulo cenital</b> vs <b>elevación</b> vs <b>acimut</b>", "Cenital: desde la vertical. Elevación: desde el horizonte (suman 90º; al orto y al ocaso la elevación es 0º). Acimut: en el plano horizontal desde el norte ($S=180^\\circ$)."],
     ["<b>Latitud + 10º</b> vs <b>latitud − 10º</b>", "En invierno el Sol va bajo, así que el captador se <b>levanta más</b> (latitud + 10º); en verano va alto y se inclina menos (latitud − 10º). Para todo el año, inclinación = latitud."],
-    ["<b>Absortancia α</b> vs <b>emitancia ε</b>", "α: fracción de la radiación solar (onda corta) que absorbe la placa; conviene alta. ε: capacidad de emitir en el infrarrojo térmico; conviene baja. Un absorbente selectivo tiene α alto y ε bajo (negro de Ni: 0,93 / 0,06)."],
-    ["<b>(τα)</b> vs <b>τ·α</b>", "(τα) = τα/[1 − (1 − α)ρ<sub>d</sub>] incluye las reflexiones múltiples entre placa y cubierta, así que es algo <b>mayor</b> que el producto simple τ·α."],
-    ["<b>Sistema de aire</b> vs <b>sistema de agua</b> en calefacción", "Aire: sin ebullición ni congelación y menos corrosión, pero bombeo caro, grandes volúmenes (lecho de guijarros) y F<sub>R</sub> más bajo. Agua: mayor F<sub>R</sub> y menor volumen, pero corrosión, congelación y sobrepresión."],
-    ["<b>Cilindro-parabólico</b> vs <b>Fresnel</b>", "Ambos son de foco lineal y un eje. CCP: espejo parabólico continuo, C = 30-90, 40-60 kW/m², 450 ºC. Fresnel: espejos planos discretos, receptor fijo, C = 20-50, 15-40 kW/m², 350 ºC (diap. 22 y 24)."],
-    ["<b>Torre central</b> vs <b>disco parabólico</b>", "Ambos de foco puntual y dos ejes. Torre: helióstatos, C = 200-1000, 565 ºC, sales, comercial. Disco: paraboloide, C &gt; 2000, 650-800 ºC, motor Stirling, prototipo-demostración y riesgo alto."],
-    ["<b>Límite termodinámico</b> vs <b>límite geométrico</b> de la concentración", "Termodinámico: no se puede superar la temperatura del Sol (5780 K → c ≈ 46000). Geométrico: el disco solar se ve con 32', lo que limita la imagen en el punto focal."],
-    ["<b>Efecto de la irradiancia</b> vs <b>efecto de la temperatura</b> en la curva I-V", "La irradiancia cambia sobre todo la <b>corriente</b> (proporcional); la temperatura cambia sobre todo la <b>tensión</b> (V<sub>oc</sub> baja al calentarse la célula) y con ella el rendimiento."]
+    ["<b>Absortancia $\\alpha$</b> vs <b>emitancia $\\varepsilon$</b>", "$\\alpha$: fracción de la radiación solar (onda corta) que absorbe la placa; conviene alta. $\\varepsilon$: capacidad de emitir en el infrarrojo térmico; conviene baja. Un absorbente selectivo tiene $\\alpha$ alto y $\\varepsilon$ bajo (negro de Ni: 0,93 / 0,06)."],
+    ["<b>$(\\tau\\alpha)$</b> vs <b>$\\tau\\cdot\\alpha$</b>", "$(\\tau\\alpha)=\\tau\\alpha/[1-(1-\\alpha)\\rho_d]$ incluye las reflexiones múltiples entre placa y cubierta, así que es algo <b>mayor</b> que el producto simple $\\tau\\cdot\\alpha$."],
+    ["<b>Sistema de aire</b> vs <b>sistema de agua</b> en calefacción", "Aire: sin ebullición ni congelación y menos corrosión, pero bombeo caro, grandes volúmenes (lecho de guijarros) y $F_R$ más bajo. Agua: mayor $F_R$ y menor volumen, pero corrosión, congelación y sobrepresión."],
+    ["<b>Cilindro-parabólico</b> vs <b>Fresnel</b>", "Ambos son de foco lineal y un eje. CCP: espejo parabólico continuo, $C=30\\text{–}90$, 40-60 kW/m², 450 ºC. Fresnel: espejos planos discretos, receptor fijo, $C=20\\text{–}50$, 15-40 kW/m², 350 ºC (diap. 22 y 24)."],
+    ["<b>Torre central</b> vs <b>disco parabólico</b>", "Ambos de foco puntual y dos ejes. Torre: helióstatos, $C=200\\text{–}1000$, 565 ºC, sales, comercial. Disco: paraboloide, $C\\gt2000$, 650-800 ºC, motor Stirling, prototipo-demostración y riesgo alto."],
+    ["<b>Límite termodinámico</b> vs <b>límite geométrico</b> de la concentración", "Termodinámico: no se puede superar la temperatura del Sol (5780 K → $c\\approx46000$). Geométrico: el disco solar se ve con 32', lo que limita la imagen en el punto focal."],
+    ["<b>Efecto de la irradiancia</b> vs <b>efecto de la temperatura</b> en la curva I-V", "La irradiancia cambia sobre todo la <b>corriente</b> (proporcional); la temperatura cambia sobre todo la <b>tensión</b> ($V_{oc}$ baja al calentarse la célula) y con ella el rendimiento."]
   ]
 };
 
@@ -612,23 +612,23 @@ L("SOL", "sol-tecnologias", "Térmica frente a fotovoltaica", 1, "En la comparat
   0, "Diap. 30: térmica → almacenamiento térmico, alto rendimiento y fácil integración a la red; fotovoltaica → precio bajo, operación y mantenimiento, y generación distribuida.", "Apuntes SOL3, diap. 30");
 
 /* ---------- Tarjetas ---------- */
-C("SOL", "sol-recurso", "Constante solar G<sub>sc</sub> (valor y definición)", "<b>1353 W/m²</b>: energía del Sol por unidad de tiempo y área sobre superficie <b>perpendicular</b>, radiación <b>extraterrestre</b>, a la distancia media Tierra-Sol.");
-C("SOL", "sol-recurso", "Corrección de G<sub>sc</sub> con el día del año", "G<sub>on</sub> = G<sub>sc</sub>·(1 + 0,033·cos(360·n/365)): ≈ 1410 W/m² en enero y ≈ 1320 W/m² en julio.");
-C("SOL", "sol-recurso", "Masa de aire", "Cociente <b>Y/X</b> entre el camino real de la luz en la atmósfera y el vertical (= 1/cos θ<sub>z</sub>). Más camino → más absorción y dispersión.");
+C("SOL", "sol-recurso", "Constante solar $G_{sc}$ (valor y definición)", "<b>1353 W/m²</b>: energía del Sol por unidad de tiempo y área sobre superficie <b>perpendicular</b>, radiación <b>extraterrestre</b>, a la distancia media Tierra-Sol.");
+C("SOL", "sol-recurso", "Corrección de $G_{sc}$ con el día del año", "$G_{on}=G_{sc}\\left(1+0{,}033\\cos\\frac{360\\,n}{365}\\right)$: ≈ 1410 W/m² en enero y ≈ 1320 W/m² en julio.");
+C("SOL", "sol-recurso", "Masa de aire", "Cociente <b>$Y/X$</b> entre el camino real de la luz en la atmósfera y el vertical (= $1/\\cos\\theta_z$). Más camino → más absorción y dispersión.");
 C("SOL", "sol-geometria", "Declinación en solsticios y equinoccios", "<b>+23,45º</b> (21 de junio), <b>0º</b> (equinoccios), <b>−23,45º</b> (22 de diciembre).");
 C("SOL", "sol-geometria", "Inclinación óptima del captador", "Todo el año = <b>latitud</b>; invierno = <b>latitud + 10º</b>; verano = <b>latitud − 10º</b>.");
 C("SOL", "sol-colector", "Niveles de temperatura de la solar térmica", "Baja <b>35-90 ºC</b> (paneles, ACS); media <b>90-400 ºC</b> (CCP, Fresnel; industria); alta <b>&gt; 400 ºC</b> (helióstatos, discos; centrales).");
-C("SOL", "sol-colector", "Expresión de (τα)", "(τα) = τα / [1 − (1 − α)ρ<sub>d</sub>]: reflexiones múltiples placa-cubierta; dependencia espectral.");
-C("SOL", "sol-colector", "Rendimiento del colector plano", "η = F<sub>R</sub>[G<sub>T</sub>(τα)<sub>av</sub> − U<sub>L</sub>(T<sub>i</sub> − T<sub>a</sub>)] / G<sub>T</sub>");
+C("SOL", "sol-colector", "Expresión de $(\\tau\\alpha)$", "$(\\tau\\alpha)=\\tau\\alpha/[1-(1-\\alpha)\\rho_d]$: reflexiones múltiples placa-cubierta; dependencia espectral.");
+C("SOL", "sol-colector", "Rendimiento del colector plano", "$\\eta=F_R[G_T(\\tau\\alpha)_{av}-U_L(T_i-T_a)]/G_T$");
 C("SOL", "sol-colector", "¿Qué reducen los tubos de vacío?", "Las pérdidas por <b>convección y conducción</b> entre absorbedor y tubo exterior.");
-C("SOL", "sol-acs", "Aire frente a agua en calefacción solar", "Aire: sin ebullición ni congelación, menos corrosión; pero bombeo caro, grandes volúmenes y <b>F<sub>R</sub> menor</b>. Agua: <b>F<sub>R</sub> mayor</b> y menor volumen; corrosión y congelación.");
-C("SOL", "sol-concentracion", "Límites de la concentración", "<b>Termodinámico</b>: Sol = cuerpo negro a 5780 K (c = 46000; práctica &lt; 5000). <b>Geométrico</b>: disco solar de 32'.");
-C("SOL", "sol-concentracion", "Temperatura máxima de un receptor", "T<sub>máx</sub> = (α<sub>ef</sub>·c·G / (ε<sub>ef</sub>·σ))<sup>0,25</sup>; con C = A<sub>a</sub>/A<sub>r</sub>.");
-C("SOL", "sol-termoelectrica", "CCP: C, flujo, T y fluido", "C = <b>30-90</b>, 40-60 kW/m², <b>450 ºC</b>, agua o aceite; un eje.");
-C("SOL", "sol-termoelectrica", "Torre central: C, flujo, T y fluido", "Helióstatos de dos ejes; C = <b>200-1000</b>, 300-1000 kW/m², <b>565 ºC</b>, <b>sales</b>.");
-C("SOL", "sol-termoelectrica", "Discos parabólicos: C, T y fluido", "Paraboloide, receptor de cavidad; C &gt; <b>2000</b>, 300-1000 kW/m², <b>650-800 ºC</b>, motor <b>Stirling</b>; proto-demo, riesgo alto.");
+C("SOL", "sol-acs", "Aire frente a agua en calefacción solar", "Aire: sin ebullición ni congelación, menos corrosión; pero bombeo caro, grandes volúmenes y <b>$F_R$ menor</b>. Agua: <b>$F_R$ mayor</b> y menor volumen; corrosión y congelación.");
+C("SOL", "sol-concentracion", "Límites de la concentración", "<b>Termodinámico</b>: Sol = cuerpo negro a 5780 K ($c=46000$; práctica &lt; 5000). <b>Geométrico</b>: disco solar de 32'.");
+C("SOL", "sol-concentracion", "Temperatura máxima de un receptor", "$T_{\\text{máx}}=(\\alpha_{ef}\\cdot c\\cdot G/(\\varepsilon_{ef}\\cdot\\sigma))^{0{,}25}$; con $C=A_a/A_r$.");
+C("SOL", "sol-termoelectrica", "CCP: C, flujo, T y fluido", "$C$ = <b>30-90</b>, 40-60 kW/m², <b>450 ºC</b>, agua o aceite; un eje.");
+C("SOL", "sol-termoelectrica", "Torre central: C, flujo, T y fluido", "Helióstatos de dos ejes; $C$ = <b>200-1000</b>, 300-1000 kW/m², <b>565 ºC</b>, <b>sales</b>.");
+C("SOL", "sol-termoelectrica", "Discos parabólicos: C, T y fluido", "Paraboloide, receptor de cavidad; $C$ &gt; <b>2000</b>, 300-1000 kW/m², <b>650-800 ºC</b>, motor <b>Stirling</b>; proto-demo, riesgo alto.");
 C("SOL", "sol-fvmercado", "Capacidad FV 2024", "Mundo <b>1852,36 GW</b>; España <b>36,24 GW</b>.");
-C("SOL", "sol-celula", "Pérdidas que limitan el c-Si al 50 %", "≈ <b>20 %</b> fotones con E &lt; E<sub>G</sub> (λ &gt; 1,11 µm) + ≈ <b>30 %</b> exceso de energía de fotones muy energéticos.");
+C("SOL", "sol-celula", "Pérdidas que limitan el c-Si al 50 %", "≈ <b>20 %</b> fotones con $E\\lt E_G$ ($\\lambda\\gt1{,}11\\ \\mu\\text{m}$) + ≈ <b>30 %</b> exceso de energía de fotones muy energéticos.");
 C("SOL", "sol-celula", "Tipo n frente a tipo p", "n: grupo V, mayoritarios <b>electrones</b>, donadores (+). p: grupo III, mayoritarios <b>huecos</b>, aceptores (−).");
 C("SOL", "sol-curvaiv", "Efecto de G y de T en la curva I-V", "G ↑ → <b>corriente</b> ↑ (proporcional). T ↑ → <b>tensión</b> ↓ y rendimiento ↓.");
 C("SOL", "sol-tecnologias", "1000 soles", "= <b>1 MW/m²</b>. Célula de AsGa: <b>26 % a 1000 soles</b>.");
@@ -647,15 +647,15 @@ DRILLS.push({ id: "sol-c-aireagua", type: "classify", tema: "SOL", sec: "sol-acs
   ["Se eliminan ebullición y congelación", 0], ["Se reduce la corrosión", 0], ["Altos costes de bombeo", 0], ["Grandes volúmenes de almacenamiento", 0], ["Factor FR más bajo", 0], ["Mayor factor FR", 1], ["Volumen de almacenamiento menor", 1], ["Fácil adaptación a acondicionadores de aire", 1], ["Riesgo de sobrepresión en verano", 1]] });
 
 /* ---------- Trucos de memoria ---------- */
-MNEMO["sol-recurso"] = ["«<b>1353</b>»: «uno-tres-cinco-tres», la constante del Sol en W/m² (fuera de la atmósfera).", "Balance «<b>70-18-7-3</b>»: 70 directo, 18 absorbido, 7 difuso a tierra, 3 al espacio.", "«El cielo es azul porque el azul se dispersa»: λ parecida al tamaño de las partículas."];
+MNEMO["sol-recurso"] = ["«<b>1353</b>»: «uno-tres-cinco-tres», la constante del Sol en W/m² (fuera de la atmósfera).", "Balance «<b>70-18-7-3</b>»: 70 directo, 18 absorbido, 7 difuso a tierra, 3 al espacio.", "«El cielo es azul porque el azul se dispersa»: $\\lambda$ parecida al tamaño de las partículas."];
 MNEMO["sol-geometria"] = ["«<b>Invierno, más inclinado</b>»: el Sol va bajo, el panel se levanta (latitud + 10º).", "Declinación: «junio arriba (+23,45), diciembre abajo (−23,45), equinoccios en cero».", "Acimut como una brújula: N 0, E 90, S 180, O 270."];
-MNEMO["sol-colector"] = ["«<b>35-90-400</b>»: los dos cortes entre baja, media y alta temperatura.", "Selectivo = «<b>come mucho sol y suda poco</b>»: α alto, ε bajo.", "(τα) &gt; τ·α: lo que rebota en la placa «vuelve a por más» tras reflejarse en la cubierta."];
+MNEMO["sol-colector"] = ["«<b>35-90-400</b>»: los dos cortes entre baja, media y alta temperatura.", "Selectivo = «<b>come mucho sol y suda poco</b>»: $\\alpha$ alto, $\\varepsilon$ bajo.", "$(\\tau\\alpha)\\gt\\tau\\cdot\\alpha$: lo que rebota en la placa «vuelve a por más» tras reflejarse en la cubierta."];
 MNEMO["sol-acs"] = ["«El <b>aire</b> ni hierve ni se hiela, pero <b>pesa</b> (volumen) y cuesta moverlo».", "Natural = tanque <b>arriba</b> (el agua caliente sube sola); forzada = bomba + control."];
 MNEMO["sol-concentracion"] = ["«<b>5780 y 46000</b>»: no puedes estar más caliente que el Sol, ni concentrar más de 46000 veces.", "Raíz cuarta: para doblar la temperatura hay que multiplicar la concentración por 16."];
 MNEMO["sol-termoelectrica"] = ["Escalera de concentración: «Fresnel 20-50 &lt; CCP 30-90 &lt; torre 200-1000 &lt; disco &gt; 2000».", "Temperaturas de la diap. 30: «<b>350-390-565-750</b>» (Fresnel, CCP, torre, discos).", "Torre = «<b>sal</b> en lo alto»: sales a 565 ºC; disco = «<b>Stirling</b> en el foco»."];
 MNEMO["sol-fvmercado"] = ["«<b>1852 y 36</b>»: GW FV en el mundo y en España (2024).", "Aislada: «<b>R</b>egulador con <b>R</b>eservas» (los acumuladores cuelgan del regulador)."];
 MNEMO["sol-celula"] = ["«<b>2-47-51</b>»: UV, visible e infrarrojo a nivel del mar.", "«<b>20 + 30 = 50</b>»: lo que pierde el c-Si y por qué no pasa del 50 %.", "n de <b>N</b>egativo (electrones, grupo V); p de <b>P</b>ositivo (huecos, grupo III)."];
-MNEMO["sol-curvaiv"] = ["«La <b>luz</b> mueve la <b>corriente</b>; el <b>calor</b> roba <b>tensión</b>».", "Perovskita: «<b>20 × 1 × 0,73 ≈ 15</b>» (J<sub>sc</sub> × V<sub>oc</sub> × FF ≈ PCE con ≈ 100 mW/cm²)."];
+MNEMO["sol-curvaiv"] = ["«La <b>luz</b> mueve la <b>corriente</b>; el <b>calor</b> roba <b>tensión</b>».", "Perovskita: «<b>20 × 1 × 0,73 ≈ 15</b>» ($J_{sc}\\times V_{oc}$ × FF ≈ PCE con ≈ 100 mW/cm²)."];
 MNEMO["sol-tecnologias"] = ["Generaciones «<b>13→20, 9→15, 4→10</b>».", "«Mil soles, un megavatio»: 1000 soles = 1 MW/m².", "Reciclaje «<b>95 · 2012 · 2024</b>»: porcentaje, normativa europea y primera planta española."];
 
 /* ---------- Diagramas ---------- */
