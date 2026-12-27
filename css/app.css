@@ -676,3 +676,6 @@ body[data-subject="ci"] .heat rect[fill="#eef3fb"]{fill:#edf4ee} body[data-subje
 body[data-subject="ci"] .heat rect[fill="#93b4ec"]{fill:#7fbf9f} body[data-subject="ci"] .heat rect[fill="#5a8be0"]{fill:#2f8a66} body[data-subject="ci"] .heat rect[fill="#1e40af"]{fill:#0b5a43}
 body[data-subject="ci"] .v-badge{width:auto;height:auto;min-height:32px;padding:4px 12px;justify-self:start;border-radius:8px;font-family:var(--tit);font-stretch:108%}
 @media (prefers-color-scheme:dark){body[data-subject="ci"] .acct{background:var(--surface);color:var(--ink)}}
+
+.topic-go{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.qmode select{margin-left:6px;font:inherit;padding:4px 8px;border-radius:8px;border:1px solid var(--line,#ccd)}

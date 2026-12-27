@@ -43,10 +43,15 @@ const blank = () => ({ qs: {}, failed: {}, history: [], sessions: [], exam: null
 let S = blank();
 try { const raw = localStorage.getItem(LS_KEY); if (raw) S = Object.assign(blank(), JSON.parse(raw)); } catch (e) { /* almacenamiento no disponible */ }
 function save() { try { localStorage.setItem(LS_KEY, JSON.stringify(S)); } catch (e) { /* ignorar */ } if (window.CLOUD) CLOUD.onSave(S); }
-const quizOn = () => !(S.settings && S.settings.lessonQuiz === false);
-function toggleQuiz() { S.settings = Object.assign({}, S.settings, { lessonQuiz: !quizOn() }); save(); route(); }
-const quizToggle = () => `<label class="qtoggle no-print" title="Activa o desactiva el test corto al final de cada lección"><input type="checkbox" id="qt-on" ${quizOn() ? "checked" : ""}><span class="sw"></span><span>Test al final de cada lección</span></label>`;
-document.addEventListener("change", e => { if (e.target && e.target.id === "qt-on") toggleQuiz(); });
+// Cuándo salen las preguntas: "tema" = todas juntas al acabar el tema (por defecto), "leccion" = test corto tras cada lección, "no" = nunca
+const quizMode = () => (S.settings && S.settings.quizMode) || "tema";
+const quizOn = () => quizMode() === "leccion";
+const quizToggle = () => `<label class="qtoggle qmode no-print">Preguntas: <select id="qt-mode">${[["tema", "todas al final del tema"], ["leccion", "tras cada lección"], ["no", "sin preguntas"]].map(([v, t]) => `<option value="${v}" ${quizMode() === v ? "selected" : ""}>${t}</option>`).join("")}</select></label>`;
+document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-topicquiz]"); if (b) startTopicQuiz(b.dataset.topicquiz); });
+document.addEventListener("change", e => { if (e.target && e.target.id === "qt-mode") { S.settings = Object.assign({}, S.settings, { quizMode: e.target.value }); save(); route(); } });
+// Todas las preguntas de un tema (banco de aprendizaje + preguntas de examen del pool), sin repetir
+const topicQids = tid => Object.values(QMAP).filter(q => q.tema === tid && inPool(q)).map(q => q.id);
+function startTopicQuiz(tid) { const t = topicById(tid); startQuiz({ ids: shuffle(topicQids(tid)), title: `Test del tema ${t.num} · ${t.short || t.title}`, topic: tid }); }
 const bump = () => { const k = dayKey(); S.days[k] = (S.days[k] || 0) + 1; };
 
 /* ---------- bancos de preguntas ---------- */
@@ -217,7 +222,7 @@ function viewSyllabus(tid) {
   ${tps.map((t, ti) => `${t.part && (!ti || tps[ti - 1].part !== t.part) ? `<div class="part-h"><h2>${esc(t.partTitle)}</h2></div>` : ""}<section class="syl-topic" id="syl-${t.id}"><h2 style="color:${t.color}">Tema ${t.num} · ${esc(t.title)}</h2>
     <div class="syl-toc small">${THEORY[t.id].sections.map(sc => `<a href="javascript:void 0" data-goto="syl-${sc.id}">${esc(sc.title)}</a>`).join(" · ")}</div>
     ${THEORY[t.id].sections.map(sc => `<article class="card syl-sec theory" id="syl-${sc.id}"><div class="row between"><h3 class="mb0">${esc(sc.title)}</h3>${secSlidesBtn(sc.id, "Diapositivas")}</div>${theoryWithDiagrams(sc)}</article>`).join("")}
-    ${topicSummaryHtml(t)}</section>`).join("")}
+    ${topicSummaryHtml(t)}${topicQids(t.id).length ? `<div class="row center mt no-print"><button class="btn primary big" data-topicquiz="${t.id}">Hacer el test del tema ${t.num} (${topicQids(t.id).length} preguntas) ${ic("arrow")}</button></div>` : ""}</section>`).join("")}
   <p class="tiny muted">Los recuadros amarillos («Ampliación») son conocimiento general que no aparece en tus apuntes.</p>`;
   $$("[data-goto]").forEach(a => a.onclick = () => { const el = document.getElementById(a.dataset.goto); if (el) el.scrollIntoView({ behavior: "smooth" }); });
 }
@@ -632,7 +637,8 @@ function viewTopic(tid, tab) {
   const tabs = [["lecciones", "Lecciones"], ["esquemas", "Esquemas"], ["resumen", "Resumen"], ["temario", "Temario completo"], ["confusiones", "Confusiones"]];
   let body = "";
   if (tab === "lecciones") {
-    body = `<div class="card"><div class="lpath">${ls.map((l, i) => lessonRow(l, i)).join("")}${summaryRow(t)}</div></div>
+    body = `<div class="card topic-go"><div><b>Estudiar el tema de golpe</b><p class="muted small mb0">Lee el tema entero seguido, sin preguntas por medio, y al final haz todas sus preguntas juntas.</p></div><div class="row"><a class="btn primary" href="#/temario/${tid}">📖 Leer el tema entero</a>${topicQids(tid).length ? `<button class="btn soft" data-topicquiz="${tid}">Test del tema (${topicQids(tid).length})</button>` : ""}</div></div>
+    <div class="card mt"><div class="lpath">${ls.map((l, i) => lessonRow(l, i)).join("")}${summaryRow(t)}</div></div>
     <div class="card mt"><div class="card-h"><h3>Dominio por lección</h3></div>${hbars(ls.map(l => ({ label: l.title.replace(/^[\d.]+\s*/, "").slice(0, 26), value: lessonMastery(l), color: t.color, pm: "lesson:" + l.id })), { labelW: 190 })}
     <button class="btn soft mt" data-pm="tema:${tid}">Practicar el tema (lo que falta, no vistas, falladas o todas)</button></div>
     <div class="card mt"><div class="card-h"><h3>Ejercicios para diferenciar</h3></div><div class="drill-grid">${DRILLS.filter(d => d.tema === tid).map(drillCard).join("")}</div></div>`;
@@ -649,7 +655,8 @@ function viewTopic(tid, tab) {
     body = topicSummaryHtml(t) + `<div class="row mt"><a class="btn soft" href="#/temario/${t.id}">📖 Leer el temario del tema seguido</a><a class="btn soft" href="#/dominio/tema:${t.id}">Ver qué no domino</a></div>`;
   } else if (tab === "temario") {
     body = `<div class="theory">${th.sections.map((s, i) => `<details class="sec" ${i === 0 ? "open" : ""}><summary>${esc(s.title)}</summary><div class="body"><div class="mb-s">${secSlidesBtn(s.id)}</div>${theoryWithDiagrams(s)}</div></details>`).join("")}</div>
-    <p class="tiny muted">Los recuadros amarillos («Ampliación») son conocimiento general que no aparece en tus apuntes.</p>`;
+    <p class="tiny muted">Los recuadros amarillos («Ampliación») son conocimiento general que no aparece en tus apuntes.</p>
+    ${topicQids(t.id).length ? `<div class="row center mt"><button class="btn primary big" data-topicquiz="${t.id}">Hacer el test del tema (${topicQids(t.id).length} preguntas) ${ic("arrow")}</button></div>` : ""}`;
   } else {
     body = `<div class="card">${th.confusions.map(c => `<div class="conf"><div>${c[0]}</div><div>${c[1]}</div></div>`).join("")}</div>`;
   }
@@ -678,12 +685,12 @@ function viewLesson(id, step) {
   </article>
   <div class="lesson-nav">
     ${step > 0 ? `<a class="btn ghost" href="#/leccion/${id}/${step - 1}">${ic("back")} Anterior</a>` : `<span></span>`}
-    ${last ? (quizOn() ? `<button class="btn primary big" id="l-check">Comprobar lo aprendido ${ic("arrow")}</button>` : `<button class="btn primary big" id="l-done">Terminar lección ${ic("check")}</button>`) : `<a class="btn primary big" href="#/leccion/${id}/${step + 1}">Continuar ${ic("arrow")}</a>`}
+    ${last ? (quizOn() ? `<button class="btn primary big" id="l-check">Comprobar lo aprendido ${ic("arrow")}</button>` : `<button class="btn primary big" id="l-done">${isLastOfTopic(id) && quizMode() === "tema" && topicQids(l.tema).length ? `Terminar el tema y hacer el test (${topicQids(l.tema).length} preguntas)` : isLastOfTopic(id) ? "Terminar el tema" : "Siguiente lección"} ${ic("arrow")}</button>`) : `<a class="btn primary big" href="#/leccion/${id}/${step + 1}">Continuar ${ic("arrow")}</a>`}
   </div>
   ${last ? `<div class="qt-wrap">${quizToggle()}</div>` : ""}`;
   const dn = $("#l-done");
   if (dn) dn.onclick = () => { S.lessons[id] = Object.assign(S.lessons[id] || {}, { done: true, t: Date.now() }); save();
-    if (isLastOfTopic(id)) return go(`#/tema/${l.tema}/resumen`); const nx = nextInTopic(id); go(nx ? `#/leccion/${nx.id}` : "#/aprender"); };
+    if (isLastOfTopic(id)) return quizMode() === "tema" && topicQids(l.tema).length ? startTopicQuiz(l.tema) : go(`#/tema/${l.tema}/resumen`); const nx = nextInTopic(id); go(nx ? `#/leccion/${nx.id}` : "#/aprender"); };
   const ck = $("#l-check");
   if (ck) ck.onclick = () => {
     const qs = l.qids.map(i => QMAP[i]);
@@ -863,11 +870,11 @@ function viewPracticeSetup() {
 }
 
 /* ---------- motor de test con corrección inmediata ---------- */
-function startQuiz({ ids, title, fromExam, lesson }) {
+function startQuiz({ ids, title, fromExam, lesson, topic }) {
   if (!ids || !ids.length) { confirmBox("Sin preguntas", "No hay preguntas disponibles para esta selección.", "Aceptar", () => {}, { noCancel: true }); return; }
   const perm = {};
   ids.forEach(id => { const q = QMAP[id]; perm[id] = fixedOrder(q) ? q.o.map((_, i) => i) : shuffle(q.o.map((_, i) => i)); });
-  S.quiz = { ids, title, perm, i: 0, ans: {}, sel: {}, start: Date.now(), fromExam: !!fromExam, lesson: lesson || null, done: false };
+  S.quiz = { ids, title, perm, i: 0, ans: {}, sel: {}, start: Date.now(), fromExam: !!fromExam, lesson: lesson || null, topic: topic || null, done: false };
   save(); go("#/quiz");
 }
 function startFailedQuiz() { const ids = failedIds(); if (!ids.length) return go("#/aprender"); startQuiz({ ids: shuffle(ids).slice(0, 20), title: "Corregir falladas" }); }
@@ -950,7 +957,7 @@ function viewQuizSummary() {
     ${donut(p, "aciertos", "", p >= 70 ? "#0f8a5f" : p >= 50 ? "#2563eb" : "#c2413b", 150)}
     <h2>${msg}</h2><p class="muted mb0">${esc(Z.title)} · ${ok} correctas, ${ko} incorrectas${pa ? `, ${pa} parciales` : ""}${bl ? `, ${bl} sin responder` : ""}</p>
     <div class="row center mt">
-      ${Z.lesson && isLastOfTopic(Z.lesson) ? `<a class="btn primary big" href="#/tema/${lessonById(Z.lesson).tema}/resumen">📋 Resumen del tema ${ic("arrow")}</a>` : Z.lesson ? (nl ? `<a class="btn primary big" href="#/leccion/${nl.id}">Siguiente lección ${ic("arrow")}</a>` : `<a class="btn primary big" href="#/aprender">Ver la ruta</a>`) : wrongIds.length ? `<button class="btn primary big" id="s-wrong">Repetir las ${wrongIds.length} falladas</button>` : `<a class="btn primary big" href="${Z.fromExam ? "#/examenes" : "#/"}">Continuar</a>`}
+      ${Z.topic ? `<a class="btn primary big" href="#/tema/${Z.topic}/resumen">📋 Resumen del tema ${ic("arrow")}</a>` : ""}${Z.topic ? "" : Z.lesson && isLastOfTopic(Z.lesson) ? `<a class="btn primary big" href="#/tema/${lessonById(Z.lesson).tema}/resumen">📋 Resumen del tema ${ic("arrow")}</a>` : Z.lesson ? (nl ? `<a class="btn primary big" href="#/leccion/${nl.id}">Siguiente lección ${ic("arrow")}</a>` : `<a class="btn primary big" href="#/aprender">Ver la ruta</a>`) : wrongIds.length ? `<button class="btn primary big" id="s-wrong">Repetir las ${wrongIds.length} falladas</button>` : `<a class="btn primary big" href="${Z.fromExam ? "#/examenes" : "#/"}">Continuar</a>`}
     </div>
     ${Z.lesson && wrongIds.length ? `<a class="small" href="#/leccion/${Z.lesson}">Volver a leer la lección</a>` : ""}
     ${Z.lesson && drillsFor(Z.lesson).length ? `<div class="drill-suggest">${drillsFor(Z.lesson).map(drillChip).join("")}</div>` : ""}
