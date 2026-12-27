@@ -398,7 +398,13 @@ function globalStats() {
 }
 const failedIds = () => Object.keys(S.failed).filter(id => QMAP[id]);
 function streak() { let s = 0, t = Date.now(); if (!S.days[dayKey(t)]) t -= DAY; while (S.days[dayKey(t)]) { s++; t -= DAY; } return s; }
-function nextLesson() { return LESSONS.find(l => !(S.lessons[l.id] && S.lessons[l.id].done)) || null; }
+// Siguiente lección: sigue en el tema en el que estás estudiando (el de la última lección abierta); si ese tema está terminado, la primera sin hacer
+function nextLesson() {
+  const pend = l => !(S.lessons[l.id] && S.lessons[l.id].done);
+  const last = Object.entries(S.lessons).filter(([id, v]) => lessonById(id) && v.at).sort((a, b) => b[1].at - a[1].at)[0];
+  if (last) { const t = lessonById(last[0]).tema, inT = LESSONS.filter(l => l.tema === t && pend(l)); if (inT.length) return inT[0]; }
+  return LESSONS.find(pend) || null;
+}
 
 /* ---------- tarjetas: repetición espaciada (Leitner) ---------- */
 const BOX_DAYS = [0, 1, 3, 7, 16, 35];
@@ -653,7 +659,7 @@ function viewLesson(id, step) {
   step = Math.max(0, Math.min(step, n - 1));
   const st = l.steps[step], last = step === n - 1;
   const lsT = LESSONS.filter(x => x.tema === l.tema);
-  S.lessons[id] = Object.assign(S.lessons[id] || {}, { step }); save();
+  S.lessons[id] = Object.assign(S.lessons[id] || {}, { step, at: Date.now() }); save();
   app.innerHTML = `<div class="crumbs"><a href="#/aprender">Aprendizaje</a> › <a href="#/tema/${t.id}">Tema ${t.num}</a> › Lección ${lsT.indexOf(l) + 1} de ${lsT.length}</div>
   <div class="lesson-head"><h1>${esc(l.title.replace(/^[\d.]+\s*/, ""))}</h1>
   <div class="steps">${l.steps.map((_, i) => `<a href="#/leccion/${id}/${i}" class="${i < step ? "past" : i === step ? "cur" : ""}" aria-label="Paso ${i + 1}"></a>`).join("")}<span class="sq ${last ? "" : ""}" title="Comprobación final">✓</span></div></div>
@@ -670,7 +676,7 @@ function viewLesson(id, step) {
   ${last ? `<div class="qt-wrap">${quizToggle()}</div>` : ""}`;
   const dn = $("#l-done");
   if (dn) dn.onclick = () => { S.lessons[id] = Object.assign(S.lessons[id] || {}, { done: true, t: Date.now() }); save();
-    if (isLastOfTopic(id)) return go(`#/tema/${l.tema}/resumen`); const nx = LESSONS[LESSONS.indexOf(l) + 1]; go(nx ? `#/leccion/${nx.id}` : "#/aprender"); };
+    if (isLastOfTopic(id)) return go(`#/tema/${l.tema}/resumen`); const nx = nextInTopic(id); go(nx ? `#/leccion/${nx.id}` : "#/aprender"); };
   const ck = $("#l-check");
   if (ck) ck.onclick = () => {
     const qs = l.qids.map(i => QMAP[i]);
