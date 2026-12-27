@@ -2,7 +2,8 @@
    Exámenes de Edificación industrial resueltos por una alumna (Wuolah).
    Dos documentos: «Examen Edificación industrial 2025-26» y «Recopilación
    de exámenes» (2024-25, 2023-24, 2018 y evaluación continua).
-   Enunciado y solución literales; la solución NO es oficial.
+   Enunciado y solución literales; la solución NO es oficial, salvo en
+   «Edificación I y II · julio 2026», que traen la del departamento (label).
    Cada fila de qs: { t: tema, sec: sección de la teoría, n: número del
    apartado, q: enunciado, fig: figura del enunciado, s: solución (HTML) }.
    ===================================================================== */
@@ -21,10 +22,163 @@ const _wuR5 = "Pregunta 5. La cubierta de una nave industrial de 18 m de ancho y
 const _wu18 = "A partir del detalle de apoyo de pilar que se representan en la siguiente figura responde a las cuestiones.";
 const _wuEC = "A partir del detalle de apoyo de pilar que se representa en la siguiente figura";
 
+const _edJ1 = "En el plano adjunto se define la solución constructiva para la estructura y la envolvente de una nave almacén en Jávea (Alicante). Responder a las siguientes preguntas:<br><br>";
+const _edJ1P1 = _edJ1 + "PREGUNTA 1. Identificar la solución constructiva para la cimentación de la nave y proponer materiales para su ejecución (2 puntos).";
+const _edJ1P2 = _edJ1 + "PREGUNTA 2. Identificar la solución constructiva para la estructura de la nave y proponer una estrategia de durabilidad para la misma (5 puntos).";
+const _edJ1P3 = _edJ1 + "PREGUNTA 3. Identificar la solución constructiva para la envolvente de la nave y justificar cómo se han cumplido los requisitos de seguridad y habitabilidad (3 puntos)";
+const _edJav = "img/ci/edif1_j26-plano.jpg";
+const _edJ26 = "PREGUNTA 1. Proponer una alternativa para la estructura de la nave almacén de Javea descrita en la pregunta 2 con prefabricados de hormigón, indicando el esquema estático resistente en el plano y fuera del plano, las formas resistentes para cada elemento estructural y uniones tipo habituales. Discutir sobre las ventajas e inconvenientes constructivos de esta solución. Indicar los requisitos de seguridad y habitabilidad que debe cumplir la fachada.";
+
 const _wuNave = "img/ci/edif2526-p2-nave.jpg";
 const _wuEnv = "img/ci/edif2526-p3.jpg";
 
 const CI_WU = [
+{ id: "ED1J26", version: "I · julio 2026", year: 2026, title: "Edificación I · julio 2026 (con solución)",
+  label: "Solución del examen (departamento)", by: "la solución del departamento",
+  note: "Examen «Edificación industrial» del 10 de julio de 2026 (ETSII, Departamento de Ingeniería Mecánica): nave almacén en Jávea (Alicante). Tres preguntas: cimentación (2 puntos), estructura (5) y envolvente (3). La solución viene en azul dentro de la propia hoja del examen: es la del departamento. El plano es el que trae el documento; en las soluciones se repiten los detalles que copia el documento.",
+  qs: [
+  { t: "CI9", sec: "ci9-1", n: "1.1", fig: _edJav, q: _wuQ(_edJ1P1, "1.1.", "Tipología (0,20 puntos):"),
+    s: `<p>Cimentación superficial; zapata aislada bajo pilares principales</p>` },
+  { t: "CI7", sec: "ci7-1", n: "1.2", fig: _edJav, q: _wuQ(_edJ1P1, "1.2.", "Materiales para el hormigón y el acero de las armaduras pasivas. Explicar el significado de cada término. La clase de exposición para una cimentación enterrada en un suelo no agresivo es XC2 (0,60 puntos)."),
+    s: `<p><b>Hormigón: HA-25 (o superior)/B/20/XC2</b></p>
+<ul><li>Hormigón armado: <b>HA</b></li>
+<li>Resistencia característica en compresión a los 28 días (en N/mm²): <b>25</b> (o superior)</li>
+<li>Consistencia: Blanda (<b>B</b>)</li>
+<li>Tamaño máximo de árido en mm: <b>20</b></li>
+<li>Clase de exposición: <b>XC2</b> (corrosión por carbonatación; entorno húmedo)</li></ul>
+<p><b>Acero de armadura pasiva (barras corrugadas): B 500S</b></p>
+<ul><li>Acero soldable sin características especiales de soldabilidad (S) y límite elástico asegurado de 500 N/mm²</li></ul>` },
+  { t: "CI9", sec: "ci9-3", n: "1.3", fig: _edJav, q: _wuQ(_edJ1P1, "1.3.", "Dimensiones resistentes (0,20 puntos):"),
+    s: `<ul><li>Zapata: 3,20 x 2,00 x 0,70 metros</li>
+<li>Enano (plinto): 0,8 x 0,6 x 0,850 metros</li></ul>` },
+  { t: "CI7", sec: "ci7-3", n: "1.4", fig: _edJav, q: _wuQ(_edJ1P1, "1.4.", "Cuantía geométrica de armadura (área de acero/área de hormigón en tanto por mil (‰) suponiendo que las armaduras de la cara inferior son barras de 16 mm de espesor separadas cada 200 mm (ϕ16/200) en ambas direcciones y que el recubrimiento es de 7 cm (0,5 puntos)."),
+    s: `<p><b>Armadura en dirección del ancho de 3,20 m:</b></p>
+$$n=\\dfrac{200-(2\\cdot 7+1{,}6)}{20}+1=10$$
+<p style="text-align:center">$A_s=10\\cdot\\dfrac{1{,}6^2\\cdot\\pi}{4}=20\\ \\text{cm}^2$; &nbsp; $\\dfrac{A_s}{A_c}=\\dfrac{20}{200\\cdot 70}=1{,}4$ ‰</p>
+<p><b>En la otra dirección la cuantía es la misma (igual diámetro y separación):</b></p>
+$$n=\\dfrac{320-(2\\cdot 7+1{,}6)}{20}+1=16$$
+<p style="text-align:center">$A_s=16\\cdot\\dfrac{1{,}6^2\\cdot\\pi}{4}=32\\ \\text{cm}^2$; &nbsp; $\\dfrac{A_s}{A_c}=\\dfrac{32}{320\\cdot 70}=1{,}4$ ‰</p>
+${_wuFig("img/ci/edif1_j26-zapata.jpg", "Zapata 3,20 x 2,00 x 0,70 del plano, que acompaña la solución")}` },
+  { t: "CI7", sec: "ci7-3", n: "1.5", fig: _edJav, q: _wuQ(_edJ1P1, "1.5.", "Explicar qué es y para qué se utiliza la cuantía mínima de armadura y el recubrimiento (0,25 puntos)."),
+    s: `<p>La cuantía geométrica expresa de forma adimensional el nivel de armado de una sección lo que permite:</p>
+<ol><li>verificar el cumplimiento de cuantías mínimas y máximas establecidas por la normativa;</li>
+<li>comparar secciones de distinto tamaño o tipología; y</li>
+<li>servir como parámetro de referencia para comprobar el dimensionamiento de las secciones.</li></ol>` },
+  { t: "CI7", sec: "ci7-3", n: "1.6", fig: _edJav, q: _wuQ(_edJ1P1, "1.6.", "Explicar qué es y para qué se utiliza el recubrimiento (0,25 puntos)."),
+    s: `<ul><li>El <b>recubrimiento</b> del hormigón es la distancia entre la superficie exterior de la armadura (incluyendo cercos y estribos) y la superficie de hormigón más cercana.</li>
+<li>El <b>recubrimiento mínimo</b> de una armadura es aquel que debe cumplirse en cualquier punto de la misma.</li>
+<li>Para garantizar estos valores mínimos, los planos de proyecto deben definir los <b>recubrimientos nominales</b> de las armaduras. Los recubrimientos nominales incluyen, además de los valores mínimos, un margen de recubrimiento en función del nivel de control de ejecución del elemento constructivo.</li>
+<li>Los recubrimientos mínimos dependen fundamentalmente de la <b>clase de exposición</b> ya que su objeto es proteger a las armaduras, tanto de la corrosión como de la posible acción del fuego.</li></ul>` },
+  { t: "CI8", sec: "ci8-2", n: "2.1", fig: _edJav, q: _wuQ(_edJ1P2, "2.1.", "Tipología estructural (0,5 puntos)<br>Describir el esquema estático resistente, justificando cómo se garantiza la estabilidad en el plano y fuera del plano."),
+    s: `<p><b>Pórticos rígidos estables en plano arriostrados fuera del plano en cubierta y en los pórticos laterales.</b></p>
+<ul><li><b>En el plano:</b> la estabilidad se asegura con nudos rígidos en las uniones pilar-cimentación y pilar-viga dintel. En el apartado 2.3 y 2.4 se describen los mecanismos de resistencia de estas uniones.</li>
+<li><b>Fuera del plano (cubierta):</b> las cabezas de compresión de la viga dintel se arriostran con las correas que sirven de sujeción a la cubierta y con los planos arriostrados con cruces de San Andrés entre los dos pórticos extremos. Esta rigidización horizontal en el plano de la cubierta permite llevar las cargas de viento frontales sobre los pórticos laterales y asegura un comportamiento uniforme entre pórticos para los empujes laterales.</li>
+<li><b>Fuera del plano (fachada):</b> de la misma forma, las correas de fachada estabilizan los pilares fuera del plano.</li>
+<li><b>Pórticos laterales:</b> encargados de soportar el viento sobre los pórticos frontales, están formados por una viga de atado longitudinal (tubo 120x120x4), en principio, unida rígidamente a los pilares (no hay detalles) y arriostramientos en cruz en los pórticos extremos.</li></ul>
+${_wuFig("img/ci/edif1_j26-esquema.jpg", "Esquema de situación del plano: pórticos principales y arriostramientos")}` },
+  { t: "CI10", sec: "ci10-1", n: "2.2", fig: _edJav, q: _wuQ(_edJ1P2, "2.2.", "Formas y dimensiones resistentes (1,5 punto).<br>Justificar la conveniencia o no de utilizar estos perfiles o formas estructurales."),
+    s: `<p><b>Viga dintel: IPE-300 acartelada en los extremos y en cumbrera con perfiles ⊥ de IPE-300.</b></p>
+<ul><li>El canto de la viga-dintel en apoyos (unión con el pilar) es de 600 mm y en centro de vano (cumbrera) es de 450 mm. De esta forma se obtiene una viga de canto variable con perfiles laminados que proporciona rigidez y resistencia en las zonas más solicitadas, máximo momento flector negativo y positivo respectivamente, sin añadir peso en las secciones con menos esfuerzos.</li>
+<li>Los perfiles en I ofrecen gran rigidez y resistencia con un mínimo peso ya que concentran el material donde estructuralmente es necesario (fibras extremas) y elimina material donde es ineficiente (zona cercana al eje neutro).</li>
+<li>El ala comprimida de la viga dintel en flexión positiva se arriostra con las correas que sirven de sujeción a la cubierta (IPE-120). Además, las vigas de los dos pórticos extremos se arriostran en el plano horizontal con tubos 100x100x4 formando cruces de San Andrés. Ver tipología estructural (apartado 2.1), detalles de unión viga-pilar (apartado 2.4) y tabla de resumen de materiales.</li>
+<li>Los perfiles tubulares (circulares o rectangulares cerrados) son especialmente adecuados para arriostramientos sometidos a tracción y compresión porque combinan alta eficiencia estructural, comportamiento simétrico y excelente estabilidad frente al pandeo.</li></ul>
+<p><b>Pilares: IPE-400</b></p>
+<ul><li>Tal y como se ha comentado antes, los perfiles en I proporcionan una relación rigidez-resistencia/peso óptima para la flexión uniaxial. Los perfiles en H proporcionan mayor rigidez transversal y mejor estabilidad frente al pandeo que los perfiles en I, por lo que soportan mejor las flexiones biaxiales y flexocompresiones.</li>
+<li>En este caso, los pilares han de soportar flexiones en los dos planos debidos a las cargas horizontales de viento (y sismo) y compresiones debidas a las cargas verticales (permanentes, uso, etc). Las cargas verticales también producen flexiones en el plano.</li>
+<li>La estabilidad fuera del plano se debe asegurar con la escasa rigidez y resistencia de la sección en el eje débil, y la coacción en cabeza con un perfil tubular 120x120x4 unido rígidamente al pilar (soldadura perimetral).</li>
+<li>Además, los pilares de los dos pórticos extremos se arriostran en el plano lateral con las correas de fachada (tubos de 120x80x3) y con cruces de San Andrés. Los perfiles utilizados en estos arriostramientos están acotados en el detalle de cerramiento: tubos 100x100x4. Ver detalles de unión viga-pilar (apartado 2.4) y tipología estructural (apartado 2.1).</li></ul>
+${_wuFig("img/ci/edif1_j26-alzado.jpg", "Alzado del pórtico principal (plano): dintel IPE-300 acartelado, pilares IPE-400 y correas")}` },
+  { t: "CI10", sec: "ci10-3", n: "2.3", fig: _edJav, q: _wuQ(_edJ1P2, "2.3.", "Uniones pilar-cimentación (1 punto)<br>Explicar el mecanismo de resistencia."),
+    s: `<p>Se presenta una <b>unión rígida</b> a falta de comprobar las dimensiones resistentes del dispositivo de anclaje:</p>
+<ul><li>disposición (brazo mecánico con momento flector dominante, $z=500$ mm);</li>
+<li>diámetro y longitud de los pernos (barras de acero roscadas con métrica de paso normal de 22 mm y longitud de anclaje de 850 mm con terminación en patilla);</li>
+<li>dimensión y espesores de la placa (700x400x20 mm), así como de sus rigidizadores (chapas de 14 mm).</li></ul>
+<p>Aunque no está acotado, debe asegurarse que el pilar IPE-400 está unido rígidamente a la placa base por medio de soldaduras en ángulo en todo su perímetro o soldaduras de penetración total en alas y alma. También ha de asegurarse que todas las cartelas de rigidización de la placa base están unidas rígidamente a ésta y al pilar por medio de soldaduras. La rigidez de la placa base debe asegurar que no se producen rotaciones locales entre pilar y placa, y que el momento del pilar se transmite íntegramente a la cimentación, por compresión del hormigón y tracción en las barras de acero.</p>
+<p>Los 4 pernos de 22 mm de diámetro separados 500 mm del eje del ala del pilar en compresión deben garantizar el <b>par interno de fuerzas (tracción–compresión)</b> entre anclajes y hormigón, condición necesaria para la transmisión de momento. Así mismo, la <b>longitud de anclaje</b> de 850 mm de los pernos debe ser suficiente para transmitir al hormigón los esfuerzos de tracción y cortante de éstos, evitando el arrancamiento del perno o del cono de hormigón.</p>
+${_wuFig("img/ci/edif1_j26-base.jpg", "Base de anclaje del plano (escala 1:10)")}` },
+  { t: "CI10", sec: "ci10-2", n: "2.4", fig: _edJav, q: _wuQ(_edJ1P2, "2.4.", "Unión pilar-viga (1 punto)<br>Explicar el mecanismo de resistencia."),
+    s: `<p><b>Unión rígida</b> a falta de comprobar las dimensiones resistentes de los elementos de conexión (soldaduras de unión entre perfiles) y de los perfiles rigidizados.</p>
+<ul><li>Tal y como se ha comentado antes, el aumento de canto del IPE-300 hasta 600 mm en la unión con el pilar indica la necesidad de sección resistente en la viga para soportar flexiones negativas (tracciones en el ala superior).</li>
+<li>Además, la presencia de rigidizadores en el pilar dando continuidad a las alas de la viga (chapas de 12 mm de espesor) y en el alma de éste (chapa de 15 mm) indican la necesidad de evitar fenómenos locales de inestabilidad en las alas y alma del pilar (IPE-400) por las cargas de tracción y compresión en las alas de la viga.</li>
+<li>No están acotadas las soldaduras de unión entre los perfiles, pero debe asegurarse que éstas garantizan la continuidad estructural sin pérdida de rigidez ni resistencia, es decir, que transmiten íntegramente los esfuerzos de tracción y compresión de las alas de la viga al pilar, así como los cortantes de alma.</li>
+<li>Se recomiendan soldaduras de penetración total en las alas y de ángulo para el alma ya que posiblemente se ejecutarán en obra y en altura.</li></ul>
+${_wuFig("img/ci/edif1_j26-nudos.jpg", "Nudo de cumbrera y nudo de esquina del plano (escala 1:15)")}` },
+  { t: "CI10", sec: "ci10-6", n: "2.5", fig: _edJav, q: _wuQ(_edJ1P2, "2.5.", "Materiales y tratamientos (1 punto)<br>Indicar los materiales propuestos para los distintos productos de acero y proponer materiales para los no indicados. Proponer también una estrategia de durabilidad para la estructura."),
+    s: `<ul><li>Chapas y perfiles laminados: <b>S275JR</b> (según plano)</li>
+<li>Tubos: <b>S275J0H o S235JRH</b></li>
+<li>Pernos de anclaje: <b>B500S</b> (no se especifica en plano)</li></ul>
+<p>Sólo se define el material para los perfiles laminados. Los tubos de arriostramientos pueden ser acabados en caliente (según UNE-EN 10201) o conformados en frío (según UNE-EN 10219). No hay tornillos ya que todas las uniones parecen soldadas.</p>
+${_wuFig("img/ci/edif1_j26-cuadros.jpg", "Medición del pórtico principal y cuadro de características técnicas del plano")}
+<p>Para un ambiente de baja corrosividad (C2) como el indicado se propone:</p>
+<ol><li>Diseño y construcción adecuada evitando acumulaciones de agua, asegurando superficies lisas y secciones cerradas secas, etc.;</li>
+<li>sistema de protección superficial (1/2 capas de imprimación y capas de acabado);</li>
+<li>plan de mantenimiento (repintado cada 5 años).</li></ol>
+<p><b>Nota: Los errores conceptuales califican cero en toda la pregunta.</b></p>` },
+  { t: "CI12", sec: "ci12-3", n: "3.1", fig: _edJav, q: _wuQ(_edJ1P3, "3.1.", "Identificar los sistemas de cubierta y fachadas, proponiendo un sistema para los no definidos en el plano (0,5 puntos)."),
+    s: `<ul><li><b>Cubierta:</b> panel sándwich de 40 mm de canto</li>
+<li><b>Fachada:</b> (1) Panel prefabricado de hormigón de 160 mm en los 4 metros inferiores, y (2) panel sándwich en los 2,4 metros superiores. No se acota el espesor del panel de fachada.</li></ul>
+<p>No se especifican las características del panel de cubierta ni del de fachada. Tampoco se dan datos de requerimientos de habitabilidad.</p>
+${_wuFig("img/ci/edif1_j26-alzado.jpg", "Alzado del plano con el detalle cerramiento-riostra: panel sándwich de cubierta de 4 cm y panel prefabricado de hormigón de 16 cm")}` },
+  { t: "CI6", sec: "ci6-5", n: "3.2", fig: "img/ci/edif1_j26-hojas.jpg", q: _wuQ(_edJ1P3, "3.2.", "Suponiendo un panel sándwich de cubierta tipo Ondatherm 900 con núcleo aislante de espuma de poliisocianurato (PIR) cuyas características se indican en la hoja adjunta, verificar si se cumplen los requisitos de resistencia para las cargas indicadas y qué requisitos de aislamiento térmico podría cumplir (1,25 puntos).<br>Se sabe que el peso del panel es de unos 10 kg/m² y el viento en cubierta produce succiones. Adoptar los coeficientes de mayoración (γ) y simultaneidad (Ψ<sub>0</sub>) que aparecen en las tablas siguientes.<br><br><i>En la figura: Tabla 4.1 (coeficientes parciales de seguridad γ), Tabla 4.2 (coeficientes de simultaneidad ψ) y la hoja adjunta del panel Arval Ondatherm 900C, con su aislamiento térmico y su tabla de utilización.</i>"),
+    s: `<p><b>Cargas máximas en Estado Límite Último (ELU):</b></p>
+<ul><li>Máxima carga vertical: $1{,}35\\cdot 0{,}10+1{,}5\\cdot 0{,}40+1{,}5\\cdot 0{,}5\\cdot 0{,}30=0{,}96\\ \\text{kN/m}^2$</li>
+<li>Mínima carga vertical: $0{,}8\\cdot 0{,}10-1{,}5\\cdot 0{,}45=-0{,}595\\ \\text{kN/m}^2$ <span class="muted">(el documento escribe 0,595, sin el signo)</span></li>
+<li>Separación máxima entre apoyos: 2,505 m</li></ul>
+<p>Según la información del fabricante, el panel sándwich de 40 mm soportaría una carga de 1,66 kN/m² como viga continua con 2,5 metros de luz, por lo que es válido para este caso ya que la carga máxima estimada es de 0,96 kN/m².</p>
+<p>Por lo que se refiere a los requisitos de aislamiento térmico, el panel tiene una transmitancia térmica de 0,53 W/m²K que es un valor relativamente alto para garantizar condiciones térmicas de confort. En caso de demandas energéticas mayores se recomienda aumentar el espesor de panel o cambiar el material del núcleo aislante.</p>
+${_wuFig("img/ci/edif1_j26-utilizacion.jpg", "Tabla de utilización que acompaña la solución: 40 mm y 2,5 m → 166 daN/m² = 1,66 kN/m²")}` },
+  { t: "CI12", sec: "ci12-1", n: "3.3", fig: _edJav, q: _wuQ(_edJ1P3, "3.3.", "Indicar cómo se resuelven los requisitos de seguridad y habitabilidad para las envolventes y proponer alternativas para mejorar las prestaciones de los sistemas (1,25 puntos)."),
+    s: `<p>Los requisitos de seguridad y habitabilidad en las envolventes se resuelven con un diseño correcto y una ejecución adecuada, cumpliendo la normativa técnica aplicable (en España, el Código Técnico de la Edificación).</p>
+<p><b>Seguridad y funcionalidad estructural</b></p>
+<ul><li>Incluyen: resistencia, estabilidad y aptitud al servicio de las envolventes (soportar las cargas permanentes y variables sin riesgo de colapso y deformaciones excesivas, fundamentalmente) y protección contra el fuego.</li>
+<li>Se aseguran por la parte resistente de las envolventes, es decir, por la chapa metálica grecada en el panel de cubierta y por las paredes de hormigón pretensado en fachada.</li>
+<li>La resistencia contra el fuego se garantiza, además de por la resistencia al fuego de los materiales resistentes (fundamentalmente por el hormigón ya que el acero tiene baja resistencia al fuego), por los materiales aislantes. En este caso, no parece que el riesgo de incendio sea elevado ya que el panel prefabricado de hormigón no lleva aislante.</li>
+<li>Para mejorar la seguridad y funcionalidad estructural se pueden colocar capas grecadas de mayor canto, lo que conlleva normalmente paneles de mayor espesor en cubierta, y aumentar el espesor de las placas alveolares en fachada. Para aumentar la resistencia contra el fuego se puede sustituir el núcleo aislante de PIR por lana de roca.</li></ul>
+<p><b>Habitabilidad</b></p>
+<ul><li>Incluyen: salubridad (estanqueidad, impermeabilización y ventilación), aislamiento térmico y aislamiento acústico.</li>
+<li>El núcleo de PIR proporciona el aislamiento térmico y acústico en la cubierta.</li>
+<li>La impermeabilización y la estanqueidad dependen, además de los materiales en contacto con el exterior, de la correcta ejecución de todas las juntas.</li>
+<li>No hay información sobre el sistema de ventilación, pero seguramente se disponga de huecos en la envolvente para garantizar la ventilación natural.</li></ul>
+<p><b>Alternativas para mejorar</b></p>
+<ul><li>Paneles prefabricados de cubierta de mayores espesores y con núcleos aislantes de poliuretano (PUR) o lana de roca pueden proporcionar mayor aislamiento térmico y acústico, así como una mayor protección contra el fuego sin necesidad de ir a paneles prefabricados in situ. Esta solución permite comparar las soluciones de varios fabricantes y una instalación rápida.</li>
+<li>Los paneles prefabricados in situ posibilitan soluciones a medida para grandes requisitos de resistencia y habitabilidad: doble chapa trabajando conjuntamente, distintos materiales aislantes y espesores, así como la posibilidad de colocar barrera de vapor.</li>
+<li>Los sistemas de chapa y membrana impermeabilizante se suelen utilizar en cubiertas planas.</li>
+<li>De la misma forma, las prestaciones aislantes de la fachada se pueden mejorar colocando núcleos aislantes en las zonas aligeradas del panel prefabricado de hormigón, o colocando paneles ligeros de altas prestaciones similares a los empleados en cubierta.</li></ul>
+<p><b>Nota: Los errores conceptuales califican cero en toda la pregunta.</b></p>` }
+  ] },
+{ id: "ED2J26", version: "II · julio 2026", year: 2026, title: "Edificación II · julio 2026 (con solución)",
+  label: "Solución del examen (departamento)", by: "la solución del departamento",
+  note: "Examen «Edificación industrial (II)» del 10 de julio de 2026 (ETSII, Departamento de Ingeniería Mecánica). Una pregunta en cinco apartados de 2 puntos. La solución viene en azul dentro de la propia hoja del examen: es la del departamento. La pregunta remite a la nave almacén de Jávea, la del examen de la parte I: la figura es el plano de ese examen.",
+  qs: [
+  { t: "CI11", sec: "ci11-1", n: "1", fig: _edJav, q: _wuQ(_edJ26, "1.", "Tipología estructural (2 puntos)<br>Describir el esquema estático resistente, justificando cómo se garantiza la estabilidad en el plano y fuera del plano."),
+    s: `<ul><li>La solución más habitual para estas dimensiones de nave es la de <b>vigas Delta apoyada sobre pilares</b>.</li>
+<li>La alternativa de <b>pórtico rígido triarticulado</b> también está disponible en hormigón prefabricado para estas luces (hasta 22-24 m) y alturas (hasta 7 m).</li>
+<li>Al ser una nave de pequeñas dimensiones y sin esfuerzos sísmicos, la <b>estabilidad fuera del plano</b> podría garantizarse con las correas de cubierta y cerramientos laterales de bloques en toda la altura.</li>
+<li>Si fuera necesario se podrían colocar <b>arriostramientos metálicos adicionales</b> en los planos de cubierta y pórticos laterales.</li></ul>` },
+  { t: "CI11", sec: "ci11-1", n: "2", fig: _edJav, q: _wuQ(_edJ26, "2.", "Formas resistentes (2 puntos)"),
+    s: `<ul><li>Los <b>pilares</b> son secciones rectangulares de hormigón armado.</li>
+<li>Las <b>vigas Delta</b> son secciones en I de canto variable de hormigón pretensado.</li>
+<li>El canto mínimo es en apoyos (momento flector nulo) y el canto máximo en el centro de vano (momento flector máximo).</li></ul>` },
+  { t: "CI11", sec: "ci11-2", n: "3", fig: _edJav, q: _wuQ(_edJ26, "3.", "Uniones tipo (2 puntos)"),
+    s: `<p><b>Unión pilar-cimentación</b></p>
+<ul><li>Debe ser <b>rígida</b> para asegurar la estabilidad de la estructura.</li>
+<li>La unión se puede realizar por <b>cáliz, vainas y pernos</b>.</li>
+<li>También hay <b>uniones mixtas con vainas y pernos</b> que ofrece ventajas constructivas con respecto a las anteriores cuando las tolerancias de montaje no sean muy restrictivas: mejor nivelación que con la unión con cáliz y vainas, así como la no necesidad de arriostramiento provisional.</li>
+<li>Si las exigencias de nivelación son muy restrictivas habría que realizar uniones con <b>pernos</b>.</li></ul>
+<p><b>Unión pilar-viga</b></p>
+<ul><li>Es <b>articulada en el plano</b> y se realiza por medio de una barra pasante a cada lado del alma.</li></ul>` },
+  { t: "CI7", sec: "ci7-7", n: "4", fig: _edJav, q: _wuQ(_edJ26, "4.", "Ventajas e inconvenientes de la solución en hormigón prefabricado (2 puntos)"),
+    s: `<p>La solución de hormigón prefabricado presenta, al igual que el acero, las ventajas e inconvenientes de la construcción industrializada fuera de obra:</p>
+<ul><li><b>Por un lado:</b> calidad y seguridad constructiva con fabricación controlada en taller y montaje fácil y rápido en obra.</li>
+<li><b>Por otro:</b> los problemas de enlace característicos de las estructuras no monolíticas.</li></ul>
+<p>Frente a la solución metálica:</p>
+<ul><li><b>Ventajas del hormigón:</b> mejores prestaciones de durabilidad y resistencia frente al fuego.</li>
+<li><b>Inconvenientes del hormigón:</b> errores de montaje mayores; requiere maquinaria en obra de mayores dimensiones, ya que es mucho más pesada.</li>
+<li><b>A favor del acero:</b> mayor versatilidad funcional, ya que cuenta con un amplio catálogo de formas y dimensiones resistentes fácilmente reciclables y reutilizables.</li></ul>` },
+  { t: "CI12", sec: "ci12-1", n: "5", fig: _edJav, q: _wuQ(_edJ26, "5.", "Indicar de forma concisa los requisitos de seguridad y habitabilidad que debería cumplir la fachada de esa nave industrial (2 puntos)"),
+    s: `<ul><li><b>Requisitos de seguridad y funcionalidad estructural:</b> resistencia, estabilidad y aptitud al servicio de la fachada (soportar el peso propio, el viento y las acciones accidentales sin riesgo de colapso y deformaciones excesivas, fundamentalmente) y protección contra el fuego.</li>
+<li><b>Requisitos de habitabilidad:</b> salubridad (estanqueidad, impermeabilización y ventilación), aislamiento térmico y aislamiento acústico.</li></ul>` }
+  ] },
 { id: "ED2526", version: "2025-26", year: 2026, title: "Examen Edificación industrial 2025-26",
   note: "Tres preguntas de desarrollo (cimentación, estructura de acero y envolvente). El plano de la pregunta 1 no viene en el documento; las figuras de la pregunta 2 son las que copia la alumna del plano.",
   qs: [
