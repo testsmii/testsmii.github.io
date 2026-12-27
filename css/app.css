@@ -562,3 +562,117 @@ body.picking .mainnav,body.picking .tabbar,body.picking #acct,body.picking .subj
 .mb-s{margin-bottom:10px}
 .seg{max-width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.seg::-webkit-scrollbar{display:none}.seg a{white-space:nowrap;flex:none}
 .exp-html p{margin:.4em 0}.exp-html ul{margin:.3em 0 .3em 1.1em;padding:0}.exp-html table{margin:8px 0}
+
+/* =====================================================================
+   COMPLEJOS INDUSTRIALES (body[data-subject="ci"]): estética de la app
+   original de la asignatura. No afecta a las demás asignaturas.
+   ===================================================================== */
+body[data-subject="ci"]{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#edf4ee; --line:#cfdad3; --line-2:#b9c9bf;
+  --ink:#12241d; --ink-2:#2f4239; --ink-3:#4a5b53;
+  --brand:#0b5a43; --brand-2:#0b5a43; --brand-soft:#e1efe6; --brand-ink:#0b5a43;
+  --ok:#0b5a43; --ok-soft:#d9f1e2; --ko:#c23a22; --ko-soft:#fbdfd8; --warn:#8a5a00; --warn-soft:#fff3cc;
+  --shadow:none; --radius:12px;
+  --ci-amar:#ffc928; --ci-rojo:#c23a22; --ci-panel:#edf4ee; --ci-mal:#fbdfd8; --ci-ok:#d9f1e2; --ci-verde-t:#0b5a43;
+  --tit:"Archivo",system-ui,sans-serif; --font:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  /* colores de los dibujos */
+  --d-l:var(--ink); --d-p:#ffffff; --d-h:#c3cec7; --d-t:#8fb7a1; --d-a:#ffc928; --d-r:#c23a22; --d-v:#0b5a43; --d-k:#12241d; --d-w:#ffffff;
+  font-size:17px;
+}
+body[data-subject="ci"] h1,body[data-subject="ci"] h2,body[data-subject="ci"] h3,body[data-subject="ci"] .brand-txt b,body[data-subject="ci"] .part-h h2{font-family:var(--tit);font-stretch:108%;letter-spacing:0}
+body[data-subject="ci"] h1{font-weight:800;font-size:2rem;line-height:1.12}
+body[data-subject="ci"] h2{font-weight:750}
+body[data-subject="ci"] h4{color:var(--ink);font-family:var(--tit);font-stretch:108%}
+body[data-subject="ci"] a{color:var(--brand)}
+body[data-subject="ci"] :focus-visible{outline:3px solid var(--ci-rojo);outline-offset:3px}
+body[data-subject="ci"] .topbar{background:var(--bg);backdrop-filter:none}
+body[data-subject="ci"] .mainnav a{border-radius:8px;font-weight:600;color:var(--ink)}
+body[data-subject="ci"] .mainnav a:hover{background:var(--surface-2)}
+body[data-subject="ci"] .mainnav a.active{background:var(--brand);color:#fff}
+body[data-subject="ci"] .btn{border-radius:10px;border-width:2px;font-weight:700}
+body[data-subject="ci"] .btn.primary:hover{filter:brightness(1.15);background:var(--brand)}
+body[data-subject="ci"] .seg a.on{background:var(--brand);color:#fff;box-shadow:none}
+body[data-subject="ci"] .tabs button{border-radius:8px}
+body[data-subject="ci"] .eyebrow{color:var(--ink-2)}
+body[data-subject="ci"] .card{border-radius:14px}
+body[data-subject="ci"] .opt{border-radius:10px}
+body[data-subject="ci"] .dgfig{background:var(--ci-panel);border:0}
+body[data-subject="ci"] .dgfig svg{display:block;width:100%;max-width:560px;margin:0 auto;height:auto}
+body[data-subject="ci"] svg text{font-family:var(--font)}
+body[data-subject="ci"] .dgfig svg text{fill:var(--d-l)}
+/* cabecera de inicio en bloque amarillo, como la portada */
+body[data-subject="ci"] .today{background:var(--ci-amar);color:#12241d;border:0;border-radius:18px 18px 0 0;--ink:#12241d;--ink-2:#12241d;--ink-3:#2f4239;--line:rgba(18,36,29,.25)}
+body[data-subject="ci"] .today .plan-item{background:#fff;border-color:transparent;color:#12241d}
+body[data-subject="ci"] .today .btn.primary{background:#12241d;border-color:#12241d;color:#fff}
+body[data-subject="ci"] .today .eyebrow{color:#12241d}
+body[data-subject="ci"] .today .donut circle:first-child{stroke:rgba(255,255,255,.6)}
+body[data-subject="ci"] .today .ic-sq{background:#12241d;color:#ffc928}
+body[data-subject="ci"] .ci-portada{background:var(--ci-amar);color:#12241d;border-radius:0 0 18px 18px;padding:4px 24px 20px;overflow:hidden;
+  --d-l:#12241d;--d-p:#fff;--d-h:#d9ddd4;--d-t:#0b5a43;--d-r:#c23a22;--d-v:#0b5a43;--d-a:#ffe48f;--d-k:#12241d}
+body[data-subject="ci"] .ci-portada-txt{border-top:1px solid rgba(18,36,29,.25);padding-top:18px}
+body[data-subject="ci"] .ci-portada h2{font-size:clamp(28px,4.2vw,46px);font-weight:800;max-width:15ch;margin:0;color:#12241d}
+body[data-subject="ci"] .ci-portada p{font-size:1.1rem;max-width:44ch;margin:10px 0 0}
+body[data-subject="ci"] .ci-portada svg{display:block;width:100%;height:auto;margin-top:clamp(-84px,-5vw,0px)}
+body[data-subject="ci"] .ci-portada svg text{fill:#12241d}
+body[data-subject="ci"] .ci-portada svg a{cursor:pointer}
+body[data-subject="ci"] .ci-portada svg a:hover .pt,body[data-subject="ci"] .ci-portada svg a:focus .pt{fill:#c23a22}
+body[data-subject="ci"] .ci-portada svg a:hover .lb,body[data-subject="ci"] .ci-portada svg a:focus .lb{text-decoration:underline}
+body[data-subject="ci"] .ci-atajos{display:none}
+body[data-subject="ci"] .ci-atajos a{display:inline-flex;min-height:44px;align-items:center;padding:0 14px;border:2px solid #12241d;border-radius:10px;font-weight:600;text-decoration:none;color:#12241d}
+body[data-subject="ci"] .ci-reparto{display:flex;gap:3px;margin:14px 0 10px;border-radius:12px;overflow:hidden}
+body[data-subject="ci"] .ci-reparto div{padding:12px 14px;min-height:88px;color:#fff;line-height:1.3}
+body[data-subject="ci"] .ci-reparto b{display:block;font:800 26px var(--tit);font-stretch:108%}
+/* partes del temario */
+body[data-subject="ci"] .part-h{padding:18px 0 2px;border-top:3px solid var(--ink);margin-top:10px}
+body[data-subject="ci"] .part-h h2{font-size:1.7rem;font-weight:800;margin:0 0 4px}
+body[data-subject="ci"] .topic{border-top:6px solid var(--c)}
+/* texto de los temas */
+body[data-subject="ci"] .theory p.ci-sub{font-size:1.1rem;font-weight:600;margin-top:0}
+body[data-subject="ci"] .theory li::marker{color:var(--ci-verde-t);font-weight:700}
+body[data-subject="ci"] .theory .tabla{overflow-x:auto;margin:0 0 18px}
+body[data-subject="ci"] .theory table{border-collapse:collapse;width:100%;font-size:.95rem;line-height:1.4}
+body[data-subject="ci"] .theory th{text-align:left;font-family:var(--tit);font-stretch:108%;font-weight:700;border-bottom:2px solid var(--ink);padding:8px 14px 8px 0;vertical-align:bottom}
+body[data-subject="ci"] .theory td{border-bottom:1px solid var(--line);padding:9px 14px 9px 0;vertical-align:top;min-width:92px}
+body[data-subject="ci"] .theory .error{background:var(--ci-mal);border-radius:12px;padding:14px 18px;margin:0 0 14px}
+body[data-subject="ci"] .theory .modelo{background:var(--ci-ok);border-radius:12px;padding:16px 18px;margin:20px 0}
+body[data-subject="ci"] .theory .error b.t,body[data-subject="ci"] .theory .modelo b.t{font-family:var(--tit);font-stretch:108%;display:block;margin-bottom:2px}
+body[data-subject="ci"] .theory .modelo ol{margin:6px 0 0}
+body[data-subject="ci"] .katex{font-size:1.06em}
+body[data-subject="ci"] .katex-display{overflow-x:auto;overflow-y:hidden;padding:4px 0}
+@media (max-width:640px){
+  body[data-subject="ci"] .ci-portada{padding:4px 16px 16px}
+  body[data-subject="ci"] .ci-portada svg{width:150%;margin-top:8px}
+  body[data-subject="ci"] .ci-portada svg .lb{display:none}
+  body[data-subject="ci"] .ci-atajos{display:flex;flex-wrap:wrap;gap:8px;padding:14px 0 4px}
+  body[data-subject="ci"] .ci-reparto{flex-direction:column}
+  body[data-subject="ci"] .ci-reparto div{width:auto!important;min-height:0;display:flex;gap:12px;align-items:baseline}
+}
+/* modo oscuro (como la app original) */
+@media (prefers-color-scheme:dark){
+  body[data-subject="ci"]{color-scheme:dark;
+    --bg:#0f1a16; --surface:#14221c; --surface-2:#182820; --line:#2d4138; --line-2:#3c5248;
+    --ink:#e8f0ea; --ink-2:#c9d6ce; --ink-3:#a9b9b0;
+    --brand:#0b5a43; --brand-2:#6fd0ac; --brand-soft:#163a2d; --brand-ink:#6fd0ac;
+    --ok:#6fd0ac; --ok-soft:#12402f; --ko:#ff9079; --ko-soft:#4a1f16; --warn:#ffc928; --warn-soft:#3a3010;
+    --ci-panel:#182820; --ci-mal:#4a1f16; --ci-ok:#12402f; --ci-verde-t:#6fd0ac;
+    --d-p:#24382f; --d-h:#5b6f65; --d-t:#31594a; --d-r:#ff7a5f; --d-v:#4fb691; --d-k:#12241d}
+  body[data-subject="ci"] a{color:#6fd0ac}
+  body[data-subject="ci"] .topbar,body[data-subject="ci"] .tabbar{background:var(--bg)}
+  body[data-subject="ci"] .btn,body[data-subject="ci"] .opt,body[data-subject="ci"] .tabs button,body[data-subject="ci"] .chip,body[data-subject="ci"] .qcard,body[data-subject="ci"] .explain,body[data-subject="ci"] .review-item,body[data-subject="ci"] .choice,body[data-subject="ci"] .modal .box,body[data-subject="ci"] .face,body[data-subject="ci"] .qgrid button,body[data-subject="ci"] .resume,body[data-subject="ci"] .lnum,body[data-subject="ci"] details.sec,body[data-subject="ci"] .inp,body[data-subject="ci"] .hb-track,body[data-subject="ci"] .gallery .dgfig,body[data-subject="ci"] .drill-card,body[data-subject="ci"] .news,body[data-subject="ci"] .lrow.sumrow{background:var(--surface);color:var(--ink);border-color:var(--line)}
+  body[data-subject="ci"] .opt:hover:not(:disabled),body[data-subject="ci"] .choice:hover{background:var(--surface-2)}
+  body[data-subject="ci"] .opt.sel{background:var(--brand-soft)}
+  body[data-subject="ci"] .opt.correct{background:var(--ok-soft)}
+  body[data-subject="ci"] .opt.wrong{background:var(--ko-soft)}
+  body[data-subject="ci"] .btn.primary,body[data-subject="ci"] .seg a.on,body[data-subject="ci"] .tabs button.active,body[data-subject="ci"] .mainnav a.active{background:#0b5a43;border-color:#0b5a43;color:#fff}
+  body[data-subject="ci"] .seg a.on{color:#fff}
+  body[data-subject="ci"] .tbl tbody tr:nth-child(even) td,body[data-subject="ci"] .tbl.cmp td:first-child{background:var(--surface-2)}
+  body[data-subject="ci"] .donut circle:first-child{stroke:var(--line)}
+  body[data-subject="ci"] .donut text{fill:var(--ink)}
+  body[data-subject="ci"] .today .donut text{fill:#12241d}
+  body[data-subject="ci"] .today .plan-item{background:#fff}
+}
+body[data-subject="ci"] .login-banner{background:var(--surface-2);border-color:var(--line)}
+body[data-subject="ci"] .heat rect[fill="#eef3fb"]{fill:#edf4ee} body[data-subject="ci"] .heat rect[fill="#c9d9f5"]{fill:#bfe0cd}
+body[data-subject="ci"] .heat rect[fill="#93b4ec"]{fill:#7fbf9f} body[data-subject="ci"] .heat rect[fill="#5a8be0"]{fill:#2f8a66} body[data-subject="ci"] .heat rect[fill="#1e40af"]{fill:#0b5a43}
+body[data-subject="ci"] .v-badge{width:auto;height:auto;min-height:32px;padding:4px 12px;justify-self:start;border-radius:8px;font-family:var(--tit);font-stretch:108%}
+@media (prefers-color-scheme:dark){body[data-subject="ci"] .acct{background:var(--surface);color:var(--ink)}}

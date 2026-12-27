@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Complejos Industriales">
+  <rect width="64" height="64" rx="15" fill="#0b5a43"/>
+  <path d="M10 50V30l22-12 22 12v20z" fill="#ffc928"/>
+  <path d="M10 30l22-12 22 12" fill="none" stroke="#12241d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M25 50V38h14v12" fill="#0b5a43"/>
+  <path d="M25 42h14M25 46h14" stroke="#ffc928" stroke-width="1.6"/>
+  <path d="M15 35h6v5h-6zM43 35h6v5h-6z" fill="#0b5a43"/>
+  <path d="M6 50h52" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>

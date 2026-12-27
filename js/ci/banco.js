@@ -1,0 +1,64 @@
+/* =====================================================================
+   Banco de preguntas y exámenes · Complejos Industriales
+   - Origen P («Para practicar», preguntas propias) → banco de aprendizaje, con L().
+   - J26, E26, E24 y T15 → exámenes por origen y por parte (El suelo, La nave,
+     La planta). Son las preguntas «de examen» del test libre y de las lecciones.
+   - «Para practicar» también se puede hacer como examen (no se cuenta dos veces).
+   Las de desarrollo son de respuesta abierta: se piensa la respuesta y después
+   se compara con lo que tiene que aparecer.
+   ===================================================================== */
+const CI_ORI = { J26: "Julio 2026", E26: "Enero 2026", E24: "Enero 2024", T15: "Tests 2015-16", P: "Para practicar" };
+const CI_DIFF = { vf: 1, op: 2, des: 3 };
+const CI_OPEN = "Respuesta abierta: compárala con lo que tiene que aparecer";
+const _ciTxt = h => String(h).replace(/<[^>]+>/g, "");
+
+CI_PREG.forEach(([t, o, k, q, ops, a, e, sec, ap]) => {
+  if (o !== "P") return;
+  L(t, sec, ap, CI_DIFF[k], q, ops, k === "des" ? 0 : a, e, CI_ORI.P + " · Tema " + t.slice(2));
+  if (k === "des") Object.assign(LEARN[LEARN.length - 1], { open: true, a: [], openNote: CI_OPEN });
+});
+
+/* «Números que hay que saber» → tarjetas (y hoja de definiciones) */
+CI_NUM.forEach(([t, sec, g, f, b]) => C(t, sec, f + ` <span class="muted">(${g.toLowerCase()})</span>`, b));
+
+/* Exámenes: un conjunto por origen y, dentro, uno por parte */
+const CI_SETS = [
+  ["J26", "Caído", "examen del 10 de julio de 2026", true, "De los tres exámenes del 10 de julio, con solución: urbanismo y las dos partes de edificación. Las de plantas están recogidas por otra persona."],
+  ["E26", "Caído", "recogidas por otra persona", false, "Recogidas de otra persona. La solución es orientativa."],
+  ["E24", "Caído", "recogidas por otra persona", false, "Recogidas de otra persona. La solución es orientativa."],
+  ["T15", "Caído", "tests antiguos", false, "Tests antiguos. Sirven para teoría que no cambia. La solución es orientativa."],
+  ["P", "Practica", "preguntas propias", false, "Preguntas propias para practicar: no son de ningún examen."]
+];
+const CI_KEY = {
+  rec: ["Solución recogida de otros alumnos, orientativa (no oficial)", "según la solución recogida (orientativa, no oficial)"],
+  old: ["Solución orientativa de los tests antiguos (no oficial)", "según la solución orientativa (no oficial)"],
+  own: ["Solución de la app (preguntas propias)", "según la solución de la app"]
+};
+const CI_EX = {};
+CI_SETS.forEach(([o, kind, date, official, note]) => {
+  const sid = "CI-" + o;
+  EXAM_SETS[sid] = { official, title: CI_ORI[o], date, short: CI_ORI[o], kind, note };
+  ["suelo", "nave", "planta"].forEach(parte => {
+    const tps = TOPICS.filter(t => t.part === parte).map(t => t.id);
+    const qs = CI_PREG.filter(p => p[1] === o && tps.includes(p[0])).sort((x, y) => tps.indexOf(x[0]) - tps.indexOf(y[0]));
+    if (!qs.length) return;
+    const id = sid + "-" + parte, part = TOPICS.find(t => t.part === parte).partTitle;
+    const off = official && parte !== "planta"; // las de plantas de julio están recogidas
+    const kb = o === "P" ? "own" : o === "T15" ? "old" : off ? "doc" : "rec";
+    CI_EX[id] = { qs, off, kb, part };
+    EXAMS.push({ id, set: sid, year: o === "T15" ? 2016 : o === "E24" ? 2024 : 2026, conv: CI_ORI[o] + " · " + part, short: CI_ORI[o], version: part, time: Math.max(10, qs.length), official: off, kind, neg: false,
+      resNote: off ? null : "<b>Nota estimada</b> con una solución " + (o === "P" ? "de la app" : "orientativa (no oficial)") + ". Las preguntas de desarrollo no puntúan; la nota se escala sobre las de test." });
+  });
+});
+function buildExamQuestions(exam) {
+  const ex = CI_EX[exam.id], keyed = ex.qs.filter(p => p[2] !== "des").length || 1, N = ex.qs.length;
+  return ex.qs.map(([tema, o, k, q, ops, a, e, sec, ap], i) => {
+    const open = k === "des", kn = CI_KEY[ex.kb];
+    return {
+      id: exam.id + "-P" + (i + 1), n: i + 1, canon: "C" + (i + 1), tema, apartado: ap, q, o: ops, a: open ? [] : [a], multi: false, open,
+      sec, exp: e, official: null, src: exam.conv + " · pregunta " + (i + 1),
+      keyText: open ? "" : "abcd"[a] + ") " + _ciTxt(ops[a]), keyBy: ex.kb, keyNote: kn ? kn[0] : null, keyFb: kn ? kn[1] : null,
+      openNote: open ? CI_OPEN : null, unofficial: !ex.off, noKey: open, pts: 10 / (ex.off ? keyed : N), pen: 0, part: null
+    };
+  });
+}

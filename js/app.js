@@ -214,7 +214,7 @@ function viewSyllabus(tid) {
   app.innerHTML = `<h1>Temario</h1>${learnTabs("temario")}
   <p class="muted small">Todo el temario seguido, sin preguntas por medio: texto, esquemas y figuras de las diapositivas, con el resumen al final de cada tema.</p>
   <nav class="syl-index card">${TOPICS.map(t => `<a class="chip ${tps.length === 1 && tps[0] === t ? "on" : ""}" href="#/temario/${t.id}" style="--c:${t.color}">${t.num}. ${esc(t.short)}</a>`).join("")}${tps.length === 1 ? `<a class="chip" href="#/temario">Todos</a>` : ""}</nav>
-  ${tps.map(t => `<section class="syl-topic" id="syl-${t.id}"><h2 style="color:${t.color}">Tema ${t.num} · ${esc(t.title)}</h2>
+  ${tps.map((t, ti) => `${t.part && (!ti || tps[ti - 1].part !== t.part) ? `<div class="part-h"><h2>${esc(t.partTitle)}</h2></div>` : ""}<section class="syl-topic" id="syl-${t.id}"><h2 style="color:${t.color}">Tema ${t.num} · ${esc(t.title)}</h2>
     <div class="syl-toc small">${THEORY[t.id].sections.map(sc => `<a href="javascript:void 0" data-goto="syl-${sc.id}">${esc(sc.title)}</a>`).join(" · ")}</div>
     ${THEORY[t.id].sections.map(sc => `<article class="card syl-sec theory" id="syl-${sc.id}"><div class="row between"><h3 class="mb0">${esc(sc.title)}</h3>${secSlidesBtn(sc.id, "Diapositivas")}</div>${theoryWithDiagrams(sc)}</article>`).join("")}
     ${topicSummaryHtml(t)}</section>`).join("")}
@@ -584,6 +584,7 @@ function viewHome() {
       <div class="mini-stats"><div><b>${doneL}/${LESSONS.length}</b><span>lecciones</span></div><div><b>${g.n ? g.p + "%" : "—"}</b><span>aciertos</span></div><div><b>${g.best != null ? fmt1(g.best) : "—"}</b><span>mejor nota</span></div></div>
     </div>
   </section>
+  ${SUBJ.homeHtml ? SUBJ.homeHtml() : ""}
   <div class="grid g2 mt">
     <div class="card"><div class="card-h"><h3>Dominio por tema</h3><a class="small" href="#/progreso">Detalle</a></div>
       ${hbars(TOPICS.map(t => { const s = topicStats(t.id); return { label: t.num + ". " + t.short, value: s.m, color: t.color, tip: `${s.seen}/${s.total} vistas`, pm: "tema:" + t.id }; }), { label: "Dominio por tema" })}<p class="tiny muted mb0">Toca un tema para practicar lo que te falta.</p></div>
@@ -617,8 +618,8 @@ function viewLearn() {
   app.innerHTML = `<h1>Aprendizaje</h1>${learnTabs("aprender")}<div class="row between mb-s">${quizToggle()}<a class="small" href="#/resumenes">📋 Ver todos los resúmenes</a></div>
   ${nl ? `<a class="card resume" href="#/leccion/${nl.id}"><span class="ic-sq">${ic("play")}</span><div><div class="eyebrow">Continúa por aquí</div><b>${esc(nl.title)}</b><div class="small muted">Tema ${topicById(nl.tema).num} · ${esc(topicById(nl.tema).title)}</div></div>${ic("arrow", "chev")}</a>` : `<div class="notice">Has completado todas las lecciones. Sigue con las tarjetas y los simulacros.</div>`}
   <div class="grid g2 mt">
-  ${TOPICS.map(t => { const ls = LESSONS.filter(l => l.tema === t.id), s = topicStats(t.id), done = ls.filter(l => S.lessons[l.id] && S.lessons[l.id].done).length;
-    return `<section class="card topic" style="--c:${t.color}"><div class="topic-h"><button class="pm-donut sm" data-pm="tema:${t.id}" title="Practicar lo que te falta del tema">${donut(s.m, "", "", t.color, 54)}</button>
+  ${TOPICS.map((t, ti) => { const ls = LESSONS.filter(l => l.tema === t.id), s = topicStats(t.id), done = ls.filter(l => S.lessons[l.id] && S.lessons[l.id].done).length;
+    return (t.part && (!ti || TOPICS[ti - 1].part !== t.part) ? `<div class="part-h" style="grid-column:1/-1"><h2>${esc(t.partTitle)}</h2>${t.partIntro ? `<p class="small muted mb0">${esc(t.partIntro)}</p>` : ""}</div>` : "") + `<section class="card topic" style="--c:${t.color}"><div class="topic-h"><button class="pm-donut sm" data-pm="tema:${t.id}" title="Practicar lo que te falta del tema">${donut(s.m, "", "", t.color, 54)}</button>
       <div><a href="#/tema/${t.id}" class="th-link"><span class="num">Tema ${t.num}</span><h3>${esc(t.title)}</h3></a><div class="tiny muted">${done}/${ls.length} lecciones · dominio ${s.m}% · <a href="javascript:void 0" data-pm="tema:${t.id}">practicar lo que falta</a></div></div></div>
       <div class="lpath">${ls.map((l, i) => lessonRow(l, i)).join("")}${summaryRow(t)}</div></section>`; }).join("")}
   </div>
@@ -875,7 +876,7 @@ function startFailedQuiz() { const ids = failedIds(); if (!ids.length) return go
 const escF = t => esc(t).replace(/&lt;(\/?)(sub|sup|b|i|br)\s*\/?&gt;/g, "<$1$2>").replace(/&amp;(lt|gt|amp|nbsp|le|ge|middot|minus|asymp|deg);/g, "&$1;");
 const qText = t => escF(t).replace(/\b(incorrectas?|falsas?|INCORRECTAS?|FALSAS?|NO es|no es|no son|NO|no corresponde|excepto|EXCEPTO)\b/g, m => `<b class="neg">${m.toUpperCase()}</b>`);
 const explainHtml = q => `${q.official ? `<div class="official">${q.official}</div>` : ""}${q.expHtml ? `<div class="exp-html"><b>Explicación del recopilatorio:</b>${q.expHtml}</div>` : (q.bank === "exam" ? `<b>${q.official ? "Comentario" : "Explicación orientativa (no oficial)"}:</b> ` : "") + escF(q.exp)}
-  <div class="src">${q.bank === "exam" ? (q.unofficial ? (q.noKey ? "<b>Sin solución oficial ni propuesta</b> · " : (q.keyBy === "calc" ? "<b>Solución calculada por la app (no oficial): " + esc(q.keyText || "respuesta abierta") + "</b> · " : q.keyBy === "doc" ? "<b>Respuesta indicada en el documento original (no oficial): " + esc(q.keyText) + "</b> · " : "<b>Solución PROPUESTA por IA (no oficial): " + esc(q.keyText) + " · confianza " + esc(q.conf) + "</b> · ")) : "Solución oficial: " + esc(q.keyText) + " · ") : ""}${esc(q.src)}</div>${q.sec && lessonById(q.sec) ? `<div class="slide-btns"><button class="btn sm soft" data-theory="${q.id}">📘 Ver la teoría de esta pregunta</button></div>` : ""}${slideButtons(q)}`;
+  <div class="src">${q.openNote ? "<b>" + esc(q.openNote) + "</b> · " : q.keyNote && q.unofficial ? "<b>" + esc(q.keyNote) + ": " + esc(q.keyText) + "</b> · " : q.bank === "exam" ? (q.unofficial ? (q.noKey ? "<b>Sin solución oficial ni propuesta</b> · " : (q.keyBy === "calc" ? "<b>Solución calculada por la app (no oficial): " + esc(q.keyText || "respuesta abierta") + "</b> · " : q.keyBy === "doc" ? "<b>Respuesta indicada en el documento original (no oficial): " + esc(q.keyText) + "</b> · " : "<b>Solución PROPUESTA por IA (no oficial): " + esc(q.keyText) + " · confianza " + esc(q.conf) + "</b> · ")) : "Solución oficial: " + esc(q.keyText) + " · ") : ""}${esc(q.src)}</div>${q.sec && lessonById(q.sec) ? `<div class="slide-btns"><button class="btn sm soft" data-theory="${q.id}">📘 Ver la teoría de esta pregunta</button></div>` : ""}${slideButtons(q)}`;
 function viewQuiz() {
   const Z = S.quiz;
   if (!Z) return go("#/aprender");
@@ -892,7 +893,9 @@ function viewQuiz() {
   let fb = "";
   if (answered) {
     const s = answered.status, showExp = Z.showExp != null ? Z.showExp : s !== "ok";
-    fb = `<div class="feedback ${s === "nokey" ? "partial" : s}">${s === "nokey" ? "Esta pregunta no tiene solución oficial ni propuesta" : s === "ok" ? ic("check") + " ¡Correcta!" : s === "partial" ? "Parcialmente correcta · " + fmt1(answered.score) + " / 0,5" : "Incorrecta"}${q.unofficial && !q.noKey ? (q.keyBy === "doc" ? " · según la respuesta del documento (no oficial)" : " · según la solución propuesta (no oficial)") : ""}
+    fb = q.open ? `<div class="feedback ${s === "ok" ? "ok" : "partial"}">${s === "ok" ? ic("check") + " La tenías" : "A repasar"}
+      <button class="linkbtn" id="z-exp">${showExp ? "Ocultar la solución" : "Ver la solución"}</button></div>
+      ${showExp ? `<div class="explain">${explainHtml(q)}</div>` : ""}` : `<div class="feedback ${s === "nokey" ? "partial" : s}">${s === "nokey" ? "Esta pregunta no tiene solución oficial ni propuesta" : s === "ok" ? ic("check") + " ¡Correcta!" : s === "partial" ? "Parcialmente correcta · " + fmt1(answered.score) + " / 0,5" : "Incorrecta"}${q.open ? "" : q.unofficial && !q.noKey && q.keyFb ? " · " + esc(q.keyFb) : q.unofficial && !q.noKey ? (q.keyBy === "doc" ? " · según la respuesta del documento (no oficial)" : " · según la solución propuesta (no oficial)") : ""}
       <button class="linkbtn" id="z-exp">${showExp ? "Ocultar explicación" : "Ver explicación"}</button></div>
       ${showExp ? `<div class="explain">${explainHtml(q)}</div>` : ""}`;
   }
@@ -904,7 +907,8 @@ function viewQuiz() {
     <div class="qtext">${qText(q.q)}</div>
     ${q.fig ? `<figure class="qfig"><img src="${q.fig}" alt="${esc(q.figAlt || "Figura")}" loading="lazy"><figcaption>Figura original del examen</figcaption></figure>` : ""}${q.fig2 ? `<figure class="qfig"><img src="${q.fig2}" alt="${esc(q.figAlt || "Figura")}" loading="lazy"></figure>` : ""}
     <div class="opts">${optHtml}</div>
-    ${!answered ? `<button class="linkbtn mt" id="z-idk">No lo sé · ver la solución explicada</button>` : ""}
+    ${q.open && !answered ? (Z.rev && Z.rev[id] ? `<div class="explain mt">${explainHtml(q)}</div><p class="small muted mt mb0">¿La tenías?</p><div class="row mt"><button class="btn primary" id="z-had">${ic("check")} La tenía</button><button class="btn soft" id="z-rep">A repasar</button></div>` : `<p class="small muted mt">Pregunta de desarrollo: piensa la respuesta (o escríbela en papel) y después mira lo que tiene que aparecer.</p><button class="btn soft mt" id="z-rev">💡 Ver qué tiene que aparecer</button>`) : ""}
+    ${!answered && !q.open ? `<button class="linkbtn mt" id="z-idk">No lo sé · ver la solución explicada</button>` : ""}
     ${!answered && q.multi ? `<p class="tiny muted mt">Marca todas las que correspondan. Puntúa 0,5 × máx(0, (aciertos − fallos)/nº correctas).</p>` : ""}
     ${fb}
   </article>
@@ -914,6 +918,10 @@ function viewQuiz() {
   const answer = selArr => { const r = scoreQ(q, selArr); Z.ans[id] = { sel: selArr, score: r.score, status: r.status }; recordAnswer(q, r.status); Z.showExp = null; rer(); };
   $$(".opt").forEach(b => b.onclick = () => { const oi = +b.dataset.oi; if (q.multi) { const s = new Set(Z.sel[id] || []); s.has(oi) ? s.delete(oi) : s.add(oi); Z.sel[id] = Array.from(s); rer(); } else answer([oi]); });
   const chk = $("#z-check"); if (chk) chk.onclick = () => answer(Z.sel[id] || []);
+  const rv = $("#z-rev"); if (rv) rv.onclick = () => { Z.rev = Object.assign({}, Z.rev, { [id]: true }); rer(); };
+  const selfA = ok => { Z.ans[id] = { sel: [], score: 0, status: ok ? "ok" : "ko" }; recordAnswer(q, ok ? "ok" : "ko"); Z.showExp = false; rer(); };
+  const zh = $("#z-had"); if (zh) zh.onclick = () => selfA(true);
+  const zr = $("#z-rep"); if (zr) zr.onclick = () => selfA(false);
   const idk = $("#z-idk"); if (idk) idk.onclick = () => { Z.ans[id] = { sel: [], score: 0, status: q.a.length ? "ko" : "nokey", idk: true }; recordAnswer(q, q.a.length ? "ko" : "nokey"); Z.showExp = true; rer(); };
   const ex = $("#z-exp"); if (ex) ex.onclick = () => { const cur = Z.showExp != null ? Z.showExp : answered.status !== "ok"; Z.showExp = !cur; rer(); };
   const pv = $("#z-prev"); if (pv) pv.onclick = () => { Z.i--; Z.showExp = null; rer(); };
@@ -993,7 +1001,7 @@ function viewExams() {
     return `<button class="card exam-tile" data-ex="${e.id}"><span class="v-badge">${e.version}</span><b>${esc(st.short)}</b><small>${EXAM_Q[e.id].length} preguntas · ${e.time} min</small>
     <span class="score-line">${best != null ? `<span class="minibar"><i style="width:${best * 10}%;background:${best >= 5 ? "var(--ok)" : "var(--ko)"}"></i></span><span>${fmt1(best)}*</span>` : `<span class="muted">Sin intentos</span>`}</span></button>`; }).join("")}</div>` :
   Object.entries(EXAM_SETS).filter(([, st]) => st.kind === kind).map(([sk, st]) => `<div class="section-title"><h3 class="mb0">${esc(st.title)} · ${esc(st.date)}</h3>${st.official ? `<span class="tag ok">Solución oficial</span>` : `<span class="tag warn">Sin solución oficial</span>`}</div>
-  ${st.official ? "" : `<p class="small muted">No hay hoja de soluciones de este examen. La app corrige con una <b>solución propuesta por IA (no oficial)</b>, razonada en cada pregunta y con su nivel de confianza (alta, media o baja). La nota es solo una estimación.</p>`}
+  ${st.note ? `<p class="small muted">${st.note}</p>` : st.official ? "" : `<p class="small muted">No hay hoja de soluciones de este examen. La app corrige con una <b>solución propuesta por IA (no oficial)</b>, razonada en cada pregunta y con su nivel de confianza (alta, media o baja). La nota es solo una estimación.</p>`}
   <div class="grid g4">${EXAMS.filter(e => e.set === sk).map(e => { const att = hist.filter(h => h.examId === e.id), best = att.length ? Math.max(...att.map(h => h.grade)) : null;
     return `<button class="card exam-tile" data-ex="${e.id}"><span class="v-badge">${e.version}</span><b>${esc(st.short)} · ${e.version}</b><small>${EXAM_Q[e.id].length} preguntas · ${e.time} min</small>
     <span class="score-line">${best != null ? `<span class="minibar"><i style="width:${best * 10}%;background:${best >= 5 ? "var(--ok)" : "var(--ko)"}"></i></span><span>${fmt1(best)}${st.official ? "" : "*"}</span>` : `<span class="muted">Sin intentos</span>`}</span></button>`; }).join("")}</div>`).join(""))).join("")}
@@ -1102,7 +1110,7 @@ function viewResult(hid) {
       <div class="qgrid res">${qs.map(q => { const st = q.noKey ? "nokey" : scoreQ(q, h.ans[q.n]).status; return `<button class="r-${st}" data-jump="${q.n}" title="Pregunta ${q.n}">${q.n}</button>`; }).join("")}</div></div></div>
   <div class="grid g2 mt">
     <div class="card"><div class="card-h"><h3>Puntos obtenidos por tema</h3></div>${hbars(Object.entries(byT).map(([t, b]) => ({ label: topicById(t).num + ". " + topicById(t).short, value: pct(b.s, b.n), color: topicById(t).color, tip: fmt1(b.s) + " de " + fmt1(b.n) + " puntos" })), { labelW: 150 })}</div>
-    <div class="card"><div class="card-h"><h3>¿Y ahora?</h3></div><p class="small muted">${ex.official ? "Corrección con la hoja oficial de soluciones (" + esc(EXAM_SETS[ex.set].date) + ")." : "<b>Nota estimada</b> con la solución propuesta por la app (no oficial). " + qs.filter(q => q.noKey).length + " preguntas sin clave no puntúan; la nota se escala sobre las demás."}</p>
+    <div class="card"><div class="card-h"><h3>¿Y ahora?</h3></div><p class="small muted">${ex.resNote ? ex.resNote : ex.official ? "Corrección con la hoja oficial de soluciones (" + esc(EXAM_SETS[ex.set].date) + ")." : "<b>Nota estimada</b> con la solución propuesta por la app (no oficial). " + qs.filter(q => q.noKey).length + " preguntas sin clave no puntúan; la nota se escala sobre las demás."}</p>
       <div class="row">${h.ko + h.partial ? `<button class="btn primary" id="r-wrong">Practicar las falladas</button>` : ""}<button class="btn soft" id="r-retry">Repetir examen</button></div></div>
   </div>
   <div class="section-title"><h2>Revisión</h2></div>
