@@ -196,6 +196,12 @@ document.addEventListener("click", e => { const t = e.target.closest("[data-pm]"
 document.addEventListener("keydown", e => { if (e.key === "Enter") { const t = e.target.closest && e.target.closest(".hb-row[data-pm]"); if (t) go("#/dominio/" + t.dataset.pm); } });
 
 /* ---------- resumen de tema, temario seguido y página de dominio ---------- */
+// Siguiente lección del MISMO tema, en orden (8.5 → 8.6), esté hecha o no
+function nextInTopic(id) {
+  const l = lessonById(id); if (!l) return null;
+  const ls = LESSONS.filter(x => x.tema === l.tema);
+  return ls[ls.indexOf(l) + 1] || null;
+}
 const isLastOfTopic = id => { const l = lessonById(id); if (!l) return false; const ls = LESSONS.filter(x => x.tema === l.tema); return ls[ls.length - 1] === l; };
 const summaryRow = t => `<a class="lrow sumrow" href="#/tema/${t.id}/resumen"><span class="lnum">📋</span><span class="ltxt"><b>Resumen del tema</b><small>Ideas clave y confusiones frecuentes para repasar al final</small></span></a>`;
 function topicSummaryHtml(t) {
@@ -929,7 +935,7 @@ function viewQuizSummary() {
   const ok = vals.filter(a => a && a.status === "ok").length, ko = vals.filter(a => a && a.status === "ko").length, pa = vals.filter(a => a && a.status === "partial").length, bl = vals.filter(a => !a).length;
   const p = pct(ok, Z.ids.length - bl || 1);
   const wrongIds = Z.ids.filter(id => Z.ans[id] && Z.ans[id].status !== "ok");
-  const nl = Z.lesson ? nextLesson() : null;
+  const nl = Z.lesson ? nextInTopic(Z.lesson) : null;
   const msg = p >= 80 ? "¡Muy bien!" : p >= 50 ? "Vas por buen camino" : "Conviene repasar";
   const byAp = {}; Z.ids.forEach(id => { const a = Z.ans[id]; if (!a) return; const k = QMAP[id].apartado; const r = byAp[k] || (byAp[k] = { n: 0, ok: 0, tema: QMAP[id].tema }); r.n++; if (a.status === "ok") r.ok++; });
   app.innerHTML = `<div class="card center-card">
