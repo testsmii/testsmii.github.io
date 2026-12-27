@@ -15,9 +15,9 @@ window.SUBJECT = {
   decks: {}, temaDeck: {}, secSlides: {}, slideDir: "",
   p2: false,
   homeHtml,
-  examsBlurb: "Lo que ha caído: julio de 2026 (con solución), enero de 2026, enero de 2024 y tests de 2015-16, por partes, con las preguntas de desarrollo y su respuesta modelo.",
+  examsBlurb: "Lo que ha caído: julio de 2026 (con solución), enero de 2026, enero de 2024 y tests de 2015-16, por partes, con las preguntas de desarrollo y su respuesta modelo. Además, los exámenes de edificación de 2018 a 2025-26 resueltos por una alumna (Wuolah).",
   examIntro: "Contesta antes de mirar. En edificación, un error conceptual puede poner a cero la pregunta entera. Cada examen está separado por partes (el suelo, la nave y la planta). En la app el fallo no resta y las preguntas de desarrollo no puntúan: piensa la respuesta y mira lo que tiene que aparecer.",
-  examKinds: [["Caído", "Lo que ha caído", "Las de julio de 2026 salen de los exámenes con solución. Las de enero y las de 2015-16 son recogidas de otros años y su solución no es oficial."],
+  examKinds: [["Caído", "Lo que ha caído", "Las de julio de 2026 salen de los exámenes con solución. Las de enero y las de 2015-16 son recogidas de otros años y su solución no es oficial. Los de edificación resueltos traen la solución de una alumna (Wuolah), tampoco oficial."],
     ["Practica", "Para practicar", "Preguntas propias, también como examen. Ya están en las lecciones y en el test libre."]],
   examFoot: "* Nota estimada con una solución no oficial (recogida u orientativa)."
 };

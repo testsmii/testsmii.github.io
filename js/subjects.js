@@ -18,7 +18,7 @@ const SUBJECTS = [
   { id: "ci", name: "Complejos Industriales", short: "Complejos", color: "#0b5a43", icon: "img/logo-ci.svg",
     desc: "De la parcela a la planta en marcha: 20 temas (el suelo, la nave y la planta) y 191 preguntas, con lo que cayó en julio de 2026, enero de 2026 y 2024 y los tests de 2015-16.",
     fonts: "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Sans+3:wght@400;600;700&display=swap",
-    scripts: ["js/ci/base.js", "js/ci/temas.js", "js/ci/preguntas.js", "js/ci/banco.js", "js/ci/config.js"] }
+    scripts: ["js/ci/base.js", "js/ci/temas.js", "js/ci/preguntas.js", "js/ci/wuolah.js", "js/ci/banco.js", "js/ci/config.js"] }
 ];
 const KEY = "testsmii_subject";
 const get = () => { try { return localStorage.getItem(KEY); } catch (e) { return null; } };

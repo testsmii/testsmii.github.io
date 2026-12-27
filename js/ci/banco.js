@@ -50,7 +50,25 @@ CI_SETS.forEach(([o, kind, date, official, note]) => {
       resNote: off ? null : "<b>Nota estimada</b> con una solución " + (o === "P" ? "de la app" : "orientativa (no oficial)") + ". Las preguntas de desarrollo no puntúan; la nota se escala sobre las de test." });
   });
 });
+/* Exámenes de Edificación resueltos por una alumna (Wuolah): uno por convocatoria, todo de desarrollo */
+const CI_WU_LABEL = "Solución de una alumna (Wuolah), no oficial";
+const CI_WX = {};
+EXAM_SETS["CI-W"] = { official: false, title: "Edificación resuelta", date: "exámenes resueltos por una alumna (Wuolah)", short: "Edificación", kind: "Caído",
+  note: "Exámenes de edificación industrial con la solución de una alumna, sacada de Wuolah: no es oficial. Todas son de desarrollo; las figuras son las del documento." };
+CI_WU.forEach(w => {
+  const id = "CI-W-" + w.id;
+  CI_WX[id] = w;
+  EXAMS.push({ id, set: "CI-W", year: w.year, conv: "Edificación " + w.version, short: "Edificación", version: w.version, time: Math.max(10, w.qs.length * 5), official: false, kind: "Caído", neg: false,
+    resNote: "<b>Sin nota</b>: todas las preguntas son de desarrollo. Compara cada respuesta con la solución de una alumna (Wuolah), que no es oficial." });
+});
 function buildExamQuestions(exam) {
+  const w = CI_WX[exam.id];
+  if (w) return w.qs.map((x, i) => ({
+    id: exam.id + "-P" + (i + 1), n: i + 1, canon: "C" + (i + 1), tema: x.t, apartado: (THEORY[x.t].sections.find(s => s.id === x.sec) || {}).title || "", q: x.q, o: [], a: [], multi: false, open: true,
+    sec: x.sec, exp: "", expHtml: x.s, expLabel: CI_WU_LABEL, fig: x.fig || null, figAlt: "Figura del examen " + w.version, official: null,
+    src: w.title + " · apartado " + x.n, keyText: "", keyBy: "wuolah", keyNote: CI_WU_LABEL, keyFb: null,
+    openNote: CI_OPEN, unofficial: true, noKey: true, pts: 10 / w.qs.length, pen: 0, part: null
+  }));
   const ex = CI_EX[exam.id], keyed = ex.qs.filter(p => p[2] !== "des").length || 1, N = ex.qs.length;
   return ex.qs.map(([tema, o, k, q, ops, a, e, sec, ap], i) => {
     const open = k === "des", kn = CI_KEY[ex.kb];
