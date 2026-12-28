@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Resumen de fusión nuclear</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1220);--ink:light-dark(#241326,#f5ecf3);--soft:light-dark(#6a566c,#bda9bd);--rule:light-dark(#e3d9e3,#45334a);--plum:light-dark(#4a1a4f,#e3b5e6);
+--hl:light-dark(#ffe26b,#6b5200);--ok:light-dark(#0f6b3c,#7fdca6);--okb:light-dark(#e2f5e9,#173526);--no:light-dark(#b3201c,#ff9d94);--nob:light-dark(#fde8e5,#45191b);--mem:light-dark(#0b4f8a,#a9d4ff);--memb:light-dark(#e3f0fc,#142c44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+header,nav,section,footer{padding-inline:max(16px,calc((100% - 1040px)/2))}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(38px,7vw,52px);margin:0 0 12px}
+h2{font-size:clamp(27px,4.5vw,36px);margin:0 0 6px;color:var(--plum)}
+h3{font-size:20px;margin:32px 0 8px}
+p{max-width:68ch;margin:8px 0}
+header{background:#ff9cc2;color:#241326;padding-block:36px 32px;position:relative;overflow:hidden}
+.back{display:inline-block;color:#241326;font-weight:600;font-size:15px;margin-bottom:14px}
+.rotor{position:absolute!important;right:max(-150px,calc((100% - 1240px)/2));top:24px;width:min(560px,60%)}
+.wide svg{max-width:760px;min-width:520px}.two table{margin-top:0;align-self:start}svg text.d{fill:#241326;font-weight:600}
+header>*{position:relative}
+header .lead{font-size:18px;max-width:46ch}
+.bar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:12px;align-items:center;color:inherit;text-decoration:none;padding:3px 0;min-height:32px;line-height:1.2}
+.bar i{display:flex;align-items:center;height:22px;font-style:normal}
+.bar b{display:block;height:100%;background:#4a1a4f;border-radius:0 4px 4px 0;margin-right:8px}
+.bar:hover span{text-decoration:underline}
+.src{font-size:14px;color:var(--soft)}header .src{color:#4d1c33}
+nav{display:flex;gap:4px;align-items:center;background:var(--bg);border-bottom:1px solid var(--rule);overflow-x:auto;z-index:3}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:12px 10px;font-weight:600;font-size:15px}
+nav a:hover{text-decoration:underline}
+@media(min-width:900px){nav{position:sticky;top:0}}
+section{padding-block:44px 12px}
+.key{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px 20px;margin:16px 0;font-size:15.5px}
+.n{display:inline-block;font-size:14px;font-weight:600;color:var(--soft);margin-bottom:8px}
+mark{background:var(--hl);color:inherit;padding:0 .2em;border-radius:3px;font-weight:600;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cover mark:not(.see){color:transparent;cursor:pointer;background:var(--plum)}
+.cover mark:not(.see) *{color:transparent!important}
+.ok{color:var(--ok);font-weight:600}.no{color:var(--no);font-weight:600}
+.box{border-radius:8px;padding:12px 16px;margin:16px 0}
+.box p{margin:4px 0}.mem{background:var(--memb);color:var(--mem)}.trap{background:var(--nob)}.trap>b:first-child{color:var(--no)}
+.scroll{overflow-x:auto;margin:14px 0}
+table+table{margin-top:20px}table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.4}
+th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 8px;border-bottom:1px solid var(--rule)}
+thead th{border-bottom:2px solid var(--plum);font-family:Outfit,system-ui,sans-serif}
+tbody th{font-weight:600}
+.good{background:var(--okb)}.bad{background:var(--nob)}
+.fx{overflow-x:auto;overflow-y:hidden;padding:6px 0}.katex-display{margin:.5em 0;text-align:left}.katex-display>.katex{text-align:left}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px 32px}
+figure{margin:12px 0}figure svg{width:100%;height:auto;max-width:460px;display:block}figcaption{font-size:15px;color:var(--soft)}
+svg text{font:14px Figtree,system-ui,sans-serif;fill:currentColor}
+ul,ol{padding-left:1.2em;margin:8px 0;max-width:70ch}li{margin:4px 0}
+#tapar{position:fixed;right:16px;bottom:max(16px,env(safe-area-inset-bottom));z-index:4;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:#4a1a4f;color:#fff;font:600 16px Figtree,system-ui,sans-serif;box-shadow:0 2px 10px #0005;cursor:pointer}
+:root[data-theme=dark] #tapar{background:#ff9cc2;color:#241326}
+:focus-visible{outline:3px solid #ff7a1c;outline-offset:2px}
+footer{padding-block:28px 96px;color:var(--soft);font-size:15px}
+@media(max-width:600px){.rotor{display:none}table{font-size:15px}th,td{padding:8px 8px 8px 4px}.bar{grid-template-columns:minmax(0,11em) minmax(0,1fr);font-size:15px}}
+.cmp td,.cmp th{width:33%}.mag{background:#ffc4da;color:#241326}.ine{background:#ffd27a;color:#241326}.sm svg{max-width:560px}
+@media(max-width:820px){.rotor{display:none}}
+@media(max-width:600px){header .bar span{font-weight:600}}
+</style></head><body>
+<header>
+<svg class="rotor" viewBox="0 0 560 330" fill="none" aria-hidden="true"><ellipse cx="290" cy="165" rx="185" ry="88" stroke="#fff" stroke-width="86" opacity=".55"/><ellipse cx="290" cy="165" rx="185" ry="88" stroke="#e8337f" stroke-width="54"/><ellipse cx="290" cy="165" rx="185" ry="88" stroke="#ffd9e8" stroke-width="20"/><g stroke="#4a1a4f" stroke-width="7"><ellipse cx="105" cy="165" rx="46" ry="30"/><ellipse cx="475" cy="165" rx="46" ry="30"/><ellipse cx="290" cy="77" rx="20" ry="44"/><ellipse cx="290" cy="253" rx="22" ry="54"/><ellipse cx="166" cy="99" rx="24" ry="48" transform="rotate(-42 166 99)"/><ellipse cx="414" cy="99" rx="24" ry="48" transform="rotate(42 414 99)"/><ellipse cx="166" cy="231" rx="26" ry="54" transform="rotate(42 166 231)"/><ellipse cx="414" cy="231" rx="26" ry="54" transform="rotate(-42 414 231)"/></g></svg>
+<a class="back" href="../">← Volver a la web</a>
+<h1>Fusión nuclear</h1>
+<p class="lead"><b>El tokamak y el stellarator, el combustible D-T y la temperatura</b> suman 39 de las 97 preguntas de fusión de tus tests. Empieza por ahí.</p>
+<div id="bars"></div>
+<p class="src">Número de preguntas en los exámenes de 2018, 2020 y 2021, en el «Cuaderno de preguntas» y en «Tipo test extra». Muchas se repiten. Toca una barra para ir a su apartado.</p>
+</header>
+<nav aria-label="Apartados"><a href="#comb">Combustible</a><a href="#temp">Temperatura y Lawson</a><a href="#dos">Magnético o inercial</a><a href="#tok">Tokamak</a><a href="#iter">ITER</a><a href="#ine">Inercial y NIF</a><a href="#rad">Radiactividad</a><a href="#prob">Problemas</a><a href="#trampas">Trampas</a><a href="#dudosas">Dudosas</a></nav>
+
+<section style="padding-bottom:0"><b>El color significa lo mismo que en los otros resúmenes</b>
+<div class="key"><span><mark class="see">Amarillo</mark> dato que hay que saberse</span><span><span class="ok">Verde</span> ventaja o respuesta correcta</span><span><span class="no">Rojo</span> inconveniente o trampa</span><span style="color:var(--mem)"><b>Azul</b> frase para recordar</span></div>
+<p>El botón «Tapar datos» esconde todo lo amarillo. Toca cada hueco para comprobar si te lo sabías.</p></section>
+
+<section id="comb"><h2>1. El combustible y la reacción</h2>
+<span class="n">20 preguntas: por qué D-T, de dónde sale cada uno y cuánta energía da</span>
+<h3>Por qué se libera energía</h3>
+<div class="two"><div><p>La <b>energía de enlace</b> mantiene unido el núcleo. Cuanta más hay por nucleón, <mark>más estable</mark> es. El máximo está en el <mark>hierro, ⁵⁶Fe</mark>.</p>
+<p>Se libera energía cuando la energía de enlace <mark>aumenta</mark>, es decir, al acercarse al hierro:</p>
+<ul><li><b>Fusión</b>: se <mark>unen</mark> núcleos <b>ligeros</b>.</li><li><b>Fisión</b>: se <mark>divide</mark> un núcleo <b>pesado</b>.</li></ul></div>
+<figure><svg viewBox="0 0 440 236" role="img" aria-label="Curva de energía de enlace por nucleón: sube desde el deuterio hasta el hierro y baja despacio hasta el uranio. La fusión va hacia el hierro desde la izquierda y la fisión desde la derecha"><path d="M34 12V206H434" fill="none" stroke="currentColor"/><path d="M37 184L39 150L41 65L44 100L53 52L61 46L82 33L124 30L160 31L250 37L340 46L426 55" fill="none" stroke="#e8337f" stroke-width="4" stroke-linejoin="round"/><g fill="#e8337f"><circle cx="37" cy="184" r="5"/><circle cx="41" cy="65" r="5"/><circle cx="124" cy="30" r="6"/><circle cx="426" cy="55" r="5"/></g><text x="46" y="190">²H</text><text x="60" y="80">⁴He</text><text x="112" y="18">⁵⁶Fe</text><text x="396" y="80">²³⁸U</text><path d="M84 128H150M142 121l9 7l-9 7" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="84" y="116" style="font-weight:700">Fusión</text><path d="M330 128H232M240 121l-9 7l9 7" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="284" y="116" style="font-weight:700">Fisión</text><text x="260" y="226">Número másico →</text></svg><figcaption>Energía de enlace por nucleón. Las dos flechas van hacia el hierro.</figcaption></figure></div>
+<h3>La reacción que hay que saberse</h3>
+<div class="fx">$${}^{2}_{1}\mathrm{D}+{}^{3}_{1}\mathrm{T}\rightarrow{}^{4}_{2}\mathrm{He}+n+17{,}6\ \text{MeV}$$</div>
+<table><thead><tr><th>Producto</th><th>Energía</th><th>Qué hace</th></tr></thead><tbody>
+<tr><th>Helio (partícula α)</th><td><mark>3,5 MeV</mark></td><td>Tiene carga: se queda y <mark>calienta el plasma</mark></td></tr>
+<tr><th>Neutrón</th><td><mark>14,1 MeV</mark></td><td>No tiene carga: sale y <mark>calienta agua</mark></td></tr>
+<tr><th>Total</th><td><mark>17,6 MeV</mark></td><td>Del orden del MeV; una reacción química da <b>eV</b></td></tr></tbody></table>
+<div class="box trap"><b>Pregunta repetida (3 veces).</b> Descarta <span class="no">«energía total de 14,1 MeV»</span>, <span class="no">«partícula α de 14,1 MeV»</span> y <span class="no">«He⁵»</span>.</div>
+<h3>Deuterio y tritio</h3>
+<table><thead><tr><th></th><th>Deuterio, ²H</th><th>Tritio, ³H</th></tr></thead><tbody>
+<tr><th>¿Es natural?</th><td class="good"><span class="ok">Sí</span>, está en el <mark>agua</mark>: 1 átomo por cada <mark>6500 de H</mark></td><td class="bad"><span class="no">Casi no existe</span>: hay que <mark>producirlo nuclearmente</mark></td></tr>
+<tr><th>¿Es estable?</th><td class="good"><span class="ok">Sí</span></td><td class="bad"><span class="no">No</span>, es radiactivo, con vida <mark>del orden de la decena de años</mark></td></tr>
+<tr><th>¿De dónde sale?</th><td>Agua de mar</td><td>Del <mark>litio</mark>, en el manto del reactor</td></tr></tbody></table>
+<div class="fx">$${}^{6}\mathrm{Li}+n\rightarrow\mathrm{T}+{}^{4}\mathrm{He}+4{,}78\ \text{MeV}$$</div>
+<h3>Por qué se elige D-T</h3>
+<ul><li>Es la reacción con la <mark>sección eficaz más alta</mark>, o sea, la mayor tasa de reacción.</li><li>Requiere <mark>menor tiempo de confinamiento y menor temperatura de ignición</mark>.</li></ul>
+<table><thead><tr><th>Reacción</th><th>Ignición</th><th>Energía</th></tr></thead><tbody>
+<tr><th>D + T → ⁴He + n</th><td><mark>45 millones ºC</mark> (4 keV)</td><td>17,6 MeV</td></tr>
+<tr><th>D + ³He → ⁴He + p</th><td>350 millones ºC (30 keV)</td><td>18,3 MeV</td></tr>
+<tr><th>D + D → ³He + n, o T + p</th><td>400 millones ºC (35 keV)</td><td>3,3 o 4,0 MeV</td></tr></tbody></table>
+<div class="box trap"><b>Trampa.</b> No se elige D-T <span class="no">«por ser abundante y barato»</span>, <span class="no">«porque los dos son naturales o estables»</span> ni <span class="no">«porque no produce neutrones»</span>. El tritio falla en lo primero y el neutrón de 14,1 MeV en lo último.</div>
+<h3>Energía por gramo</h3>
+<table><thead><tr><th>Combustible</th><th>kJ/g</th></tr></thead><tbody><tr><td>Carbón</td><td>20</td></tr><tr><td>Gasolina</td><td>44</td></tr><tr><td><b>Deuterio-tritio</b></td><td><mark>350 000 000</mark></td></tr></tbody></table>
+<p>Por unidad de masa la fusión da <mark>más que ninguna otra fuente</mark>, también más que la fisión. Según los apuntes, <mark>3 g de D-T</mark> equivalen a casi <mark>30 t de carbón</mark>.</p>
+<div class="box mem"><p><b>«El neutrón neutro se escapa con casi todo»:</b> 14,1 de 17,6 MeV, el 80 %.</p><p><b>«Deuterio, del mar; tritio, del litio».</b></p></div>
+</section>
+
+<section id="temp"><h2>2. Temperatura, plasma y Lawson</h2>
+<span class="n">11 preguntas: «termonuclear», los 40 keV y qué es un plasma</span>
+<p>Los núcleos son positivos y se repelen. Hay que vencer esa <mark>repulsión de Coulomb</mark> con mucha velocidad:</p>
+<table><thead><tr><th>Forma</th><th>¿Sirve?</th></tr></thead><tbody>
+<tr><td>Acelerar haces y chocarlos</td><td class="bad"><span class="no">No es rentable</span></td></tr>
+<tr><td>Calentar la materia, como en el Sol</td><td class="good"><span class="ok">Sí: fusión termonuclear</span></td></tr></tbody></table>
+<p>Solo fusionan los núcleos más rápidos, los de la <mark>cola energética</mark> de la distribución de velocidades.</p>
+<h3>Los números, en orden</h3>
+<table><thead><tr><th>Temperatura o energía</th><th>Qué pasa</th></tr></thead><tbody>
+<tr><td><mark>100 000 ºC</mark></td><td>El deuterio se <b>ioniza</b>: aparece el plasma</td></tr>
+<tr><td><mark>15 millones K</mark></td><td>Núcleo del Sol</td></tr>
+<tr><td><mark>45-50 millones ºC</mark></td><td>Empieza la fusión D-T; núcleos a unos <b>1000 km/s</b></td></tr>
+<tr><td><mark>10⁸ ºC</mark></td><td>Trabajo de un reactor, magnético o inercial: <b>mucho más que el núcleo del Sol</b></td></tr>
+<tr><td><mark>40 keV</mark></td><td>Energía cinética de los núcleos según los tests: <b>decenas de keV</b></td></tr></tbody></table>
+<div class="box trap"><b>keV o MeV.</b> Los núcleos <b>entran</b> con decenas de <span class="ok">keV</span> y la reacción <b>libera</b> <span class="ok">MeV</span>. Lee si preguntan lo que hay que poner o lo que se obtiene.</div>
+<p><b>¿Por qué «termonuclear»?</b> Porque la energía sale de calentar: hay que llegar a <mark>cientos de millones de grados</mark>, o lo que es lo mismo, a <mark>decenas de keV</mark>. No es <span class="no">por los neutrones</span>, ni <span class="no">por ser exotérmica</span>, ni <span class="no">por la temperatura de las paredes</span>.</p>
+<h3>El plasma</h3>
+<p>Es el <mark>cuarto estado de la materia</mark>: un <mark>gas ionizado, neutro localmente</mark>. Hace falta <b>siempre</b>, también en el inercial, aunque la cápsula empiece siendo sólida.</p>
+<h3>Criterio de Lawson: el triple producto</h3>
+<p>Dice cuándo el plasma <mark>genera más energía de la que pierde por difusión</mark>:</p>
+<div class="fx">$$n\cdot\tau\cdot T>3{,}5\cdot10^{28}\ \text{K}\cdot\text{s/m}^3$$</div>
+<p>$n$ es la densidad (partículas/m³), $\tau$ el tiempo de confinamiento (s) y $T$ la temperatura del plasma (K).</p>
+<div class="box mem"><p><b>«Muchos, mucho tiempo y muy calientes»:</b> $n$, $\tau$ y $T$. Si uno baja, otro tiene que subir.</p><p><b>«Se paga en k y se cobra en M».</b></p></div>
+</section>
+
+<section id="dos"><h2>3. ¿Magnético o inercial?</h2>
+<span class="n">4 preguntas directas, y la base de casi todas las demás</span>
+<p>Son los <b>dos métodos</b> con opción a central en la Tierra y los que se llevan más presupuesto. La gravedad solo confina en las estrellas.</p>
+<table class="cmp"><thead><tr><th></th><th class="mag">Magnético (FCM)</th><th class="ine">Inercial (FCI)</th></tr></thead><tbody>
+<tr><th>Qué confina</th><td><mark>Campos magnéticos</mark></td><td>La <mark>propia inercia</mark> al implosionar</td></tr>
+<tr><th>Funcionamiento</th><td><mark>Continuo</mark></td><td><mark>Pulsado</mark>, unos <mark>10 Hz</mark></td></tr>
+<tr><th>Densidad $n$</th><td><mark>10²⁰ m⁻³</mark></td><td><mark>10²⁹ m⁻³</mark></td></tr>
+<tr><th>Tiempo $\tau$</th><td><mark>1-10 s</mark></td><td><mark>10⁻⁹ s</mark> (nanosegundos)</td></tr>
+<tr><th>Temperatura $T$</th><td><mark>10⁸ ºC</mark></td><td><mark>10⁸ ºC</mark></td></tr>
+<tr><th>Máquinas</th><td>JET, <b>ITER</b>, stellarators</td><td><b>NIF</b>, LMJ</td></tr>
+<tr><th>Combustible</th><td>Se inyecta y se retiran los productos</td><td>Cápsulas (blancos) de D-T</td></tr>
+<tr><th>Lo que falla</th><td>Disrupciones, imanes</td><td>Láser y blancos</td></tr></tbody></table>
+<p>El aire tiene 10²⁵ partículas/m³: el plasma magnético es unas 10⁵ veces <b>menos</b> denso y el inercial unas 10⁴ veces <b>más</b>.</p>
+<div class="box trap"><b>Truco para descartar.</b> Si la opción mezcla mundos, es falsa: <span class="no">disrupciones o imanes en el inercial</span>, <span class="no">láser o implosión en el magnético</span>. Y ninguna de las dos es una <span class="no">reacción en cadena</span>.</div>
+<div class="box mem"><p><b>«Magnético: poco y largo. Inercial: mucho y breve».</b> La temperatura es la misma.</p></div>
+</section>
+
+<section id="tok"><h2>4. Magnético: tokamak y stellarator</h2>
+<span class="n">23 preguntas: quién crea cada campo, cómo se calienta, cámara y divertor</span>
+<p>El plasma tiene cargas, y un campo magnético las obliga a girar alrededor de sus líneas:</p>
+<div class="fx">$$\vec F=q\,\vec v\times\vec B$$</div>
+<p>$q$ es la carga, $\vec v$ la velocidad y $\vec B$ el campo. Así se confina en la dirección <mark>perpendicular</mark> al campo. Para que no escapen a lo largo, las líneas se cierran en un <mark>toro</mark> (un donut).</p>
+<p>Con solo el campo toroidal, el plasma es <b>inestable</b> (salchicha y torsión). Hace falta añadir el <b>poloidal</b>.</p>
+<div class="two"><figure><svg viewBox="0 0 440 270" fill="none" role="img" aria-label="Toro de plasma con el solenoide central en el hueco. El campo toroidal recorre el donut a lo largo y el poloidal rodea el tubo"><path d="M60 140A160 62 0 0 1 380 140" stroke="#e8337f" stroke-width="54" opacity=".55"/><rect x="203" y="40" width="34" height="150" rx="4" fill="#ffc04d" stroke="#241326" stroke-width="2"/><path d="M203 62h34M203 84h34M203 106h34M203 128h34M203 150h34" stroke="#241326" stroke-width="2"/><path d="M60 140A160 62 0 0 0 380 140" stroke="#e8337f" stroke-width="54"/><path d="M96 181Q220 222 330 186M320 181l13 4l-8 11" stroke="#fff" stroke-width="4"/><path d="M371 163C406 172 422 150 404 128C394 112 372 108 358 118M370 107l-14 11l16 7" stroke="#2f9fc4" stroke-width="5"/><text x="220" y="26" text-anchor="middle">Solenoide central</text><text x="190" y="252" text-anchor="middle">Toroidal: a lo largo del donut</text><text x="436" y="36" text-anchor="end">Poloidal:</text><text x="436" y="53" text-anchor="end">rodea el tubo</text></svg></figure>
+<table><thead><tr><th>En un tokamak…</th><th>…lo crea</th></tr></thead><tbody>
+<tr><th>Campo toroidal</th><td>Las <mark>bobinas exteriores</mark></td></tr><tr><th>Campo poloidal</th><td>Sobre todo <mark>el propio plasma</mark>, con su corriente</td></tr><tr><th>Corriente del plasma</th><td>La induce el <mark>solenoide central</mark></td></tr></tbody></table></div>
+<p><b>Solenoide central:</b> con su corriente variable <span class="ok">calienta el plasma por efecto óhmico (Joule) y crea un campo poloidal</span>. Descarta <span class="no">«campo toroidal»</span> y <span class="no">«ondas electromagnéticas»</span>.</p>
+<h3>Lo que más cae: en qué se diferencian</h3>
+<table class="cmp"><thead><tr><th></th><th>Tokamak</th><th>Stellarator</th></tr></thead><tbody>
+<tr><th>Campo poloidal y toroidal</th><td><mark>Los dos, a la vez</mark></td><td><mark>Los dos, a la vez</mark></td></tr>
+<tr><th>Origen del poloidal</th><td><mark>Autogenerado</mark> por el plasma</td><td><mark>Bobinas externas</mark></td></tr>
+<tr><th>Corriente en el plasma</th><td><mark>Sí</mark></td><td><mark>No</mark></td></tr>
+<tr><th>Disrupciones</th><td class="bad"><span class="no">Sí</span></td><td class="good"><span class="ok">No</span></td></tr>
+<tr><th>Nivel de confinamiento</th><td class="good"><span class="ok">Mayor</span></td><td class="bad"><span class="no">Menor</span></td></tr>
+<tr><th>Cerca de la fusión</th><td class="good"><span class="ok">Más cerca</span></td><td class="bad"><span class="no">Más lejos</span></td></tr></tbody></table>
+<div class="box trap"><b>Trampa.</b> Los dos son magnéticos y los dos tienen cámara <b>toroidal</b>. Es falso que el stellarator sea <span class="no">cilíndrico</span>, <span class="no">inercial</span> o que <span class="no">confine helio</span>.</div>
+<h3>Cómo se calienta el plasma</h3>
+<table><thead><tr><th>Método</th><th>Qué hay que saber</th></tr></thead><tbody>
+<tr><th>Óhmico</th><td>Llega a <mark>decenas de millones de grados</mark>. Existe, pero <span class="no">no basta</span></td></tr>
+<tr><th>Inyección de neutros</th><td rowspan="2">Son <mark>los fundamentales</mark> para alcanzar la fusión</td></tr>
+<tr><th>Radiofrecuencia (ondas)</th></tr></tbody></table>
+<p>El óhmico se agota porque, al calentarse, el plasma <b>conduce mejor</b> y ofrece menos resistencia.</p>
+<h3>Cámara y divertor</h3>
+<table><thead><tr><th>Pieza</th><th>Función</th></tr></thead><tbody>
+<tr><th>Cámara con su manto</th><td><mark>Blindar</mark>, <mark>reproducir el tritio</mark> y <mark>recuperar la energía</mark>. En el test: «todas son correctas»</td></tr>
+<tr><th>Divertor</th><td>Adonde se derivan las <mark>partículas cargadas</mark> que salen del plasma</td></tr></tbody></table>
+<div class="box trap"><b>Pregunta repetida.</b> El divertor <span class="no">no produce tritio ni litio</span>, <span class="no">no recupera el calor</span> y <span class="no">no se le conducen los neutrones</span>, que al no tener carga no se dejan guiar.</div>
+<div class="box mem"><p><b>«Toroidal, todo el toro; poloidal, por el perímetro del tubo».</b></p><p><b>«El tokamak se lo hace solo; el stellarator lo pide fuera»:</b> el campo poloidal.</p><p><b>«Divertor desvía, manto fabrica».</b></p></div>
+</section>
+
+<section id="iter"><h2>5. JET, ITER y DEMO</h2>
+<span class="n">5 preguntas: qué es y qué no es ITER</span>
+<div class="fx">$$Q=\frac{P_{\text{generada}}}{P_{\text{calentamiento}}}$$</div>
+<table><thead><tr><th></th><th>JET</th><th>ITER</th><th>DEMO</th></tr></thead><tbody>
+<tr><th>Dónde</th><td>Reino Unido</td><td><mark>Francia</mark></td><td>Futuro</td></tr>
+<tr><th>$Q$</th><td><mark>≈ 0,6</mark></td><td><mark>≈ 10</mark></td><td>≈ 25</td></tr>
+<tr><th>Potencia térmica</th><td>16 MW</td><td><mark>500 MW</mark></td><td>2000-4000 MW</td></tr>
+<tr><th>Volumen</th><td>80 m³</td><td><mark>800 m³</mark></td><td>1000-3500 m³</td></tr>
+<tr><th>Diámetro</th><td>5,92 m</td><td>12,4 m</td><td>13-19 m</td></tr></tbody></table>
+<p>Se construyen cada vez más grandes porque <mark>el tamaño mejora el confinamiento</mark>.</p>
+<div class="two"><div><h3><span class="ok">ITER sí es</span></h3><ul><li>Un <b>tokamak</b> experimental</li><li>Una instalación <mark>discontinua</mark> que producirá <mark>500 MW térmicos</mark></li><li>Un banco de pruebas: habrá envolturas (mantos) solo <mark>en algunas puertas</mark></li></ul></div>
+<div><h3><span class="no">ITER no es</span></h3><ul><li>Una planta de potencia ni un reactor comercial</li><li>Una máquina <b>conectada a la red</b></li><li>Una instalación solo para ensayar materiales (eso es IFMIF)</li></ul></div></div>
+<h3>Materiales de ITER</h3>
+<table><thead><tr><th>Pieza</th><th>Material</th><th>Temperatura</th></tr></thead><tbody>
+<tr><th>Solenoide y bobinas toroidales</th><td><mark>Nb₃Sn</mark>, superconductor</td><td rowspan="2"><mark>−269 ºC</mark></td></tr>
+<tr><th>Bobinas poloidales</th><td><mark>NbTi</mark>, superconductor</td></tr>
+<tr><th>Cámara de vacío</th><td>Acero inoxidable</td><td>200 ºC</td></tr>
+<tr><th>Módulos de protección</th><td>Berilio y acero</td><td>—</td></tr>
+<tr><th>Divertor</th><td><mark>Wolframio</mark> y acero</td><td><mark>2000 ºC</mark></td></tr>
+<tr><th>Plasma</th><td>—</td><td>200 millones ºC</td></tr></tbody></table>
+<p class="src">No han preguntado los materiales en estos tests, pero están en la diapositiva 53.</p>
+<div class="box mem"><p><b>«JET, ITER, DEMO: 0,6 – 10 – 25».</b></p><p><b>«500 térmicos, cero a la red»:</b> ITER.</p></div>
+</section>
+
+<section id="ine"><h2>6. Inercial, ganancia y NIF</h2>
+<span class="n">29 preguntas: láser, fases, tamaños y disparo directo o indirecto</span>
+<p>Se comprime una cápsula tan deprisa que fusiona <mark>antes de que le dé tiempo a expandirse</mark>.</p>
+<h3>Las cuatro fases</h3>
+<ol><li><mark>Iluminación</mark>: el láser calienta la capa exterior, que sale disparada hacia fuera.</li><li><mark>Implosión</mark>: esa reacción empuja el resto hacia dentro y lo comprime.</li><li><mark>Ignición</mark>: el centro alcanza la temperatura de fusión.</li><li><mark>Quemado</mark>: la fusión se propaga al resto del combustible.</li></ol>
+<h3>Tamaños y tiempos</h3>
+<table><thead><tr><th>Qué</th><th>Orden de magnitud</th></tr></thead><tbody>
+<tr><td>Diámetro de la cápsula</td><td><mark>milímetros</mark></td></tr><tr><td>Masa de D-T</td><td><mark>miligramos</mark></td></tr><tr><td>Compresión y confinamiento</td><td><mark>nanosegundos</mark></td></tr><tr><td>Frecuencia de disparo de una planta</td><td><mark>≈ 10 Hz</mark></td></tr></tbody></table>
+<h3>Disparo directo o indirecto</h3>
+<figure class="sm"><svg viewBox="0 0 560 170" fill="none" role="img" aria-label="Directo: los láseres dan en la cápsula. Indirecto: los láseres dan en las paredes de una cavidad, el hohlraum, y los rayos X comprimen la cápsula"><g stroke="#2f9fc4" stroke-width="3"><path d="M24 40L98 74M24 128L98 94M216 40L142 74M216 128L142 94M120 12V60M120 156V108"/><path d="M296 78L366 36M296 90L366 132M544 78L474 36M544 90L474 132"/></g><circle cx="120" cy="84" r="20" fill="#e8337f"/><path d="M330 58V30H510V58M330 110V138H510V110" stroke="#d99a1c" stroke-width="7" stroke-linejoin="round"/><g stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"><path d="M362 40L404 72M362 128L404 96M478 40L436 72M478 128L436 96"/></g><circle cx="420" cy="84" r="18" fill="#e8337f"/></svg><div class="two" style="max-width:560px;grid-template-columns:1fr 1fr"><b>Directo: a la cápsula</b><b>Indirecto: a las paredes del hohlraum</b></div></figure>
+<table class="cmp"><thead><tr><th></th><th>Directo</th><th>Indirecto</th></tr></thead><tbody>
+<tr><th>El láser da en</th><td>La <mark>cápsula</mark></td><td>Las <mark>paredes del hohlraum</mark>, que emite rayos X</td></tr>
+<tr><th>Eficiencia</th><td class="good"><span class="ok">Mayor</span></td><td class="bad"><span class="no">Menor</span></td></tr>
+<tr><th>Compresión</th><td class="bad"><span class="no">Menos homogénea</span></td><td class="good"><span class="ok">Más homogénea, mejor</span></td></tr></tbody></table>
+<p>La inestabilidad que estropea la compresión es la de <mark>Rayleigh-Taylor</mark>. La iluminación, directa o indirecta, puede ir con <b>ignición central o rápida</b>.</p>
+<div class="box trap"><b>¿Para qué es el láser?</b> Para <span class="ok">calentar y comprimir el combustible</span>. No es solo <span class="no">«para calentar»</span>, y no <span class="no">«mantiene confinado el plasma»</span>: eso lo hace la inercia.</div>
+<h3>La ganancia</h3>
+<div class="fx">$$G=\frac{E_{\text{fusión}}}{E_{\text{depositada en el blanco}}}$$</div>
+<table><thead><tr><th>Valor</th><th>Significado</th></tr></thead><tbody>
+<tr><td>$Q=1$</td><td><mark>Breakeven</mark>: sale lo mismo que se depositó, <b>sin ganancia neta</b></td></tr>
+<tr><td>$Q>1$</td><td>Hay ganancia</td></tr>
+<tr><td>Factor 100 o 200</td><td><span class="no">Nadie lo ha conseguido todavía</span></td></tr></tbody></table>
+<h3>NIF</h3>
+<table><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody>
+<tr><td>Dónde</td><td>Lawrence Livermore, <mark>EE. UU.</mark></td></tr>
+<tr><td>Láser</td><td><mark>192 haces</mark>, 2 MJ en 10⁻⁹ s, disparo <mark>indirecto</mark></td></tr>
+<tr><td>Ignición</td><td><mark>5 de diciembre de 2022</mark></td></tr>
+<tr><td>Récord de los apuntes</td><td><mark>5,2 MJ</mark>, 12 de febrero de 2024</td></tr></tbody></table>
+<p>NIF es un experimento, <b>no una planta</b>, y no recupera tritio. Para una central harían falta un <mark>láser repetitivo y eficiente</mark>, que hoy <b>no existe</b>, y un <mark>modelo de ignición válido</mark>. La energía se sacaría como en una térmica: del <mark>calor depositado en las paredes</mark>.</p>
+<p class="src">Dato de actualidad: en 2025 NIF llegó a <a href="https://www.notebookcheck.net/Laser-powered-fusion-NIF-hits-record-8-6-MJ-output.1019076.0.html" style="color:inherit">8,6 MJ</a>, unas 4 veces la energía del láser. En el examen, sigue los apuntes.</p>
+<div class="box mem"><p><b>«I, I, I… ¡Quema!»:</b> Iluminación, Implosión, Ignición y Quemado.</p><p><b>«Mili, mili, nano»:</b> milímetros, miligramos y nanosegundos.</p><p><b>«Directo rinde, indirecto reparte».</b></p></div>
+</section>
+
+<section id="rad"><h2>7. Radiactividad, ventajas y retos</h2>
+<span class="n">5 preguntas: de dónde viene la radiactividad y los materiales</span>
+<div class="box trap"><b>Pregunta repetida.</b> La radiactividad de un reactor de fusión viene de la <span class="ok">activación de los materiales por los neutrones y del tritio no quemado</span>. No viene de <span class="no">productos de fisión</span>, ni <span class="no">del confinamiento</span>, ni <span class="no">de los campos electromagnéticos</span>.</div>
+<table class="cmp"><thead><tr><th></th><th>Fusión</th><th>Fisión</th></tr></thead><tbody>
+<tr><th>Combustible</th><td class="good">D del agua, para <span class="ok">millones de años</span>; T del litio</td><td class="bad">Uranio enriquecido; el ²³⁵U es el <mark>0,7 %</mark></td></tr>
+<tr><th>Reacción descontrolada</th><td class="good"><span class="ok">No hay riesgo</span>: no es un reactor crítico</td><td class="bad"><span class="no">Hay riesgo</span></td></tr>
+<tr><th>Productos</th><td class="good">Helio <span class="ok">estable</span>, aunque el neutrón activa materiales</td><td class="bad"><span class="no">Radiactivos</span></td></tr>
+<tr><th>Proliferación</th><td class="good"><span class="ok">Menor riesgo</span></td><td class="bad"><span class="no">Mayor riesgo</span></td></tr></tbody></table>
+<h3>Lo que falta por resolver</h3>
+<table><thead><tr><th>Dónde</th><th>Reto</th></tr></thead><tbody>
+<tr><th>En los dos</th><td>Los <mark>materiales de la primera pared</mark>. En el test, los materiales <b>sí</b> son un problema esencial</td></tr>
+<tr><th>Magnético</th><td>Aumentar $\tau$ con menos inestabilidades, <mark>producir tritio</mark>, tamaño e imanes</td></tr>
+<tr><th>Inercial</th><td><mark>Eficiencia de los láseres</mark> y fabricación de blancos</td></tr></tbody></table>
+<p>Todavía <mark>no hay producción neta de energía</mark> en un reactor. La ignición de NIF cuenta la energía del láser que llega al blanco, no toda la que gasta la instalación.</p>
+</section>
+
+<section id="prob"><h2>8. Los dos problemas numéricos</h2>
+<span class="n">Preguntas 133 y 135 de «Tipo test extra»</span>
+<h3>Agua para un día de reactor</h3>
+<p>Planta de 1000 MW eléctricos, rendimiento del 30 %, y solo se aprovechan los 14,1 MeV del neutrón. ¿Qué volumen de agua contiene el deuterio de un día?</p>
+<p><b>1. Energía térmica en un día</b></p>
+<div class="fx">$$P_t=\frac{1000}{0{,}30}=3333\ \text{MW}$$</div><div class="fx">$$E=3333\cdot10^{6}\cdot86\,400=2{,}88\cdot10^{14}\ \text{J}$$</div>
+<p><b>2. Fusiones, que son los átomos de D</b></p>
+<div class="fx">$$N_D=\frac{2{,}88\cdot10^{14}}{14{,}1\cdot10^{6}\cdot1{,}6\cdot10^{-19}}$$</div><div class="fx">$$N_D=1{,}28\cdot10^{26}$$</div>
+<p><b>3. Átomos de H y moles de agua</b> (2 átomos de H por molécula)</p>
+<div class="fx">$$N_H=6500\,N_D=8{,}3\cdot10^{29}$$</div><div class="fx">$$n_{agua}=\frac{8{,}3\cdot10^{29}}{2\cdot6{,}022\cdot10^{23}}=6{,}9\cdot10^{5}\ \text{mol}$$</div>
+<p><b>4. Masa y volumen</b></p>
+<div class="fx">$$m=6{,}9\cdot10^{5}\cdot0{,}018\approx12\,400\ \text{kg}$$</div><div class="fx">$$V\approx12{,}4\ \text{m}^3$$</div>
+<div class="box trap"><b>Dos despistes.</b> El enunciado escribe 1 eV = 1,6e19 J y es $1{,}6\cdot10^{-19}$. Y no olvides dividir entre 2 al pasar de H a agua.</div>
+<h3>Eficiencia del láser de NIF</h3>
+<p>Cada uno de los 192 haces da 10,4 kJ. Las 7680 lámparas consumen 50 kJ cada una.</p>
+<div class="fx">$$\eta=\frac{192\cdot10{,}4}{7680\cdot50}=\frac{1996{,}8}{384\,000}=0{,}52\ \%$$</div>
+<p>Por eso los láseres son el gran reto del inercial: se pierde más del 99 %.</p>
+</section>
+
+<section id="trampas"><h2>Trampas que se repiten</h2>
+<table><thead><tr><th>Si lees…</th><th>Piensa…</th></tr></thead><tbody id="tr"></tbody></table></section>
+
+<section id="dudosas"><h2>Preguntas dudosas</h2>
+<p>Cada pregunta razonada con los apuntes, sin fiarse de la clave. En estas la clave falla, se contradice o el enunciado cojea. El número es el del «Cuaderno de preguntas».</p>
+<table><thead><tr><th>Pregunta</th><th>Qué pasa</th><th>Yo marcaría</th></tr></thead><tbody>
+<tr><td><b>149.</b> ITER es…</td><td>La clave marca «probar <b>todos</b> los elementos necesarios». Pero ITER no lleva manto completo ni produce electricidad: eso le toca a DEMO</td><td><b>c)</b> reactor experimental para investigar el confinamiento magnético. <span class="no">Distinta de la clave</span></td></tr>
+<tr><td><b>150.</b> Mayores logros: NIF y JET</td><td>La clave marca la a). La c) dice lo mismo y añade que JET no llegó al breakeven, que es cierto ($Q\approx0{,}6$)</td><td><b>c)</b>, por ser la más completa. <span class="no">Distinta de la clave</span></td></tr>
+<tr><td><b>142.</b> $Q=1$ en FCI</td><td>La c) dice que se genera «más» energía que la depositada. Con $Q=1$ es <b>la misma</b></td><td><b>c)</b>: es la que une breakeven y «no hay ganancia»</td></tr>
+<tr><td><b>147.</b> Tiempo de confinamiento inercial</td><td>La propuesta de la web para el examen de 2018 es 1-100 ps. Los apuntes dan 10⁻⁹ s</td><td><b>a)</b> entre 1 ns y 100 ns</td></tr>
+<tr><td><b>146.</b> «En una instalación de FCI»</td><td>Al enunciado le falta «el disparo indirecto», como en el examen de 2020</td><td><b>c)</b> favorece una mejor compresión</td></tr>
+<tr><td><b>158.</b> El stellarator es…</td><td>Es seguro que no tiene disrupciones. Lo de no tener modos en el borde (ELM) es discutible: se han visto en alguno</td><td><b>a)</b> libre de los dos, con dudas frente a la d)</td></tr></tbody></table>
+<p>Merece la pena preguntar al profesor la 149, la 150 y la 158.</p></section>
+<footer>Hecho con los apuntes de Fusión 26-27 y los tests de la web. No están en las diapositivas y salen de las preguntas o de conocimiento general: los 192 haces, los 10 Hz, los métodos de calentamiento, la función del divertor y casi toda la comparación con el stellarator. · Lucía Velasco</footer>
+<button id="tapar" type="button" aria-pressed="false">Tapar datos</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{
+const d=[['Tokamak y stellarator',15,'tok'],['Combustible: D, T y litio',13,'comb'],['Temperatura y plasma',11,'temp'],['Láser, disparo y fases',9,'ine'],['Inercial: tiempos y tamaños',9,'ine'],['NIF y JET',8,'ine'],['Energía de la reacción',7,'comb'],['Qué es ITER',5,'iter'],['Cámara, divertor y calor',5,'tok'],['Radiactividad y materiales',5,'rad'],['Magnético: continuo y métodos',4,'dos'],['Calentar el plasma',3,'tok'],['Ganancia',3,'ine']];
+document.getElementById('bars').innerHTML=d.map(([t,n,h])=>`<a class="bar" href="#${h}"><span>${t}</span><i><b style="width:${n/15*40}%"></b>${n}</i></a>`).join('');
+const t=[['«El tritio es natural y abundante»','Falso: se produce a partir del litio'],['«El deuterio es artificial» o «radiactivo»','Falso: es natural y estable'],['«El combustible es ¹H y ²H»','Falso: ²H y ³H'],['«Escasez de deuterio»','Falso: está en el agua de mar'],['«Los núcleos necesitan 40 MeV», «40 eV»','Falso: 40 keV'],['«La fusión da keV»','Falso: MeV'],['«En el inercial no hace falta plasma»','Falso: siempre hace falta'],['«Temperaturas similares a las del núcleo del Sol»','Falso: mucho mayores'],['«El calentamiento óhmico es suficiente»','Falso: faltan neutros y radiofrecuencia'],['«Solo hay neutros y radiofrecuencia»','Falso: también existe el óhmico'],['«Primero el campo toroidal y luego el poloidal»','Falso: los dos a la vez'],['«Por el plasma del stellarator circula corriente»','Falso: eso es el tokamak'],['«Tras la ignición ya no hay que confinar»','Falso: lo que sobra es calentar desde fuera'],['«Más láseres para tener una planta inercial»','Falso: láser repetitivo y eficiente'],['«ITER conectado a la red», «1000 MWe»','Falso: 500 MW térmicos y sin red'],['«NIF es magnético» o «usa un acelerador»','Falso: inercial con láser'],['«1000 láseres sobre la cápsula»','Falso: 192, sobre las paredes del hohlraum'],['«Reactor crítico», «reacción en cadena»','Falso: eso es la fisión']];
+document.getElementById('tr').innerHTML=t.map(([a,b])=>`<tr><td>${a}</td><td>${b.replace(/^Falso/,'<span class="no">Falso</span>')}</td></tr>`).join('');
+const b=document.getElementById('tapar');
+b.onclick=()=>{const on=document.body.classList.toggle('cover');b.textContent=on?'Mostrar datos':'Tapar datos';b.setAttribute('aria-pressed',on);document.querySelectorAll('section mark').forEach((m,i)=>{if(i){m.classList.remove('see');if(on){m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Dato tapado')}else{m.removeAttribute('tabindex');m.removeAttribute('role');m.removeAttribute('aria-label')}}})};
+const see=e=>{const m=e.target.closest('mark');if(m&&document.body.classList.contains('cover')&&!m.classList.contains('see')){m.classList.add('see');m.removeAttribute('aria-label');e.preventDefault()}};
+document.addEventListener('click',see);document.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')see(e)});
+renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});
+}</script></body></html>

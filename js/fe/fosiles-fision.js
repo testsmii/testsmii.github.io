@@ -775,6 +775,7 @@ THEORY.FIS = {
   ],
   sections: [
     { id: "fis-mundo", title: "1. La energía nuclear en el mundo", slides: ["FIS", 1, 21], html: `
+<div class="callout" style="border-left:4px solid #4a1a4f;background:#f6eff6;padding:10px 14px;border-radius:8px;margin:0 0 14px"><b>Resumen de examen de fisión nuclear</b>: lo que más cae en los tests, tablas, fórmulas, trampas y un botón para tapar los datos y repasar. <a href="resumenes/fision.html" target="_blank" rel="noopener"><b>Abrir el resumen →</b></a></div>
 <p>La nuclear supone ≈ 5 % de la energía primaria mundial (diap. 4-5). El tema estudia su papel en el mundo y en España, los fundamentos físicos, las reacciones neutrónicas, los reactores y la gestión de los residuos (diap. 2).</p>
 <h4>Generación nuclear mundial</h4>
 <p>La generación mundial crece rápido entre 1970 y 1990, se estanca en torno a 2.500-2.800 TWh desde 2000, cae tras 2011 (≈ 2.430 TWh en 2012) y vuelve a subir hasta ≈ <b>2.800 TWh en 2025</b> (diap. 6). Por países (diap. 7-8):</p>

@@ -23,6 +23,7 @@ THEORY.FUS = {
   ],
   sections: [
     { id: "fus-panorama", title: "1. Panorama energético y motivación", slides: ["FUS", 1, 8], html: `
+<div class="callout" style="border-left:4px solid #4a1a4f;background:#f6eff6;padding:10px 14px;border-radius:8px;margin:0 0 14px"><b>Resumen de examen de fusión nuclear</b>: lo que más cae en los tests, tablas, fórmulas, trampas y un botón para tapar los datos y repasar. <a href="resumenes/fusion.html" target="_blank" rel="noopener"><b>Abrir el resumen →</b></a></div>
 <p>La presentación se organiza en cuatro bloques (diap. 2): panorama energético, el átomo y la fusión (estructura atómica, reacción, plasma y confinamiento), fusión por <b>confinamiento magnético</b> (ITER) y por <b>confinamiento inercial</b> (NIF). La fusión se presenta como solución a los paradigmas de <b>escasez de combustible</b> y <b>cambio climático</b>.</p>
 <h4>Consumo mundial de energía</h4>
 <p>La diap. 4 muestra el consumo global por fuente (2000-2024, en EJ), con petróleo y carbón por encima de 150 EJ y el gas natural creciendo hasta casi 150 EJ, mientras nuclear e hidráulica se mantienen bajas y eólica + solar crecen desde casi cero. Reparto de la energía primaria mundial en <b>2020</b>:</p>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Resumen de energía solar</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1220);--ink:light-dark(#241326,#f5ecf3);--soft:light-dark(#6a566c,#bda9bd);--rule:light-dark(#e3d9e3,#45334a);--plum:light-dark(#4a1a4f,#e3b5e6);
+--hl:light-dark(#ffe26b,#6b5200);--ok:light-dark(#0f6b3c,#7fdca6);--okb:light-dark(#e2f5e9,#173526);--no:light-dark(#b3201c,#ff9d94);--nob:light-dark(#fde8e5,#45191b);--mem:light-dark(#0b4f8a,#a9d4ff);--memb:light-dark(#e3f0fc,#142c44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+header,nav,section,footer{padding-inline:max(16px,calc((100% - 1040px)/2))}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(38px,7vw,52px);margin:0 0 12px}
+h2{font-size:clamp(27px,4.5vw,36px);margin:0 0 6px;color:var(--plum)}
+h3{font-size:20px;margin:32px 0 8px}
+p{max-width:68ch;margin:8px 0}
+header{background:#ffcb2e;color:#241326;padding-block:36px 32px;position:relative;overflow:hidden}
+header::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:#ff9f1c;right:-150px;top:-230px}
+header>*{position:relative}
+.back{display:inline-block;color:#241326;font-weight:600;font-size:15px;margin-bottom:14px}
+header .lead{font-size:18px;max-width:46ch}
+.bar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:12px;align-items:center;color:inherit;text-decoration:none;padding:3px 0;min-height:32px;line-height:1.2}
+.bar i{display:flex;align-items:center;height:22px;font-style:normal}
+.bar b{display:block;height:100%;background:#4a1a4f;border-radius:0 4px 4px 0;margin-right:8px}
+.bar:hover span{text-decoration:underline}
+.src{font-size:14px;color:var(--soft)}header .src{color:#4b3410}
+nav{display:flex;gap:4px;align-items:center;background:var(--bg);border-bottom:1px solid var(--rule);overflow-x:auto;z-index:3}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:12px 10px;font-weight:600;font-size:15px}
+nav a:hover{text-decoration:underline}
+@media(min-width:900px){nav{position:sticky;top:0}}
+section{padding-block:44px 12px}
+.key{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px 20px;margin:16px 0;font-size:15.5px}
+.n{display:inline-block;font-size:14px;font-weight:600;color:var(--soft);margin-bottom:8px}
+mark{background:var(--hl);color:inherit;padding:0 .2em;border-radius:3px;font-weight:600;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cover mark:not(.see){color:transparent;cursor:pointer;background:var(--plum)}
+.cover mark:not(.see) *{color:transparent!important}
+.ok{color:var(--ok);font-weight:600}.no{color:var(--no);font-weight:600}
+.box{border-radius:8px;padding:12px 16px;margin:16px 0}
+.box p{margin:4px 0}.mem{background:var(--memb);color:var(--mem)}.trap{background:var(--nob)}.trap>b:first-child{color:var(--no)}
+.scroll{overflow-x:auto;margin:14px 0}
+table+table{margin-top:20px}table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.4}
+th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 8px;border-bottom:1px solid var(--rule)}
+thead th{border-bottom:2px solid var(--plum);font-family:Outfit,system-ui,sans-serif}
+tbody th{font-weight:600}
+.good{background:var(--okb)}.bad{background:var(--nob)}
+.tec{min-width:760px}.tec thead th{color:#241326;border:0}
+.t1{background:#ffe89a}.t2{background:#ffc04d}.t3{background:#ff8f4a}.t4{background:#f56a5a}
+.tec svg{display:block;width:100%;max-width:120px;height:56px;margin-bottom:6px}
+.fx{overflow-x:auto;overflow-y:hidden;padding:6px 0}.katex-display{margin:.5em 0;text-align:left}.katex-display>.katex{text-align:left}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px 32px}
+figure{margin:12px 0}figure svg{width:100%;height:auto;max-width:460px;display:block}figcaption{font-size:15px;color:var(--soft)}
+svg text{font:14px Figtree,system-ui,sans-serif;fill:currentColor}
+ul{padding-left:1.2em;margin:8px 0;max-width:70ch}li{margin:4px 0}
+#tapar{position:fixed;right:16px;bottom:max(16px,env(safe-area-inset-bottom));z-index:4;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:#4a1a4f;color:#fff;font:600 16px Figtree,system-ui,sans-serif;box-shadow:0 2px 10px #0005;cursor:pointer}
+:root[data-theme=dark] #tapar{background:#ffcb2e;color:#241326}
+:focus-visible{outline:3px solid #ff7a1c;outline-offset:2px}
+footer{padding-block:28px 96px;color:var(--soft);font-size:15px}
+@media(max-width:600px){table{font-size:15px}th,td{padding:8px 8px 8px 4px}.bar{grid-template-columns:minmax(0,11em) minmax(0,1fr);font-size:15px}.tec .name{position:sticky;left:0;width:104px;min-width:104px;background:var(--bg)}.tec{font-size:14.5px}}
+</style></head><body>
+<header>
+<a class="back" href="../">← Volver a la web</a>
+<h1>Energía solar</h1>
+<p class="lead"><b>El rendimiento del colector y para qué sirve concentrar</b> suman 13 de las 55 preguntas de solar de tus tests. Empieza por ahí.</p>
+<div id="bars"></div>
+<p class="src">Número de preguntas en los exámenes de 2018, 2020 y 2021 y en el test por temas de la web. Muchas se repiten de un año a otro. Toca una barra para ir a su apartado.</p>
+</header>
+<nav aria-label="Apartados"><a href="#recurso">Recurso</a><a href="#colector">Colector plano</a><a href="#acs">ACS y calefacción</a><a href="#conc">Concentración</a><a href="#fv">Fotovoltaica</a><a href="#trampas">Trampas</a><a href="#dudosas">Dudosas</a></nav>
+
+<section style="padding-bottom:0"><b>El color significa siempre lo mismo</b>
+<div class="key"><span><mark class="see">Amarillo</mark> dato que hay que saberse</span><span><span class="ok">Verde</span> ventaja o respuesta correcta</span><span><span class="no">Rojo</span> inconveniente o trampa</span><span style="color:var(--mem)"><b>Azul</b> frase para recordar</span></div>
+<p>El botón «Tapar datos» esconde todo lo amarillo. Toca cada hueco para comprobar si te lo sabías.</p></section>
+
+<section id="recurso"><h2>1. El recurso solar</h2>
+<span class="n">10 preguntas: constante solar, orientación, radiación difusa y balance</span>
+<h3>Constante solar</h3>
+<p>Potencia por unidad de área que llega a una superficie <mark>perpendicular</mark> a la radiación <mark>extraterrestre</mark> (sin atmósfera), a la <mark>distancia media</mark> Tierra-Sol.</p>
+<div class="fx">$$G_{sc}=1353\ \text{W/m}^2\approx 1{,}3\ \text{kW/m}^2$$</div>
+<div class="fx">$$G_{on}=G_{sc}\left(1+0{,}033\cos\frac{360\,n}{365}\right)$$</div>
+<p>$n$ es el día del año. Cambia porque varía la <mark>distancia Tierra-Sol</mark>, no por el tiempo ni por la inclinación de los rayos: unos 1410 W/m² en enero y 1320 W/m² en julio.</p>
+<div class="box trap"><b>Trampa de unidades.</b> Es <b>potencia</b> por área (W/m²). Descarta J/m² (energía) y 1300 kW/m² (mil veces más). En cambio, 1300 J/(s·m²) sí es lo mismo que 1,3 kW/m².</div>
+<h3>Qué le pasa a la luz en la atmósfera</h3>
+<table><thead><tr><th>Destino</th><th>Parte</th></tr></thead><tbody>
+<tr><td>Llega <b>directa</b> a la Tierra</td><td><mark>70 %</mark></td></tr><tr><td><b>Absorbida</b> (aire, vapor de agua, ozono, polvo)</td><td><mark>18 %</mark></td></tr><tr><td>Llega <b>difusa</b>, dispersada hacia la Tierra</td><td><mark>7 %</mark></td></tr><tr><td>Dispersada al espacio</td><td><mark>3 %</mark></td></tr></tbody></table>
+<p class="src">Son las cifras de la diapositiva 4. Suman 98 %, no 100 %.</p>
+<table><thead><tr><th>Radiación</th><th>Qué es</th></tr></thead><tbody>
+<tr><th>Directa</th><td>Llega <b>sin cambiar</b> de dirección</td></tr><tr><th>Difusa</th><td>Llega después de que la atmósfera la haya <mark>dispersado</mark></td></tr><tr><th>Reflejada</th><td>Rebota antes en alguna superficie</td></tr></tbody></table>
+<ul><li>El <b>azul se dispersa</b> porque su longitud de onda es parecida al tamaño de las partículas. El rojo apenas se ve afectado.</li>
+<li>La irradiancia media en el suelo depende de la <mark>meteorología, la latitud y la estación</mark>.</li>
+<li>Balance terrestre: la energía nos llega casi toda en <mark>onda corta</mark>.</li></ul>
+<p><b>Masa de aire:</b> camino real de la luz entre camino vertical, con $\theta$ el ángulo cenital.</p>
+<div class="fx">$$AM=\frac{Y}{X}=\frac{1}{\cos\theta}$$</div><div class="fx">$$\theta=60^\circ\Rightarrow AM=2$$</div>
+<h3>Ángulos e inclinación del panel</h3>
+<div class="two"><table><thead><tr><th>Para captar más en</th><th>Inclinación</th><th>A 40º N</th></tr></thead><tbody>
+<tr><td>Todo el año</td><td><mark>latitud</mark></td><td>40º</td></tr><tr><td>Invierno</td><td><mark>latitud + 10º</mark></td><td>50º</td></tr><tr><td>Verano</td><td><mark>latitud − 10º</mark></td><td>30º</td></tr></tbody></table>
+<table><thead><tr><th>Fecha</th><th>Declinación</th></tr></thead><tbody>
+<tr><td>Solsticio de junio</td><td><mark>+23,45º</mark></td></tr><tr><td>Equinoccios</td><td><mark>0º</mark></td></tr><tr><td>Solsticio de diciembre</td><td><mark>−23,45º</mark></td></tr></tbody></table></div>
+<ul><li><b>Cenital</b>: desde la vertical. <b>Elevación</b>: desde el horizonte. Suman 90º; al amanecer la elevación es 0º.</li>
+<li><b>Acimut</b>: sobre el horizonte, desde el norte (N 0º, E 90º, S 180º, O 270º).</li>
+<li>Inclinación = latitud es lo mejor para <mark>primavera y otoño</mark>. En el test lo preguntan así.</li>
+<li>En España: de unos 1100 kWh/m² al año en la cornisa cantábrica a <b>1940 en Canarias</b>. Almería llega a unas 3050 horas de sol.</li></ul>
+<div class="box mem"><p><b>«Invierno, más tieso»:</b> el Sol va bajo y el panel se levanta (+10º).</p><p><b>«70 directo, 18 comido, 7 difuso, 3 perdido».</b></p></div>
+</section>
+
+<section id="colector"><h2>2. Solar térmica: el colector plano</h2>
+<span class="n">9 preguntas: rendimiento, factor (τα) y temperatura de equilibrio</span>
+<table><thead><tr><th>Nivel</th><th>Temperatura</th><th>Uso</th><th>Captador</th></tr></thead><tbody>
+<tr><th class="t1" style="color:#241326">Baja</th><td><mark>35-90 ºC</mark></td><td>ACS, calefacción</td><td>Panel plano</td></tr>
+<tr><th class="t2" style="color:#241326">Media</th><td><mark>90-400 ºC</mark></td><td>Industria</td><td>Cilindro-parabólico, Fresnel</td></tr>
+<tr><th class="t4" style="color:#241326">Alta</th><td><mark>&gt; 400 ºC</mark></td><td>Centrales eléctricas</td><td>Torre, disco</td></tr></tbody></table>
+<p>El panel plano usa radiación <mark>directa y difusa</mark>, <b>no necesita seguimiento</b> y tiene poco mantenimiento. El Código Técnico (CTE) obliga desde <mark>2007</mark> a incluir renovables en vivienda nueva; lo habitual es solar térmica para ACS.</p>
+<p><b>De arriba abajo:</b> cubierta transparente, aire, placa absorbente, tubos con el fluido y aislamiento.</p>
+<h3>Lo que más cae: el rendimiento</h3>
+<p>Lo útil es lo que se absorbe menos lo que se pierde:</p>
+<div class="fx">$$Q_u=A_c\left[S-U_L\,(T_{pm}-T_a)\right]$$</div>
+<div class="fx">$$\eta=\frac{Q_u}{A_c\,G_T}=F_R\left[(\tau\alpha)-\frac{U_L\,(T_i-T_a)}{G_T}\right]$$</div>
+<table><thead><tr><th>Símbolo</th><th>Qué es</th><th>Si sube, $\eta$…</th></tr></thead><tbody>
+<tr><td>$(\tau\alpha)$</td><td>Transmitancia de la cubierta × absortancia de la placa</td><td class="ok">sube</td></tr>
+<tr><td>$G_T$</td><td>Irradiancia sobre el colector (W/m²)</td><td class="ok">sube</td></tr>
+<tr><td>$F_R$</td><td>Factor de evacuación de calor</td><td class="ok">sube</td></tr>
+<tr><td>$U_L$</td><td>Coeficiente de pérdidas (W/m²·K)</td><td class="no">baja</td></tr>
+<tr><td>$T_i-T_a$</td><td>Entrada del fluido menos ambiente</td><td class="no">baja</td></tr></tbody></table>
+<p>$S$ es la potencia absorbida por área, $A_c$ el área del colector y $T_{pm}$ la temperatura media de la placa.</p>
+<p><b>Ejemplo:</b> $F_R=0{,}9$; $(\tau\alpha)=0{,}8$; $U_L=5$; $T_i-T_a=40\ \text{K}$; $G_T=800\ \text{W/m}^2$.</p>
+<div class="fx">$$\eta=0{,}9\left[0{,}8-\frac{5\cdot 40}{800}\right]$$</div><div class="fx">$$\eta=0{,}9\cdot 0{,}55=0{,}495$$</div>
+<div class="box trap"><b>Cómo responder en el test.</b> El rendimiento depende de <span class="ok">«el producto transmitancia-absortancia y la potencia perdida al ambiente»</span>, o de <span class="ok">«transmitancia-absortancia, entre otros factores»</span>. Descarta <span class="no">«únicamente»</span>, <span class="no">«emitancia-absortancia»</span> y <span class="no">«la potencia absorbida»</span>.</div>
+<h3>El factor (τα)</h3>
+<p>Reúne en un <mark>factor unificado los efectos de cubiertas y placa</mark>. No informa de las pérdidas al ambiente. Es algo <b>mayor</b> que $\tau\cdot\alpha$ porque cuenta los rebotes entre placa y cubierta ($\rho_d$ es la reflectancia difusa de la cubierta):</p>
+<div class="fx">$$(\tau\alpha)=\frac{\tau\,\alpha}{1-(1-\alpha)\,\rho_d}$$</div>
+<h3>Materiales</h3>
+<table><thead><tr><th>Elemento</th><th>Lo que hay que saber</th></tr></thead><tbody>
+<tr><th>Absorbente selectivo</th><td><mark>α alta y ε baja</mark>. Ejemplo, negro de níquel: α = 0,93 y ε = 0,06</td></tr>
+<tr><th>Tubos de vacío</th><td>Reducen las pérdidas por <mark>convección y conducción</mark>, <span class="no">no por radiación</span></td></tr>
+<tr><th>Fluido</th><td>Agua, agua-glicol, agua-glicerina, aceites minerales. Hay que vigilar la corrosión</td></tr></tbody></table>
+<p><b>Temperatura de equilibrio radiante</b> (sin sacar calor): depende de la <mark>absortancia</mark>, en concreto del cociente $\alpha/\varepsilon$. <span class="no">No depende del fluido.</span></p>
+<div class="fx">$$T_{eq}=\left(\frac{\alpha\,G}{\varepsilon\,\sigma}\right)^{1/4}$$</div><div class="fx">$$\sigma=5{,}67\cdot10^{-8}\ \text{W/(m}^2\text{K}^4)$$</div>
+<div class="box mem"><p><b>«Come mucho sol y suda poco»:</b> el selectivo, α alta y ε baja.</p><p><b>«Tau deja pasar, alfa se lo queda»:</b> τ es de la cubierta y α de la placa.</p></div>
+</section>
+
+<section id="acs"><h2>3. ACS, calefacción y almacenamiento</h2>
+<span class="n">5 preguntas: aire o agua, y dónde guardar el calor</span>
+<h3>¿Aire o agua?</h3>
+<table><thead><tr><th></th><th>Aire</th><th>Agua</th></tr></thead><tbody>
+<tr><th>Corrosión</th><td class="good"><span class="ok">Se reduce</span></td><td class="bad"><span class="no">Problema</span></td></tr>
+<tr><th>Ebullición y congelación</th><td class="good"><span class="ok">No hay</span></td><td class="bad"><span class="no">Problema</span></td></tr>
+<tr><th>Factor $F_R$</th><td class="bad"><span class="no">Más bajo</span></td><td class="good"><span class="ok">Mayor</span></td></tr>
+<tr><th>Volumen de almacén</th><td class="bad"><span class="no">Grande</span> (guijarros)</td><td class="good"><span class="ok">Menor</span> (depósito)</td></tr>
+<tr><th>Bombeo</th><td class="bad"><span class="no">Caro</span></td><td class="good"><span class="ok">Poco coste</span></td></tr></tbody></table>
+<div class="box mem"><p><b>«El aire ni hierve, ni se hiela, ni oxida; pero ocupa y cuesta moverlo».</b> El agua, justo al revés.</p></div>
+<h3>Sistemas de agua caliente</h3>
+<table><thead><tr><th>Tipo</th><th>Cómo reconocerlo</th></tr></thead><tbody>
+<tr><th>Natural</th><td>Sin bomba. Tanque <mark>por encima</mark> del colector: el agua caliente sube sola</td></tr>
+<tr><th>Forzada</th><td>Con <mark>bomba y control</mark></td></tr>
+<tr><th>Directo</th><td>El agua de consumo <b>pasa por el colector</b></td></tr>
+<tr><th>Indirecto</th><td>Hay un <mark>intercambiador</mark> entre el colector y el agua de consumo</td></tr></tbody></table>
+<h3>Almacenar la energía</h3>
+<table><thead><tr><th>Modo</th><th>Ejemplos</th></tr></thead><tbody>
+<tr><th>Térmico</th><td>Calor sensible, cambio de fase, reacciones químicas reversibles</td></tr><tr><th>Electroquímico</th><td>Baterías</td></tr><tr><th>Químico</th><td>Hidrógeno</td></tr><tr><th>Mecánico</th><td>Volantes de inercia, aire comprimido, bombeo de agua</td></tr><tr><th>Magnético</th><td>Superconductores</td></tr></tbody></table>
+<div class="box trap"><b>Pregunta repetida.</b> El sobrante de un sistema <b>heliotérmico</b> se guarda en <span class="ok">acumuladores de grava</span>, <span class="no">no en baterías ni en pilas de combustible</span>. Helio = Sol y térmico = calor: se guarda calor.</div>
+</section>
+
+<section id="conc"><h2>4. Concentración (termosolar)</h2>
+<span class="n">15 preguntas: para qué sirve, tipos de colector, múltiplo solar y torre</span>
+<h3>Para qué sirve concentrar</h3>
+<p>Muchos espejos envían la radiación a un receptor pequeño. Ventaja principal: <mark>más temperatura de equilibrio y calor de más exergía</mark>.</p>
+<div class="fx">$$C=\frac{A_{\text{apertura}}}{A_{\text{receptor}}}\qquad T_{\text{máx}}=\left(\frac{\alpha\,C\,G}{\varepsilon\,\sigma}\right)^{1/4}$$</div>
+<table><thead><tr><th></th><th>Placa plana</th><th>Con concentración</th></tr></thead><tbody>
+<tr><th>Radiación</th><td>Directa y difusa</td><td><mark>Solo directa</mark></td></tr><tr><th>Seguir al Sol</th><td>No</td><td><mark>Sí</mark></td></tr><tr><th>Diseño y mantenimiento</th><td>Sencillo</td><td>Más complejo</td></tr></tbody></table>
+<table><thead><tr><th>Límite</th><th>Dato</th></tr></thead><tbody>
+<tr><th>Termodinámico</th><td>No se supera la temperatura del Sol, <mark>5780 K</mark>. $C_{\text{máx}}\approx$ <mark>46 000</mark>; en la práctica, menos de 5000</td></tr>
+<tr><th>Geométrico</th><td>El Sol no es un punto: es un disco de <mark>32'</mark></td></tr></tbody></table>
+<h3>Las cuatro tecnologías, de menos a más caliente</h3>
+<div class="scroll" tabindex="0" aria-label="Tabla de tecnologías, se desplaza hacia los lados"><table class="tec"><thead><tr><th class="name"></th>
+<th class="t1"><svg viewBox="0 0 120 56" fill="none" stroke="#241326" stroke-width="3" aria-hidden="true"><path d="M8 50l18-7M36 50l16-4M66 46l16 4M92 43l18 7"/><circle cx="59" cy="10" r="4" fill="#241326"/><path stroke-width="1" d="M17 46L59 10M44 48L59 10M74 48L59 10M101 46L59 10"/></svg>Fresnel</th>
+<th class="t2"><svg viewBox="0 0 120 56" fill="none" stroke="#241326" stroke-width="3" aria-hidden="true"><path d="M14 14Q60 88 106 14"/><circle cx="60" cy="22" r="4" fill="#241326"/><path stroke-width="1" d="M30 2V34L60 22M90 2V34L60 22"/></svg>Cilindro-parabólico</th>
+<th class="t3"><svg viewBox="0 0 120 56" fill="none" stroke="#241326" stroke-width="3" aria-hidden="true"><path d="M56 54L58 14H64L66 54"/><rect x="55" y="4" width="12" height="10" fill="#241326"/><path d="M6 46l14-8M26 52l12-8M100 38l14 8M82 44l12 8"/><path stroke-width="1" d="M13 42L55 9M32 48L55 11M107 42L67 9M88 48L67 11"/></svg>Torre central</th>
+<th class="t4"><svg viewBox="0 0 120 56" fill="none" stroke="#241326" stroke-width="3" aria-hidden="true"><path d="M34 6Q28 44 74 44Q50 34 34 6zM54 40V54M42 54H66"/><path d="M34 6L68 14L74 44" stroke-width="1.5"/><circle cx="69" cy="14" r="5" fill="#241326"/></svg>Disco parabólico</th></tr></thead><tbody>
+<tr><th class="name">Espejo</th><td>Planos o casi planos</td><td>Cilindro de sección parabólica</td><td>Campo de helióstatos</td><td>Paraboloide de revolución</td></tr>
+<tr><th class="name">Foco y ejes</th><td>Lineal, 1 eje</td><td>Lineal, 1 eje</td><td>Puntual, 2 ejes</td><td>Puntual, 2 ejes</td></tr>
+<tr><th class="name">Receptor</th><td>Fijo</td><td>Móvil</td><td>Fijo</td><td>Móvil</td></tr>
+<tr><th class="name">$C$</th><td><mark>20-50</mark></td><td><mark>30-90</mark></td><td><mark>200-1000</mark></td><td><mark>&gt; 2000</mark></td></tr>
+<tr><th class="name">Temperatura</th><td><mark>350 ºC</mark></td><td><mark>450 ºC</mark></td><td><mark>565 ºC</mark></td><td><mark>650-800 ºC</mark></td></tr>
+<tr><th class="name">Fluido</th><td>Agua o aceite</td><td>Agua o aceite</td><td><mark>Sales</mark></td><td>Gas o líquido del motor <mark>Stirling</mark></td></tr>
+<tr><th class="name">Eficiencia pico</th><td>18 %</td><td>20 %</td><td>23 %</td><td>29,4 %</td></tr>
+<tr><th class="name">Riesgo</th><td>Medio</td><td class="ok">Bajo</td><td>Medio</td><td class="no">Alto (prototipo)</td></tr>
+<tr><th class="name">España 2007-13</th><td>1</td><td><mark>45 de 49</mark></td><td>3</td><td>0</td></tr></tbody></table></div>
+<p class="src">En el móvil, desliza la tabla hacia los lados. Son datos de las diapositivas 22-30. La 30 da 390 ºC de operación al cilindro y 750 ºC al disco, y la 32 usa otros rangos de C.</p>
+<p><b>Parabólico compuesto (CPC):</b> concentración baja (1-15), <mark>sin seguimiento</mark>, óptica sin imágenes.</p>
+<div class="box mem"><p><b>«Feliz Cumple, Tía Diana»:</b> Fresnel, Cilindro, Torre, Disco. En ese orden suben C, la temperatura y la eficiencia.</p><p><b>«Línea, un eje; punto, dos».</b></p><p><b>«Fresnel y torre, el receptor no corre».</b></p><p><b>«La torre es salada y el disco baila Stirling».</b></p></div>
+<h3>Torre central: también de noche</h3>
+<p>Sales frías → bomba hasta lo alto → receptor → tanque de sales calientes a <mark>más de 500 ºC</mark> → intercambiador → vapor → turbina.</p>
+<p>Por eso son falsas <span class="no">«solo produce de día»</span>, <span class="no">«usa aceite»</span> y <span class="no">«los helióstatos tienen inclinación fija»</span>.</p>
+<h3>Múltiplo solar</h3>
+<div class="fx">$$SM=\frac{\dot Q_{\text{campo solar}}}{\dot Q_{\text{bloque de potencia}}}$$</div>
+<p>Compara la potencia térmica del campo en el punto de diseño con la que necesita el bloque de potencia. Ha de ser <mark>mayor que 1</mark>, para que sobre calor que almacenar. No lo confundas con $C$, que divide <b>áreas</b>.</p>
+</section>
+
+<section id="fv"><h2>5. Fotovoltaica</h2>
+<span class="n">16 preguntas: célula, rendimiento, espectro y ventajas</span>
+<h3>Cómo funciona la célula</h3>
+<p>Es una <mark>unión p-n</mark> iluminada. Un fotón con energía suficiente crea un par electrón-hueco y el campo de la unión los separa.</p>
+<div class="fx">$$E_{\text{fotón}}=h f\ge E_G$$</div><div class="fx">$$E_G(\text{Si})\approx1{,}1\ \text{eV}\;\;(\lambda\approx1100\ \text{nm})$$</div>
+<table><thead><tr><th></th><th>Tipo n</th><th>Tipo p</th></tr></thead><tbody>
+<tr><th>Dopante</th><td>Grupo <mark>V</mark> (sobra un electrón)</td><td>Grupo <mark>III</mark> (falta un electrón)</td></tr>
+<tr><th>Mayoritarios</th><td><mark>Electrones</mark> (−)</td><td><mark>Huecos</mark> (+)</td></tr>
+<tr><th>Iones fijos</th><td>Donadores (+)</td><td>Aceptores (−)</td></tr></tbody></table>
+<div class="box trap"><b>Trampa.</b> Uniones <span class="no">Seebeck y Peltier</span> son termoeléctricas, no fotovoltaicas. El nivel de Fermi no tiene «anchura».</div>
+<h3>Qué parte del espectro aprovecha</h3>
+<p>Solo los fotones con energía <mark>superior a la banda prohibida</mark>. Por eso importa la distribución espectral: la célula absorbe <mark>solo una parte</mark>.</p>
+<table><thead><tr><th>Silicio cristalino</th><th>Energía</th></tr></thead><tbody>
+<tr><td>Fotones con poca energía: no crean pares</td><td><mark>casi 20 %</mark> perdido</td></tr><tr><td>Fotones con demasiada: el exceso se va en calor</td><td><mark>casi 30 %</mark> perdido</td></tr><tr><td><b>Eficiencia teórica máxima</b></td><td><mark>no supera el 50 %</mark></td></tr></tbody></table>
+<p>Espectro a nivel del mar: <mark>2 %</mark> ultravioleta, <mark>47 %</mark> visible y <mark>51 %</mark> infrarrojo.</p>
+<h3>Curva I-V, potencia y rendimiento</h3>
+<div class="fx">$$P_{\text{máx}}=FF\cdot I_{sc}\cdot V_{oc}\qquad \eta=\frac{P_{\text{máx}}}{P_{\text{incidente}}}$$</div>
+<p>$FF$ es el factor de forma, $I_{sc}$ la corriente de cortocircuito y $V_{oc}$ la tensión de circuito abierto. El $FF$ <b>multiplica</b>, <span class="no">nunca divide</span>.</p>
+<div class="two">
+<figure><svg viewBox="0 0 320 210" role="img" aria-label="Con menos irradiancia la curva baja: cae la corriente"><path d="M40 12V176H306" fill="none" stroke="currentColor"/><g fill="none" stroke-width="3.5"><path d="M40 40H220Q258 42 272 176" stroke="#f08a00"/><path d="M40 67H216Q253 69 266 176" stroke="#f08a00" opacity=".7"/><path d="M40 149H206Q240 150 249 176" stroke="#f08a00" opacity=".4"/></g><text x="52" y="32">1000 W/m²: 16 A</text><text x="52" y="84">800 W/m²: 12,8 A</text><text x="52" y="142">200 W/m²: 3,2 A</text><text x="10" y="24">I</text><text x="296" y="196">V</text></svg><figcaption><b>Más luz: sube la corriente</b>, en proporción. La tensión casi no cambia.</figcaption></figure>
+<figure><svg viewBox="0 0 320 210" role="img" aria-label="Con más temperatura la curva se estrecha: cae la tensión"><path d="M40 12V176H306" fill="none" stroke="currentColor"/><g fill="none" stroke-width="3.5"><path d="M40 42H222Q262 44 278 176" stroke="#2f86d6"/><path d="M40 38H180Q222 40 243 176" stroke="#d93a32"/></g><text x="150" y="110">70 ºC</text><text x="150" y="128">41 V</text><text x="276" y="90">10 ºC</text><text x="276" y="108">48 V</text><text x="10" y="24">I</text><text x="296" y="196">V</text></svg><figcaption><b>Más calor: baja la tensión</b> y con ella el rendimiento. La corriente casi no cambia.</figcaption></figure></div>
+<p class="src">Curvas esquemáticas con los valores del módulo de las diapositivas 18 y 19.</p>
+<p>En el test, el rendimiento <b>disminuye</b> <span class="ok">«al aumentar la temperatura de la célula y la irradiancia incidente»</span>. Según tus apuntes, con la irradiancia baja a partir de cierto nivel.</p>
+<div class="box mem"><p><b>«La luz mueve la corriente; el calor roba tensión».</b></p><p><b>«20 + 30 = 50»:</b> lo que pierde el silicio y su techo.</p><p><b>«n de negativo, p de positivo»:</b> electrones y huecos.</p></div>
+<h3>Tipos de células</h3>
+<table><thead><tr><th>Generación</th><th>Tecnología</th><th>Eficiencia de módulo</th></tr></thead><tbody>
+<tr><th>1ª</th><td>Silicio cristalino, 200-500 µm</td><td><mark>13 → 20 %</mark></td></tr><tr><th>2ª</th><td>Lámina delgada (a-Si, CdTe, CIGS), ≈ 1 µm, flexible</td><td><mark>9 → 15 %</mark></td></tr><tr><th>3ª</th><td>Dye y orgánicas, poco maduras</td><td><mark>4 → 10+ %</mark></td></tr></tbody></table>
+<ul><li><b>Semiconductores:</b> grupo <mark>IV</mark> (Si, Ge), <mark>III-V</mark> (GaAs) o <mark>II-VI</mark> (CdTe).</li><li><b>Multiunión:</b> apila materiales con distinta banda prohibida. Récord con concentración: 47,1 %.</li><li><b>Con concentración:</b> 1000 soles = <mark>1 MW/m²</mark>; el GaAs da un 26 % a 1000 soles.</li></ul>
+<h3>Ventajas y desventajas</h3>
+<table><thead><tr><th class="ok">A favor</th><th class="no">En contra</th></tr></thead><tbody>
+<tr><td class="good"><b>Versátil</b>: potencia modulable</td><td class="bad">Producción no constante</td></tr><tr><td class="good">Limpia en operación</td><td class="bad">Acumuladores muy deseables, y caros</td></tr><tr><td class="good">Robusta, sin piezas móviles</td><td class="bad">Baja densidad de potencia (la mayor entre renovables)</td></tr><tr><td class="good">Vida de unos <mark>25 años</mark></td><td class="bad">Mala integración en la red</td></tr><tr><td class="good">Costes cada vez menores</td><td class="bad">Residuos al final de su vida</td></tr></tbody></table>
+<h3>Instalaciones y cifras</h3>
+<ul><li><b>Aislada:</b> módulos → <mark>regulador</mark> (con acumuladores y consumos en continua) → inversor → consumos en alterna.</li>
+<li><b>Conectada a red:</b> módulos → inversor → contador → red.</li><li><b>Autoconsumo:</b> inversor y contador bidireccional.</li>
+<li><b>Potencia en 2024:</b> <mark>1852 GW</mark> en el mundo y <mark>36,24 GW</mark> en España. <span class="ok">Seguirá aumentando</span>.</li>
+<li><b>Reciclaje:</b> más del <mark>95 %</mark> (vidrio y aluminio), obligatorio por normativa europea de 2012; primera planta española en 2024.</li></ul>
+<h3>Termosolar frente a fotovoltaica</h3>
+<table><thead><tr><th>Ventajas de la termosolar</th><th>Ventajas de la fotovoltaica</th></tr></thead><tbody><tr><td>Almacenamiento térmico</td><td>Precio bajo</td></tr><tr><td>Alto rendimiento</td><td>Operación y mantenimiento</td></tr><tr><td>Fácil integración en la red</td><td>Generación distribuida</td></tr></tbody></table>
+</section>
+
+<section id="trampas"><h2>Trampas que se repiten</h2>
+<table><thead><tr><th>Si lees…</th><th>Piensa…</th></tr></thead><tbody id="tr"></tbody></table></section>
+
+<section id="dudosas"><h2>Preguntas con respuesta dudosa</h2>
+<p>Ninguna respuesta de la web es oficial. En estas cuatro, las marcadas se contradicen o no encajan con la teoría. Pregúntaselas a tu profesor.</p>
+<table><thead><tr><th>Pregunta</th><th>Qué está marcado</th><th>Yo marcaría</th></tr></thead><tbody>
+<tr><td>La concentración permite <b>aumentar</b> la temperatura máxima teórica</td><td>2018: esa. Test por temas: «Ninguna»</td><td><b>Aumentar</b>: si sube $C$, sube $T_{\text{máx}}$</td></tr>
+<tr><td>La concentración permite <b>sobrepasar</b> la temperatura máxima teórica (2020)</td><td>«Sobrepasar»</td><td><b>Ninguna</b>: el límite del Sol no se sobrepasa</td></tr>
+<tr><td>Como célula solar puede usarse una unión p-n…</td><td>2021: en directa. Test por temas: en cortocircuito</td><td><b>Directa</b>: en cortocircuito $V=0$ y no da potencia</td></tr>
+<tr><td>El múltiplo solar es…</td><td>Energía del receptor entre la del fluido</td><td>Energía recogida entre la <b>de diseño del bloque de potencia</b></td></tr></tbody></table></section>
+<footer>Hecho con los apuntes Solar I, II y III y los tests de la web. La definición del múltiplo solar no está en las diapositivas: viene de la ampliación de la web. · Lucía Velasco</footer>
+<button id="tapar" type="button" aria-pressed="false">Tapar datos</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{
+const d=[['Rendimiento del colector y (τα)',7,'colector'],['Para qué sirve concentrar',6,'conc'],['Constante solar',4,'recurso'],['Tipos de concentrador',4,'conc'],['Unión p-n',4,'fv'],['Rendimiento de la célula',4,'fv'],['Múltiplo solar',3,'conc'],['Aire o agua',3,'acs'],['Espectro y célula',3,'fv'],['Orientación del panel',3,'recurso']];
+document.getElementById('bars').innerHTML=d.map(([t,n,h])=>`<a class="bar" href="#${h}"><span>${t}</span><i><b style="width:${n/7*85}%"></b>${n}</i></a>`).join('');
+const t=[['Colector «Fraunhofer» o «Arquímedes»','Falso: no son tipos de colector'],['«Concentrar aprovecha la difusa»','Falso: solo la directa'],['«Con concentración no hace falta orientar»','Falso: hay que seguir al Sol'],['«Concentrar simplifica el diseño»','Falso: lo complica'],['«Concentrar baja la temperatura del fluido»','Falso: la sube'],['Fresnel = «paraboloide de revolución»','Falso: ese es el disco. Fresnel son espejos planos'],['«El agua elimina la corrosión o la ebullición»','Falso: eso lo hace el aire'],['«La fotovoltaica no necesita acumuladores»','Falso: son muy deseables'],['«La fotovoltaica produce de forma constante»','Falso: depende del Sol'],['«La potencia fotovoltaica ha tocado techo»','Falso: sigue creciendo'],['«Orientar para maximizar la captación en invierno»','La marcada es «Ninguna»: invierno es solo un caso']];
+document.getElementById('tr').innerHTML=t.map(([a,b])=>`<tr><td>${a}</td><td>${b.replace(/^Falso/,'<span class="no">Falso</span>')}</td></tr>`).join('');
+const b=document.getElementById('tapar');
+b.onclick=()=>{const on=document.body.classList.toggle('cover');b.textContent=on?'Mostrar datos':'Tapar datos';b.setAttribute('aria-pressed',on);document.querySelectorAll('section mark').forEach((m,i)=>{if(i){m.classList.remove('see');if(on){m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Dato tapado')}else{m.removeAttribute('tabindex');m.removeAttribute('role');m.removeAttribute('aria-label')}}})};
+const see=e=>{const m=e.target.closest('mark');if(m&&document.body.classList.contains('cover')&&!m.classList.contains('see')){m.classList.add('see');m.removeAttribute('aria-label');e.preventDefault()}};
+document.addEventListener('click',see);document.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')see(e)});
+renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});
+}</script></body></html>

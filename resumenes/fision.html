@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Resumen de fisión nuclear</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1220);--ink:light-dark(#241326,#f5ecf3);--soft:light-dark(#6a566c,#bda9bd);--rule:light-dark(#e3d9e3,#45334a);--plum:light-dark(#4a1a4f,#e3b5e6);
+--hl:light-dark(#ffe26b,#6b5200);--ok:light-dark(#0f6b3c,#7fdca6);--okb:light-dark(#e2f5e9,#173526);--no:light-dark(#b3201c,#ff9d94);--nob:light-dark(#fde8e5,#45191b);--mem:light-dark(#0b4f8a,#a9d4ff);--memb:light-dark(#e3f0fc,#142c44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+header,nav,section,footer{padding-inline:max(16px,calc((100% - 1040px)/2))}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(38px,7vw,52px);margin:0 0 12px}
+h2{font-size:clamp(27px,4.5vw,36px);margin:0 0 6px;color:var(--plum)}
+h3{font-size:20px;margin:32px 0 8px}
+p{max-width:68ch;margin:8px 0}
+header{background:#c5e84d;color:#241326;padding-block:36px 32px;position:relative;overflow:hidden}
+.back{display:inline-block;color:#241326;font-weight:600;font-size:15px;margin-bottom:14px}
+#nuc{position:absolute!important;right:max(-60px,calc((100% - 1200px)/2));top:0;height:100%;max-height:460px;width:auto}
+header .lead,header h1{max-width:min(46ch,560px)}#bars{max-width:620px}
+header>*{position:relative}
+header .lead{font-size:18px;max-width:46ch}
+.bar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:12px;align-items:center;color:inherit;text-decoration:none;padding:3px 0;min-height:32px;line-height:1.2}
+.bar i{display:flex;align-items:center;height:22px;font-style:normal}
+.bar b{display:block;height:100%;background:#4a1a4f;border-radius:0 4px 4px 0;margin-right:8px}
+.bar:hover span{text-decoration:underline}
+.src{font-size:14px;color:var(--soft)}header .src{color:#33401a;max-width:620px}
+nav{display:flex;gap:4px;align-items:center;background:var(--bg);border-bottom:1px solid var(--rule);overflow-x:auto;z-index:3}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:12px 10px;font-weight:600;font-size:15px}
+nav a:hover{text-decoration:underline}
+@media(min-width:900px){nav{position:sticky;top:0}}
+section{padding-block:44px 12px}
+.key{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px 20px;margin:16px 0;font-size:15.5px}
+.n{display:inline-block;font-size:14px;font-weight:600;color:var(--soft);margin-bottom:8px}
+mark{background:var(--hl);color:inherit;padding:0 .2em;border-radius:3px;font-weight:600;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cover mark:not(.see){color:transparent;cursor:pointer;background:var(--plum)}
+.cover mark:not(.see) *{color:transparent!important}
+.ok{color:var(--ok);font-weight:600}.no{color:var(--no);font-weight:600}
+.box{border-radius:8px;padding:12px 16px;margin:16px 0}
+.box p{margin:4px 0}.mem{background:var(--memb);color:var(--mem)}.trap{background:var(--nob)}.trap>b:first-child{color:var(--no)}
+.scroll{overflow-x:auto;margin:14px 0}
+table+table{margin-top:20px}table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.4}
+th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 8px;border-bottom:1px solid var(--rule)}
+thead th{border-bottom:2px solid var(--plum);font-family:Outfit,system-ui,sans-serif}
+tbody th{font-weight:600}
+.good{background:var(--okb)}.bad{background:var(--nob)}
+.tec{min-width:760px}.tec thead th{color:#241326;border:0}
+.fx{overflow-x:auto;overflow-y:hidden;padding:6px 0}.katex-display{margin:.5em 0;text-align:left}.katex-display>.katex{text-align:left}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px 32px}
+figure{margin:12px 0}figure svg{width:100%;height:auto;max-width:460px;display:block}figcaption{font-size:15px;color:var(--soft)}
+svg text{font:14px Figtree,system-ui,sans-serif;fill:currentColor}
+ul{padding-left:1.2em;margin:8px 0;max-width:70ch}li{margin:4px 0}
+#tapar{position:fixed;right:16px;bottom:max(16px,env(safe-area-inset-bottom));z-index:4;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:#4a1a4f;color:#fff;font:600 16px Figtree,system-ui,sans-serif;box-shadow:0 2px 10px #0005;cursor:pointer}
+:root[data-theme=dark] #tapar{background:#c5e84d;color:#241326}
+:focus-visible{outline:3px solid #ff7a1c;outline-offset:2px}
+footer{padding-block:28px 96px;color:var(--soft);font-size:15px}
+.bar u{display:block;height:100%;background:#4a1a4f66;border-radius:0 4px 4px 0;margin-right:8px}.bar b{margin:0;border-radius:0}
+.mev{display:flex;height:44px;margin:14px 0 4px;border-radius:6px;overflow:hidden}.mev i{display:block;height:100%}
+@media(max-width:1000px){#nuc{opacity:.15;right:-160px}}
+@media(max-width:600px){table{font-size:15px}th,td{padding:8px 8px 8px 4px}.bar{grid-template-columns:minmax(0,11em) minmax(0,1fr);font-size:15px}.tec .name{position:sticky;left:0;width:104px;min-width:104px;background:var(--bg)}.tec{font-size:14.5px}}
+</style></head><body>
+<header>
+<svg id="nuc" viewBox="0 0 420 460" aria-hidden="true"></svg>
+<a class="back" href="../">← Volver a la web</a>
+<h1>Fisión nuclear</h1>
+<p class="lead"><b>El núcleo, la dosis y los reactores</b> suman 25 de las 52 preguntas de tus exámenes y del test por temas. Empieza por ahí.</p>
+<div id="bars"></div>
+<p class="src">Morado oscuro: exámenes de 2018, 2020 y 2021 y test por temas (52). Morado claro: «Tipo test extra» (74). Muchas se repiten. Toca una barra para ir a su apartado.</p>
+</header>
+<nav aria-label="Apartados"><a href="#nucleo">Núcleo</a><a href="#dosis">Dosis</a><a href="#fision">Fisión</a><a href="#uranio">Uranio</a><a href="#reactores">Reactores</a><a href="#residuos">Residuos</a><a href="#centrales">Centrales</a><a href="#trampas">Trampas</a><a href="#dudosas">Dudosas</a></nav>
+
+<section style="padding-bottom:0"><b>El color significa siempre lo mismo</b>
+<div class="key"><span><mark class="see">Amarillo</mark> dato que hay que saberse</span><span><span class="ok">Verde</span> ventaja o respuesta correcta</span><span><span class="no">Rojo</span> inconveniente o trampa</span><span style="color:var(--mem)"><b>Azul</b> frase para recordar</span></div>
+<p>El botón «Tapar datos» esconde todo lo amarillo. Toca cada hueco para comprobar si te lo sabías.</p></section>
+
+<section id="nucleo"><h2>1. El núcleo y la radiactividad</h2>
+<span class="n">16 preguntas: número másico, isótopos, energía de ligadura y desintegraciones β</span>
+<div class="fx">$$A=Z+N$$</div>
+<table><thead><tr><th>Término</th><th>Qué es</th></tr></thead><tbody>
+<tr><th>Número atómico, $Z$</th><td>Número de <mark>protones</mark></td></tr>
+<tr><th>Número másico, $A$</th><td><mark>Protones + neutrones</mark> (nucleones)</td></tr>
+<tr><th>Isótopos</th><td><mark>Mismo Z</mark>, distinto A. Ejemplo: U-235 y U-238</td></tr>
+<tr><th>Isóbaros</th><td><mark>Mismo A</mark>, distinto Z</td></tr></tbody></table>
+<h3>Qué hace estable a un núcleo</h3>
+<p>Los protones se repelen y la interacción fuerte residual mantiene unidos a los nucleones. Los núcleos ligeros estables tienen $Z\approx N$. Los pesados necesitan <mark>más neutrones que protones</mark>.</p>
+<h3>Desintegraciones</h3>
+<p>La radiactividad es la <mark>emisión de radiación de un isótopo que busca la estabilidad</mark>.</p>
+<table><thead><tr><th>Tipo</th><th>Qué pasa</th><th>Z</th><th>A</th></tr></thead><tbody>
+<tr><th>α</th><td>Sale un núcleo de He-4</td><td><mark>−2</mark></td><td><mark>−4</mark></td></tr>
+<tr><th>β⁻</th><td>$n\to p+e^-+\bar\nu_e$. La usa el núcleo con <mark>exceso de neutrones</mark></td><td><mark>+1</mark></td><td>igual</td></tr>
+<tr><th>β⁺</th><td>$p\to n+e^++\nu_e$. La usa el núcleo con <mark>exceso de protones</mark></td><td><mark>−1</mark></td><td>igual</td></tr>
+<tr><th>γ</th><td>Radiación electromagnética</td><td>igual</td><td>igual</td></tr></tbody></table>
+<h3>Por qué el U-235 sirve de combustible</h3>
+<div class="two"><div><p>Porque su energía de ligadura media por nucleón es <mark>menor</mark> que la de los productos. Al partirse, los nucleones quedan más ligados y la diferencia se libera.</p>
+<p>Una reacción libera energía (es exoérgica) si <mark>$Q>0$</mark>.</p></div>
+<figure><svg viewBox="0 0 330 215" role="img" aria-label="Curva de energía de ligadura por nucleón: máximo en el hierro 56, y el uranio 235 por debajo de sus fragmentos"><path d="M40 10V180H316" fill="none" stroke="currentColor"/><path d="M42 157L44 54L53 43L57 38Q78 26 100 24Q118 25 138 29Q165 30 193 32Q245 37 298 46" fill="none" stroke="#7a9e00" stroke-width="3.5"/><circle cx="100" cy="24" r="5" fill="#7a9e00"/><circle cx="138" cy="29" r="5" fill="#7a9e00"/><circle cx="193" cy="32" r="5" fill="#7a9e00"/><circle cx="294" cy="45" r="6" fill="#d93a32"/><path d="M286 56Q240 92 197 42M286 58Q200 130 141 39" fill="none" stroke="#d93a32" stroke-width="1.5" stroke-dasharray="5 4"/><text x="82" y="14">Fe-56</text><text x="206" y="18">U-235: 7,6 MeV</text><text x="112" y="122">Fragmentos: 8,5 MeV</text><text x="170" y="202">Número másico A</text><text x="48" y="174">MeV por nucleón</text></svg><figcaption>Curva esquemática de energía de ligadura por nucleón.</figcaption></figure></div>
+<div class="box mem"><p><b>«A de Ambos»:</b> A cuenta protones y neutrones; Z, solo protones.</p><p><b>«IsóTopos, mismo Tipo (elemento); isóBARos, mismo peso en la BARra»:</b> igual Z e igual A.</p><p><b>«Lo que me sobra lo cambio»:</b> me sobran neutrones, paso uno a protón (β⁻); me sobran protones, paso uno a neutrón (β⁺).</p></div>
+</section>
+
+<section id="dosis"><h2>2. Actividad, dosis y blindaje</h2>
+<span class="n">24 preguntas: 3,6 mSv, radón, tipos de dosis y qué frena cada radiación</span>
+<h3>Actividad</h3>
+<div class="fx">$$A(t)=\lambda N(t)\qquad N(t)=N(0)\,e^{-\lambda t}$$</div>
+<p>Aquí $A$ es la actividad, no el número másico, y $\lambda$ la constante de desintegración. La unidad es el <mark>bequerelio (Bq)</mark>: una desintegración por segundo. También se usa el curio, de símbolo <mark>Ci</mark>:</p>
+<div class="fx">$$1\ \text{Ci}=3{,}7\cdot10^{10}\ \text{Bq}$$</div>
+<div class="box trap"><b>Trampa de símbolo.</b> La opción <span class="no">«El Curio (Cu)»</span> es falsa: Cu es el cobre. Y el sievert mide dosis, no actividad.</div>
+<h3>Las tres dosis</h3>
+<table><thead><tr><th>Dosis</th><th>Qué tiene en cuenta</th><th>Unidad</th></tr></thead><tbody>
+<tr><th>Absorbida, $D$</th><td>Energía depositada <mark>por unidad de masa</mark></td><td><mark>Gy</mark></td></tr>
+<tr><th>Equivalente, $H$</th><td>Además, el <mark>tipo de radiación</mark></td><td><mark>Sv</mark></td></tr>
+<tr><th>Efectiva, $E$</th><td>Además, la sensibilidad de cada <mark>tejido</mark>. Es la de los <mark>límites legales</mark></td><td><mark>Sv</mark></td></tr></tbody></table>
+<div class="fx">$$H=D\cdot W_R\qquad E=\sum_T W_T\,H_T$$</div>
+<div class="fx">$$1\ \text{Gy}=1\ \text{J/kg}=100\ \text{rad}$$</div>
+<p>$W_R$ es el factor de la radiación y $W_T$ el del tejido. Desde <mark>1000 mSv</mark> se ven daños inmediatos (deterministas); esa es la opción marcada en el test.</p>
+<div class="box trap"><b>«Por unidad de volumen» es falso.</b> La dosis efectiva es energía <span class="ok">por unidad de masa y ponderada con diversos factores</span>.</div>
+<h3>Cuánta recibes al año: 3,6 mSv</h3>
+<div class="two"><table><thead><tr><th class="ok">Natural</th><th><mark>82 %</mark></th></tr></thead><tbody>
+<tr><td><b>Radón</b></td><td><mark>55 %</mark></td></tr><tr><td>Interna (tu propio cuerpo)</td><td>11 %</td></tr><tr><td>Terrestre</td><td>8 %</td></tr><tr><td>Cósmica</td><td>8 %</td></tr></tbody></table>
+<table style="margin-top:0;align-self:start"><thead><tr><th class="no">Artificial</th><th><mark>18 %</mark></th></tr></thead><tbody>
+<tr><td><b>Rayos X médicos</b></td><td><mark>11 %</mark></td></tr><tr><td>Medicina nuclear</td><td>4 %</td></tr><tr><td>Productos de consumo</td><td>3 %</td></tr><tr><td>Ciclo del combustible nuclear</td><td><mark>≈ 0,1 %</mark></td></tr></tbody></table></div>
+<ul><li>Fuente <b>natural</b> que más aporta: <mark>el radón</mark>. Fuente <b>artificial</b>: <mark>las aplicaciones médicas</mark>.</li>
+<li>Dormir al lado de alguien aporta dosis: <mark>sí, siempre</mark>, porque el cuerpo tiene potasio-40 y carbono-14.</li>
+<li>La radiactividad natural <span class="no">no se debe</span> a pruebas nucleares, a combustible gastado ni al CO₂ de los fósiles. La respuesta es <span class="ok">«Ninguna»</span>.</li></ul>
+<div class="box trap"><b>Mira la unidad.</b> Son <span class="ok">3,6 mSv</span>. Descarta <span class="no">3,6 Sv</span> y <span class="no">36 mSv</span>. Y el 55 % es del radón, no de los rayos cósmicos.</div>
+<h3>Qué frena cada radiación</h3>
+<table><thead><tr><th>Radiación</th><th>Se para con</th></tr></thead><tbody>
+<tr><th>α</th><td><mark>Papel</mark></td></tr><tr><th>β</th><td><mark>Aluminio</mark>, pocos milímetros</td></tr><tr><th>γ</th><td><mark>Plomo</mark></td></tr><tr><th>Neutrones</th><td><mark>Hormigón</mark>. Atraviesan el plomo: son los más penetrantes</td></tr></tbody></table>
+<div class="box mem"><p><b>«Pepe Ama Pasear Hoy»:</b> Papel, Aluminio, Plomo, Hormigón, para α, β, γ y neutrones.</p><p><b>«GRAy, energía a GRAnel; SieVert, daño al ser ViVo».</b></p><p><b>«Radón, el campeón»:</b> más de la mitad de la dosis.</p></div>
+</section>
+
+<section id="fision"><h2>3. La fisión y la reacción en cadena</h2>
+<span class="n">23 preguntas: los 200 MeV, neutrones diferidos, multiplicación y criticidad</span>
+<p>Un neutrón entra en un U-235, el núcleo se divide en dos más ligeros y salen <mark>2 o 3 neutrones</mark> y unos <mark>200 MeV</mark>. Un ejemplo:</p>
+<div class="fx">$$^{1}_{0}n+{}^{235}_{92}U\to{}^{91}_{36}Kr+{}^{142}_{56}Ba+3\,{}^{1}_{0}n$$</div>
+<h3>Dónde van los 200 MeV</h3>
+<div class="mev" role="img" aria-label="Reparto: 165 productos de fisión, 14 radiactividad, 10 neutrinos, 6 gamma, 5 neutrones"><i style="width:82.5%;background:#7a9e00"></i><i style="width:7%;background:#ff9f1c"></i><i style="width:3%;background:#ffcb2e"></i><i style="width:2.5%;background:#2f86d6"></i><i style="width:5%;background:#d93a32"></i></div>
+<table><thead><tr><th>Forma</th><th>MeV</th><th>¿Se aprovecha?</th></tr></thead><tbody>
+<tr><th><span style="color:#7a9e00">■</span> Energía cinética de los productos de fisión</th><td><mark>165</mark></td><td class="good"><span class="ok">Sí</span></td></tr>
+<tr><th><span style="color:#ff9f1c">■</span> Radiactividad β y γ, diferida</th><td><mark>14</mark></td><td class="good"><span class="ok">Sí</span></td></tr>
+<tr><th><span style="color:#ffcb2e">■</span> Fotones γ inmediatos</th><td><mark>6</mark></td><td class="good"><span class="ok">Sí</span></td></tr>
+<tr><th><span style="color:#2f86d6">■</span> Energía cinética de los neutrones</th><td><mark>5</mark></td><td class="good"><span class="ok">Sí</span></td></tr>
+<tr><th><span style="color:#d93a32">■</span> Neutrinos</th><td><mark>10</mark></td><td class="bad"><span class="no">No, escapan</span></td></tr></tbody></table>
+<div class="fx">$$E_{\text{aprovechable}}=200-10=190\ \text{MeV}$$</div>
+<div class="box trap"><b>Cae en 2018, 2020, 2021 y el test por temas.</b> «Aunque la energía de fisión es de unos 200 MeV…» se responde <span class="ok">«Ninguna»</span>. Las otras dicen <span class="no">«solo los neutrones»</span>, <span class="no">«solo las alfa»</span> o <span class="no">«núcleos y neutrinos»</span>.</div>
+<h3>Neutrones inmediatos y diferidos</h3>
+<table><thead><tr><th></th><th>Inmediatos</th><th>Diferidos</th></tr></thead><tbody>
+<tr><th>Cuándo</th><td>≈ <mark>$10^{-14}$ s</mark></td><td>Desde ≈ <mark>1 s</mark> después</td></tr>
+<tr><th>De dónde salen</th><td>De la propia fisión</td><td>Un fragmento sufre una <mark>desintegración β⁻</mark> y deja un núcleo tan excitado que emite un neutrón</td></tr></tbody></table>
+<p>Marca <span class="ok">«decaimientos beta que producen nucleidos muy excitados»</span>. Descarta <span class="no">«beta+»</span> y <span class="no">«emitidos por los fragmentos inmediatos»</span>.</p>
+<h3>Multiplicación y criticidad</h3>
+<p><b>Multiplicación neutrónica:</b> cada fisión genera más neutrones, que quedan <mark>disponibles para nuevas fisiones</mark>. Así es posible la reacción en cadena. Se multiplican neutrones, <span class="no">no neutrinos ni carga eléctrica</span>.</p>
+<p><b>Criticidad:</b> <mark>un neutrón de cada fisión provoca otra fisión</mark>. El resto se absorbe o escapa. En un reactor térmico, ese neutrón antes se frena (se termaliza) en el moderador.</p>
+<table><thead><tr><th>Neutrones que causan otra fisión</th><th>Estado</th></tr></thead><tbody><tr><td>Menos de 1</td><td>Subcrítico: se apaga</td></tr><tr><td class="good"><b>Exactamente 1</b></td><td class="good"><span class="ok">Crítico: potencia estable</span></td></tr><tr><td>Más de 1</td><td>Supercrítico: crece</td></tr></tbody></table>
+<p><b>Sección eficaz:</b> <mark>superficie efectiva</mark> que presenta el núcleo al haz para un proceso determinado. <span class="no">No es un volumen.</span> La fisión del U-235 es mucho más probable con neutrones <mark>lentos</mark>; el U-238 solo se fisiona por encima de ≈ <mark>1 MeV</mark>.</p>
+<div class="box mem"><p><b>«De 3 hermanos, 1 hereda»:</b> solo un neutrón continúa la cadena.</p><p><b>«Los 10 del neutrino se van de camino»:</b> por eso 200 pasan a 190.</p><p><b>«El diferido espera a su beta».</b></p></div>
+</section>
+
+<section id="uranio"><h2>4. Uranio y enriquecimiento</h2>
+<span class="n">14 preguntas: composición, para qué se enriquece y cuánto durará</span>
+<table><thead><tr><th>Uranio</th><th>U-235</th><th>U-238</th><th>Dónde se usa</th></tr></thead><tbody>
+<tr><th>Natural</th><td><mark>0,7 %</mark></td><td><mark>99,3 %</mark></td><td>Agua pesada, grafito</td></tr>
+<tr><th>Enriquecido</th><td><mark>3-5 %</mark></td><td>95-97 %</td><td>Agua ligera: <b>las centrales españolas</b></td></tr>
+<tr><th>Muy enriquecido</th><td><mark>≈ 20 % o más</mark></td><td>≈ 80 % o menos</td><td>Reactores rápidos</td></tr></tbody></table>
+<ul><li><b>Enriquecer</b> es <mark>aumentar el porcentaje de U-235</mark>. A cambio, <mark>baja el de U-238</mark>.</li>
+<li>Recuperar lo no quemado es <b>reprocesar</b>, <span class="no">no enriquecer</span>.</li>
+<li>El uranio es un material <mark>natural</mark>. El U-235 es un isótopo natural <mark>inestable de vida muy larga</mark>.</li></ul>
+<h3>Por qué el agua ligera obliga a enriquecer</h3>
+<p>El agua ligera <mark>absorbe demasiados neutrones</mark>. Con uranio natural no quedarían bastantes para seguir la cadena, así que hay que subir el U-235 o cambiar a un moderador que absorba poco (agua pesada o grafito).</p>
+<h3>Cuánto uranio queda</h3>
+<div class="fx">$$\frac{\text{reservas identificadas}}{70\,000\ \text{t/año}}\approx 80\text{-}100\ \text{años}$$</div>
+<table><thead><tr><th>Con…</th><th>Duran</th></tr></thead><tbody><tr><td>Reactores actuales</td><td><mark>unos 80 años</mark></td></tr><tr><td>Nuevas tecnologías de reactor</td><td><mark>más de 500 años</mark></td></tr></tbody></table>
+<p>Primer productor de uranio en 2024: <mark>Kazajistán</mark> (≈ 40 %), seguido de Canadá y Namibia. Namibia y Australia están en el hemisferio sur, así que «solo se produce en el norte» es <span class="no">falso</span>.</p>
+<h3>Una pastilla equivale a…</h3>
+<p><mark>565 litros de petróleo</mark>, alrededor de 1 tonelada de carbón o unos 480 m³ de gas. Descarta <span class="no">1000 toneladas</span> y <span class="no">4800 m³</span>.</p>
+<div class="box mem"><p><b>«0,7 nace, 5 trabaja, 20 corre»:</b> natural, agua ligera y rápidos.</p><p><b>«80 hoy, 500 mañana»:</b> años de uranio.</p></div>
+</section>
+
+<section id="reactores"><h2>5. Reactores</h2>
+<span class="n">7 preguntas, todas de exámenes y test por temas: PWR, BWR y rápidos</span>
+<h3>Las piezas</h3>
+<table><thead><tr><th>Pieza</th><th>Para qué</th><th>Materiales</th></tr></thead><tbody>
+<tr><th>Combustible</th><td>Sufre las fisiones</td><td>U, Pu, Th</td></tr>
+<tr><th>Moderador</th><td><mark>Frena</mark> los neutrones</td><td><mark>H, D, C</mark></td></tr>
+<tr><th>Control</th><td>Regula <mark>cuántos</mark> neutrones hay</td><td><mark>B, Cd, Gd</mark></td></tr>
+<tr><th>Refrigerante</th><td>Se lleva el calor</td><td>H₂O, D₂O, CO₂, He</td></tr>
+<tr><th>Reflector</th><td>Evita <mark>fugas</mark> de neutrones</td><td></td></tr>
+<tr><th>Blindaje</th><td>Protege de γ y neutrones</td><td>Hormigón (neutrones)</td></tr></tbody></table>
+<p><b>Cómo se hace la electricidad:</b> las fisiones calientan el combustible, el refrigerante recoge el calor, se obtiene vapor y este mueve la turbina.</p>
+<h3>PWR y BWR, lo que más cae</h3>
+<div class="two">
+<figure><svg viewBox="0 0 340 200" role="img" aria-label="PWR: circuito primario con presionador y generador de vapor; el vapor del secundario mueve la turbina"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="20" y="80" width="50" height="94" rx="14"/><rect x="88" y="42" width="18" height="36" rx="8"/><rect x="130" y="62" width="44" height="112" rx="12"/><path d="M230 26L268 10V62L230 46Z"/><rect x="226" y="98" width="54" height="32" rx="4"/><path d="M37 70V112M45 70V112M53 70V112"/></g><rect x="30" y="116" width="30" height="40" fill="#7a9e00"/><g fill="none" stroke="#f08a00" stroke-width="4"><path d="M70 146H142V96a10 10 0 0 1 20 0V162H70M97 146V78"/></g><g fill="none" stroke="#2f86d6" stroke-width="4"><path d="M152 62V34H230M252 54V98M226 114H174"/></g><text x="24" y="192">Vasija</text><text x="20" y="62">Barras</text><text x="52" y="32">Presionador</text><text x="104" y="192">Generador de vapor</text><text x="274" y="40">Turbina</text><text x="222" y="148">Condensador</text></svg><figcaption><b>PWR, dos circuitos.</b> Naranja: primario, agua que no hierve. Azul: secundario, el vapor de la turbina.</figcaption></figure>
+<figure><svg viewBox="0 0 340 200" role="img" aria-label="BWR: un solo circuito; el agua hierve en la vasija y el vapor va a la turbina"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="36" y="50" width="64" height="116" rx="16"/><path d="M230 26L268 10V62L230 46Z"/><rect x="226" y="98" width="54" height="32" rx="4"/><path d="M58 128V184M68 128V184M78 128V184"/></g><rect x="50" y="94" width="36" height="40" fill="#7a9e00"/><g fill="none" stroke="#f08a00" stroke-width="4"><path d="M68 50V34H230M252 54V98M226 114H100"/></g><text x="112" y="66">El agua hierve</text><text x="112" y="83">en la vasija</text><text x="92" y="188">Barras por abajo</text><text x="274" y="40">Turbina</text><text x="222" y="148">Condensador</text></svg><figcaption><b>BWR, un solo circuito.</b> El vapor del reactor llega a la turbina.</figcaption></figure></div>
+<table><thead><tr><th></th><th>PWR</th><th>BWR</th></tr></thead><tbody>
+<tr><th>Moderador y refrigerante</th><td><mark>Agua ligera</mark></td><td><mark>Agua ligera</mark></td></tr>
+<tr><th>Circuitos</th><td><mark>Dos</mark></td><td><mark>Uno</mark></td></tr>
+<tr><th>Presionador y generador de vapor</th><td>Sí</td><td><mark>No</mark></td></tr>
+<tr><th>Barras de control</th><td>Por <mark>arriba</mark></td><td>Por <mark>abajo</mark></td></tr>
+<tr><th>Turbina</th><td>Vapor del secundario, sin contaminar</td><td>Vapor del propio reactor</td></tr>
+<tr><th>En España</th><td><mark>6 reactores</mark></td><td>Solo <mark>Cofrentes</mark></td></tr></tbody></table>
+<div class="box trap"><b>Dos opciones casi iguales.</b> <span class="ok">«PWR y BWR usan agua ligera como refrigerante y ambos producen vapor»</span> es la correcta. <span class="no">«…como moderador, que es evaporado para mover la turbina»</span> es falsa: en el PWR el agua del reactor no hierve.</div>
+<h3>Todos los tipos</h3>
+<div class="scroll" tabindex="0" aria-label="Tabla de tipos de reactor, se desplaza hacia los lados"><table class="tec"><thead style="color:inherit"><tr><th class="name" style="color:inherit">Tipo</th><th style="color:inherit">Neutrones</th><th style="color:inherit">Moderador</th><th style="color:inherit">Refrigerante</th><th style="color:inherit">Combustible</th></tr></thead><tbody>
+<tr><td class="name"><b>LWR</b> (PWR, BWR)</td><td>Térmicos</td><td><mark>Agua ligera</mark></td><td>Agua ligera</td><td><mark>Solo enriquecido</mark></td></tr>
+<tr><td class="name"><b>HWR</b> (CANDU)</td><td>Térmicos</td><td><mark>Agua pesada</mark></td><td>Agua pesada</td><td>Natural o &lt; 2 %</td></tr>
+<tr><td class="name"><b>GCR, AGR, HTGR</b></td><td>Térmicos</td><td><mark>Grafito</mark></td><td>Gas (CO₂, He)</td><td>Natural o enriquecido</td></tr>
+<tr><td class="name"><b>FBR</b> (rápidos)</td><td>Rápidos</td><td><mark>No tiene</mark></td><td><mark>Sodio</mark>, gas, plomo</td><td>&gt; 20 % o MOX (U y Pu)</td></tr></tbody></table></div>
+<ul><li>La mayoría de las centrales del mundo son <mark>térmicas de agua ligera</mark>.</li>
+<li>Recargar sin parar es propio del <mark>CANDU</mark>, <span class="no">no del PWR</span>.</li>
+<li>Un reactor rápido <span class="no">no funciona solo con uranio empobrecido</span>: el U-238 se fisiona con neutrones rápidos, pero no mantiene la cadena.</li>
+<li>Los <b>SMR</b> (modulares pequeños) son, según tus apuntes, la mejor opción para construir de inmediato.</li></ul>
+<div class="box mem"><p><b>«La P Presiona, la B Burbujea»:</b> PWR y BWR.</p><p><b>«Cofrentes es la diferente»:</b> el único BWR español.</p><p><b>«Quien va rápido no se modera».</b></p><p><b>«Moderar es frenar, controlar es contar».</b></p></div>
+</section>
+
+<section id="residuos"><h2>6. Ciclo del combustible y residuos</h2>
+<span class="n">16 preguntas: dónde se guarda cada residuo y qué instalaciones hay en España</span>
+<h3>Dónde va cada residuo</h3>
+<table><thead><tr><th>Residuo</th><th>Lugar</th></tr></thead><tbody>
+<tr><th>Baja y media actividad</th><td><mark>El Cabril</mark> (Córdoba)</td></tr>
+<tr><th>Alta actividad, hoy</th><td><mark>En las propias centrales</mark>: piscina y ATI</td></tr>
+<tr><th>Alta actividad, a largo plazo</th><td><mark>Almacén geológico profundo</mark> (AGP). En España no hay</td></tr></tbody></table>
+<p><b>El recorrido:</b> piscina, mínimo <mark>5 años</mark> → contenedores en el <mark>ATI</mark>, junto a la central → AGP.</p>
+<p><b>¿Por qué en piscina?</b> Por el <mark>calor residual</mark>: el que generan las desintegraciones radiactivas <mark>después</mark> de parar el reactor, sobre todo las de los productos de fisión. El agua enfría y blinda.</p>
+<div class="box trap"><b>Dos preguntas con respuesta «Ninguna».</b> El porqué de la piscina: <span class="no">ni moderador, ni Cherenkov, ni disolver núcleos</span>. Dónde se guarda en la central: <span class="no">ni geológico, ni marino, ni ATC</span>. Ojo, ATC es centralizado y ATI individualizado.</div>
+<h3>El ciclo del combustible</h3>
+<p>Es el <mark>conjunto de procesos industriales</mark> que permiten producir electricidad en una central usando uranio. <span class="no">No es solo la mina, ni solo el quemado, ni solo los residuos.</span></p>
+<table><thead><tr><th>Ciclo</th><th>Qué se hace con el combustible gastado</th></tr></thead><tbody>
+<tr><th>Abierto</th><td>Va <mark>directo al almacenamiento final</mark>, tras el temporal</td></tr>
+<tr><th>Cerrado</th><td><mark>Se reprocesa</mark>: U y Pu vuelven a ser combustible y el resto se vitrifica</td></tr>
+<tr><th>Cerrado avanzado</th><td>Separación de isótopos y <mark>transmutación</mark>, la técnica más prometedora para bajar la radiactividad</td></tr></tbody></table>
+<p><b>Elemento combustible:</b> <mark>cada unidad que se introduce en el reactor</mark>. <span class="no">No es la pastilla</span>, que va dentro.</p>
+<h3>Qué hay y qué no hay en España</h3>
+<table><thead><tr><th class="ok">Sí hay</th><th class="no">No hay</th></tr></thead><tbody>
+<tr><td class="good">Reactores</td><td class="bad"><mark>Enriquecimiento</mark> de uranio</td></tr><tr><td class="good">Fábrica de elementos combustibles (ENUSA)</td><td class="bad"><mark>Reprocesado</mark> de combustible gastado</td></tr><tr><td class="good">Fábrica de equipos nucleares</td><td class="bad">Almacén geológico profundo</td></tr><tr><td class="good">Almacén de baja y media (El Cabril)</td><td class="bad"></td></tr></tbody></table>
+<div class="box mem"><p><b>«Piscina, patio y pozo»:</b> piscina, ATI y AGP.</p><p><b>«En España ni enRiquecemos ni Reprocesamos».</b></p><p><b>«ATI, aTi te toca»:</b> cada central guarda lo suyo.</p></div>
+</section>
+
+<section id="centrales"><h2>7. Centrales en el mundo y en España</h2>
+<span class="n">26 preguntas, 20 de ellas del test extra, que es de 2015</span>
+<p>Aquí la dificultad es que <b>las cifras han cambiado</b>. Aprende la actual y reconoce la antigua por si repiten la pregunta sin tocarla.</p>
+<table><thead><tr><th>Dato</th><th>Marcado en el test extra</th><th>Hoy</th></tr></thead><tbody>
+<tr><td>Reactores en el mundo</td><td>≈ 400, o 460</td><td><mark>441</mark>, y 79 en construcción</td></tr>
+<tr><td>Cuota de la electricidad mundial</td><td>17 %</td><td><mark>9 %</mark></td></tr>
+<tr><td>Cuota de la electricidad española</td><td>21-22 %</td><td><mark>≈ 19 %</mark> en 2025</td></tr>
+<tr><td>Reactores en España</td><td>8 (o 7, en una pregunta de 2014)</td><td><mark>7</mark></td></tr>
+<tr><td>Potencia nuclear en España</td><td>7866 MW</td><td><mark>≈ 7400 MW</mark></td></tr>
+<tr><td>Reactores en Europa</td><td>125-150</td><td>≈ 165</td></tr></tbody></table>
+<p class="src">Los datos del mundo y la potencia española son de tus diapositivas. La cuota española es de Foro Nuclear y la cifra de Europa, de GRS. La World Nuclear Association ya cuenta 445 reactores en diciembre de 2026.</p>
+<h3>Lo que no ha cambiado</h3>
+<ul><li>Una central típica: <mark>1000 MW = $10^9$ W</mark> y factor de carga <mark>por encima del 80 %</mark>.</li>
+<li>España ha tenido <mark>10 reactores</mark>: 7 en marcha y 3 cerrados. Ninguno ha llegado a 1250 MW.</li>
+<li>La generación nuclear en Europa <mark>ha bajado poco a poco</mark> en dos décadas. <span class="no">No se ha reducido a la mitad.</span></li>
+<li>Francia es el país con mayor cuota nuclear (<mark>más del 60 %</mark>). China lidera la construcción.</li>
+<li>El aspecto más importante es <mark>la seguridad</mark>. La <b>cultura de seguridad</b> son las <mark>actitudes de organizaciones e individuos</mark>, <span class="no">no los equipos</span>.</li></ul>
+<h3>Los reactores españoles</h3>
+<table><thead><tr><th>En marcha</th><th>Tipo</th><th>Provincia</th></tr></thead><tbody>
+<tr><td>Almaraz I y II</td><td>PWR</td><td>Cáceres</td></tr><tr><td>Ascó I y II</td><td>PWR</td><td>Tarragona</td></tr><tr><td>Vandellós II</td><td>PWR</td><td>Tarragona</td></tr><tr><td>Trillo</td><td>PWR</td><td>Guadalajara</td></tr><tr><td><b>Cofrentes</b></td><td><mark>BWR</mark></td><td>Valencia</td></tr></tbody></table>
+<p><b>Cerrados:</b> Garoña, José Cabrera (Zorita) y Vandellós <b>I</b>.</p>
+<h3>Seguridad y emisiones</h3>
+<table><thead><tr><th>Fuente</th><th>Muertes/TWh</th><th>t CO₂-eq/GWh</th></tr></thead><tbody>
+<tr><td>Carbón</td><td>24,6</td><td>820</td></tr><tr><td>Gas</td><td>2,8</td><td>490</td></tr><tr><td class="good"><b>Nuclear</b></td><td class="good"><mark>0,03</mark></td><td class="good"><mark>3</mark></td></tr><tr><td>Eólica</td><td>0,04</td><td>4</td></tr><tr><td>Solar</td><td>0,02</td><td>5</td></tr></tbody></table>
+<h3>El problema de cálculo</h3>
+<p>Central de 1000 MW eléctricos, rendimiento del 30 % y factor de carga 0,8. ¿Qué potencia dan las reacciones nucleares?</p>
+<div class="fx">$$P_{\text{térmica}}=\frac{P_{\text{eléctrica}}}{\eta}=\frac{1000}{0{,}30}\approx3333\ \text{MW}$$</div>
+<p>El factor de carga <span class="no">sobra</span>: afecta a la energía del año, no a la potencia.</p>
+<div class="box mem"><p><b>«Al As le Van Tres Cofres»:</b> Almaraz, Ascó, Vandellós II, Trillo, Cofrentes. Las dos primeras van por parejas y suman 7.</p><p><b>«9 en el mundo, 19 en España».</b></p></div>
+</section>
+
+<section id="trampas"><h2>Trampas que se repiten</h2>
+<table><thead><tr><th>Si lees…</th><th>Piensa…</th></tr></thead><tbody id="tr"></tbody></table></section>
+
+<section id="dudosas"><h2>Preguntas con respuesta dudosa</h2>
+<p>Respuestas revisadas una a una contra la teoría, sin fiarse de la clave. En estas seis me aparto de lo marcado o hay un matiz.</p>
+<table><thead><tr><th>Pregunta</th><th>Qué está marcado</th><th>Yo marcaría</th></tr></thead><tbody>
+<tr><td>Mundialmente… (cuaderno 102, examen de 2020)</td><td>«Solo Estados Unidos tiene más reactores que Francia»</td><td><b>«Ninguna»</b>: era cierto en 2020, pero China ya tiene 66 y Francia 57</td></tr>
+<tr><td>Un núcleo con exceso de protones… (extra 70)</td><td>«Fisión»</td><td><b>β⁺</b>, como en la 46 del mismo documento</td></tr>
+<tr><td>Al enriquecer disminuye… (extra 71)</td><td>«O-16»</td><td><b>U-238</b>, como en la 50</td></tr>
+<tr><td>De los tres neutrones de una fisión interesa… (extra 72)</td><td>Que los tres causen fisiones</td><td><b>Que solo uno</b> cause otra fisión: eso es ser crítico</td></tr>
+<tr><td>Neutrones por protón en un núcleo estable de más de 40 nucleones (extra 73)</td><td>1,7</td><td><b>1,2</b>: ni el plomo-208 pasa de 1,54</td></tr>
+<tr><td>Dosis efectiva o biológica (extra 42)</td><td>Absorbida por el factor de cada radiación</td><td><b>Esa misma</b>, por descarte. En rigor es la equivalente: si aparece una opción con tejidos, es la efectiva</td></tr></tbody></table>
+<p>Las respuestas 70 a 73 del test extra parecen corridas una posición. Además, repasa la tabla de cifras del apartado 7: en esas preguntas lo marcado es antiguo.</p></section>
+<footer>Hecho con los apuntes de fisión, los tests de la web, el cuaderno de preguntas y el «Tipo test extra». Ninguna clave es oficial. No están en las diapositivas, y vienen de los tests o de conocimiento general: las reservas de uranio, la pastilla, los 1000 mSv, la cultura de seguridad y las instalaciones que no hay en España.<br>Datos actualizados: <a style="color:inherit" href="https://world-nuclear.org/information-library/facts-and-figures/world-nuclear-power-reactors-and-uranium-requireme">World Nuclear Association</a>, <a style="color:inherit" href="https://www.foronuclear.org/en/updates/news/las-centrales-nucleares-espanolas-produjeron-en-2025-mas-del-19-de-la-electricidad/">Foro Nuclear</a> y <a style="color:inherit" href="https://www.grs.de/en/news/nuclear-energy-worldwide-2026">GRS</a>. · Lucía Velasco</footer>
+<button id="tapar" type="button" aria-pressed="false">Tapar datos</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{
+const d=[['Dosis, radón y blindaje',9,15,'dosis'],['Núcleo, isótopos y β',9,7,'nucleo'],['Reactores: PWR, BWR, rápidos',7,0,'reactores'],['Centrales y cifras',6,20,'centrales'],['Neutrones y cadena',6,5,'fision'],['Residuos y ciclo',5,11,'residuos'],['Uranio y enriquecimiento',5,9,'uranio'],['Los 200 MeV',5,7,'fision']];
+document.getElementById('bars').innerHTML=d.map(([t,n,x,h])=>`<a class="bar" href="#${h}"><span>${t}</span><i><b style="width:${n/26*78}%"></b><u style="width:${x/26*78}%"></u>${n}${x?' + '+x:''}</i></a>`).join('');
+const t=[['«Uranio enriquecido al 50-70 %» en España','Falso: 3-5 %'],['«El combustible es U-235» o «U-238 puro»','Falso: es una mezcla, casi todo U-238'],['200.000.000.000 eV por fisión','Falso: eso son 200 GeV. Son 200 MeV, o 200.000.000 eV'],['«165 MeV y tres neutrones»','Falso: 165 es solo la parte de los fragmentos'],['Potencia de «1 MW», «1000 kW» o «10 GW»','Falso: unos 1000 MW'],['«El U-235 tiene mayor energía de ligadura que los productos»','Falso: menor'],['«PWR con agua pesada»','Falso: agua ligera. La pesada es del CANDU'],['«En el PWR se contamina la turbina»','Falso: va en otro circuito'],['«La radiactividad natural se debe a…» pruebas, CO₂ o combustible gastado','Marca «Ninguna»'],['«El 70 % de la dosis es radón»','Falso: el 55 %'],['«Dosis absorbida en Sv»','Falso: en Gy'],['«El plomo para los neutrones»','Falso: el hormigón'],['«Uranio natural con 3,5 % de U-235»','Falso: 0,7 %'],['«Los residuos de alta van a El Cabril»','Falso: siguen en las centrales'],['«En el ciclo cerrado no hace falta uranio fresco»','Falso: lo propio del cerrado es reprocesar']];
+document.getElementById('tr').innerHTML=t.map(([a,b])=>`<tr><td>${a}</td><td>${b.replace(/^Falso/,'<span class="no">Falso</span>')}</td></tr>`).join('');
+const nuc=(cx,cy,n,r)=>{let s='';for(let i=n;i--;){const a=i*2.39996,q=r*1.05*Math.sqrt(i);s+=`<circle cx="${(cx+q*Math.cos(a)).toFixed(1)}" cy="${(cy+q*Math.sin(a)).toFixed(1)}" r="${r}" fill="${i*7%5<2?'#ff7a4d':'#4a1a4f'}" stroke="#c5e84d" stroke-width="1.5"/>`}return s};
+const n1=(x,y,x2,y2)=>`<path d="M${x} ${y}L${x2} ${y2}" stroke="#4a1a4f" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round"/><circle cx="${x2}" cy="${y2}" r="11" fill="#4a1a4f"/>`;
+document.getElementById('nuc').innerHTML='<path d="M210 40L236 112L300 78L284 146L356 158L298 204L352 262L276 262L262 338L212 280L150 330L150 256L74 250L130 200L76 140L152 146L148 76L196 116Z" fill="#ffe26b"/>'+n1(210,200,392,214)+n1(210,200,330,372)+n1(210,200,60,56)+nuc(268,112,46,11)+nuc(148,280,60,11);
+const b=document.getElementById('tapar');
+b.onclick=()=>{const on=document.body.classList.toggle('cover');b.textContent=on?'Mostrar datos':'Tapar datos';b.setAttribute('aria-pressed',on);document.querySelectorAll('section mark').forEach((m,i)=>{if(i){m.classList.remove('see');if(on){m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Dato tapado')}else{m.removeAttribute('tabindex');m.removeAttribute('role');m.removeAttribute('aria-label')}}})};
+const see=e=>{const m=e.target.closest('mark');if(m&&document.body.classList.contains('cover')&&!m.classList.contains('see')){m.classList.add('see');m.removeAttribute('aria-label');e.preventDefault()}};
+document.addEventListener('click',see);document.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')see(e)});
+renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});
+}</script></body></html>

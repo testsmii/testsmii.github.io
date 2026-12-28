@@ -20,6 +20,7 @@ THEORY.SOL = {
   ],
   sections: [
     { id: "sol-recurso", title: "1. El recurso solar: constante solar, espectro y atmósfera", slides: ["SOL1", 1, 5], html: `
+<div class="callout" style="border-left:4px solid #4a1a4f;background:#f6eff6;padding:10px 14px;border-radius:8px;margin:0 0 14px"><b>Resumen de examen de energía solar</b>: lo que más cae en los tests, tablas, fórmulas, trampas y un botón para tapar los datos y repasar. <a href="resumenes/solar.html" target="_blank" rel="noopener"><b>Abrir el resumen →</b></a></div>
 <p>Del Sol llega a la superficie terrestre una potencia equivalente a la producida por <b>~100 millones de centrales nucleares</b>. La cuestión es cómo aprovecharla (diap. 2).</p>
 <h4>Constante solar</h4>
 <p>Se define la <b>constante solar</b> como la energía procedente del Sol, recibida por unidad de tiempo sobre la unidad de área de una superficie <b>perpendicular</b> a la radiación <b>extraterrestre</b> (que no ha sufrido ninguna atenuación atmosférica), a la <b>distancia media anual</b> Tierra-Sol.</p>

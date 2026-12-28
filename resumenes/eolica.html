@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Resumen de energía eólica</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1220);--ink:light-dark(#241326,#f5ecf3);--soft:light-dark(#6a566c,#bda9bd);--rule:light-dark(#e3d9e3,#45334a);--plum:light-dark(#4a1a4f,#e3b5e6);
+--hl:light-dark(#ffe26b,#6b5200);--ok:light-dark(#0f6b3c,#7fdca6);--okb:light-dark(#e2f5e9,#173526);--no:light-dark(#b3201c,#ff9d94);--nob:light-dark(#fde8e5,#45191b);--mem:light-dark(#0b4f8a,#a9d4ff);--memb:light-dark(#e3f0fc,#142c44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+header,nav,section,footer{padding-inline:max(16px,calc((100% - 1040px)/2))}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(38px,7vw,52px);margin:0 0 12px}
+h2{font-size:clamp(27px,4.5vw,36px);margin:0 0 6px;color:var(--plum)}
+h3{font-size:20px;margin:32px 0 8px}
+p{max-width:68ch;margin:8px 0}
+header{background:#8fd6e8;color:#241326;padding-block:36px 32px;position:relative;overflow:hidden}
+.back{display:inline-block;color:#241326;font-weight:600;font-size:15px;margin-bottom:14px}
+.rotor{position:absolute!important;right:max(-40px,calc((100% - 1160px)/2));top:-10px;height:112%;opacity:.55}
+.wide svg{max-width:760px;min-width:520px}.two table{margin-top:0;align-self:start}svg text.d{fill:#241326;font-weight:600}
+header>*{position:relative}
+header .lead{font-size:18px;max-width:46ch}
+.bar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:12px;align-items:center;color:inherit;text-decoration:none;padding:3px 0;min-height:32px;line-height:1.2}
+.bar i{display:flex;align-items:center;height:22px;font-style:normal}
+.bar b{display:block;height:100%;background:#4a1a4f;border-radius:0 4px 4px 0;margin-right:8px}
+.bar:hover span{text-decoration:underline}
+.src{font-size:14px;color:var(--soft)}header .src{color:#1d3b45}
+nav{display:flex;gap:4px;align-items:center;background:var(--bg);border-bottom:1px solid var(--rule);overflow-x:auto;z-index:3}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:12px 10px;font-weight:600;font-size:15px}
+nav a:hover{text-decoration:underline}
+@media(min-width:900px){nav{position:sticky;top:0}}
+section{padding-block:44px 12px}
+.key{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px 20px;margin:16px 0;font-size:15.5px}
+.n{display:inline-block;font-size:14px;font-weight:600;color:var(--soft);margin-bottom:8px}
+mark{background:var(--hl);color:inherit;padding:0 .2em;border-radius:3px;font-weight:600;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cover mark:not(.see){color:transparent;cursor:pointer;background:var(--plum)}
+.cover mark:not(.see) *{color:transparent!important}
+.ok{color:var(--ok);font-weight:600}.no{color:var(--no);font-weight:600}
+.box{border-radius:8px;padding:12px 16px;margin:16px 0}
+.box p{margin:4px 0}.mem{background:var(--memb);color:var(--mem)}.trap{background:var(--nob)}.trap>b:first-child{color:var(--no)}
+.scroll{overflow-x:auto;margin:14px 0}
+table+table{margin-top:20px}table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.4}
+th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 8px;border-bottom:1px solid var(--rule)}
+thead th{border-bottom:2px solid var(--plum);font-family:Outfit,system-ui,sans-serif}
+tbody th{font-weight:600}
+.good{background:var(--okb)}.bad{background:var(--nob)}
+.fx{overflow-x:auto;overflow-y:hidden;padding:6px 0}.katex-display{margin:.5em 0;text-align:left}.katex-display>.katex{text-align:left}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px 32px}
+figure{margin:12px 0}figure svg{width:100%;height:auto;max-width:460px;display:block}figcaption{font-size:15px;color:var(--soft)}
+svg text{font:14px Figtree,system-ui,sans-serif;fill:currentColor}
+ul{padding-left:1.2em;margin:8px 0;max-width:70ch}li{margin:4px 0}
+#tapar{position:fixed;right:16px;bottom:max(16px,env(safe-area-inset-bottom));z-index:4;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:#4a1a4f;color:#fff;font:600 16px Figtree,system-ui,sans-serif;box-shadow:0 2px 10px #0005;cursor:pointer}
+:root[data-theme=dark] #tapar{background:#8fd6e8;color:#241326}
+:focus-visible{outline:3px solid #ff7a1c;outline-offset:2px}
+footer{padding-block:28px 96px;color:var(--soft);font-size:15px}
+@media(max-width:600px){.rotor{right:-110px;opacity:.4}table{font-size:15px}th,td{padding:8px 8px 8px 4px}.bar{grid-template-columns:minmax(0,11em) minmax(0,1fr);font-size:15px}}
+</style></head><body>
+<header>
+<svg class="rotor" viewBox="-100 -100 200 330" aria-hidden="true"><path d="M-4 6L-9 230H9L4 6z" fill="#fff"/><g fill="#fff"><path id="pala" d="M-5 -4C-13 -30 -6 -70 0 -98C5 -70 6 -30 5 -4z"/><use href="#pala" transform="rotate(120)"/><use href="#pala" transform="rotate(240)"/></g><circle r="9" fill="#4a1a4f"/></svg>
+<a class="back" href="../">← Volver a la web</a>
+<h1>Energía eólica</h1>
+<p class="lead"><b>Las ventajas e inconvenientes, el coeficiente de potencia y la ley del cubo</b> suman 19 de las 47 preguntas de eólica de tus tests. Empieza por ahí.</p>
+<div id="bars"></div>
+<p class="src">Número de preguntas en los exámenes de 2018, 2020 y 2021 y en el test por temas de la web. Muchas se repiten de un año a otro. Toca una barra para ir a su apartado.</p>
+</header>
+<nav aria-label="Apartados"><a href="#recurso">Recurso</a><a href="#estad">Estadística</a><a href="#ventajas">Ventajas y cifras</a><a href="#potencia">Potencia y Betz</a><a href="#curva">Curva y energía</a><a href="#aero">Aerogenerador</a><a href="#mar">Offshore y costes</a><a href="#trampas">Trampas</a><a href="#dudosas">Dudosas</a></nav>
+
+<section style="padding-bottom:0"><b>El color significa lo mismo que en el resumen de solar</b>
+<div class="key"><span><mark class="see">Amarillo</mark> dato que hay que saberse</span><span><span class="ok">Verde</span> ventaja o respuesta correcta</span><span><span class="no">Rojo</span> inconveniente o trampa</span><span style="color:var(--mem)"><b>Azul</b> frase para recordar</span></div>
+<p>El botón «Tapar datos» esconde todo lo amarillo. Toca cada hueco para comprobar si te lo sabías.</p></section>
+
+<section id="recurso"><h2>1. El recurso eólico</h2>
+<span class="n">5 preguntas: el viento con la altura y el viento local</span>
+<h3>Las tres escalas del viento</h3>
+<table><thead><tr><th>Escala</th><th>Tamaño y altura</th><th>Ejemplos</th></tr></thead><tbody>
+<tr><th>Macro</th><td><mark>≈ 1000 km</mark>, hasta 12-15 km de altura</td><td>Vientos <mark>alisios y polares</mark></td></tr>
+<tr><th>Meso</th><td><mark>10-500 km</mark>, hasta 1-1,5 km de altura</td><td><mark>Brisas</mark>, vientos de valle y cordillera</td></tr>
+<tr><th>Micro</th><td>Local, dentro de la <mark>capa límite</mark></td><td>Obstáculos, colinas, rugosidad</td></tr></tbody></table>
+<p>La macroescala nace del <b>calentamiento desigual</b> de la Tierra, con la aceleración de Coriolis y el rozamiento.</p>
+<div class="box trap"><b>Pregunta repetida.</b> El aprovechamiento eólico <span class="ok">«se basa en el viento local»</span>. No capta <span class="no">los alisios</span>, ni <span class="no">la turbulencia</span>, ni <span class="no">vientos a más de 2000 m</span>.</div>
+<h3>Las cuatro brisas</h3>
+<table><thead><tr><th></th><th>De día</th><th>De noche</th></tr></thead><tbody>
+<tr><th>Montaña</th><td>Brisa de <b>valle</b> (<mark>anabática</mark>): el aire <b>sube</b> por la ladera</td><td>Brisa de <b>montaña</b> (<mark>catabática</mark>): el aire frío <b>baja</b></td></tr>
+<tr><th>Costa</th><td>Brisa de <b>mar</b>: del mar <b>a la tierra</b></td><td>Brisa de <b>tierra</b>: de la tierra <b>al mar</b></td></tr></tbody></table>
+<h3>Lo que más cae: el viento y la altura</h3>
+<div class="two"><div>
+<p>La velocidad <mark>aumenta con la altura hasta el final de la capa límite</mark>, porque el suelo frena el aire. Pasa <b>en tierra y en el mar</b>.</p>
+<p><b>Ley potencial</b></p>
+<div class="fx">$$v=v_{ref}\left(\frac{z}{z_{ref}}\right)^{n}$$</div>
+<p><b>Ley logarítmica</b></p>
+<div class="fx">$$v=v_{ref}\,\frac{\ln(z/z_0)}{\ln(z_{ref}/z_0)}$$</div>
+<p>$v_{ref}$ es la velocidad medida a la altura $z_{ref}$. $n$ es un exponente sin unidades y $z_0$ la longitud de rugosidad, en metros.</p></div>
+<figure><svg viewBox="0 0 320 230" role="img" aria-label="Con el mismo viento en altura, cerca del suelo sopla más sobre el mar que sobre la ciudad"><path d="M40 14V196H306" fill="none" stroke="currentColor"/><path d="M40 196L168 192L180 187L187 183L192 179L196 174L199 170L202 166L205 162L207 157L209 153L211 149L213 144L215 140L216 136L218 132L219 127L220 123L222 119L223 114L224 110L225 106L226 101L227 97L228 93L229 88L230 84L231 80L232 76L232 71L233 67L234 63L235 58L235 54L236 50L237 46L237 41L238 37L239 33L239 28L240 24" fill="none" stroke="#2f9fc4" stroke-width="4"/><path d="M40 196L86 192L100 187L111 183L120 179L127 174L134 170L140 166L145 162L150 157L155 153L159 149L164 144L168 140L171 136L175 132L179 127L182 123L185 119L188 114L192 110L195 106L197 101L200 97L203 93L206 88L208 84L211 80L213 76L216 71L218 67L221 63L223 58L225 54L227 50L230 46L232 41L234 37L236 33L238 28L240 24" fill="none" stroke="#d9702e" stroke-width="4"/><text x="232" y="130">Mar</text><text x="112" y="84">Ciudad</text><text x="8" y="26">z</text><text x="246" y="216">Velocidad</text></svg><figcaption><b>Más rugosidad, menos viento cerca del suelo.</b> Dibujo esquemático con el mismo viento en altura.</figcaption></figure></div>
+<table><thead><tr><th>Terreno</th><th>Exponente $n$</th></tr></thead><tbody>
+<tr><th>Mar, playa</th><td><mark>0,1-0,13</mark></td></tr><tr><th>Región rural</th><td><mark>0,13-0,2</mark></td></tr><tr><th>Bosque</th><td><mark>0,2-0,27</mark></td></tr><tr><th>Edificios</th><td><mark>0,27-0,4</mark></td></tr></tbody></table>
+<p>La longitud $z_0$ va de <mark>0,0002 m</mark> en el mar (clase 0) a <mark>1,6 m</mark> entre rascacielos (clase 4). El campo agrícola abierto es la clase 1, con <mark>0,03 m</mark>.</p>
+<p><b>Ejemplo:</b> 6 m/s a 10 m en zona rural, con $n=0{,}2$. ¿Cuánto sopla a 100 m?</p>
+<div class="fx">$$v=6\left(\frac{100}{10}\right)^{0{,}2}=6\cdot1{,}585\approx9{,}5\ \text{m/s}$$</div>
+<div class="box trap"><b>Trampa.</b> Con la <b>misma medida a 10 m</b>, a 100 m sale <b>más</b> viento sobre el bosque que sobre el mar, porque $n$ es mayor. El terreno liso gana menos al subir.</div>
+<div class="box mem"><p><b>«De día, a tierra y arriba; de noche, al mar y abajo»:</b> hacia dónde va el aire en las brisas.</p><p><b>«Alisios, altos y anchos»:</b> son de la macroescala.</p></div>
+</section>
+
+<section id="estad"><h2>2. Estadística del viento</h2>
+<span class="n">2 preguntas: función de distribución</span>
+<p>Para estudiar un emplazamiento se usan datos de los <mark>últimos 4 o 5 años</mark>, con la velocidad a una <b>altura determinada</b>.</p>
+<table><thead><tr><th>Herramienta</th><th>Qué dice</th></tr></thead><tbody>
+<tr><th>Histograma</th><td>Frecuencia de cada <mark>velocidad</mark></td></tr>
+<tr><th>Rosa de los vientos</th><td>Frecuencia de cada <mark>dirección</mark></td></tr>
+<tr><th>Densidad $f(v)$</th><td>El histograma ajustado a una curva de Weibull</td></tr>
+<tr><th>Distribución $F(v_0)$</th><td>Probabilidad de que la velocidad sea <mark>inferior o igual a un valor</mark></td></tr></tbody></table>
+<h3>Distribución de Weibull</h3>
+<div class="fx">$$f(v)=\frac{k}{c}\left(\frac{v}{c}\right)^{k-1}e^{-(v/c)^k}$$</div>
+<div class="fx">$$F(v_0)=P(v\le v_0)=1-e^{-(v_0/c)^k}$$</div>
+<table><thead><tr><th>Parámetro</th><th>Qué es</th><th>Dato</th></tr></thead><tbody>
+<tr><th>$k$</th><td>Factor de <b>forma</b>, sin unidades</td><td><mark>1,3-3</mark>. Si sube, la curva es más estrecha y picuda</td></tr>
+<tr><th>$c$</th><td>Factor de <b>escala</b>, en m/s</td><td>Si sube, hay más viento</td></tr></tbody></table>
+<p>Con $k=2$, la velocidad media es:</p>
+<div class="fx">$$v_{ave}=\frac{\sqrt\pi}{2}\,c=0{,}886\,c$$</div>
+<p>Para sacar $k$ y $c$ se toman logaritmos dos veces en la <b>acumulada</b>. Sale una recta de pendiente <mark>$k$</mark> y ordenada en el origen <mark>$-k\ln c$</mark>:</p>
+<div class="fx">$$\ln\left(-\ln(1-F)\right)=k\ln v-k\ln c$$</div>
+<p><b>Ejemplo:</b> con $k=2$ y $c=8\ \text{m/s}$, la media es $0{,}886\cdot8\approx7{,}1\ \text{m/s}$, y la probabilidad de no pasar de 8 m/s es:</p>
+<div class="fx">$$F(8)=1-e^{-1}\approx0{,}63$$</div>
+<div class="box mem"><p><b>«k de Kurva, c de Cuánto sopla».</b></p><p><b>«La rosa señala»:</b> da direcciones, no potencias ni velocidades máximas.</p></div>
+</section>
+
+<section id="ventajas"><h2>3. Ventajas, inconvenientes y cifras</h2>
+<span class="n">12 preguntas: es lo que más cae del tema</span>
+<table><thead><tr><th class="ok">A favor</th><th class="no">En contra</th></tr></thead><tbody>
+<tr><td class="good">Renovable e <b>inagotable</b></td><td class="bad"><b>Intermitente</b>: no está <mark>cuando se necesita</mark>. Es la principal desventaja técnica</td></tr>
+<tr><td class="good"><mark>Autóctona</mark>: menos dependencia exterior</td><td class="bad"><b>Impacto visual</b> y efecto sombra</td></tr>
+<tr><td class="good">Construcción rápida: <mark>menos de 6 meses</mark></td><td class="bad"><b>Ruido</b>: vivienda a <mark>200 m</mark> como mínimo, <mark>43 dB(A)</mark></td></tr>
+<tr><td class="good">Sin emisiones en operación</td><td class="bad"><b>Aves</b>: choques contra las palas</td></tr>
+<tr><td class="good">Se desmonta y la zona se recupera</td><td class="bad">Zonas remotas, de difícil acceso</td></tr>
+<tr><td class="good">Versátil: parques de <mark>600 kW a 200 MW</mark></td><td class="bad">Posible interés arqueológico de la zona</td></tr>
+<tr><td class="good">Compatible con otros usos del suelo; canon anual al municipio</td><td class="bad"></td></tr>
+<tr><td class="good">Sin materiales exóticos ni escasos</td><td class="bad"></td></tr></tbody></table>
+<div class="box trap"><b>Palabras que delatan la opción falsa.</b> Impacto ambiental <span class="no">«nulo»</span>, producción <span class="no">«constante»</span>, <span class="no">«baja variabilidad»</span>, <span class="no">«alta disponibilidad»</span>, ruido <span class="no">«despreciable»</span>, <span class="no">«bajo precio»</span> de los aerogeneradores.
+<p><span class="ok">«Inagotable»</span> es correcta. <span class="no">«Inagotable y constante»</span> es falsa: así te cambiaron la pregunta de 2018 a 2020.</p></div>
+<h3>Cifras de 2025</h3>
+<table><thead><tr><th></th><th>Mundo</th><th>España</th></tr></thead><tbody>
+<tr><th>Potencia</th><td><mark>1299 GW</mark>: 1206,5 en tierra y 92,5 en el mar</td><td><mark>33,3 GW</mark></td></tr>
+<tr><th>Puesto</th><td>Lidera <mark>China</mark>: 49,1 % en tierra y 52,3 % en el mar</td><td><mark>2.ª</mark> en potencia, tras la fotovoltaica (41,7 GW)</td></tr>
+<tr><th>Producción</th><td></td><td><mark>1.ª</mark>, con el <mark>21,6 %</mark> (58 801 GWh). Con autoconsumo pasa a 2.ª</td></tr></tbody></table>
+<ul><li>Máximo teórico mundial: <mark>72 TW</mark>.</li><li>En el mar, el Reino Unido lideraba en <b>2020</b>. Ahora es segundo.</li><li>España tiene el 2,7 % de la potencia terrestre mundial.</li><li>Potencia nueva al año: de 164,6 GW en 2025 a 211,8 GW previstos en 2030. No basta para la senda de 1,5 ºC.</li></ul>
+<div class="box mem"><p><b>«El viento es nuestro, no se acaba y se monta en medio año; pero viene cuando quiere, se ve, se oye y molesta a las aves».</b></p><p><b>«Segunda en potencia, primera en producción».</b></p></div>
+</section>
+
+<section id="potencia"><h2>4. Potencia del viento, Betz y rotores</h2>
+<span class="n">12 preguntas: coeficiente de potencia, ley del cubo y tripala</span>
+<h3>La fórmula del tema</h3>
+<div class="fx">$$W=\frac12\,\rho\,C_p\,V^3\,\frac{\pi D^2}{4}$$</div>
+<table><thead><tr><th>Variable</th><th>La potencia crece con…</th><th>Si se duplica</th></tr></thead><tbody>
+<tr><th>Densidad $\rho$ (kg/m³)</th><td>$\rho^{1}$, lineal</td><td><mark>× 2</mark></td></tr>
+<tr><th>Diámetro $D$ (m)</th><td>$D^{2}$, el <b>área barrida</b></td><td><mark>× 4</mark></td></tr>
+<tr><th>Velocidad $V$ (m/s)</th><td>$V^{3}$, el <b>cubo</b></td><td><mark>× 8</mark></td></tr></tbody></table>
+<div class="box mem"><p><b>«Densidad, diámetro, velocidad: uno, dos, tres»:</b> son sus exponentes.</p></div>
+<div class="box trap"><b>En el test.</b> Es proporcional <span class="ok">«a la velocidad media del viento al cubo»</span> y <span class="ok">«al área barrida por las palas»</span>. Descarta <span class="no">«al cuadrado de la densidad»</span>, <span class="no">«al cuadrado del caudal»</span> y <span class="no">«a la longitud de las palas»</span>, que va al cuadrado.</div>
+<h3>El coeficiente de potencia</h3>
+<div class="fx">$$C_p=\frac{\text{potencia que extrae el rotor}}{\text{potencia del viento que lo cruza}}$$</div>
+<ul><li><mark>Depende del diseño</mark> del aerogenerador. <span class="no">No es constante</span> ni varía con el cubo de la velocidad.</li><li><span class="no">No es un coeficiente de pérdidas eléctricas.</span></li><li>El tripala de eje horizontal tiene el mayor: <mark>≈ 0,49</mark>.</li></ul>
+<h3>Límite de Betz</h3>
+<p>Es el <mark>máximo teórico de $C_p$</mark>. Supone que la velocidad en el rotor es la media entre la de entrada $V_1$ y la de salida $V_2$. El coeficiente $a$ es la fracción de velocidad que se pierde al llegar al rotor:</p>
+<div class="fx">$$V=V_1(1-a)\qquad V_2=V_1(1-2a)$$</div>
+<div class="fx">$$C_p=4a(1-a)^2$$</div>
+<div class="fx">$$a=\frac13\;\Rightarrow\;C_{p,\text{máx}}=\frac{16}{27}\approx0{,}593$$</div>
+<p>Hay un compromiso: frenar más el aire saca más energía de cada kilo, pero pasa menos aire.</p>
+<div class="box trap"><b>Trampa.</b> Betz <span class="no">no impone</span> la velocidad de corte, ni la mínima, ni la altura de la torre. En esa pregunta se marca <span class="ok">«Ninguna»</span>. Y no confundas <b>1/3</b> (el valor de $a$) con <b>0,593</b> (el de $C_p$).</div>
+<p><b>Límite de Glauert:</b> añade las pérdidas por el giro del aire. Queda por debajo de Betz y se acerca a él cuando crece $\lambda$.</p>
+<h3>Velocidad específica</h3>
+<div class="fx">$$\lambda=\frac{\Omega R}{U}=\frac{\text{velocidad de la punta}}{\text{velocidad del viento}}$$</div>
+<p>$\Omega$ es la velocidad de giro (rad/s), $R$ el radio (m) y $U$ el viento (m/s). La turbina ajusta su giro al viento para trabajar con el $C_p$ máximo.</p>
+<h3>Tipos de rotor</h3>
+<div class="two"><table><thead><tr><th>Eje</th><th>Ejemplos</th></tr></thead><tbody>
+<tr><th>Vertical</th><td><mark>Savonius, Darrieus</mark></td></tr><tr><th>Horizontal</th><td>Tripala, bipala, monopala</td></tr></tbody></table>
+<table><thead><tr><th>2 palas</th><th>3 palas</th></tr></thead><tbody>
+<tr><td class="ok">Rotor más barato y ligero</td><td class="ok">Fuerzas más compensadas</td></tr><tr><td class="ok">Se ensambla en tierra</td><td class="ok">Par más uniforme</td></tr><tr><td class="no">Más ruido</td><td class="ok">Más estable</td></tr><tr><td class="no">Buje basculante, más complejo</td><td class="ok">Menor impacto visual</td></tr></tbody></table></div>
+<p>Menos palas permiten <b>más velocidad de giro</b>.</p>
+<div class="box trap"><b>Pregunta fija de examen.</b> Los de gran potencia son <span class="ok">tripala, de eje horizontal y orientados a barlovento</span>, con el rotor delante de la torre.</div>
+<div class="box mem"><p><b>«Tres palas, tumbado y de cara»:</b> tripala, eje horizontal, barlovento.</p><p><b>«Betz frena un tercio y cobra 16 de cada 27».</b></p></div>
+</section>
+
+<section id="curva"><h2>5. Curva de potencia, energía y factor de carga</h2>
+<span class="n">5 preguntas: qué relaciona la curva y cómo se calcula la energía</span>
+<p>La curva relaciona la <mark>velocidad del viento</mark> con la <mark>potencia eléctrica generada</mark>. <span class="no">No usa la velocidad de giro ni la velocidad específica.</span></p>
+<figure class="wide"><div class="scroll" tabindex="0" aria-label="Curva de potencia, se desplaza hacia los lados"><svg viewBox="0 0 640 262" role="img" aria-label="Curva de potencia: cero hasta 4 metros por segundo, sube hasta 12, constante hasta 25 y después cero"><g><path fill="#cfd3da" d="M40 20h80v190h-80z"/><path fill="#8fd6e8" d="M120 20h160v190h-160z"/><path fill="#9fe0b4" d="M280 20h260v190h-260z"/><path fill="#ffa99c" d="M540 20h84v190h-84z"/></g><path id="pc" fill="none" stroke="#4a1a4f" stroke-width="5" stroke-linejoin="round"/><path d="M40 210H630" stroke="currentColor"/><g style="fill:#241326" text-anchor="middle"><text class="d" x="80" y="44">Parado</text><text class="d" x="190" y="44">Sube con V³</text><text class="d" x="410" y="44">Potencia nominal</text><text class="d" x="582" y="44">Parado</text></g><g text-anchor="middle"><text x="120" y="230">4 m/s</text><text x="280" y="230">12 m/s</text><text x="540" y="230">25 m/s</text><text x="120" y="250">arranque</text><text x="280" y="250">nominal</text><text x="540" y="250">corte</text></g></svg></div><figcaption>Velocidades de la máquina de 4,5 MW de tus apuntes. Cambian de una máquina a otra.</figcaption></figure>
+<table><thead><tr><th>Velocidad</th><th>Qué pasa</th><th>Valor</th></tr></thead><tbody>
+<tr><th>De arranque</th><td>Por debajo no produce</td><td><mark>4 m/s</mark></td></tr><tr><th>Nominal</th><td>Llega a la potencia máxima y ahí se limita</td><td><mark>12 m/s</mark></td></tr><tr><th>De corte</th><td>Por encima se para y se desconecta</td><td><mark>25 m/s</mark></td></tr></tbody></table>
+<h3>Energía anual</h3>
+<p>Se calcula con la <mark>distribución de Weibull y la curva de potencia</mark>: horas al año de cada velocidad por la potencia a esa velocidad.</p>
+<div class="fx">$$E_{\text{anual}}=\sum_i 8760\,f(v_i)\,\Delta v\,P(v_i)$$</div>
+<p>La mayor parte de la energía sale a velocidades <b>más altas</b> que las más frecuentes: en el ejemplo de clase, 9-10 m/s frente a 6 m/s.</p>
+<h3>Factor de carga</h3>
+<div class="fx">$$FC=\frac{E_{\text{anual}}}{P_{\text{nom}}\cdot8760\ \text{h}}$$</div>
+<p><b>Ejemplo de clase:</b> 3000 kW que producen 10 000 000 kWh al año.</p>
+<div class="fx">$$FC=\frac{10^7}{3000\cdot8760}\approx0{,}38$$</div>
+<h3>Efecto estela</h3>
+<p>Cada máquina deja detrás aire turbulento, que baja el rendimiento de las siguientes. Se separan unos <mark>5 diámetros</mark> dentro de la fila y unos <mark>7 diámetros</mark> entre filas, en la dirección del viento.</p>
+<div class="box mem"><p><b>«A las 4 me levanto, a las 12 estoy a tope y a los 25 me corto».</b></p><p><b>«5 al lado, 7 detrás».</b></p></div>
+</section>
+
+<section id="aero"><h2>6. El aerogenerador por dentro</h2>
+<span class="n">6 preguntas: qué extrae la energía, material de la pala y tamaño típico</span>
+<table><thead><tr><th>Pieza</th><th>Qué hace</th></tr></thead><tbody>
+<tr><th>Palas</th><td><mark>Extraen la energía del viento</mark></td></tr>
+<tr><th>Buje</th><td>Une las palas al eje</td></tr>
+<tr><th>Tren de potencia</th><td>Transmite el par: eje lento y <mark>multiplicador</mark> (100:1)</td></tr>
+<tr><th>Generador</th><td>Pasa de energía mecánica a eléctrica</td></tr>
+<tr><th>Anemómetro y veleta</th><td>Miden el viento para orientar la góndola</td></tr></tbody></table>
+<div class="two"><div><h3>La pala</h3>
+<ul><li>Polímero <b>termoestable</b> con <mark>fibra continua</mark> de vidrio o carbono.</li><li>Se fabrica por <mark>infusión de resina</mark>.</li><li><mark>Baja reciclabilidad</mark>.</li><li>El perfil <b>cambia</b> de la raíz, casi circular, a la punta, fina.</li></ul></div>
+<div><h3>Dos ángulos</h3><ul><li><b>Guiñada</b>: gira la <mark>góndola</mark> para orientarla al viento.</li><li><b>Paso</b>: gira la <mark>pala</mark> sobre sí misma y limita la potencia.</li></ul></div></div>
+<h3>Tamaño típico</h3>
+<table><thead><tr><th></th><th>Respuesta del test</th><th>Ejemplo de tus apuntes</th></tr></thead><tbody>
+<tr><th>Potencia</th><td><mark>2,5 MW</mark></td><td>4,5 MW</td></tr><tr><th>Altura del buje</th><td><mark>80-120 m</mark></td><td>Torre de 90-120 m</td></tr><tr><th>Diámetro del rotor</th><td><mark>90-110 m</mark></td><td>120 m</td></tr><tr><th>Giro</th><td></td><td>9-15 rpm</td></tr></tbody></table>
+<p>Pista: el diámetro se parece a la altura del buje. Si ves 5,5 MW con 40-60 m de rotor, o 2 <b>kW</b>, es falsa.</p>
+<h3>Generador síncrono o asíncrono</h3>
+<table><thead><tr><th></th><th>Síncrono</th><th>Asíncrono</th></tr></thead><tbody>
+<tr><th>Rendimiento</th><td class="good"><span class="ok">Mayor</span></td><td class="bad"><span class="no">Menor</span></td></tr>
+<tr><th>Sin red</th><td class="good"><span class="ok">Funciona solo</span></td><td class="bad"><span class="no">Necesita la red</span></td></tr>
+<tr><th>Reactiva</th><td class="good"><span class="ok">La vierte a la red</span></td><td class="bad"><span class="no">Pide condensadores</span></td></tr>
+<tr><th>Control y conexión</th><td class="bad"><span class="no">Complejos</span></td><td class="good"><span class="ok">Sencillos</span></td></tr>
+<tr><th>Coste</th><td class="bad"><span class="no">Mayor</span></td><td class="good"><span class="ok">Menor, y robusto</span></td></tr></tbody></table>
+<p><b>Almacenamiento</b>, aconsejable porque la producción es discontinua: baterías, ultracondensadores (intensidades altas), bombeo de agua, volantes de inercia, aire comprimido e hidrógeno.</p>
+<div class="box mem"><p><b>«La pala atrapa, el buje abraza, el tren traslada y el generador da la luz».</b></p><p><b>«Síncrono: bueno, solo y complicado. Asíncrono: barato, bruto y enchufado».</b></p></div>
+</section>
+
+<section id="mar"><h2>7. Offshore y costes</h2>
+<span class="n">5 preguntas: por qué es más caro el mar y qué pesa más en tierra</span>
+<table><thead><tr><th></th><th>En tierra (onshore)</th><th>En el mar (offshore)</th></tr></thead><tbody>
+<tr><th>Viento</th><td>Menor</td><td class="good"><span class="ok">Mayor</span></td></tr>
+<tr><th>Máquinas</th><td>Más pequeñas</td><td class="good"><span class="ok">Más grandes y potentes</span></td></tr>
+<tr><th>Impacto visual y ruido</th><td class="bad"><span class="no">Mayor</span></td><td class="good"><span class="ok">Menor</span></td></tr>
+<tr><th>Mantenimiento</th><td class="good"><span class="ok">Más barato</span></td><td class="bad"><span class="no">Más caro</span>: corrosión, oleaje, barco</td></tr>
+<tr><th>Inversión (2010)</th><td class="good"><mark>992-1307 k€/MW</mark></td><td class="bad"><mark>≈ 2845 k€/MW</mark></td></tr>
+<tr><th>Lo que más pesa</th><td>El <mark>aerogenerador</mark> (≈ 75 %)</td><td>La <mark>conexión a la red</mark> (1140) y la turbina (1110)</td></tr></tbody></table>
+<div class="box trap"><b>Pregunta repetida.</b> El mar es más caro por <span class="ok">«la cimentación y la conexión eléctrica a la red»</span>, <span class="no">no por el transporte y montaje</span>. El coste sube con la distancia a la costa: 1,8 M€/MW a 2 km y 3,9 a 100 km.</div>
+<h3>Cimentación según la profundidad</h3>
+<table><thead><tr><th>Profundidad</th><th>Solución</th><th>Tipos</th></tr></thead><tbody>
+<tr><th>Menos de <mark>50 m</mark></th><td>Fija</td><td>Monopilote, gravedad, jacket (celosía)</td></tr><tr><th>Más de 50 m</th><td><mark>Flotante</mark></td><td>TLP (patas tensionadas), semisumergible, spar</td></tr></tbody></table>
+<ul><li><b>España:</b> el mar pasa rápido de <mark>60 m</mark>, así que la alternativa es la flotante. Solo hay dos plataformas de investigación: <mark>PLOCAN</mark> (Canarias) y <mark>BIMEP</mark> (País Vasco).</li>
+<li><b>Camino de la electricidad:</b> transformador (<mark>33-66 kV</mark>) → cable submarino → subestación (<mark>+150 kV</mark>) → red.</li>
+<li><b>Barreras:</b> predecir el viento, líneas de transporte, estabilidad ante huecos de tensión, migraciones, pesca y rutas marítimas.</li></ul>
+<div class="box mem"><p><b>«Hasta 50 clavas, desde 60 flotas»:</b> por eso España mira a la flotante.</p><p><b>«En tierra pagas el molino; en el mar, el cable y los cimientos».</b></p></div>
+</section>
+
+<section id="trampas"><h2>Trampas que se repiten</h2>
+<table><thead><tr><th>Si lees…</th><th>Piensa…</th></tr></thead><tbody id="tr"></tbody></table></section>
+
+<section id="dudosas"><h2>Preguntas dudosas o anticuadas</h2>
+<p>Las claves de los exámenes de la web son propuestas, no oficiales. Estas preguntas tienen dos opciones defendibles o datos viejos. Pregúntaselas a tu profesor.</p>
+<table><thead><tr><th>Pregunta</th><th>Qué pasa</th><th>Yo marcaría</th></tr></thead><tbody>
+<tr><td>Una ventaja es: «rápido tiempo de construcción» o «requiere pocos materiales exóticos»</td><td>La misma diapositiva cita las dos como ventajas</td><td><b>Rápido tiempo de construcción</b>: sale literal, y es la marcada</td></tr>
+<tr><td>Potencia eólica instalada en España</td><td>La marcada dice 23 GW y 18-22 % de la demanda. En 2025 son 33,3 GW y 21,6 % de la producción</td><td><b>23 GW</b> si las opciones son las antiguas; si aparece 33 GW, esa</td></tr>
+<tr><td>Características típicas de un aerogenerador actual</td><td>La marcada, 2,5 MW, describe máquinas de hace unos años</td><td><b>2,5 MW</b>: las demás opciones no son coherentes</td></tr>
+<tr><td>La hidráulica solo está detrás de la eólica entre las renovables</td><td>Era cierto en 2018. Hoy la fotovoltaica supera a las dos en potencia</td><td>La <b>marcada</b> en exámenes antiguos; con datos de 2025, «Ninguna»</td></tr></tbody></table></section>
+<footer>Hecho con los apuntes Eólica I y II y los tests de la web. La orientación a barlovento no está en las diapositivas: sale de las preguntas de test. Los costes son de 2010, como en los apuntes. · Lucía Velasco</footer>
+<button id="tapar" type="button" aria-pressed="false">Tapar datos</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{
+const d=[['Ventajas e inconvenientes',10,'ventajas'],['Coeficiente de potencia y Betz',5,'potencia'],['Offshore y costes',5,'mar'],['Potencia y ley del cubo',4,'potencia'],['Las palas',4,'aero'],['Tripala de eje horizontal',3,'potencia'],['Viento y altura',3,'recurso'],['Curva de potencia',3,'curva'],['Energía producida',2,'curva'],['Función de distribución',2,'estad'],['Viento local',2,'recurso'],['Tamaño típico',2,'aero'],['Potencia en España',2,'ventajas']];
+document.getElementById('bars').innerHTML=d.map(([t,n,h])=>`<a class="bar" href="#${h}"><span>${t}</span><i><b style="width:${n/10*60}%"></b>${n}</i></a>`).join('');
+const t=[['«El viento disminuye con la altura»','Falso: aumenta hasta el final de la capa límite'],['«Aumenta con la altura solo en el mar»','Falso: también en tierra'],['«La energía es proporcional a la longitud de la pala»','Falso: va con el área, el cuadrado de la longitud'],['«La producción es constante a lo largo del año»','Falso: varía con el viento'],['«La función de distribución da la potencia extraída»','Falso: eso es la curva de potencia'],['«La función de distribución da la variación con la altura»','Falso: eso es el perfil de velocidades'],['«El buje, o el generador, extrae la energía del viento»','Falso: son las palas'],['«Palas de fibra corta y alta reciclabilidad»','Falso: fibra continua y baja reciclabilidad'],['«Tripala de eje vertical» o «Savonius» de gran potencia','Falso: eje horizontal'],['«Offshore: aerogeneradores más pequeños»','Falso: son mayores'],['«La cimentación sirve a cualquier profundidad»','Falso: solo hasta unos 50 m'],['«El ruido obliga a ir a 50 km de la costa»','Falso: en el mar el impacto sonoro es menor'],['«Los parques modifican los alisios»','Falso: no alteran la macroescala'],['«Unos 23 MW en España»','Falso: son GW, mil veces más']];
+document.getElementById('tr').innerHTML=t.map(([a,b])=>`<tr><td>${a}</td><td>${b.replace(/^Falso/,'<span class="no">Falso</span>')}</td></tr>`).join('');
+const b=document.getElementById('tapar');
+b.onclick=()=>{const on=document.body.classList.toggle('cover');b.textContent=on?'Mostrar datos':'Tapar datos';b.setAttribute('aria-pressed',on);document.querySelectorAll('section mark').forEach((m,i)=>{if(i){m.classList.remove('see');if(on){m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Dato tapado')}else{m.removeAttribute('tabindex');m.removeAttribute('role');m.removeAttribute('aria-label')}}})};
+const see=e=>{const m=e.target.closest('mark');if(m&&document.body.classList.contains('cover')&&!m.classList.contains('see')){m.classList.add('see');m.removeAttribute('aria-label');e.preventDefault()}};
+document.addEventListener('click',see);document.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')see(e)});
+let p='M40 208H120';for(let v=4;v<=12;v+=.25)p+=`L${40+v*20} ${208-(v**3-64)/(1728-64)*138}`;document.getElementById('pc').setAttribute('d',p+'H540V208H624');
+renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});
+}</script></body></html>

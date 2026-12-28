@@ -20,6 +20,7 @@ THEORY.EOL = {
   ],
   sections: [
     { id: "eol-recurso", title: "1. Introducción y recurso eólico: escalas y perfil de velocidades", slides: ["EOL1", 1, 7], html: `
+<div class="callout" style="border-left:4px solid #4a1a4f;background:#f6eff6;padding:10px 14px;border-radius:8px;margin:0 0 14px"><b>Resumen de examen de energía eólica</b>: lo que más cae en los tests, tablas, fórmulas, trampas y un botón para tapar los datos y repasar. <a href="resumenes/eolica.html" target="_blank" rel="noopener"><b>Abrir el resumen →</b></a></div>
 <p>El aprovechamiento del viento es antiquísimo: los <b>primeros barcos de vela</b> documentados, los <b>molinos de viento</b> de Castilla-La Mancha y la <b>primera turbina eólica</b> para producir electricidad, construida en <b>1887</b> por <b>Charles F. Brush</b> (EOL1, diap. 3).</p>
 <h4>Escalas del viento</h4>
 <table class="tbl cmp"><thead><tr><th>Escala</th><th>Tamaño</th><th>Origen y ejemplos</th><th>Altura</th></tr></thead><tbody>
