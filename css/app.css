@@ -688,3 +688,4 @@ body[data-subject="ci"] .v-badge{width:auto;height:auto;min-height:32px;padding:
 body[data-subject="ci"] .ci-enun{background:#f3f7f5;border-left:4px solid #0b5a43;border-radius:8px;padding:.7em 1em;margin:.8em 0}
 body[data-subject="ci"] .ci-enun p{margin:0}
 body[data-subject="ci"] .ci-sol{background:#fff8d6;border:1px solid #ffc928;border-radius:10px;padding:.8em 1em;margin:1em 0;line-height:1.6}
+body[data-subject="ci"] .dgfig.ci-big svg{max-width:880px}
