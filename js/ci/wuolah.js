@@ -35,7 +35,7 @@ const _wuEnv = "img/ci/edif2526-p3.jpg";
 const CI_WU = [
 { id: "ED1J26", version: "I · julio 2026", year: 2026, title: "Edificación I · julio 2026 (con solución)",
   label: "Solución del examen (departamento)", by: "la solución del departamento",
-  note: "Examen «Edificación industrial» del 10 de julio de 2026 (ETSII, Departamento de Ingeniería Mecánica): nave almacén en Jávea (Alicante). Tres preguntas: cimentación (2 puntos), estructura (5) y envolvente (3). La solución viene en azul dentro de la propia hoja del examen: es la del departamento. El plano es el que trae el documento; en las soluciones se repiten los detalles que copia el documento.",
+  note: "📄 <a href=\"pdf/ci/Nave_Javea_examen_guiado.pdf\" target=\"_blank\" rel=\"noopener\"><b>Examen guiado en PDF</b></a> (plano marcado en colores). Examen «Edificación industrial» del 10 de julio de 2026 (ETSII, Departamento de Ingeniería Mecánica): nave almacén en Jávea (Alicante). Tres preguntas: cimentación (2 puntos), estructura (5) y envolvente (3). La solución viene en azul dentro de la propia hoja del examen: es la del departamento. El plano es el que trae el documento; en las soluciones se repiten los detalles que copia el documento.",
   qs: [
   { t: "CI9", sec: "ci9-1", n: "1.1", fig: _edJav, q: _wuQ(_edJ1P1, "1.1.", "Tipología (0,20 puntos):"),
     s: `<p>Cimentación superficial; zapata aislada bajo pilares principales</p>` },
