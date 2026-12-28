@@ -526,7 +526,7 @@ body.picking .mainnav,body.picking .tabbar,body.picking #acct,body.picking .subj
 .lrow.sumrow{background:#fff8eb;border:1px dashed #e5a43a}
 .lrow.sumrow .lnum{background:#fde68a}
 .sum-card{border-left:5px solid var(--c)}
-.syl-index{display:flex;flex-wrap:wrap;gap:6px;position:sticky;top:64px;z-index:5}
+.syl-index{display:flex;flex-wrap:wrap;gap:6px}
 .syl-index .chip.on{background:var(--c);color:#fff;border-color:var(--c)}
 .syl-topic{margin-top:22px}
 .syl-toc{margin:-4px 0 12px;line-height:1.9}
