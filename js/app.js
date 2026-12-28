@@ -218,7 +218,7 @@ function viewSyllabus(tid) {
   const tps = tid && topicById(tid) ? [topicById(tid)] : TOPICS;
   app.innerHTML = `<h1>Temario</h1>${learnTabs("temario")}
   <p class="muted small">Todo el temario seguido, sin preguntas por medio: texto, esquemas y figuras de las diapositivas, con el resumen al final de cada tema.</p>
-  <nav class="syl-index card">${TOPICS.map(t => `<a class="chip ${tps.length === 1 && tps[0] === t ? "on" : ""}" href="#/temario/${t.id}" style="--c:${t.color}">${t.num}. ${esc(t.short)}</a>`).join("")}${tps.length === 1 ? `<a class="chip" href="#/temario">Todos</a>` : ""}</nav>
+  <div class="syl-dd" onclick="this.classList.toggle('open')"><button class="chip syl-btn" type="button">📚 Temas ▾</button><nav class="syl-index card">${TOPICS.map(t => `<a class="chip ${tps.length === 1 && tps[0] === t ? "on" : ""}" href="#/temario/${t.id}" style="--c:${t.color}">${t.num}. ${esc(t.short)}</a>`).join("")}${tps.length === 1 ? `<a class="chip" href="#/temario">Todos</a>` : ""}</nav></div>
   ${tps.map((t, ti) => `${t.part && (!ti || tps[ti - 1].part !== t.part) ? `<div class="part-h"><h2>${esc(t.partTitle)}</h2></div>` : ""}<section class="syl-topic" id="syl-${t.id}"><h2 style="color:${t.color}">Tema ${t.num} · ${esc(t.title)}</h2>
     <div class="syl-toc small">${THEORY[t.id].sections.map(sc => `<a href="javascript:void 0" data-goto="syl-${sc.id}">${esc(sc.title)}</a>`).join(" · ")}</div>
     ${THEORY[t.id].sections.map(sc => `<article class="card syl-sec theory" id="syl-${sc.id}"><div class="row between"><h3 class="mb0">${esc(sc.title)}</h3>${secSlidesBtn(sc.id, "Diapositivas")}</div>${theoryWithDiagrams(sc)}</article>`).join("")}
@@ -290,7 +290,7 @@ function viewProblems() {
 function viewSummaries() {
   app.innerHTML = `<h1>Aprendizaje</h1>${learnTabs("resumenes")}
   <div class="row between no-print"><p class="muted small mb0">Los resúmenes de todos los temas en una página: ideas clave y lo que no hay que confundir.</p><button class="btn ghost sm" id="rs-print">🖨 Imprimir / PDF</button></div>
-  <nav class="syl-index card no-print">${TOPICS.map(t => `<a class="chip" href="javascript:void 0" data-goto="rs-${t.id}" style="--c:${t.color}">${t.num}. ${esc(t.short)}</a>`).join("")}</nav>
+  <div class="syl-dd no-print" onclick="this.classList.toggle('open')"><button class="chip syl-btn" type="button">📚 Temas ▾</button><nav class="syl-index card">${TOPICS.map(t => `<a class="chip" href="javascript:void 0" data-goto="rs-${t.id}" style="--c:${t.color}">${t.num}. ${esc(t.short)}</a>`).join("")}</nav></div>
   <h2 class="print-only">${esc(SUBJ.name)} · Resúmenes</h2>
   ${TOPICS.map(t => `<section id="rs-${t.id}" class="syl-sec">${topicSummaryHtml(t)}<div class="row mt no-print"><a class="small" href="#/temario/${t.id}">Leer el tema completo</a> · <a class="small" href="#/dominio/tema:${t.id}">Ver qué no domino</a></div></section>`).join("")}`;
   $$("[data-goto]").forEach(a => a.onclick = () => { const el = document.getElementById(a.dataset.goto); if (el) el.scrollIntoView({ behavior: "smooth" }); });
