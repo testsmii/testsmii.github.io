@@ -80,3 +80,28 @@ function buildExamQuestions(exam) {
     };
   });
 }
+/* Pórtico 3D girable: posición I y II de las armaduras (lección 7.4) */
+function ciPortalSvg(deg) {
+  const a = deg * Math.PI / 180, ca = Math.cos(a), sa = Math.sin(a), t = 0.42, ct = Math.cos(t), st = Math.sin(t);
+  const P = ([x, y, z]) => { x -= 3.3; const X = x * ca - y * sa, Y = x * sa + y * ca; return [460 + X * 64, 425 - z * 64 * ct + Y * 64 * st, Y]; };
+  const f = n => n.toFixed(1);
+  const box = (x0, y0, z0, x1, y1, z1) => {
+    const v = [[x0,y0,z0],[x1,y0,z0],[x1,y1,z0],[x0,y1,z0],[x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1]].map(P);
+    const faces = [[0,1,2,3],[4,5,6,7],[0,1,5,4],[1,2,6,5],[2,3,7,6],[3,0,4,7]];
+    return faces.map(fc => `<path d="M${fc.map(i => f(v[i][0]) + " " + f(v[i][1])).join("L")}Z" fill="#9aa5a0" fill-opacity=".10" stroke="#5f6b66" stroke-width="1"/>`).join("");
+  };
+  const bars = [];
+  const bar = (p, q, c) => { const A = P(p), B = P(q); bars.push([(A[2] + B[2]) / 2, `<path d="M${f(A[0])} ${f(A[1])}L${f(B[0])} ${f(B[1])}" stroke="${c}" stroke-width="4.5" stroke-linecap="round"/>`]); };
+  const G = "#178a43", R = "#c0392b";
+  for (const x0 of [0, 6]) for (const dx of [0.12, 0.48]) for (const dy of [0.12, 0.68]) bar([x0 + dx, dy, 0], [x0 + dx, dy, 4.75], G);
+  for (const dy of [0.12, 0.4, 0.68]) bar([0.05, dy, 4.15], [6.55, dy, 4.15], G);
+  for (const dy of [0.12, 0.68]) bar([0.05, dy, 4.85], [6.55, dy, 4.85], R);
+  bars.sort((u, v) => u[0] - v[0]);
+  const lab = (p, txt, c) => { const A = P(p); return `<text x="${f(A[0])}" y="${f(A[1])}" text-anchor="middle" font-size="17" font-weight="700" fill="${c}" stroke="#fff" stroke-width="4" paint-order="stroke">${txt}</text>`; };
+  return `<svg viewBox="0 0 920 540" role="img" aria-label="Pórtico de hormigón armado con las barras en posición I (verde) y posición II (rojo)">` +
+    box(0, 0, 0, 0.6, 0.8, 4.0) + box(6, 0, 0, 6.6, 0.8, 4.0) + box(0, 0, 4.0, 6.6, 0.8, 5.0) +
+    bars.map(b => b[1]).join("") +
+    lab([3.3, 0.4, 5.55], "Horizontales de arriba: II", R) + lab([3.3, 0.4, 3.45], "Horizontales de abajo: I", G) + lab([3.3, 0.4, 1.6], "Verticales del pilar: I", G) +
+    `</svg>`;
+}
+function ciPortal(el) { const s = el.closest(".ci-3d").querySelector(".ci-3d-svg"); if (s) s.innerHTML = ciPortalSvg(+el.value); }
