@@ -916,7 +916,7 @@ function viewQuiz() {
     <div class="qmeta"><span class="tag" style="background:${t.color}1a;color:${t.color}">Tema ${t.num} · ${esc(q.apartado)}</span>
     ${q.bank === "exam" ? `<span class="tag brand">Examen real ${esc(exLabel(q))} · P${q.n}</span>${q.unofficial ? `<span class="tag warn">Sin solución oficial</span>` : ""}${q.part === "P2" ? `<span class="tag p2">2ª parte · no entra en la PEC1</span>` : ""}` : `<span class="tag">${DIFF[q.d]}</span>`}${q.multi ? `<span class="tag warn">Varias respuestas</span>` : ""}</div>
     <div class="qtext">${qText(q.q)}</div>
-    ${q.fig ? `<figure class="qfig"><img src="${q.fig}" alt="${esc(q.figAlt || "Figura")}" loading="lazy"><figcaption>Figura original del examen</figcaption></figure>` : ""}${q.fig2 ? `<figure class="qfig"><img src="${q.fig2}" alt="${esc(q.figAlt || "Figura")}" loading="lazy"></figure>` : ""}
+    ${q.fig ? `<figure class="qfig"><img src="${q.fig}" alt="${esc(q.figAlt || "Figura")}" loading="lazy"><figcaption>${esc(q.figCap || "Figura original del examen")}</figcaption></figure>` : ""}${q.fig2 ? `<figure class="qfig"><img src="${q.fig2}" alt="${esc(q.figAlt || "Figura")}" loading="lazy"></figure>` : ""}
     <div class="opts">${optHtml}</div>
     ${q.open && !answered ? (Z.rev && Z.rev[id] ? `<div class="explain mt">${explainHtml(q)}</div><p class="small muted mt mb0">¿La tenías?</p><div class="row mt"><button class="btn primary" id="z-had">${ic("check")} La tenía</button><button class="btn soft" id="z-rep">A repasar</button></div>` : `<p class="small muted mt">Pregunta de desarrollo: piensa la respuesta (o escríbela en papel) y después mira lo que tiene que aparecer.</p><button class="btn soft mt" id="z-rev">💡 Ver qué tiene que aparecer</button>`) : ""}
     ${!answered && !q.open ? `<button class="linkbtn mt" id="z-idk">No lo sé · ver la solución explicada</button>` : ""}
@@ -1056,7 +1056,7 @@ function viewExamRunner() {
     <article class="qcard">
       <div class="qmeta"><span class="tag brand">Pregunta ${q.n} de ${qs.length}</span>${q.part === "P2" ? `<span class="tag p2">2ª parte · no entra en la PEC1</span>` : ""}${q.multi ? `<span class="tag warn">Puede haber más de una</span>` : ""}</div>
       <div class="qtext">${qText(q.q)}</div>
-      ${q.fig2 ? `<figure class="qfig"><img src="${q.fig2}" alt=""></figure>` : ""}${q.fig ? `<figure class="qfig"><img src="${q.fig}" alt="${esc(q.figAlt || "Figura")}"><figcaption>Figura original del examen</figcaption></figure>` : ""}
+      ${q.fig2 ? `<figure class="qfig"><img src="${q.fig2}" alt=""></figure>` : ""}${q.fig ? `<figure class="qfig"><img src="${q.fig}" alt="${esc(q.figAlt || "Figura")}"><figcaption>${esc(q.figCap || "Figura original del examen")}</figcaption></figure>` : ""}
       <div class="opts">${q.o.map((o, i) => `<button class="opt ${sel.includes(i) ? "sel" : ""} ${peek && q.a.includes(i) ? "peek-ok" : ""}" data-i="${i}"><span class="k">${"abcdefghijklmnopqrst"[i]}</span><span class="t">${escF(o)}</span></button>`).join("")}</div>
       <div class="row between mt">${sel.length ? `<button class="linkbtn" id="e-clear">Dejar en blanco</button>` : "<span></span>"}${q.noKey && !q.expHtml && !q.open ? "" : `<button class="btn sm ${peek ? "ghost" : "soft"}" id="e-peek">${peek ? "Ocultar solución" : "💡 Ver solución explicada"}</button>`}</div>
       ${q.open ? `<p class="small muted mt">Pregunta de respuesta abierta (no es tipo test): piensa la respuesta y después mira la solución. No puntúa.</p>` : ""}

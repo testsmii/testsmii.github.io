@@ -65,7 +65,7 @@ function buildExamQuestions(exam) {
   const w = CI_WX[exam.id];
   if (w) return w.qs.map((x, i) => ({
     id: exam.id + "-P" + (i + 1), n: i + 1, canon: "C" + (i + 1), tema: x.t, apartado: (THEORY[x.t].sections.find(s => s.id === x.sec) || {}).title || "", q: x.q, o: [], a: [], multi: false, open: true,
-    sec: x.sec, exp: "", expHtml: x.s, expLabel: w.label || CI_WU_LABEL, fig: x.fig || null, figAlt: "Figura del examen " + w.version, official: null,
+    sec: x.sec, exp: "", expHtml: x.s, expLabel: w.label || CI_WU_LABEL, fig: x.fig || null, figCap: x.figCap, figAlt: "Figura del examen " + w.version, official: null,
     src: w.title + " · apartado " + x.n, keyText: "", keyBy: w.label ? "doc" : "wuolah", keyNote: w.label || CI_WU_LABEL, keyFb: null,
     openNote: CI_OPEN, unofficial: !w.label, noKey: true, pts: 10 / w.qs.length, pen: 0, part: null
   }));

@@ -29,6 +29,7 @@ const _edJ1P3 = _edJ1 + "PREGUNTA 3. Identificar la solución constructiva para 
 const _edJav = "img/ci/edif1_j26-plano.jpg";
 const _edJ26 = "PREGUNTA 1. Proponer una alternativa para la estructura de la nave almacén de Javea descrita en la pregunta 2 con prefabricados de hormigón, indicando el esquema estático resistente en el plano y fuera del plano, las formas resistentes para cada elemento estructural y uniones tipo habituales. Discutir sobre las ventajas e inconvenientes constructivos de esta solución. Indicar los requisitos de seguridad y habitabilidad que debe cumplir la fachada.";
 
+const _wuPalos = "img/ci/edif2526-p1-zapata.png";
 const _wuNave = "img/ci/edif2526-p2-nave.jpg";
 const _wuEnv = "img/ci/edif2526-p3.jpg";
 
@@ -183,9 +184,9 @@ ${_wuFig("img/ci/edif1_j26-utilizacion.jpg", "Tabla de utilización que acompañ
   label: "Solución del examen (departamento)", by: "la solución del departamento",
   note: "Primera parte del módulo I, 27 de enero de 2026. Tres preguntas de desarrollo (cimentación, estructura de acero y envolvente) con la solución del departamento. El plano de la pregunta 1 no viene en el documento; las figuras de la pregunta 2 son las del plano.",
   qs: [
-  { t: "CI9", sec: "ci9-1", n: "1.1", q: _wuQ(_wuE1, "1.1", "Tipología (0,20 puntos):"),
+  { t: "CI9", sec: "ci9-1", n: "1.1", fig: _wuPalos, figCap: "Detalle de la zapata del plano (sacado de la solución oficial: el plano completo no viene en el documento)", q: _wuQ(_wuE1, "1.1", "Tipología (0,20 puntos):"),
     s: `<p>Cimentación superficial; zapata aislada bajo pilares principales unidas con vigas riostras</p><p class="small muted">En sencillo: «Tipología» pregunta <b>qué tipo de cimentación es</b>. Se contesta con una frase: superficial o profunda (aquí superficial, no hay pilotes); aislada, corrida o losa (aquí aislada: una zapata bajo cada pilar); y, si se ve en el plano, de qué es y qué la acompaña (hormigón armado, enano y vigas de atado entre zapatas). Vale poco, no hace falta justificarla.</p>` },
-  { t: "CI7", sec: "ci7-1", n: "1.2", q: _wuQ(_wuE1, "1.2", "Materiales para el hormigón y el acero de las armaduras pasivas. Asumiendo que la designación equivalente para el hormigón según el Código Estructural es HA-35/B/30/XC2+XS1, explicar el significado de cada término (0,20 puntos)"),
+  { t: "CI7", sec: "ci7-1", n: "1.2", fig: _wuPalos, figCap: "Detalle de la zapata del plano (sacado de la solución oficial: el plano completo no viene en el documento)", q: _wuQ(_wuE1, "1.2", "Materiales para el hormigón y el acero de las armaduras pasivas. Asumiendo que la designación equivalente para el hormigón según el Código Estructural es HA-35/B/30/XC2+XS1, explicar el significado de cada término (0,20 puntos)"),
     s: `<ul><li>Hormigón armado: <b>HA</b></li>
 <li>Resistencia característica en N/mm²: <b>35</b></li>
 <li>Clase de Consistencia: Blanda (<b>B</b>)</li>
@@ -193,11 +194,11 @@ ${_wuFig("img/ci/edif1_j26-utilizacion.jpg", "Tabla de utilización que acompañ
 <li>Designación al Ambiente (o clase de exposición): <b>XC2</b> (Corrosión por carbonatación, entorno húmedo, raramente seco); <b>XS1</b> (Corrosión por cloruros de origen marino, contacto con aerosoles marinos, pero no en contacto directo con el agua del mar)</li>
 <li>Acero de armadura pasiva (barras corrugadas): <b>B 500S</b></li></ul>
 <p>Acero soldable sin características especiales de soldabilidad (S) y límite elástico de 500 N/mm²</p>` },
-  { t: "CI9", sec: "ci9-3", n: "1.3", q: _wuQ(_wuE1, "1.3", "Dimensiones resistentes (0,20 puntos)"),
+  { t: "CI9", sec: "ci9-3", n: "1.3", fig: _wuPalos, figCap: "Detalle de la zapata del plano (sacado de la solución oficial: el plano completo no viene en el documento)", q: _wuQ(_wuE1, "1.3", "Dimensiones resistentes (0,20 puntos)"),
     s: `<ul><li>Zapatas pórticos intermedios: 2,00 x 2,00 x 0,65 m</li>
 <li>Zapatas pórticos extremos: 2,20 x 2,20 x 0,65 m</li>
 <li>Vigas riostras: 0,40 x 0,40 m</li></ul>` },
-  { t: "CI7", sec: "ci7-3", n: "1.4", q: _wuQ(_wuE1, "1.4", "Recubrimientos de la armadura de zapatas. Explicar qué es el recubrimiento nominal y para qué sirve."),
+  { t: "CI7", sec: "ci7-3", n: "1.4", fig: _wuPalos, figCap: "Detalle de la zapata del plano (sacado de la solución oficial: el plano completo no viene en el documento)", q: _wuQ(_wuE1, "1.4", "Recubrimientos de la armadura de zapatas. Explicar qué es el recubrimiento nominal y para qué sirve."),
     s: `<ul><li>Recubrimiento inferior en contacto con el terreno: $\\gt 8$ cm</li>
 <li>Recubrimiento lateral en contacto con el terreno: $\\gt 8$ cm</li></ul>
 <p>En las zapatas de los pórticos intermedios se adopta:</p>
@@ -205,7 +206,7 @@ $$\\begin{cases} \\text{recubrimiento en } x: \\dfrac{200-9\\cdot 19}{2}=14{,}5\
 <p>El recubrimiento del hormigón es la distancia entre la superficie exterior de la armadura (incluyendo cercos y estribos) y la superficie de hormigón más cercana.</p>
 <p>El recubrimiento mínimo de una armadura es aquel que debe cumplirse en cualquier punto de la misma. Para garantizar estos valores mínimos, los planos de proyecto deben definir los recubrimientos nominales de las armaduras. Los recubrimientos nominales, incluyen, además de los valores mínimos, un margen de recubrimiento en función del nivel de control y ejecución del elemento constructivo.</p>
 <p>Los recubrimientos mínimos dependen fundamentalmente de la clase de exposición ya que su objeto es proteger las armaduras, tanto de la corrosión como de la posible acción del fuego.</p><p class="muted"><b>¿Por qué más de 8 cm?</b> La solución no lo justifica. La zapata se hormigona directamente contra el terreno, y ahí el recubrimiento mínimo es de 70 mm (EHE-08, art. 37.2.4). Sumando el margen de ejecución: $c_{nom}=70+10=80$ mm. Si se hubiera puesto hormigón de limpieza, regiría el recubrimiento normal por clase de exposición.</p>` },
-  { t: "CI7", sec: "ci7-3", n: "1.5", q: _wuQ(_wuE1, "1.5", "Calcular la cuantía geométrica de armadura (área de acero/área de hormigón en tanto por mil (‰) de las zapatas de los pórticos intermedios y explicar para que se utiliza (0,30 puntos)"),
+  { t: "CI7", sec: "ci7-3", n: "1.5", fig: _wuPalos, figCap: "Detalle de la zapata del plano (sacado de la solución oficial: el plano completo no viene en el documento)", q: _wuQ(_wuE1, "1.5", "Calcular la cuantía geométrica de armadura (área de acero/área de hormigón en tanto por mil (‰) de las zapatas de los pórticos intermedios y explicar para que se utiliza (0,30 puntos)"),
     s: `<p>Armadura en $x$ (flexión fuera del plano del pórtico):</p>
 $$10\\cdot\\dfrac{1{,}2^2\\cdot\\pi}{4}=11{,}3\\ \\text{cm}^2$$
 <p style="text-align:center">$\\dfrac{A_s}{A_c}=\\dfrac{11{,}3}{200\\cdot 65}=0{,}8$ ‰</p>
