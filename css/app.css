@@ -692,3 +692,72 @@ body[data-subject="ci"] .dgfig.ci-big svg{max-width:880px}
 body[data-subject="ci"] .ci-num{display:inline-flex;align-items:center;justify-content:center;width:1.45em;height:1.45em;border-radius:50%;background:var(--c);color:#fff;font-weight:800;font-size:.78em;margin-right:.45em;vertical-align:.12em;flex:none}
 body[data-subject="ci"] .ci-leg p{margin:.25em 0}
 body[data-subject="ci"] .dgfig.photo.tall img{max-height:620px}
+
+/* =====================================================================
+   FUENTES DE ENERGÍA (body[data-subject="fe"]): estilo de los resúmenes
+   de examen (cabecera rosa, ciruela, datos en amarillo). Solo FE.
+   ===================================================================== */
+body[data-subject="fe"]{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f1f6; --line:#e3d9e3; --line-2:#cdbfcd;
+  --ink:#241326; --ink-2:#4a3a4c; --ink-3:#6a566c;
+  --brand:#4a1a4f; --brand-2:#4a1a4f; --brand-soft:#f6eff6; --brand-ink:#4a1a4f;
+  --ok:#0f6b3c; --ok-soft:#e2f5e9; --ko:#b3201c; --ko-soft:#fde8e5; --warn:#7a5a00; --warn-soft:#fff6cc;
+  --fe-rosa:#ff9cc2; --fe-ama:#ffe26b; --fe-mem:#0b4f8a; --fe-memb:#e3f0fc;
+  --shadow:none; --radius:10px;
+  --font:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif; --tit:"Outfit",system-ui,sans-serif;
+  font-family:var(--font); font-size:17px; line-height:1.55;
+}
+body[data-subject="fe"] h1,body[data-subject="fe"] h2,body[data-subject="fe"] h3,body[data-subject="fe"] .brand-txt b,body[data-subject="fe"] summary{font-family:var(--tit);letter-spacing:0;text-wrap:balance}
+body[data-subject="fe"] h1{font-weight:700;font-size:2.1rem;line-height:1.1}
+body[data-subject="fe"] h2{font-weight:700;color:var(--brand)}
+body[data-subject="fe"] h3{font-weight:700}
+body[data-subject="fe"] h4{font-family:var(--tit);color:var(--brand);font-size:1.15rem;margin:1.6em 0 .4em}
+body[data-subject="fe"] a{color:var(--brand)}
+body[data-subject="fe"] :focus-visible{outline:3px solid #ff7a1c;outline-offset:2px}
+body[data-subject="fe"] .topbar{background:#fff;backdrop-filter:none;border-bottom:1px solid var(--line)}
+body[data-subject="fe"] .mainnav a{border-radius:8px;font-weight:600;color:var(--ink)}
+body[data-subject="fe"] .mainnav a:hover{background:var(--surface-2)}
+body[data-subject="fe"] .mainnav a.active{background:var(--brand);color:#fff}
+body[data-subject="fe"] .btn{border-radius:22px;font-weight:600}
+body[data-subject="fe"] .btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+body[data-subject="fe"] .btn.primary:hover{filter:brightness(1.2);background:var(--brand)}
+body[data-subject="fe"] .seg a.on{background:var(--brand);color:#fff;box-shadow:none}
+body[data-subject="fe"] .card{border-radius:12px;box-shadow:none;border-color:var(--line)}
+body[data-subject="fe"] .opt{border-radius:10px}
+body[data-subject="fe"] .tag.brand{background:var(--fe-rosa);color:#241326}
+/* cabecera de inicio en rosa, como los resúmenes */
+body[data-subject="fe"] .today{background:var(--fe-rosa);color:#241326;border:0;border-radius:16px;--ink:#241326;--ink-2:#241326;--ink-3:#4d1c33;--line:rgba(36,19,38,.25)}
+body[data-subject="fe"] .today .plan-item{background:#fff;border-color:transparent;color:#241326}
+body[data-subject="fe"] .today .btn.primary{background:#4a1a4f;border-color:#4a1a4f;color:#fff}
+body[data-subject="fe"] .today .eyebrow{color:#4d1c33}
+body[data-subject="fe"] .today .donut circle:first-child{stroke:rgba(255,255,255,.6)}
+body[data-subject="fe"] .today .ic-sq{background:#4a1a4f;color:#ff9cc2}
+body[data-subject="fe"] .lesson-head h1{color:var(--ink)}
+/* teoría */
+body[data-subject="fe"] .theory{font-size:1.02rem}
+body[data-subject="fe"] .theory p,body[data-subject="fe"] .theory li{max-width:70ch}
+body[data-subject="fe"] .theory li::marker{color:var(--brand)}
+body[data-subject="fe"] .theory b,body[data-subject="fe"] .theory strong{font-weight:700}
+body[data-subject="fe"] .theory .dato{background:var(--fe-ama);padding:0 .2em;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+body[data-subject="fe"].fe-cover .theory .dato:not(.see){color:transparent;background:var(--brand);cursor:pointer}
+body[data-subject="fe"].fe-cover .theory .dato:not(.see) *{color:transparent!important}
+body[data-subject="fe"] .tbl{border:0;font-size:.97rem}
+body[data-subject="fe"] .tbl th,body[data-subject="fe"] .tbl td{border:0;border-bottom:1px solid var(--line);padding:9px 12px 9px 8px}
+body[data-subject="fe"] .tbl thead th{background:none;color:var(--ink);font-family:var(--tit);font-weight:700;border-bottom:2px solid var(--brand)}
+body[data-subject="fe"] .tbl tbody tr:nth-child(even) td{background:none}
+body[data-subject="fe"] .tbl.cmp td:first-child{background:none;color:var(--ink);font-weight:600}
+body[data-subject="fe"] .formula{background:none;padding:4px 0;border-radius:0}
+body[data-subject="fe"] .formula .katex-display,body[data-subject="fe"] .formula .katex-display>.katex{text-align:left}
+body[data-subject="fe"] .callout,body[data-subject="fe"] .theory .box:not(rect){background:var(--fe-memb)!important;color:var(--fe-mem);border:0!important;border-radius:8px;padding:12px 16px}
+body[data-subject="fe"] .theory .callout b{color:var(--fe-mem)}
+body[data-subject="fe"] .ok2,body[data-subject="fe"] .theory .ok{color:var(--ok);font-weight:600}
+body[data-subject="fe"] .theory .ko{color:var(--ko);font-weight:600}
+body[data-subject="fe"] details.sec{border-color:var(--line);border-radius:12px}
+body[data-subject="fe"] details.sec>summary{color:var(--brand);font-size:1.2rem}
+#fe-tapar{position:fixed;right:16px;bottom:max(16px,env(safe-area-inset-bottom));z-index:40;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:#4a1a4f;color:#fff;font:600 16px "Figtree",system-ui,sans-serif;box-shadow:0 2px 10px #0005;cursor:pointer}
+body[data-subject="fe"] h2[style*="color"]{color:var(--brand)!important}
+body[data-subject="fe"] .login-banner{background:var(--surface-2);border-color:var(--line)}
+body[data-subject="fe"] .heat rect[fill="#eef3fb"]{fill:#f7f1f6} body[data-subject="fe"] .heat rect[fill="#c9d9f5"]{fill:#ffd3e4}
+body[data-subject="fe"] .heat rect[fill="#93b4ec"]{fill:#ff9cc2} body[data-subject="fe"] .heat rect[fill="#5a8be0"]{fill:#b5588f} body[data-subject="fe"] .heat rect[fill="#1e40af"]{fill:#4a1a4f}
+body[data-subject="fe"] .hb-track i{background:#4a1a4f!important}
+body[data-subject="fe"] circle[stroke="#2563eb"]{stroke:#4a1a4f}
