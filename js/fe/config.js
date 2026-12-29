@@ -22,6 +22,7 @@ window.SUBJECT = {
   examIntro: "Preguntas originales de los exámenes. Puntuación como en el examen de 2018: acierto +1, fallo −0,3 y blanco 0, escalado a 10. Ninguno tiene hoja de soluciones oficial: la clave es una propuesta razonada, o las respuestas marcadas en el documento original, y se indica en cada caso.",
   examKinds: [["Test", "Exámenes tipo test", "No hay hojas de soluciones oficiales. Algunas cifras (potencia instalada, cobertura de la demanda…) han cambiado desde entonces: en la explicación se indica el dato actual de tus apuntes."],
     ["Temas", "Test de examen por temas", "208 preguntas de exámenes anteriores agrupadas por tema (recopilación de Daypo), con la respuesta marcada en el original. Úsalas para repasar un tema concreto.", "mas", true]],
-  examFoot: "* Nota estimada con la solución propuesta (no oficial)."
+  examFoot: "* Nota estimada con la solución propuesta (no oficial).",
+  homeHtml: (c) => (window.feHome ? window.feHome(c) : "")
 };
 })();

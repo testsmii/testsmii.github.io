@@ -216,7 +216,7 @@ function topicSummaryHtml(t) {
 }
 function viewSyllabus(tid) {
   const tps = tid && topicById(tid) ? [topicById(tid)] : TOPICS;
-  app.innerHTML = `<h1>Temario</h1>${learnTabs("temario")}
+  app.innerHTML = `<h1>Estudiar</h1>${learnTabs("temario")}
   <p class="muted small">Todo el temario seguido, sin preguntas por medio: texto, esquemas y figuras de las diapositivas, con el resumen al final de cada tema.</p>
   <div class="syl-dd" onclick="this.classList.toggle('open')"><button class="chip syl-btn" type="button">📚 Temas ▾</button><nav class="syl-index card">${TOPICS.map(t => `<a class="chip ${tps.length === 1 && tps[0] === t ? "on" : ""}" href="#/temario/${t.id}" style="--c:${t.color}">${t.num}. ${esc(t.short)}</a>`).join("")}${tps.length === 1 ? `<a class="chip" href="#/temario">Todos</a>` : ""}</nav></div>
   ${tps.map((t, ti) => `${t.part && (!ti || tps[ti - 1].part !== t.part) ? `<div class="part-h"><h2>${esc(t.partTitle)}</h2></div>` : ""}<section class="syl-topic" id="syl-${t.id}"><h2 style="color:${t.color}">Tema ${t.num} · ${esc(t.title)}</h2>
@@ -264,7 +264,7 @@ function viewProblems() {
   const ok = ps.filter(q => stat(q) === "ok").length, ko = ps.filter(q => stat(q) === "ko"), nw = ps.filter(q => stat(q) === "new");
   const big = ps.filter(q => q.o.length >= 10);
   const byT = TOPICS.map(t => ({ t, qs: ps.filter(q => q.tema === t.id) })).filter(x => x.qs.length);
-  app.innerHTML = `<h1>Aprendizaje</h1>${learnTabs("problemas")}
+  app.innerHTML = `<h1>Practicar</h1>${learnTabs("problemas")}
   <div class="card hero-card"><div><div class="eyebrow">Problemas numéricos</div><h2 class="mb0">${ps.length} problemas resueltos paso a paso</h2>
     <p class="muted small mb0">Calcula con papel y calculadora y elige el resultado. Al responder verás la solución completa en LaTeX: datos, fórmula de los apuntes, sustitución y resultado.${big.length ? ` Hay ${big.length} en <b>formato examen</b> (15 opciones numéricas).` : ""}</p></div>
     ${donut(pct(ok, ps.length), "resueltos", "", "#0f8a5f", 120)}</div>
@@ -288,7 +288,7 @@ function viewProblems() {
 
 /* ---------- todos los resúmenes juntos ---------- */
 function viewSummaries() {
-  app.innerHTML = `<h1>Aprendizaje</h1>${learnTabs("resumenes")}
+  app.innerHTML = `<h1>Estudiar</h1>${learnTabs("resumenes")}
   <div class="row between no-print"><p class="muted small mb0">Los resúmenes de todos los temas en una página: ideas clave y lo que no hay que confundir.</p><button class="btn ghost sm" id="rs-print">🖨 Imprimir / PDF</button></div>
   <div class="syl-dd no-print" onclick="this.classList.toggle('open')"><button class="chip syl-btn" type="button">📚 Temas ▾</button><nav class="syl-index card">${TOPICS.map(t => `<a class="chip" href="javascript:void 0" data-goto="rs-${t.id}" style="--c:${t.color}">${t.num}. ${esc(t.short)}</a>`).join("")}</nav></div>
   <h2 class="print-only">${esc(SUBJ.name)} · Resúmenes</h2>
@@ -321,7 +321,7 @@ function viewGlossary(tab) {
       ${ds.map(d => `<div class="conf"><div>${d.a}</div><div>${d.b}</div></div>`).join("")}
       ${ts.map(d => `<div class="gl-cmp"><div class="card-h"><b>${esc(d.title)}</b><a class="small no-print" href="#/ejercicio/${d.id}">Ponerte a prueba</a></div><div class="cmp-grid" style="--n:${d.cats.length}">${d.cats.map((c, ci) => `<div class="cmp-col"><div class="cmp-h">${esc(c)}</div><ul>${d.items.filter(it => it[1] === ci).map(it => `<li>${escF(it[0])}</li>`).join("")}</ul></div>`).join("")}</div></div>`).join("")}</section>`; }).join("") || `<div class="card empty">No hay diferencias con «${esc(GL.q)}».</div>`;
   }
-  app.innerHTML = `<h1>Aprendizaje</h1>${learnTabs("definiciones")}
+  app.innerHTML = `<h1>Estudiar</h1>${learnTabs("definiciones")}
   <div class="card gl-bar no-print">
     <div class="tabs mb0">${[["def", "📘 Definiciones"], ["dif", "⇄ Diferencias"]].map(([k, l]) => `<button class="${k === tab ? "active" : ""}" data-gt="${k}">${l}</button>`).join("")}</div>
     <div class="row mt"><input class="inp" id="gl-q" type="search" placeholder="Buscar término… (p. ej. robustez, ELU, PCI)" value="${esc(GL.q)}"><button class="btn ghost" id="gl-print">🖨 Imprimir / PDF</button></div>
@@ -433,7 +433,7 @@ function route() {
   const md = $("#modal"); if (!md.hidden && !md.dataset.keep) { md.hidden = true; md.innerHTML = ""; } delete md.dataset.keep;
   const parts = (location.hash.replace(/^#\/?/, "") || "").split("/").map(decodeURIComponent);
   const [p0, p1, p2] = parts;
-  const nav = { "": "home", aprender: "aprender", tema: "aprender", leccion: "aprender", tarjetas: "aprender", repaso: "aprender", diferenciar: "aprender", ejercicio: "aprender", practicar: "aprender", falladas: "aprender", quiz: S.quiz && S.quiz.fromExam ? "examenes" : "aprender", examenes: "examenes", examen: "examenes", resultado: "examenes", progreso: "progreso", cuenta: "progreso", ranking: "progreso", admin: "progreso", consulta: "consulta", temario: "aprender", definiciones: "aprender", resumenes: "aprender", problemas: "aprender", dominio: "progreso" }[p0 || ""];
+  const nav = { "": "home", aprender: "aprender", tema: "aprender", leccion: "aprender", tarjetas: "practicar", repaso: "practicar", diferenciar: "practicar", ejercicio: "practicar", practicar: "practicar", falladas: "practicar", quiz: S.quiz && S.quiz.fromExam ? "examenes" : "practicar", examenes: "examenes", examen: "examenes", resultado: "examenes", progreso: "progreso", cuenta: "progreso", ranking: "progreso", admin: "progreso", consulta: "aprender", temario: "aprender", definiciones: "aprender", resumenes: "aprender", problemas: "practicar", dominio: "progreso" }[p0 || ""];
   $$("[data-nav]").forEach(a => a.classList.toggle("active", a.dataset.nav === nav));
   try {
     switch (p0 || "") {
@@ -589,14 +589,14 @@ function viewHome() {
       <div class="mini-stats"><div><b>${doneL}/${LESSONS.length}</b><span>lecciones</span></div><div><b>${g.n ? g.p + "%" : "—"}</b><span>aciertos</span></div><div><b>${g.best != null ? fmt1(g.best) : "—"}</b><span>mejor nota</span></div></div>
     </div>
   </section>
-  ${SUBJ.homeHtml ? SUBJ.homeHtml() : ""}
+  ${SUBJ.homeHtml ? SUBJ.homeHtml({ TOPICS, topicQs }) : ""}
   <div class="grid g2 mt">
     <div class="card"><div class="card-h"><h3>Dominio por tema</h3><a class="small" href="#/progreso">Detalle</a></div>
       ${hbars(TOPICS.map(t => { const s = topicStats(t.id); return { label: t.num + ". " + t.short, value: s.m, color: t.color, tip: `${s.seen}/${s.total} vistas`, pm: "tema:" + t.id }; }), { label: "Dominio por tema" })}<p class="tiny muted mb0">Toca un tema para practicar lo que te falta.</p></div>
     <div class="card"><div class="card-h"><h3>Actividad</h3><span class="small muted">${Object.values(S.days).reduce((a, b) => a + b, 0)} respuestas</span></div>${heatmap(12)}</div>
   </div>
   <div class="grid g2 mt">
-    <a class="card mode" href="#/aprender"><span class="ic-sq">${ic("book")}</span><div><h3>Aprendizaje</h3><p class="muted small mb0">${LESSONS.length} lecciones con ${DIAGRAMS.length} esquemas, ${DRILLS.length} ejercicios para diferenciar, ${CARDS.length} tarjetas y ${LEARN.length} preguntas.</p></div>${ic("arrow", "chev")}</a>
+    <a class="card mode" href="#/aprender"><span class="ic-sq">${ic("book")}</span><div><h3>Estudiar</h3><p class="muted small mb0">${LESSONS.length} lecciones con ${DIAGRAMS.length} esquemas, ${DRILLS.length} ejercicios para diferenciar, ${CARDS.length} tarjetas y ${LEARN.length} preguntas.</p></div>${ic("arrow", "chev")}</a>
     <a class="card mode" href="#/examenes"><span class="ic-sq">${ic("exam")}</span><div><h3>Exámenes anteriores</h3><p class="muted small mb0">${SUBJ.examsBlurb}</p></div>${ic("arrow", "chev")}</a>
   </div>
   <footer class="about"><img src="img/logo-estudio-full.svg" alt="Estudio ETSII" width="262" height="52"><span class="tiny muted">App de estudio no oficial basada en los apuntes y exámenes de ${esc(SUBJ.name)}. El progreso se guarda en este dispositivo. <a href="#/asignatura">Cambiar de asignatura</a></span></footer>`;
@@ -609,7 +609,11 @@ function viewHome() {
    APRENDIZAJE: ruta de lecciones
    ===================================================================== */
 function learnTabs(active) {
-  return `<div class="seg">${[["aprender", "Lecciones"], ["temario", "Temario"], ["resumenes", "Resúmenes"], ["definiciones", "Definiciones"], ...(PROBS().length ? [["problemas", "Problemas"]] : []), ["tarjetas", "Tarjetas"], ["diferenciar", "Diferenciar"], ["practicar", "Test libre"]].map(([k, l]) => `<a class="${k === active ? "on" : ""}" href="#/${k}">${l}</a>`).join("")}</div>`;
+  const prac = ["practicar", "tarjetas", "diferenciar", "problemas"].includes(active);
+  const tabs = prac
+    ? [["practicar", "Test libre"], ["tarjetas", "Tarjetas"], ["diferenciar", "Diferenciar"], ...(PROBS().length ? [["problemas", "Problemas"]] : [])]
+    : [["aprender", "Lecciones"], ["temario", "Temario"], ["resumenes", "Resúmenes"], ["definiciones", "Definiciones"], ["consulta", "Preguntar una duda"]];
+  return `<div class="seg">${tabs.map(([k, l]) => `<a class="${k === active ? "on" : ""}" href="#/${k}">${l}</a>`).join("")}</div>`;
 }
 function lessonRow(l, i) {
   const done = S.lessons[l.id] && S.lessons[l.id].done, m = lessonMastery(l), isNext = nextLesson() === l;
@@ -620,7 +624,7 @@ function lessonRow(l, i) {
 }
 function viewLearn() {
   const nl = nextLesson();
-  app.innerHTML = `<h1>Aprendizaje</h1>${learnTabs("aprender")}<div class="row between mb-s">${quizToggle()}<a class="small" href="#/resumenes">📋 Ver todos los resúmenes</a></div>
+  app.innerHTML = `<h1>Estudiar</h1>${learnTabs("aprender")}<div class="row between mb-s">${quizToggle()}<a class="small" href="#/resumenes">📋 Ver todos los resúmenes</a></div>
   ${nl ? `<a class="card resume" href="#/leccion/${nl.id}"><span class="ic-sq">${ic("play")}</span><div><div class="eyebrow">Continúa por aquí</div><b>${esc(nl.title)}</b><div class="small muted">Tema ${topicById(nl.tema).num} · ${esc(topicById(nl.tema).title)}</div></div>${ic("arrow", "chev")}</a>` : `<div class="notice">Has completado todas las lecciones. Sigue con las tarjetas y los simulacros.</div>`}
   <div class="grid g2 mt">
   ${TOPICS.map((t, ti) => { const ls = LESSONS.filter(l => l.tema === t.id), s = topicStats(t.id), done = ls.filter(l => S.lessons[l.id] && S.lessons[l.id].done).length;
@@ -660,7 +664,7 @@ function viewTopic(tid, tab) {
   } else {
     body = `<div class="card">${th.confusions.map(c => `<div class="conf"><div>${c[0]}</div><div>${c[1]}</div></div>`).join("")}</div>`;
   }
-  app.innerHTML = `<div class="crumbs"><a href="#/aprender">Aprendizaje</a> › Tema ${t.num}</div>
+  app.innerHTML = `<div class="crumbs"><a href="#/aprender">Estudiar</a> › Tema ${t.num}</div>
   <h1>${t.num}. ${esc(t.title)}</h1><div class="tiny muted">Fuente: ${esc(t.file)}</div>
   <div class="tabs">${tabs.map(([k, l]) => `<button class="${k === tab ? "active" : ""}" data-tab="${k}">${l}</button>`).join("")}</div>${body}`;
   $$("[data-tab]").forEach(b => b.onclick = () => go(`#/tema/${tid}/${b.dataset.tab}`));
@@ -674,7 +678,7 @@ function viewLesson(id, step) {
   const st = l.steps[step], last = step === n - 1;
   const lsT = LESSONS.filter(x => x.tema === l.tema);
   S.lessons[id] = Object.assign(S.lessons[id] || {}, { step, at: Date.now() }); save();
-  app.innerHTML = `<div class="crumbs"><a href="#/aprender">Aprendizaje</a> › <a href="#/tema/${t.id}">Tema ${t.num}</a> › Lección ${lsT.indexOf(l) + 1} de ${lsT.length}</div>
+  app.innerHTML = `<div class="crumbs"><a href="#/aprender">Estudiar</a> › <a href="#/tema/${t.id}">Tema ${t.num}</a> › Lección ${lsT.indexOf(l) + 1} de ${lsT.length}</div>
   <div class="lesson-head"><h1>${esc(l.title.replace(/^[\d.]+\s*/, ""))}</h1>
   <div class="steps">${l.steps.map((_, i) => `<a href="#/leccion/${id}/${i}" class="${i < step ? "past" : i === step ? "cur" : ""}" aria-label="Paso ${i + 1}"></a>`).join("")}<span class="sq ${last ? "" : ""}" title="Comprobación final">✓</span></div></div>
   <article class="card lesson">
@@ -706,7 +710,7 @@ function viewCards() {
   const learned = CARDS.filter(c => S.cards[c.id] && S.cards[c.id].box >= 3).length;
   const locked = CARDS.filter(c => !S.cards[c.id] && !(S.lessons[c.sec] && S.lessons[c.sec].done)).length;
   const boxes = TOPICS.map(t => { const cs = CARDS.filter(c => c.tema === t.id); const b = [0, 0, 0, 0, 0, 0]; let un = 0; cs.forEach(c => { const s = S.cards[c.id]; if (!s) un++; else b[Math.min(5, s.box)]++; }); return { t, cs, b, un }; });
-  app.innerHTML = `<h1>Aprendizaje</h1>${learnTabs("tarjetas")}
+  app.innerHTML = `<h1>Practicar</h1>${learnTabs("tarjetas")}
   <div class="card hero-card"><div><div class="eyebrow">Repetición espaciada</div><h2 class="mb0">${q ? `${q} tarjeta${q > 1 ? "s" : ""} para hoy` : "Nada pendiente por hoy"}</h2>
   <p class="muted small">${due} para repasar · ${Math.min(12, nw)} nuevas. Las tarjetas que dominas vuelven cada vez más tarde (1, 3, 7, 16 y 35 días); las que fallas, enseguida.${locked ? ` Se desbloquean ${locked} más al completar lecciones.` : ""}</p>
   ${q ? `<button class="btn primary big" id="c-go">${ic("play")} Repasar ahora</button>` : nw === 0 && locked ? `<a class="btn soft" href="#/aprender">Completar una lección</a>` : ""}</div>
@@ -759,7 +763,7 @@ function drillCard(d) {
 }
 function viewDrills() {
   const done = DRILLS.filter(d => S.drills[d.id]).length;
-  app.innerHTML = `<h1>Aprendizaje</h1>${learnTabs("diferenciar")}
+  app.innerHTML = `<h1>Practicar</h1>${learnTabs("diferenciar")}
   <div class="card hero-card"><div><div class="eyebrow">Entender y diferenciar</div><h2 class="mb0">Ejercicios rápidos de 1-2 minutos</h2>
   <p class="muted small mb0"><b>Clasificar</b>: decide a qué concepto pertenece cada afirmación y termina con una tabla comparativa. <b>Relacionar</b>: une cada término con su significado o su valor.</p></div>
   ${donut(pct(DRILLS.filter(d => S.drills[d.id] && S.drills[d.id].best >= 80).length, DRILLS.length), "dominados", "", "#0f8a5f", 120)}</div>
@@ -837,7 +841,7 @@ function viewPracticeSetup() {
   const cfg = Object.assign({ temas: TOPICS.map(t => t.id), bank: "both", diff: "all", n: "20", filter: "all" }, JSON.parse(localStorage.getItem(LS_KEY + "_cfg") || "null") || {});
   const chip = (name, val, label, on) => `<label class="chip ${on ? "on" : ""}"><input type="${name === "temas" ? "checkbox" : "radio"}" name="${name}" value="${val}" ${on ? "checked" : ""}>${label}</label>`;
   const nf = failedIds().length;
-  app.innerHTML = `<h1>Aprendizaje</h1>${learnTabs("practicar")}
+  app.innerHTML = `<h1>Practicar</h1>${learnTabs("practicar")}
   <div class="card" id="cfg">
     <div class="field"><span class="lbl">Temas</span><div class="chips">${TOPICS.map(t => chip("temas", t.id, t.num + ". " + t.short, cfg.temas.includes(t.id))).join("")}</div></div>
     <div class="field"><span class="lbl">Número de preguntas</span><div class="chips">${["10", "20", "30", "all"].map(n => chip("n", n, n === "all" ? "Todas" : n, cfg.n === n)).join("")}</div></div>
@@ -1254,7 +1258,7 @@ function askCard(d, i) {
 let ASK = { q: "", hits: [], ai: null, err: null, busy: false };
 function viewAsk() {
   const key = aiKey();
-  app.innerHTML = `<h1>Consulta</h1>
+  app.innerHTML = `<h1>Estudiar</h1>${learnTabs("consulta")}
   <p class="muted small">Pregunta lo que quieras de ${esc(SUBJ.name)}: se busca en tus apuntes, las tarjetas y los exámenes, y una IA gratuita te lo explica con esos fragmentos.</p>
   <form class="card ask-box" id="ask-f"><textarea id="ask-q" rows="2" placeholder="Por ejemplo: ¿qué es un anteproyecto tipo B?" aria-label="Tu pregunta">${esc(ASK.q)}</textarea>
   <div class="row between"><span class="tiny muted">IA gratuita + tus apuntes · Intro para enviar</span><button class="btn primary" ${ASK.busy ? "disabled" : ""}>${ASK.busy ? "Pensando…" : "Preguntar"}</button></div></form>

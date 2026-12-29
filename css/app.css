@@ -761,3 +761,22 @@ body[data-subject="fe"] .heat rect[fill="#eef3fb"]{fill:#f7f1f6} body[data-subje
 body[data-subject="fe"] .heat rect[fill="#93b4ec"]{fill:#ff9cc2} body[data-subject="fe"] .heat rect[fill="#5a8be0"]{fill:#b5588f} body[data-subject="fe"] .heat rect[fill="#1e40af"]{fill:#4a1a4f}
 body[data-subject="fe"] .hb-track i{background:#4a1a4f!important}
 body[data-subject="fe"] circle[stroke="#2563eb"]{stroke:#4a1a4f}
+
+/* FE: portada rosa unida a «Tu plan de hoy» */
+body[data-subject="fe"] .today{border-radius:16px 16px 0 0}
+body[data-subject="fe"] .fe-portada{position:relative;overflow:hidden;background:var(--fe-rosa);color:#241326;border-radius:0 0 16px 16px;padding:6px 24px 22px}
+body[data-subject="fe"] .fe-portada>*{position:relative}
+body[data-subject="fe"] .fe-portada-txt{border-top:1px solid rgba(36,19,38,.25);padding-top:18px;max-width:560px}
+body[data-subject="fe"] .fe-portada h2{font-size:clamp(32px,5vw,50px);color:#241326;margin:0}
+body[data-subject="fe"] .fe-portada p{max-width:46ch;margin:8px 0}
+body[data-subject="fe"] .fe-molino{position:absolute!important;right:24px;top:30px;width:min(260px,30%)}
+body[data-subject="fe"] .fe-bars{max-width:640px;margin-top:10px}
+body[data-subject="fe"] .fe-bar{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:12px;align-items:center;color:#241326;text-decoration:none;min-height:32px;line-height:1.2}
+body[data-subject="fe"] .fe-bar i{display:flex;align-items:center;height:22px;font-style:normal;font-weight:600}
+body[data-subject="fe"] .fe-bar b{display:block;height:100%;background:#4a1a4f;border-radius:0 4px 4px 0;margin-right:8px}
+body[data-subject="fe"] .fe-bar:hover span{text-decoration:underline}
+body[data-subject="fe"] .fe-res a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;margin:4px 4px 0 0;border:2px solid #241326;border-radius:18px;color:#241326;font-weight:600;text-decoration:none}
+body[data-subject="fe"] .fe-res a:hover{background:#241326;color:#ff9cc2}
+@media(max-width:700px){body[data-subject="fe"] .fe-molino{display:none}body[data-subject="fe"] .fe-bar{grid-template-columns:minmax(0,9em) minmax(0,1fr);font-size:15px}}
+body[data-subject="fe"] .hb-track{background:#fbe3ee}
+body[data-subject="fe"] footer .brand-etsii,body[data-subject="fe"] .brand-etsii{color:#d6457f}

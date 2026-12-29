@@ -38,7 +38,7 @@ const CI_WU = [
   note: "📄 <a href=\"pdf/ci/Nave_Javea_examen_guiado.pdf\" target=\"_blank\" rel=\"noopener\"><b>Examen guiado en PDF</b></a> (plano marcado en colores). Examen «Edificación industrial» del 10 de julio de 2026 (ETSII, Departamento de Ingeniería Mecánica): nave almacén en Jávea (Alicante). Tres preguntas: cimentación (2 puntos), estructura (5) y envolvente (3). La solución viene en azul dentro de la propia hoja del examen: es la del departamento. El plano es el que trae el documento; en las soluciones se repiten los detalles que copia el documento.",
   qs: [
   { t: "CI9", sec: "ci9-1", n: "1.1", fig: _edJav, q: _wuQ(_edJ1P1, "1.1.", "Tipología (0,20 puntos):"),
-    s: `<p>Cimentación superficial; zapata aislada bajo pilares principales</p>` },
+    s: `<p>Cimentación superficial; zapata aislada bajo pilares principales</p><p class="small muted">En sencillo: «Tipología» pregunta <b>qué tipo de cimentación es</b>. Se contesta con una frase: superficial o profunda (aquí superficial, no hay pilotes); aislada, corrida o losa (aquí aislada: una zapata bajo cada pilar); y, si se ve en el plano, de qué es y qué la acompaña (hormigón armado, enano y vigas de atado entre zapatas). Vale poco, no hace falta justificarla.</p>` },
   { t: "CI7", sec: "ci7-1", n: "1.2", fig: _edJav, q: _wuQ(_edJ1P1, "1.2.", "Materiales para el hormigón y el acero de las armaduras pasivas. Explicar el significado de cada término. La clase de exposición para una cimentación enterrada en un suelo no agresivo es XC2 (0,60 puntos)."),
     s: `<p><b>Hormigón: HA-25 (o superior)/B/20/XC2</b></p>
 <ul><li>Hormigón armado: <b>HA</b></li>
@@ -184,7 +184,7 @@ ${_wuFig("img/ci/edif1_j26-utilizacion.jpg", "Tabla de utilización que acompañ
   note: "Primera parte del módulo I, 27 de enero de 2026. Tres preguntas de desarrollo (cimentación, estructura de acero y envolvente) con la solución del departamento. El plano de la pregunta 1 no viene en el documento; las figuras de la pregunta 2 son las del plano.",
   qs: [
   { t: "CI9", sec: "ci9-1", n: "1.1", q: _wuQ(_wuE1, "1.1", "Tipología (0,20 puntos):"),
-    s: `<p>Cimentación superficial; zapata aislada bajo pilares principales unidas con vigas riostras</p>` },
+    s: `<p>Cimentación superficial; zapata aislada bajo pilares principales unidas con vigas riostras</p><p class="small muted">En sencillo: «Tipología» pregunta <b>qué tipo de cimentación es</b>. Se contesta con una frase: superficial o profunda (aquí superficial, no hay pilotes); aislada, corrida o losa (aquí aislada: una zapata bajo cada pilar); y, si se ve en el plano, de qué es y qué la acompaña (hormigón armado, enano y vigas de atado entre zapatas). Vale poco, no hace falta justificarla.</p>` },
   { t: "CI7", sec: "ci7-1", n: "1.2", q: _wuQ(_wuE1, "1.2", "Materiales para el hormigón y el acero de las armaduras pasivas. Asumiendo que la designación equivalente para el hormigón según el Código Estructural es HA-35/B/30/XC2+XS1, explicar el significado de cada término (0,20 puntos)"),
     s: `<ul><li>Hormigón armado: <b>HA</b></li>
 <li>Resistencia característica en N/mm²: <b>35</b></li>
