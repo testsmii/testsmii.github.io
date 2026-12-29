@@ -1,18 +1,50 @@
-/* Fuentes de Energía: marca en amarillo los datos (negritas con cifras)
-   y añade el botón «Tapar datos», como en los resúmenes de examen. */
+/* Fuentes de Energía: subraya en amarillo, como mucho, una frase corta
+   e importante por párrafo (no cifras sueltas ni etiquetas tipo «Ventaja:»),
+   y añade el botón «Tapar subrayado» para repasar. */
 (function () {
 "use strict";
-const NUM = /\d/;
+function score(b) {
+  const t = b.textContent.trim();
+  if (t.length < 10 || t.length > 70 || /[:$]$/.test(t) || b.querySelector(".katex")) return 0;
+  const words = t.split(/\s+/).filter(w => /[a-záéíóúñü]{3,}/i.test(w));
+  if (words.length < 2) return 0;
+  const digits = (t.match(/\d/g) || []).length;
+  if (digits / t.length > 0.25) return 0;
+  return words.length * 3 - digits;
+}
+function defin(blk) {
+  // «<b>Término</b>: definición…» → subraya la primera parte de la definición
+  const f = blk.firstElementChild;
+  if (!f || !/^(B|STRONG)$/.test(f.tagName) || blk.firstChild !== f) return false;
+  const t = f.nextSibling;
+  if (!t || t.nodeType !== 3 || !/^\s*:\s*/.test(t.data)) return false;
+  const lead = t.data.match(/^\s*:\s*/)[0], rest = t.data.slice(lead.length);
+  let m = rest.match(/^[^.;(]{15,95}?(?=[.;(]|,\s|$)/);
+  if (!m) { const c = rest.slice(0, 95), k = c.lastIndexOf(" "); m = k > 15 ? [c.slice(0, k)] : null; }
+  if (!m || m[0].trim().split(/\s+/).length < 3) return false;
+  const span = document.createElement("span"); span.className = "dato"; span.textContent = m[0].trim();
+  const after = document.createTextNode(rest.slice(m[0].trim().length + (m[0].length - m[0].trimStart().length)));
+  t.data = lead; t.after(span, after); return true;
+}
 function tag(root) {
-  root.querySelectorAll(".theory b, .theory strong").forEach(b => {
-    if (b.dataset.fe) return; b.dataset.fe = 1;
-    if (NUM.test(b.textContent) && b.textContent.length < 60 && !b.closest(".katex,summary,th,.callout")) b.classList.add("dato");
+  root.querySelectorAll(".theory p, .theory li, .theory dd").forEach(blk => {
+    if (blk.dataset.fe) return; blk.dataset.fe = 1;
+    if (blk.closest("summary,th,td,.callout")) return;
+    if (defin(blk)) return;
+    const bolds = [...blk.querySelectorAll(":scope > b, :scope > strong")];
+    let best = null, bs = 0;
+    bolds.forEach(b => {
+      let sc = score(b);
+      if (bolds.length >= 3 && b.textContent.trim().split(/\s+/).filter(w => w.length > 3).length < 4) sc = 0; // enumeraciones
+      if (sc > bs) { bs = sc; best = b; }
+    });
+    if (best) best.classList.add("dato");
   });
   const has = !!document.querySelector(".theory .dato");
   let btn = document.getElementById("fe-tapar");
   if (has && !btn) {
-    btn = document.createElement("button"); btn.id = "fe-tapar"; btn.type = "button"; btn.setAttribute("aria-pressed", "false"); btn.textContent = "Tapar datos";
-    btn.onclick = () => { const on = document.body.classList.toggle("fe-cover"); btn.textContent = on ? "Mostrar datos" : "Tapar datos"; btn.setAttribute("aria-pressed", on);
+    btn = document.createElement("button"); btn.id = "fe-tapar"; btn.type = "button"; btn.setAttribute("aria-pressed", "false"); btn.textContent = "Tapar subrayado";
+    btn.onclick = () => { const on = document.body.classList.toggle("fe-cover"); btn.textContent = on ? "Mostrar subrayado" : "Tapar subrayado"; btn.setAttribute("aria-pressed", on);
       document.querySelectorAll(".theory .dato.see").forEach(m => m.classList.remove("see")); };
     document.body.appendChild(btn);
   } else if (!has && btn) { btn.remove(); document.body.classList.remove("fe-cover"); }
