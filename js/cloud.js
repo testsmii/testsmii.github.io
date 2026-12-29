@@ -254,7 +254,7 @@ window.CLOUD = {
   },
   homeBanner() {
     if (user) return "";
-    return `<a class="card login-banner" href="javascript:void 0" onclick="CLOUD.login()"><span class="ic-sq">☁️</span><div><b>Inicia sesión y guarda tu progreso</b><div class="small muted">Sincroniza tus lecciones, tarjetas y exámenes entre el ordenador, el iPad y el móvil.</div></div><span class="btn primary sm">Iniciar sesión</span></a>`;
+    return `<a class="login-line" href="javascript:void 0" onclick="CLOUD.login()"><b>Inicia sesión</b> para guardar tu progreso en el ordenador, el iPad y el móvil <span aria-hidden="true">→</span></a>`;
   },
   login: openLogin,
   view(p0) {
