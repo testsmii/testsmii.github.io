@@ -1292,3 +1292,6 @@ $("#brand-n").textContent = SUBJ.brand; $("#brand-logo").src = SUBJ.logo || "img
 if (window.CLOUD) CLOUD.init();
 if (S.exam && S.exam.mode === "sim" && Date.now() > S.exam.deadline) submitExam(true); else route();
 })();
+
+/* Toca una figura de examen para verla en grande en otra pestaña */
+document.addEventListener("click", e => { const i = e.target.closest && e.target.closest(".qfig img"); if (i && !i.closest("a")) window.open(i.src, "_blank", "noopener"); });
