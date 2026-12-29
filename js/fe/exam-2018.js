@@ -149,8 +149,8 @@ function _feSec(tema, ap, q, o) {
   return best;
 }
 function buildExamQuestions(exam) {
-  return _FE_EX[exam.id].map(([tema, ap, q, o, key, conf, exp], i) => ({
+  return _FE_EX[exam.id].map(([tema, ap, q, o, key, conf, exp, docKey], i) => ({
     id: exam.id + "-P" + (i + 1), n: i + 1, canon: "C" + (i + 1), tema, apartado: ap, q, o, a: key ? key.split(",").map(k => "abcd".indexOf(k.trim())) : [], multi: false, open: !o.length,
-    sec: _FE_SEC[exam.id] ? _FE_SEC[exam.id][i] : _feSec(tema, ap, q, o), exp, official: null, src: "Examen " + exam.conv + (_FE_SRC[exam.id] ? " · " + _FE_SRC[exam.id] : ""), keyText: key, conf, keyBy: _FE_KEYBY[exam.id] || "ia", unofficial: true, noKey: !key, pts: 10 / _FE_EX[exam.id].length, pen: 3 / _FE_EX[exam.id].length, part: null
+    sec: _FE_SEC[exam.id] ? _FE_SEC[exam.id][i] : _feSec(tema, ap, q, o), exp, official: null, src: "Examen " + exam.conv + (_FE_SRC[exam.id] ? " · " + (docKey ? "test de examen por temas (Daypo); respuesta corregida por la app" : _FE_SRC[exam.id]) : ""), keyText: key, conf, keyBy: docKey ? "ia" : (_FE_KEYBY[exam.id] || "ia"), keyFb: docKey ? "según mi respuesta (IA, no oficial); el Daypo marcaba la " + docKey : undefined, unofficial: true, noKey: !key, pts: 10 / _FE_EX[exam.id].length, pen: 3 / _FE_EX[exam.id].length, part: null
   }));
 }
