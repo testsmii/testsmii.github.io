@@ -63,7 +63,11 @@ EXAMS.forEach(ex => { EXAM_Q[ex.id] = buildExamQuestions(ex); EXAM_Q[ex.id].forE
 const EXAM_POOL = SUBJ.examPool(EXAM_Q);
 const exById = id => EXAMS.find(e => e.id === id);
 const exLabel = q => { const e = exById(q.examId); return e.short + " " + e.version; };
-const inPool = q => q.bank === "learn" || EXAM_POOL.includes(q.id);
+// «Solo preguntas reales»: fuera las preguntas creadas por la app (banco de aprendizaje); quedan exámenes, Wuolah y Daypo
+const REAL = localStorage.getItem(LS_KEY + "_real") !== "0";
+const realSwitch = () => `<label class="real-sw"><input type="checkbox" id="real-only" ${REAL ? "checked" : ""}><span><b>Solo preguntas reales</b><span class="small muted">De exámenes, Wuolah y Daypo. Sin las preguntas creadas por la app.</span></span></label>`;
+document.addEventListener("change", e => { if (e.target && e.target.id === "real-only") { localStorage.setItem(LS_KEY + "_real", e.target.checked ? "1" : "0"); location.reload(); } });
+const inPool = q => (q.bank === "learn" && !REAL) || EXAM_POOL.includes(q.id);
 const fixedOrder = q => q.bank === "exam" || q.o.some(o => /anteriores|Alguna de/i.test(o));
 
 /* ---------- novedades de contenido ---------- */
@@ -835,11 +839,12 @@ function viewPracticeSetup() {
   const chip = (name, val, label, on) => `<label class="chip ${on ? "on" : ""}"><input type="${name === "temas" ? "checkbox" : "radio"}" name="${name}" value="${val}" ${on ? "checked" : ""}>${label}</label>`;
   const nf = failedIds().length;
   app.innerHTML = `<h1>Practicar</h1>${learnTabs("practicar")}
+  ${realSwitch()}
   <div class="card" id="cfg">
     <div class="field"><span class="lbl">Temas</span><div class="chips">${TOPICS.map(t => chip("temas", t.id, t.num + ". " + t.short, cfg.temas.includes(t.id))).join("")}</div></div>
     <div class="field"><span class="lbl">Número de preguntas</span><div class="chips">${["10", "20", "30", "all"].map(n => chip("n", n, n === "all" ? "Todas" : n, cfg.n === n)).join("")}</div></div>
     <details class="more"><summary>Más opciones</summary>
-      <div class="field mt"><span class="lbl">Banco</span><div class="chips">${chip("bank", "both", "Todo", cfg.bank === "both")}${chip("bank", "learn", "Solo nuevas", cfg.bank === "learn")}${chip("bank", "exam", "Solo de examen", cfg.bank === "exam")}</div></div>
+      <div class="field mt" ${REAL ? 'hidden' : ''}><span class="lbl">Banco</span><div class="chips">${chip("bank", "both", "Todo", cfg.bank === "both")}${chip("bank", "learn", "Solo nuevas", cfg.bank === "learn")}${chip("bank", "exam", "Solo de examen", cfg.bank === "exam")}</div></div>
       <div class="field"><span class="lbl">Dificultad</span><div class="chips">${chip("diff", "all", "Todas", cfg.diff === "all")}${chip("diff", "1", "Básica", cfg.diff === "1")}${chip("diff", "2", "Media", cfg.diff === "2")}${chip("diff", "3", "Avanzada", cfg.diff === "3")}</div></div>
       <div class="field mb0"><span class="lbl">Preguntas</span><div class="chips">${chip("filter", "all", "Todas", cfg.filter === "all")}${chip("filter", "new", "No vistas", cfg.filter === "new")}${chip("filter", "failed", "Falladas", cfg.filter === "failed")}</div></div>
     </details>
@@ -849,7 +854,7 @@ function viewPracticeSetup() {
   const read = () => { const v = n => ($(`input[name=${n}]:checked`) || {}).value; return { temas: $$('input[name=temas]:checked').map(i => i.value), bank: v("bank"), diff: v("diff"), filter: v("filter"), n: v("n") || "20" }; };
   const pool = c => {
     let qs = [];
-    if (c.bank !== "exam") qs = qs.concat(LEARN.filter(q => c.temas.includes(q.tema) && (c.diff === "all" || String(q.d) === c.diff)));
+    if (c.bank !== "exam" && !REAL) qs = qs.concat(LEARN.filter(q => c.temas.includes(q.tema) && (c.diff === "all" || String(q.d) === c.diff)));
     if (c.bank !== "learn") qs = qs.concat(EXAM_POOL.map(id => QMAP[id]).filter(q => c.temas.includes(q.tema)));
     if (c.filter === "new") qs = qs.filter(q => !S.qs[q.id]);
     if (c.filter === "failed") qs = qs.filter(q => S.failed[q.id]);
