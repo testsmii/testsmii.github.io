@@ -19,8 +19,8 @@ function defin(blk) {
   const t = f.nextSibling;
   if (!t || t.nodeType !== 3 || !/^\s*:\s*/.test(t.data)) return false;
   const lead = t.data.match(/^\s*:\s*/)[0], rest = t.data.slice(lead.length);
-  let m = rest.match(/^[^.;(]{15,95}?(?=[.;(]|,\s|$)/);
-  if (!m) { const c = rest.slice(0, 95), k = c.lastIndexOf(" "); m = k > 15 ? [c.slice(0, k)] : null; }
+  let m = rest.match(/^[^.;(]{15,115}?(?=[.;(]|,\s|$)/);
+  if (!m) { const c = rest.slice(0, 115), k = c.lastIndexOf(" "); m = k > 15 ? [c.slice(0, k)] : null; }
   if (!m || m[0].trim().split(/\s+/).length < 3) return false;
   const span = document.createElement("span"); span.className = "dato"; span.textContent = m[0].trim();
   const after = document.createTextNode(rest.slice(m[0].trim().length + (m[0].length - m[0].trimStart().length)));
