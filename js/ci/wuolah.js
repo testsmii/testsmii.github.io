@@ -346,37 +346,46 @@ $$q_{mín}=0{,}8\\cdot0{,}10-1{,}5\\cdot0{,}45=-0{,}595\\ \\text{kN/m}^2$$
       ["Hormigón en pilares", "HA-30-35 (o superior)/F/20/XD1"],
       ["Acero pasivo", "B 500S"]]) },
   { t: "CI11", sec: "ci11-2", n: "1.2", fig: "img/ci/edif2425-p1.jpg", q: _wuQ(_wuR1, "1.2", "Explicar el proceso constructivo"),
-    s: `<p><b>Zapata hormigonada in situ</b></p>
+    s: `${_wuFig("img/ci/edif2425-p1-12-marcado.jpg", "Figura del examen con cada frase de la solución marcada con su color y número. Tócala para verla en grande")}
+<p><b>Zapata hormigonada in situ</b></p>
 <ol><li>Excavación y preparación del terreno bajo zapata (en caso de que se requiera)</li>
-<li>Vertido y endurecimiento de la capa de hormigón de limpieza</li>
-<li>Colocación de la armadura de zapata (sobre separadores para asegurar el recubrimiento nominal)</li>
-<li>Instalación de las esperas del pilar (armadura vertical y estribos) sobre la armadura de la zapata, y de las vainas metálicas corrugadas asegurando la posición.</li>
+<li><mark class="mk mk1"><i>1</i>Vertido y endurecimiento de la capa de hormigón de limpieza</mark></li>
+<li><mark class="mk mk2"><i>2</i>Colocación de la armadura de zapata</mark> (sobre separadores para asegurar el recubrimiento nominal)</li>
+<li><mark class="mk mk3"><i>3</i>Instalación de las esperas del pilar (armadura vertical y estribos) sobre la armadura de la zapata, y de las vainas metálicas corrugadas</mark> asegurando la posición.</li>
 <li>Hormigonado de la zapata</li>
-<li>Montaje y nivelación del pilar prefabricado</li>
-<li>Inyección del mortero sin retracción dentro de las vainas</li></ol>
+<li><mark class="mk mk4"><i>4</i>Montaje y nivelación del pilar prefabricado</mark></li>
+<li><mark class="mk mk5"><i>5</i>Inyección del mortero sin retracción dentro de las vainas</mark></li></ol>
 <p><b>Zapata prefabricada</b></p>
 <ol><li>Excavación y preparación del terreno bajo zapata (en caso de que se requiera)</li>
 <li>Vertido y endurecimiento de la capa de hormigón de limpieza</li>
 <li>Colocación de zapata prefabricada</li>
 <li>Montaje, nivelación y fijación del pilar prefabricado</li>
 <li>Hormigonado in situ de la zapata prefabricada</li>
-<li>Retirada de los dispositivos de ajuste del pilar</li></ol>` },
+<li>Retirada de los dispositivos de ajuste del pilar</li></ol>
+<div class="modelo"><b class="t">Cada número del dibujo, y por qué</b><ol class="mk-list"><li><mark class="mk mk1"><i>1</i>Hormigón de limpieza</mark> La capa gris de abajo (10 cm): base limpia y plana sobre el terreno.</li><li><mark class="mk mk2"><i>2</i>Armadura de cimentación</mark> La parrilla inferior, apoyada en separadores para dejar el recubrimiento.</li><li><mark class="mk mk3"><i>3</i>Estribos y vainas</mark> Los estribos y las dos vainas corrugadas (Ø80-120) que se dejan metidas en la zapata antes de hormigonarla.</li><li><mark class="mk mk4"><i>4</i>Pilar prefabricado</mark> Se baja el pilar y sus barras salientes entran en las vainas. Las «perchas de tiro» sirven para mover y nivelar.</li><li><mark class="mk mk5"><i>5</i>Grout</mark> Se rellenan las vainas con mortero sin retracción: así quedan pegadas las barras.</li></ol><p class="small muted mb0">El orden de la zapata hormigonada in situ va de abajo arriba en el dibujo: 1 → 2 → 3 → (hormigonar) → 4 → 5.</p></div>` },
   { t: "CI11", sec: "ci11-2", n: "1.3", fig: "img/ci/edif2425-p1.jpg", q: _wuQ(_wuR1, "1.3", "Indicar si se trata de una unión rígida, nominalmente articulada o semirrígida explicando el mecanismo de resistencia (transmisión de esfuerzos del pilar a la cimentación)"),
-    s: `<p><b>Unión rígida</b> a falta de comprobar las longitudes de anclaje de las armaduras pasantes del pilar dentro de la zapata (vainas). La continuidad de las armaduras del pilar asegura la transmisión de esfuerzos del pilar a la zapata. Los momentos flectores se transmiten por compresión del hormigón y tracción en las barras de acero.</p>` },
+    s: `${_wuFig("img/ci/edif2425-p1-13-marcado.jpg", "Figura del examen con cada frase de la solución marcada con su color y número. Tócala para verla en grande")}
+<p><b>Unión rígida</b> a falta de comprobar <mark class="mk mk1"><i>1</i>las longitudes de anclaje de las armaduras pasantes del pilar dentro de la zapata (vainas)</mark>. <mark class="mk mk2"><i>2</i>La continuidad de las armaduras del pilar</mark> asegura la transmisión de esfuerzos del pilar a la zapata. Los momentos flectores se transmiten por <mark class="mk mk3"><i>3</i>compresión del hormigón</mark> y <mark class="mk mk2"><i>2</i>tracción en las barras de acero</mark>.</p>
+<div class="modelo"><b class="t">Cada número del dibujo, y por qué</b><ol class="mk-list"><li><mark class="mk mk1"><i>1</i>Vainas</mark> Los tubos corrugados donde entran las barras del pilar. Su largo («entre 50-100» cm) es la longitud de anclaje que hay que comprobar.</li><li><mark class="mk mk2"><i>2</i>Armadura saliente</mark> Las barras rojas del pilar, que siguen dentro de la zapata: por ellas pasa la tracción del momento.</li><li><mark class="mk mk3"><i>3</i>Zapata HA-25</mark> El hormigón de la zapata recibe la compresión del otro lado del pilar.</li><li><mark class="mk mk4"><i>4</i>Grout</mark> El mortero que rellena las vainas y transmite la fuerza de la barra a la zapata.</li></ol></div>` },
   { t: "CI7", sec: "ci7-5", n: "2.1", fig: "img/ci/edif2425-p2.jpg", q: _wuQ(_wuR2, "2.1", "Definir los materiales para chapas, perfiles y tornillos"),
-    s: _wuTb(["Material", "Designación"], [["Chapas y perfiles", "S 275 JR"], ["Tornillos de alta resistencia", "10.9"]]) },
+    s: `${_wuFig("img/ci/edif2425-p2-21-marcado.jpg", "Figura del examen con cada frase de la solución marcada con su color y número. Tócala para verla en grande")}
+${_wuTb(["Material", "Designación"], [["Chapas y perfiles", "S 275 JR"], ["Tornillos de alta resistencia", "10.9"]])}
+<div class="modelo"><b class="t">Cada número del dibujo, y por qué</b><ol class="mk-list"><li><mark class="mk mk1"><i>1</i>Tornillos M16 10.9</mark> La tabla y la etiqueta junto a la chapa: tornillos de alta resistencia de clase 10.9.</li><li><mark class="mk mk2"><i>2</i>Chapas</mark> Chapa frontal y rigidizadores: el examen da su espesor (15 y 10 mm), no el acero. S 275 JR lo propone la solución.</li></ol></div>` },
   { t: "CI10", sec: "ci10-2", n: "2.2", fig: "img/ci/edif2425-p2.jpg", q: _wuQ(_wuR2, "2.2", "Indicar si se trata de una unión rígida, nominalmente articulada o semirrígida explicando el mecanismo de resistencia"),
-    s: `<p><b>Unión rígida</b> a falta de comprobar las dimensiones resistentes de los elementos de conexión. La distribución de tornillos por encima y debajo de las alas del dintel, así como a lo largo del alma de ésta, permite la transmisión de esfuerzos entre alas y almas de pilar y viga, asegurando el equilibrio de momentos, cortantes y axiles en el nudo.</p>
-<p>Además, el aumento de sección en la viga y los rigidizadores en el pilar dando continuidad a las alas de las vigas indican la necesidad de sección resistente en la viga para soportar flexiones y la necesidad de evitar fenómenos de inestabilidad en el pilar por las cargas locales de las alas de la viga, respectivamente.</p>` },
+    s: `${_wuFig("img/ci/edif2425-p2-22-marcado.jpg", "Figura del examen con cada frase de la solución marcada con su color y número. Tócala para verla en grande")}
+<p><b>Unión rígida</b> a falta de comprobar las dimensiones resistentes de los elementos de conexión. <mark class="mk mk1"><i>1</i>La distribución de tornillos por encima y debajo de las alas del dintel, así como a lo largo del alma de ésta</mark>, permite la transmisión de esfuerzos entre alas y almas de pilar y viga, asegurando el equilibrio de momentos, cortantes y axiles en el nudo.</p>
+<p>Además, <mark class="mk mk2"><i>2</i>el aumento de sección en la viga</mark> y <mark class="mk mk3"><i>3</i>los rigidizadores en el pilar dando continuidad a las alas de las vigas</mark> indican la necesidad de sección resistente en la viga para soportar flexiones y la necesidad de evitar fenómenos de inestabilidad en el pilar por las cargas locales de las alas de la viga, respectivamente.</p>
+<div class="modelo"><b class="t">Cada número del dibujo, y por qué</b><ol class="mk-list"><li><mark class="mk mk1"><i>1</i>Tornillos M16</mark> La chapa con sus 14 agujeros (vista de frente, a la izquierda) y los tornillos en negro en el alzado: hay por encima del ala de arriba, por debajo del ala de abajo y a lo largo del alma.</li><li><mark class="mk mk2"><i>2</i>Cartela</mark> El triángulo bajo la viga IPE 300 (450 de largo): aumenta el canto junto al pilar.</li><li><mark class="mk mk3"><i>3</i>Rigidizadores 10 mm</mark> Las dos chapas horizontales dentro del pilar, a la altura de las alas de la viga.</li><li><mark class="mk mk4"><i>4</i>Chapa frontal 15 mm</mark> La chapa soldada al final de la viga, que se atornilla al pilar.</li></ol></div>` },
   { t: "CI11", sec: "ci11-4", n: "3.1", fig: "img/ci/edif2425-p3.jpg", q: _wuQ(_wuR3, "3.1", "Clasificar el tipo de forjado"),
     s: `<p>Forjado unidireccional de hormigón armado por placas alveolares prefabricadas con capa de compresión hormigonada in situ. Las placas alveolares se apoyan en vigas de carga también prefabricadas.</p>` },
   { t: "CI11", sec: "ci11-4", n: "3.2", fig: "img/ci/edif2425-p3.jpg", q: _wuQ(_wuR3, "3.2", "Completar el siguiente cuadro para los elementos numerados en la figura"),
-    s: _wuTb(["Nº", "Nombre", "Material", "Función"], [
-      ["1", "Capa de compresión", "Hormigón armado (in situ)", "Continuidad de los elementos estructurales y rigidez estructural en centro de vano"],
-      ["2", "Armadura de la capa de compresión", "Acero para armar (pasivo)", "Asegurar el buen comportamiento de la capa de compresión; evitar fisuración (retracción)"],
-      ["3", "Armadura en apoyos", "Acero para armar (pasivo)", "Asegurar la continuidad de la losa en apoyos (tracción)"],
-      ["4", "Placa alveolar", "Hormigón armado o pretensado", "Elemento estructural de piso (flexión)"],
-      ["5", "Viga de carga", "Hormigón armado o pretensado", "Elemento estructural que transmite la carga de piso a los pilares (flexión). Soporte de las placas alveolares"]]) },
+    s: `${_wuFig("img/ci/edif2425-p3-marcado.jpg", "Figura del examen con cada pieza en el color de su fila de la tabla. Tócala para verla en grande")}
+${_wuTb(["Nº", "Nombre", "Material", "Función"], [
+      ["1", "<mark class='mk mk1'><i>1</i>Capa de compresión</mark>", "Hormigón armado (in situ)", "Continuidad de los elementos estructurales y rigidez estructural en centro de vano"],
+      ["2", "<mark class='mk mk2'><i>2</i>Armadura de la capa de compresión</mark>", "Acero para armar (pasivo)", "Asegurar el buen comportamiento de la capa de compresión; evitar fisuración (retracción)"],
+      ["3", "<mark class='mk mk3'><i>3</i>Armadura en apoyos</mark>", "Acero para armar (pasivo)", "Asegurar la continuidad de la losa en apoyos (tracción)"],
+      ["4", "<mark class='mk mk4'><i>4</i>Placa alveolar</mark>", "Hormigón armado o pretensado", "Elemento estructural de piso (flexión)"],
+      ["5", "<mark class='mk mk5'><i>5</i>Viga de carga</mark>", "Hormigón armado o pretensado", "Elemento estructural que transmite la carga de piso a los pilares (flexión). Soporte de las placas alveolares"]])}` },
   { t: "CI7", sec: "ci7-7", n: "4.1", q: _wuQ(_wuR4, "4.1", "Discutir inconvenientes y ventajas de construir la nave en acero o en hormigón prefabricado, indicando ventajas e inconvenientes"),
     s: `<p>Se trata de una nave de dimensiones pequeñas viable tanto en prefabricados de hormigón como en perfiles laminados de acero. Al tratarse de una zona rural y con baja contaminación atmosférica podría ser más adecuada la solución metálica ya que el suministro es más fácil y requiere equipos más pequeños de montaje.</p>` },
   { t: "CI10", sec: "ci10-6", n: "4.2", q: _wuQ(_wuR4, "4.2", "Proponer una estrategia de durabilidad contra el fuego para la opción elegida"),
@@ -422,17 +431,19 @@ ${_wuFig("img/ci/edif2425-p5-planta.jpg", "Planta de estructura de cubierta (cro
   { t: "CI9", sec: "ci9-1", n: "1", fig: "img/ci/edif2018-p1.jpg", q: _wuQ(_wu18, "1", "Clasifica la tipología estructural que corresponda"),
     s: _wuTb(null, [["Tipo de nudo", "Encepado de cimentación"], ["Tipo de Cimentación", "Cimentación profunda mediante pilotes"]]) },
   { t: "CI11", sec: "ci11-2", n: "2", fig: "img/ci/edif2018-p1.jpg", q: _wuQ(_wu18, "2", "Completa el siguiente recuadro en relación a los elementos representados en la figura"),
-    s: _wuTb(["Nº", "Nombre", "Material", "Función"], [
-      ["1", "Pilar prefabricado", "Hormigón armado", "Recibir las cargas de la estructura a la cimentación"],
-      ["2", "Armadura de cáliz", "Redondos de acero estructural", "Reforzar el cáliz frente a los esfuerzos transmitidos por el pilar"],
-      ["3", "Unión encepado pilar", "Mortero de baja retracción", "Rellenar el hueco del cáliz para asegurar el anclaje entre pilar y encepado"],
-      ["4", "Cajón de empotramiento o cajón de encofrado perdido", "Chapa metálica o chapa grecada", "Encofrado perdido para dar forma al cáliz"],
-      ["5", "Armadura de cortante", "Redondos de acero estructural", "Resistir esfuerzos a tracción en el HA"],
-      ["6", "Parrilla superior", "Redondos de acero estructural", "Resistir esfuerzos a tracción en el HA"],
-      ["7", "Parrilla inferior", "Redondos de acero estructural", "Resistir esfuerzos a tracción en el HA"],
-      ["8", "Hormigón de limpieza", "Hormigón de bajas prestaciones", "Nivelar el suelo de la excavación y aislar la zapata del terreno"],
-      ["9", "Separador", "Plástico o mortero", "Asegurar el espesor del recubrimiento"],
-      ["10", "Pilotes", "Hormigón armado", "Transferir las cargas de la estructura al terreno"]]) }
+    s: `${_wuFig("img/ci/edif2018-p1-marcado.jpg", "Figura del examen con cada pieza en el color de su fila de la tabla. Tócala para verla en grande")}
+${_wuTb(["Nº", "Nombre", "Material", "Función"], [
+      ["1", "<mark class='mk mk1'><i>1</i>Pilar prefabricado</mark>", "Hormigón armado", "Recibir las cargas de la estructura a la cimentación"],
+      ["2", "<mark class='mk mk2'><i>2</i>Armadura de cáliz</mark>", "Redondos de acero estructural", "Reforzar el cáliz frente a los esfuerzos transmitidos por el pilar"],
+      ["3", "<mark class='mk mk3'><i>3</i>Unión encepado pilar</mark>", "Mortero de baja retracción", "Rellenar el hueco del cáliz para asegurar el anclaje entre pilar y encepado"],
+      ["4", "<mark class='mk mk4'><i>4</i>Cajón de empotramiento o cajón de encofrado perdido</mark>", "Chapa metálica o chapa grecada", "Encofrado perdido para dar forma al cáliz"],
+      ["5", "<mark class='mk mk5'><i>5</i>Armadura de cortante</mark>", "Redondos de acero estructural", "Resistir esfuerzos a tracción en el HA"],
+      ["6", "<mark class='mk mk6'><i>6</i>Parrilla superior</mark>", "Redondos de acero estructural", "Resistir esfuerzos a tracción en el HA"],
+      ["7", "<mark class='mk mk7'><i>7</i>Parrilla inferior</mark>", "Redondos de acero estructural", "Resistir esfuerzos a tracción en el HA"],
+      ["8", "<mark class='mk mk8'><i>8</i>Hormigón de limpieza</mark>", "Hormigón de bajas prestaciones", "Nivelar el suelo de la excavación y aislar la zapata del terreno"],
+      ["9", "<mark class='mk mk9'><i>9</i>Separador</mark>", "Plástico o mortero", "Asegurar el espesor del recubrimiento"],
+      ["10", "<mark class='mk mk10'><i>10</i>Pilotes</mark>", "Hormigón armado", "Transferir las cargas de la estructura al terreno"]])}
+<p class="small muted">Los números 5, 6 y 7 (armadura de cortante, parrilla superior e inferior) señalan barras que en el dibujo están muy juntas: fíjate en adónde llega cada línea.</p>` }
   ] },
 { id: "EDEC", version: "Ev. continua", year: 2018, title: "Examen «2028» de evaluación continua",
   note: "El documento lo titula «Examen 2028 Ev continua» (seguramente una errata del año). Detalle de placa de anclaje de un pilar de acero sobre zapata.",
@@ -440,17 +451,18 @@ ${_wuFig("img/ci/edif2425-p5-planta.jpg", "Planta de estructura de cubierta (cro
   { t: "CI10", sec: "ci10-3", n: "1", fig: "img/ci/edif-evc-p1.jpg", q: _wuQ(_wuEC, "1", "Clasifica la tipología estructural que corresponda"),
     s: _wuTb(null, [["Tipo de estructura", "Enlace de pilar con cimentación mediante placa de anclaje"], ["Tipo de Cimentación", "Superficial mediante zapata"]]) },
   { t: "CI10", sec: "ci10-3", n: "2", fig: "img/ci/edif-evc-p1.jpg", q: _wuQ(_wuEC, "2", "Completa el siguiente recuadro en relación a los elementos representados en la figura"),
-    s: _wuTb(["Nº", "Nombre", "Material", "Función"], [
-      ["1", "Pilar", "Acero estructural", "Transmitir las cargas a la cimentación"],
-      ["2", "Cartelas de rigidización", "Acero estructural", "Rigidizar el nudo pilar-placa de anclaje"],
-      ["3", "Soldadura", "Material de aporte. Electrodo", "Unir los distintos elementos del nudo"],
-      ["4", "Mortero de nivelación", "Hormigón de baja retracción", "Asegura el asiento entre la placa de anclaje y cimentación"],
-      ["5", "Tuercas de anclaje y nivelación", "Acero estructural", "Permiten el aplomado y fijación de la placa de anclaje"],
-      ["6", "Placa de anclaje", "Acero estructural", "Recibe la base de pilar y transmite las cargas a los pernos de anclaje"],
-      ["7", "Pernos de anclaje", "Acero estructural", "Transmite las cargas de la placa de anclaje a la zapata"],
-      ["8", "Zapata", "Hormigón armado", "Recibe las cargas de la superestructura y las transmite al terreno"],
-      ["9", "Hormigón de limpieza", "Hormigón de bajas prestaciones", "Nivela el suelo de la excavación para aislar la zapata del terreno"],
-      ["10", "Armadura", "Redondos de acero estructural", "Armado para resistir los esfuerzos a tracción en el HA"],
-      ["11", "Terreno", "Terreno (estudio geotécnico)", "Resistir las cargas de la zapata sin colapsar"]]) }
+    s: `${_wuFig("img/ci/edif-evc-p1-marcado.jpg", "Figura del examen con cada pieza en el color de su fila de la tabla. Tócala para verla en grande")}
+${_wuTb(["Nº", "Nombre", "Material", "Función"], [
+      ["1", "<mark class='mk mk1'><i>1</i>Pilar</mark>", "Acero estructural", "Transmitir las cargas a la cimentación"],
+      ["2", "<mark class='mk mk2'><i>2</i>Cartelas de rigidización</mark>", "Acero estructural", "Rigidizar el nudo pilar-placa de anclaje"],
+      ["3", "<mark class='mk mk3'><i>3</i>Soldadura</mark>", "Material de aporte. Electrodo", "Unir los distintos elementos del nudo"],
+      ["4", "<mark class='mk mk4'><i>4</i>Mortero de nivelación</mark>", "Hormigón de baja retracción", "Asegura el asiento entre la placa de anclaje y cimentación"],
+      ["5", "<mark class='mk mk5'><i>5</i>Tuercas de anclaje y nivelación</mark>", "Acero estructural", "Permiten el aplomado y fijación de la placa de anclaje"],
+      ["6", "<mark class='mk mk6'><i>6</i>Placa de anclaje</mark>", "Acero estructural", "Recibe la base de pilar y transmite las cargas a los pernos de anclaje"],
+      ["7", "<mark class='mk mk7'><i>7</i>Pernos de anclaje</mark>", "Acero estructural", "Transmite las cargas de la placa de anclaje a la zapata"],
+      ["8", "<mark class='mk mk8'><i>8</i>Zapata</mark>", "Hormigón armado", "Recibe las cargas de la superestructura y las transmite al terreno"],
+      ["9", "<mark class='mk mk9'><i>9</i>Hormigón de limpieza</mark>", "Hormigón de bajas prestaciones", "Nivela el suelo de la excavación para aislar la zapata del terreno"],
+      ["10", "<mark class='mk mk10'><i>10</i>Armadura</mark>", "Redondos de acero estructural", "Armado para resistir los esfuerzos a tracción en el HA"],
+      ["11", "<mark class='mk mk11'><i>11</i>Terreno</mark>", "Terreno (estudio geotécnico)", "Resistir las cargas de la zapata sin colapsar"]])}` }
   ] }
 ];
