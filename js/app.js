@@ -889,7 +889,9 @@ const OB_STOP = new Set("para por con sin del las los una uno unos unas que como
 const obNorm = t => (t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9ñ ]+/g, " ");
 const obWords = t => obNorm(t).split(/\s+/).filter(w => (w.length >= 4 && !OB_STOP.has(w)) || (/\d/.test(w) && w.length >= 2));
 const obStem = w => /\d/.test(w) ? w : w.slice(0, Math.max(4, Math.min(6, w.length - 2)));
-const obSame = (w, a) => { if (/\d/.test(w) || /\d/.test(a)) return w === a; if (a.startsWith(obStem(w)) || w.startsWith(obStem(a))) return true; let k = 0; while (k < w.length && w[k] === a[k]) k++; return k >= 5 || (k >= 4 && w.length <= 8 && a.length <= 8); };
+const OB_SOFT = new Set("plan tipo forma manera caso parte general realizar hacer usar utilizar colocar llevar".split(" "));
+const obKw = k => { const w = obWords(k), h = w.filter(x => !OB_SOFT.has(x)); return h.length ? h : w; };
+const obSame = (w, a) => { if (/\d/.test(w) || /\d/.test(a)) return w === a; if (/^re.{5,}/.test(w) && !/^re.{5,}/.test(a)) w = w.slice(2); if (/^re.{5,}/.test(a) && !/^re.{5,}/.test(w)) a = a.slice(2); if (a.startsWith(obStem(w)) || w.startsWith(obStem(a))) return true; let k = 0; while (k < w.length && w[k] === a[k]) k++; return k >= 5 || (k >= 4 && w.length <= 8 && a.length <= 8); };
 function obKeys(q) {
   const d = document.createElement("div"); d.innerHTML = explainHtml(q);
   d.querySelectorAll(".modelo,figure,.src,script,.katex-mathml,.exp-html > b:first-child").forEach(e => e.remove()); d.querySelectorAll("mark i").forEach(e => e.remove());
@@ -910,7 +912,7 @@ function obKeys(q) {
 }
 function obGrade(q, txt) {
   const aw = obWords(txt), keys = obKeys(q);
-  const res = keys.map(k => { const ws = obWords(k); const hit = ws.filter(w => aw.some(a => obSame(w, a))).length; const r = hit / ws.length; return { k, st: r >= (ws.length <= 2 ? 1 : 0.6) ? "ok" : r >= 0.3 ? "half" : "ko" }; });
+  const res = keys.map(k => { const ws = obKw(k); const hit = ws.filter(w => aw.some(a => obSame(w, a))).length; const r = hit / ws.length; return { k, st: r >= (ws.length <= 2 ? 1 : 0.6) ? "ok" : r >= 0.3 ? "half" : "ko" }; });
   const n = res.length || 1, p = res.filter(r => r.st === "ok").length + 0.5 * res.filter(r => r.st === "half").length;
   return { res, nota: Math.round(p / n * 100) / 10 };
 }
@@ -928,7 +930,7 @@ function obTable(q) {
   return { head, rows };
 }
 function obCell(key, ans) {
-  const ws = obWords(key), aw = obWords(ans); if (!ws.length) return "ok"; if (!aw.length) return "ko";
+  const ws = obKw(key), aw = obWords(ans); if (!ws.length) return "ok"; if (!aw.length) return "ko";
   const hit = ws.filter(w => aw.some(a => obSame(w, a))).length, r = hit / ws.length;
   return r >= (ws.length <= 2 ? 1 : ws.length <= 4 ? 0.67 : 0.5) ? "ok" : r >= 0.25 ? "half" : "ko";
 }
