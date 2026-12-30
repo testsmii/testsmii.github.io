@@ -1320,7 +1320,7 @@ if (S.exam && S.exam.mode === "sim" && Date.now() > S.exam.deadline) submitExam(
       if (b) { const r = box.getBoundingClientRect(); if (b.dataset.z === "x") close(); else zoomAt(b.dataset.z === "in" ? 1.5 : 1 / 1.5, r.width / 2, r.height / 2); return; }
       if (e.target === box && sc === 1) close();
     });
-    box.addEventListener("wheel", e => { e.preventDefault(); zoomAt(e.deltaY < 0 ? 1.2 : 1 / 1.2, e.clientX, e.clientY); }, { passive: false });
+    box.addEventListener("wheel", e => { e.preventDefault(); zoomAt(Math.exp(-e.deltaY * (e.ctrlKey ? 0.02 : 0.004)), e.clientX, e.clientY); }, { passive: false });
     box.addEventListener("dblclick", e => { if (e.target === img) zoomAt(sc > 1 ? 1 / sc : 2.5, e.clientX, e.clientY); });
     box.addEventListener("pointerdown", e => {
       if (e.target.closest("button")) return;
@@ -1346,4 +1346,24 @@ if (S.exam && S.exam.mode === "sim" && Date.now() > S.exam.deadline) submitExam(
     img.src = i.currentSrc || i.src; img.alt = i.alt; sc = 1; tx = ty = 0; apply();
     box.hidden = false; document.body.style.overflow = "hidden";
   });
+})();
+/* Lupa: al pasar el cursor (ratón o trackpad) por encima de una figura, se ve ampliada */
+(() => {
+  if (!matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+  const Z = 3, R = 130; let L = null;
+  const hide = () => { if (L) L.style.display = "none"; };
+  document.addEventListener("pointermove", e => {
+    if (e.pointerType !== "mouse") return;
+    const i = e.target.closest && e.target.closest(".qfig img");
+    if (!i) return hide();
+    if (!L) { L = document.createElement("div"); L.className = "zlens"; document.body.appendChild(L); }
+    const r = i.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+    const src = i.currentSrc || i.src;
+    if (L.dataset.src !== src) { L.style.backgroundImage = `url("${src}")`; L.dataset.src = src; }
+    L.style.backgroundSize = `${r.width * Z}px ${r.height * Z}px`;
+    L.style.backgroundPosition = `${R - x * Z}px ${R - y * Z}px`;
+    L.style.left = (e.clientX - R) + "px"; L.style.top = (e.clientY - R) + "px"; L.style.display = "block";
+  });
+  document.addEventListener("scroll", hide, true);
+  document.addEventListener("click", hide, true);
 })();

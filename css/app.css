@@ -860,3 +860,4 @@ mark.mk i{font-style:normal;display:inline-grid;place-items:center;width:1.25em;
 .zv img{max-width:96vw;max-height:92vh;transform-origin:center center;cursor:grab;-webkit-user-drag:none;background:#fff;border-radius:4px}
 .zv-bar{position:absolute;top:12px;right:12px;display:flex;gap:8px}
 .zv-bar button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#111;font-size:22px;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.zlens{position:fixed;z-index:9998;width:260px;height:260px;border-radius:50%;border:3px solid #fff;box-shadow:0 4px 18px rgba(0,0,0,.35);background-color:#fff;background-repeat:no-repeat;pointer-events:none;display:none}
