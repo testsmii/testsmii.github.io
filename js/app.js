@@ -894,20 +894,24 @@ const obKw = k => { const w = obWords(k), h = w.filter(x => !OB_SOFT.has(x)); re
 const obSame = (w, a) => { if (/\d/.test(w) || /\d/.test(a)) return w === a; if (/^re.{5,}/.test(w) && !/^re.{5,}/.test(a)) w = w.slice(2); if (/^re.{5,}/.test(a) && !/^re.{5,}/.test(w)) a = a.slice(2); if (a.startsWith(obStem(w)) || w.startsWith(obStem(a))) return true; let k = 0; while (k < w.length && w[k] === a[k]) k++; return k >= 5 || (k >= 4 && w.length <= 8 && a.length <= 8); };
 function obKeys(q) {
   const d = document.createElement("div"); d.innerHTML = explainHtml(q);
-  d.querySelectorAll(".modelo,figure,.src,script,.katex-mathml,.exp-html > b:first-child").forEach(e => e.remove()); d.querySelectorAll("mark i").forEach(e => e.remove());
+  d.querySelectorAll(".modelo,figure,.src,script,.katex-mathml,.exp-html > b:first-child,a,button,.linkbtn,.btn,.muted,.callout,details").forEach(e => e.remove()); d.querySelectorAll("mark i").forEach(e => e.remove());
   const out = [], seen = new Set();
   const hm = d.innerHTML.match(/Tiene que aparecer:?\s*<\/b>([\s\S]*?)(?:<b>\s*Respuesta completa|$)/i);
   if (hm) { const t = document.createElement("div"); hm[1].split(/<br\s*\/?>|•/i).forEach(x => { t.innerHTML = x; const v = t.textContent.replace(/\s+/g, " ").trim(); if (obWords(v).length) out.push(v); }); if (out.length >= 2) return out.slice(0, 28); out.length = 0; }
   const LBL = /^(tiene que aparecer|respuesta completa|explicaci[oó]n|comentario|soluci[oó]n|nota|ojo|resumen|idea clave)/i;
   d.querySelectorAll("b,strong").forEach(e => { const t = e.textContent.trim(), nx = (e.nextSibling && e.nextSibling.textContent || "").trimStart(); if (LBL.test(t) || /:\s*$/.test(t) || /^:/.test(nx)) e.remove(); });
-  const add = t => { t = t.replace(/\s+/g, " ").trim().replace(/\s*\([^)]*$/, "").replace(/^[\-–:·,;.()]+|[\-–:·,;.()]+$/g, "").trim(); const w = obWords(t); if (!w.length || w.length > 14) return; const k = w.map(obStem).join(" "); if (seen.has(k)) return; seen.add(k); out.push(t); };
+  const unTex = t => { if (!/[$\\]/.test(t)) return t; let m = t.replace(/\$\$?/g, "").replace(/\\(begin|end)\{[^}]*\}/g, " ").replace(/\\\\(\[[^\]]*\])?/g, " ").replace(/\\[ ,;!]/g, " ").replace(/\\text\{([^}]*)\}/g, " $1").replace(/\\[a-zA-Z]+/g, " ").replace(/[{}^_]/g, " "); const k = m.lastIndexOf("="); return (k >= 0 ? "= " + m.slice(k + 1) : m).replace(/\s+/g, " ").replace(/(\d) , (\d)/g, "$1,$2").replace(/\bcases\b/g, "").trim(); };
+  const META = /^(la misma alumna|croquis de la soluci|se deber[aá] indicar|tiene que aparecer|en sencillo|el documento|es todo lo que)/i;
+  const add = t => { t = unTex(t); if (META.test(t.trim())) return; t = t.replace(/\s+/g, " ").trim().replace(/\s*\([^)]*$/, "").replace(/^[\-–:·,;.()]+|[\-–:·,;.()]+$/g, "").trim(); const w = obWords(t); if (!w.length || w.length > 14) return; const k = w.map(obStem).join(" "); if (seen.has(k)) return; seen.add(k); out.push(t); };
   d.querySelectorAll("b,strong,mark,.dato,td").forEach(e => {
     if (e.querySelector("b,strong,mark,td,.dato")) { if (e.tagName !== "TD") return; }
     if (e.tagName === "TD" && e.querySelector("mark")) return;
+    if (e.tagName === "TD" && !e.closest("table").querySelector("thead") && !e.previousElementSibling) return;
     const t = e.textContent.trim(); if (!t || /^\d+$/.test(t)) return;
     if (obWords(t).length > 10) t.split(/[.;,]|\n/).forEach(add); else add(t);
   });
-  if (out.length < 3) d.textContent.split(/[.;:]\s|\n/).forEach(c => { const n = obWords(c).length; if (n >= 2 && n <= 12) add(c); });
+  d.querySelectorAll("p,li,td,th,tr,br,div").forEach(e => e.append("\n"));
+  if (out.length < 2) d.textContent.split(/[.;:]\s|\n/).forEach(c => { const n = obWords(c).length; if (n >= 2 && n <= 12) add(c); });
   return out.slice(0, 28);
 }
 function obGrade(q, txt) {
