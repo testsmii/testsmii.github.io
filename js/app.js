@@ -884,7 +884,56 @@ function startFailedQuiz() { const ids = failedIds(); if (!ids.length) return go
 // Escapa el texto pero respeta etiquetas inofensivas de formato (sub, sup, b, i, br) y entidades ya escritas en los datos
 const escF = t => esc(t).replace(/&lt;(\/?)(sub|sup|b|i|br)\s*\/?&gt;/g, "<$1$2>").replace(/&amp;(lt|gt|amp|nbsp|le|ge|middot|minus|asymp|deg);/g, "&$1;");
 const qText = t => escF(t).replace(/\b(incorrectas?|falsas?|INCORRECTAS?|FALSAS?|NO es|no es|no son|NO|no corresponde|excepto|EXCEPTO)\b/g, m => `<b class="neg">${m.toUpperCase()}</b>`);
+/* ===== Respuestas de desarrollo: escribir, corregir por palabras clave e historial ===== */
+const OB_STOP = new Set("para por con sin del las los una uno unos unas que como entre sobre desde hasta ser son esta este estos estas esas esos cada debe deben mediante tambien muy mas otro otra otros otras puede pueden tiene tienen hace hacen donde cuando segun asi".split(" "));
+const obNorm = t => (t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9ñ ]+/g, " ");
+const obWords = t => obNorm(t).split(/\s+/).filter(w => (w.length >= 4 && !OB_STOP.has(w)) || (/\d/.test(w) && w.length >= 2));
+const obStem = w => /\d/.test(w) ? w : w.slice(0, Math.max(4, Math.min(6, w.length - 2)));
+function obKeys(q) {
+  const d = document.createElement("div"); d.innerHTML = explainHtml(q);
+  d.querySelectorAll(".modelo,figure,.src,script,.katex-mathml,.exp-html > b:first-child").forEach(e => e.remove()); d.querySelectorAll("mark i").forEach(e => e.remove());
+  const out = [], seen = new Set();
+  const add = t => { t = t.replace(/\s+/g, " ").trim().replace(/\s*\([^)]*$/, "").replace(/^[\-–:·,;.()]+|[\-–:·,;.()]+$/g, "").trim(); const w = obWords(t); if (!w.length || w.length > 14) return; const k = w.map(obStem).join(" "); if (seen.has(k)) return; seen.add(k); out.push(t); };
+  d.querySelectorAll("b,strong,mark,.dato,td").forEach(e => {
+    if (e.querySelector("b,strong,mark,td,.dato")) { if (e.tagName !== "TD") return; }
+    if (e.tagName === "TD" && e.querySelector("mark")) return;
+    const t = e.textContent.trim(); if (!t || /^\d+$/.test(t)) return;
+    if (obWords(t).length > 10) t.split(/[.;,]|\n/).forEach(add); else add(t);
+  });
+  if (out.length < 3) d.textContent.split(/[.;:]\s|\n/).forEach(c => { const n = obWords(c).length; if (n >= 2 && n <= 12) add(c); });
+  return out.slice(0, 28);
+}
+function obGrade(q, txt) {
+  const aw = obWords(txt), keys = obKeys(q);
+  const res = keys.map(k => { const ws = obWords(k); const hit = ws.filter(w => { const st = obStem(w); return aw.some(a => a.startsWith(st) || (st.length >= 5 && st.startsWith(a.slice(0, 5)) && a.length >= 5)); }).length; const r = hit / ws.length; return { k, st: r >= (ws.length <= 2 ? 1 : 0.75) ? "ok" : r >= 0.4 ? "half" : "ko" }; });
+  const n = res.length || 1, p = res.filter(r => r.st === "ok").length + 0.5 * res.filter(r => r.st === "half").length;
+  return { res, nota: Math.round(p / n * 100) / 10 };
+}
+const obStore = id => (S.openAns = S.openAns || {}, S.openAns[id] = S.openAns[id] || { draft: "", hist: [] });
+const obResHtml = (q, g) => `<div class="ob-score"><b>Nota estimada: ${fmt1(g.nota)} / 10</b> <span class="tiny muted">· contando las palabras clave de la solución${q.unofficial ? " propuesta (no oficial)" : ""}; es orientativa</span></div>
+  <ul class="ob-list">${g.res.map(r => `<li class="${r.st}">${r.st === "ok" ? "✓" : r.st === "half" ? "≈" : "✗"} ${esc(r.k)}</li>`).join("")}</ul>
+  <p class="tiny muted mb0">✓ lo has dicho · ≈ a medias · ✗ te falta</p>`;
+function openBox(q) {
+  const st = obStore(q.id);
+  return `<div class="ob" data-qid="${esc(q.id)}"><label class="small"><b>Tu respuesta</b></label>
+  <textarea class="ob-txt" rows="6" placeholder="Escribe aquí tu respuesta como en el examen…">${esc(st.draft || "")}</textarea>
+  <div class="row mt"><button type="button" class="btn primary sm ob-check">Corregir mi respuesta</button></div>
+  <div class="ob-res"></div>
+  ${st.hist.length ? `<details class="ob-hist mt"><summary class="small">Tus respuestas anteriores (${st.hist.length})</summary>${st.hist.slice().reverse().map(h => `<div class="ob-h"><div class="tiny muted">${new Date(h.t).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" })} · nota estimada ${fmt1(h.nota)} / 10</div><div class="ob-htxt">${esc(h.txt)}</div></div>`).join("")}</details>` : ""}</div>`;
+}
+let obTimer = null;
+document.addEventListener("input", e => { const t = e.target.closest && e.target.closest(".ob-txt"); if (!t) return; obStore(t.closest(".ob").dataset.qid).draft = t.value; clearTimeout(obTimer); obTimer = setTimeout(save, 600); });
+document.addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest(".ob-check"); if (!b) return;
+  const box = b.closest(".ob"), id = box.dataset.qid, q = QMAP[id], txt = box.querySelector(".ob-txt").value.trim();
+  if (!q) return; const r = box.querySelector(".ob-res");
+  if (!txt) { r.innerHTML = `<p class="small muted mt">Escribe algo primero.</p>`; return; }
+  const g = obGrade(q, txt), st = obStore(id);
+  st.hist.push({ t: Date.now(), txt, nota: g.nota }); if (st.hist.length > 30) st.hist = st.hist.slice(-30); st.draft = ""; save();
+  r.innerHTML = obResHtml(q, g);
+});
 const explainHtml = q => `${q.official ? `<div class="official">${q.official}</div>` : ""}${q.expHtml ? `<div class="exp-html"><b>${q.expLabel ? esc(q.expLabel) : "Explicación del recopilatorio"}:</b>${q.expHtml}</div>` : (q.bank === "exam" ? `<b>${q.official ? "Comentario" : "Explicación orientativa (no oficial)"}:</b> ` : "") + escF(q.exp)}
+
   <div class="src">${q.openNote ? "<b>" + esc(q.openNote) + "</b> · " : q.keyNote && q.unofficial ? "<b>" + esc(q.keyNote) + ": " + esc(q.keyText) + "</b> · " : q.bank === "exam" ? (q.unofficial ? (q.noKey ? "<b>Sin solución oficial ni propuesta</b> · " : (q.keyBy === "calc" ? "<b>Solución calculada por la app (no oficial): " + esc(q.keyText || "respuesta abierta") + "</b> · " : q.keyBy === "doc" ? "<b>Respuesta indicada en el documento original (no oficial): " + esc(q.keyText) + "</b> · " : "<b>Solución PROPUESTA por IA (no oficial): " + esc(q.keyText) + " · confianza " + esc(q.conf) + "</b> · ")) : "Solución oficial: " + esc(q.keyText) + " · ") : ""}${esc(q.src)}</div>${q.sec && lessonById(q.sec) ? `<div class="slide-btns"><button class="btn sm soft" data-theory="${q.id}">Ver la teoría de esta pregunta</button></div>` : ""}${slideButtons(q)}`;
 function viewQuiz() {
   const Z = S.quiz;
@@ -916,7 +965,7 @@ function viewQuiz() {
     <div class="qtext">${qText(q.q)}</div>
     ${q.fig ? `<figure class="qfig"><img src="${q.fig}" alt="${esc(q.figAlt || "Figura")}" loading="lazy"><figcaption>${esc(q.figCap || "Figura original del examen")}</figcaption></figure>` : ""}${q.fig2 ? `<figure class="qfig"><img src="${q.fig2}" alt="${esc(q.figAlt || "Figura")}" loading="lazy"></figure>` : ""}
     <div class="opts">${optHtml}</div>
-    ${q.open && !answered ? (Z.rev && Z.rev[id] ? `<div class="explain mt">${explainHtml(q)}</div><p class="small muted mt mb0">¿La tenías?</p><div class="row mt"><button class="btn primary" id="z-had">${ic("check")} La tenía</button><button class="btn soft" id="z-rep">A repasar</button></div>` : `<p class="small muted mt">Pregunta de desarrollo: piensa la respuesta (o escríbela en papel) y después mira lo que tiene que aparecer.</p><button class="btn soft mt" id="z-rev">Ver qué tiene que aparecer</button>`) : ""}
+    ${q.open && !answered ? (Z.rev && Z.rev[id] ? `<div class="explain mt">${explainHtml(q)}</div><p class="small muted mt mb0">¿La tenías?</p><div class="row mt"><button class="btn primary" id="z-had">${ic("check")} La tenía</button><button class="btn soft" id="z-rep">A repasar</button></div>` : `${openBox(q)}<button class="btn soft mt" id="z-rev">Ver qué tiene que aparecer</button>`) : ""}
     ${!answered && !q.open ? `<button class="linkbtn mt" id="z-idk">No lo sé · ver la solución explicada</button>` : ""}
     ${!answered && q.multi ? `<p class="tiny muted mt">Marca todas las que correspondan. Puntúa 0,5 × máx(0, (aciertos − fallos)/nº correctas).</p>` : ""}
     ${fb}
@@ -1062,7 +1111,7 @@ function viewExamRunner() {
       ${q.fig2 ? `<figure class="qfig"><img src="${q.fig2}" alt=""></figure>` : ""}${q.fig ? `<figure class="qfig"><img src="${q.fig}" alt="${esc(q.figAlt || "Figura")}"><figcaption>${esc(q.figCap || "Figura original del examen")}</figcaption></figure>` : ""}
       <div class="opts">${q.o.map((o, i) => `<button class="opt ${sel.includes(i) ? "sel" : ""} ${peek && q.a.includes(i) ? "peek-ok" : ""}" data-i="${i}"><span class="k">${"abcdefghijklmnopqrst"[i]}</span><span class="t">${escF(o)}</span></button>`).join("")}</div>
       <div class="row between mt">${sel.length ? `<button class="linkbtn" id="e-clear">Dejar en blanco</button>` : "<span></span>"}${q.noKey && !q.expHtml && !q.open ? "" : `<button class="btn sm ${peek ? "ghost" : "soft"}" id="e-peek">${peek ? "Ocultar solución" : "Ver solución explicada"}</button>`}</div>
-      ${q.open ? `<p class="small muted mt">Pregunta de respuesta abierta (no es tipo test): piensa la respuesta y después mira la solución. No puntúa.</p>` : ""}
+      ${q.open ? `<p class="small muted mt">Pregunta de respuesta abierta (no es tipo test): escribe tu respuesta y corrígela, o mira la solución. No puntúa.</p>${openBox(q)}` : ""}
       ${peek ? `<div class="explain mt">${q.open ? "" : `<div class="peek-key">Respuesta${q.a.length > 1 ? "s" : ""} ${q.unofficial ? "propuesta" + (q.a.length > 1 ? "s" : "") + " (no oficial)" : "correcta" + (q.a.length > 1 ? "s" : "")}: <b>${q.a.map(i => "abcdefghijklmnopqrst"[i]).join(", ")}</b></div>`}${explainHtml(q)}</div>` : ""}
     </article>
     <div class="lesson-nav">${E.cur > 0 ? `<button class="btn ghost" id="e-prev">${ic("back")} Anterior</button>` : "<span></span>"}${E.cur < qs.length - 1 ? `<button class="btn primary big" id="e-next">Siguiente ${ic("arrow")}</button>` : `<button class="btn primary big" id="e-submit2">Entregar examen</button>`}</div>
@@ -1350,7 +1399,7 @@ if (S.exam && S.exam.mode === "sim" && Date.now() > S.exam.deadline) submitExam(
 /* Lupa: al pasar el cursor (ratón o trackpad) por encima de una figura, se ve ampliada */
 (() => {
   if (!matchMedia("(hover: hover) and (pointer: fine)").matches) return;
-  const Z = 3, R = 130; let L = null;
+  const Z = 2.5, RW = 280, RH = 200; let L = null;
   const hide = () => { if (L) L.style.display = "none"; };
   document.addEventListener("pointermove", e => {
     if (e.pointerType !== "mouse") return;
@@ -1361,8 +1410,8 @@ if (S.exam && S.exam.mode === "sim" && Date.now() > S.exam.deadline) submitExam(
     const src = i.currentSrc || i.src;
     if (L.dataset.src !== src) { L.style.backgroundImage = `url("${src}")`; L.dataset.src = src; }
     L.style.backgroundSize = `${r.width * Z}px ${r.height * Z}px`;
-    L.style.backgroundPosition = `${R - x * Z}px ${R - y * Z}px`;
-    L.style.left = (e.clientX - R) + "px"; L.style.top = (e.clientY - R) + "px"; L.style.display = "block";
+    L.style.backgroundPosition = `${RW - x * Z}px ${RH - y * Z}px`;
+    L.style.left = Math.max(4, Math.min(innerWidth - 2 * RW - 4, e.clientX - RW)) + "px"; L.style.top = Math.max(4, Math.min(innerHeight - 2 * RH - 4, e.clientY - RH)) + "px"; L.style.display = "block";
   });
   document.addEventListener("scroll", hide, true);
   document.addEventListener("click", hide, true);
