@@ -889,10 +889,15 @@ const OB_STOP = new Set("para por con sin del las los una uno unos unas que como
 const obNorm = t => (t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9ñ ]+/g, " ");
 const obWords = t => obNorm(t).split(/\s+/).filter(w => (w.length >= 4 && !OB_STOP.has(w)) || (/\d/.test(w) && w.length >= 2));
 const obStem = w => /\d/.test(w) ? w : w.slice(0, Math.max(4, Math.min(6, w.length - 2)));
+const obSame = (w, a) => { if (/\d/.test(w) || /\d/.test(a)) return w === a; if (a.startsWith(obStem(w)) || w.startsWith(obStem(a))) return true; let k = 0; while (k < w.length && w[k] === a[k]) k++; return k >= 5 || (k >= 4 && w.length <= 8 && a.length <= 8); };
 function obKeys(q) {
   const d = document.createElement("div"); d.innerHTML = explainHtml(q);
   d.querySelectorAll(".modelo,figure,.src,script,.katex-mathml,.exp-html > b:first-child").forEach(e => e.remove()); d.querySelectorAll("mark i").forEach(e => e.remove());
   const out = [], seen = new Set();
+  const hm = d.innerHTML.match(/Tiene que aparecer:?\s*<\/b>([\s\S]*?)(?:<b>\s*Respuesta completa|$)/i);
+  if (hm) { const t = document.createElement("div"); hm[1].split(/<br\s*\/?>|•/i).forEach(x => { t.innerHTML = x; const v = t.textContent.replace(/\s+/g, " ").trim(); if (obWords(v).length) out.push(v); }); if (out.length >= 2) return out.slice(0, 28); out.length = 0; }
+  const LBL = /^(tiene que aparecer|respuesta completa|explicaci[oó]n|comentario|soluci[oó]n|nota|ojo|resumen|idea clave)/i;
+  d.querySelectorAll("b,strong").forEach(e => { const t = e.textContent.trim(), nx = (e.nextSibling && e.nextSibling.textContent || "").trimStart(); if (LBL.test(t) || /:\s*$/.test(t) || /^:/.test(nx)) e.remove(); });
   const add = t => { t = t.replace(/\s+/g, " ").trim().replace(/\s*\([^)]*$/, "").replace(/^[\-–:·,;.()]+|[\-–:·,;.()]+$/g, "").trim(); const w = obWords(t); if (!w.length || w.length > 14) return; const k = w.map(obStem).join(" "); if (seen.has(k)) return; seen.add(k); out.push(t); };
   d.querySelectorAll("b,strong,mark,.dato,td").forEach(e => {
     if (e.querySelector("b,strong,mark,td,.dato")) { if (e.tagName !== "TD") return; }
@@ -905,7 +910,7 @@ function obKeys(q) {
 }
 function obGrade(q, txt) {
   const aw = obWords(txt), keys = obKeys(q);
-  const res = keys.map(k => { const ws = obWords(k); const hit = ws.filter(w => { const st = obStem(w); return aw.some(a => a.startsWith(st) || (st.length >= 5 && st.startsWith(a.slice(0, 5)) && a.length >= 5)); }).length; const r = hit / ws.length; return { k, st: r >= (ws.length <= 2 ? 1 : 0.75) ? "ok" : r >= 0.4 ? "half" : "ko" }; });
+  const res = keys.map(k => { const ws = obWords(k); const hit = ws.filter(w => aw.some(a => obSame(w, a))).length; const r = hit / ws.length; return { k, st: r >= (ws.length <= 2 ? 1 : 0.6) ? "ok" : r >= 0.3 ? "half" : "ko" }; });
   const n = res.length || 1, p = res.filter(r => r.st === "ok").length + 0.5 * res.filter(r => r.st === "half").length;
   return { res, nota: Math.round(p / n * 100) / 10 };
 }
@@ -924,7 +929,7 @@ function obTable(q) {
 }
 function obCell(key, ans) {
   const ws = obWords(key), aw = obWords(ans); if (!ws.length) return "ok"; if (!aw.length) return "ko";
-  const hit = ws.filter(w => { const st = obStem(w); return aw.some(a => a.startsWith(st) || (st.length >= 5 && a.length >= 5 && st.startsWith(a.slice(0, 5)))); }).length, r = hit / ws.length;
+  const hit = ws.filter(w => aw.some(a => obSame(w, a))).length, r = hit / ws.length;
   return r >= (ws.length <= 2 ? 1 : ws.length <= 4 ? 0.67 : 0.5) ? "ok" : r >= 0.25 ? "half" : "ko";
 }
 function obTableHtml(q, T, vals) {
@@ -988,7 +993,7 @@ function viewQuiz() {
     const s = answered.status, showExp = Z.showExp != null ? Z.showExp : s !== "ok";
     fb = q.open ? `<div class="feedback ${s === "ok" ? "ok" : "partial"}">${s === "ok" ? ic("check") + " La tenías" : "A repasar"}
       <button class="linkbtn" id="z-exp">${showExp ? "Ocultar la solución" : "Ver la solución"}</button></div>
-      ${showExp ? `<div class="explain">${explainHtml(q)}</div>` : ""}` : `<div class="feedback ${s === "nokey" ? "partial" : s}">${s === "nokey" ? "Esta pregunta no tiene solución oficial ni propuesta" : s === "ok" ? ic("check") + " ¡Correcta!" : s === "partial" ? "Parcialmente correcta · " + fmt1(answered.score) + " / 0,5" : "Incorrecta"}${q.open ? "" : q.unofficial && !q.noKey && q.keyFb ? " · " + esc(q.keyFb) : q.unofficial && !q.noKey ? (q.keyBy === "doc" ? " · según la respuesta del documento (no oficial)" : " · según la solución propuesta (no oficial)") : ""}
+      ${showExp ? `<div class="explain">${explainHtml(q)}</div>` : ""}${openBox(q)}` : `<div class="feedback ${s === "nokey" ? "partial" : s}">${s === "nokey" ? "Esta pregunta no tiene solución oficial ni propuesta" : s === "ok" ? ic("check") + " ¡Correcta!" : s === "partial" ? "Parcialmente correcta · " + fmt1(answered.score) + " / 0,5" : "Incorrecta"}${q.open ? "" : q.unofficial && !q.noKey && q.keyFb ? " · " + esc(q.keyFb) : q.unofficial && !q.noKey ? (q.keyBy === "doc" ? " · según la respuesta del documento (no oficial)" : " · según la solución propuesta (no oficial)") : ""}
       <button class="linkbtn" id="z-exp">${showExp ? "Ocultar explicación" : "Ver explicación"}</button></div>
       ${showExp ? `<div class="explain">${explainHtml(q)}</div>` : ""}`;
   }
