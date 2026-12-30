@@ -1300,4 +1300,50 @@ if (S.exam && S.exam.mode === "sim" && Date.now() > S.exam.deadline) submitExam(
 })();
 
 /* Toca una figura de examen para verla en grande en otra pestaña */
-document.addEventListener("click", e => { const i = e.target.closest && e.target.closest(".qfig img"); if (i && !i.closest("a")) window.open(i.src, "_blank", "noopener"); });
+/* Visor de imágenes con zoom dentro de la web (rueda, pellizco, arrastrar, doble toque) */
+(() => {
+  let box, img, sc = 1, tx = 0, ty = 0, pts = new Map(), last = null, pinch = null, tapT = 0;
+  const apply = () => { img.style.transform = `translate(${tx}px,${ty}px) scale(${sc})`; };
+  const zoomAt = (f, cx, cy) => {
+    const n = Math.min(8, Math.max(1, sc * f)); f = n / sc;
+    const r = box.getBoundingClientRect(), ox = cx - r.width / 2, oy = cy - r.height / 2;
+    tx = ox - (ox - tx) * f; ty = oy - (oy - ty) * f; sc = n;
+    if (sc === 1) tx = ty = 0; apply();
+  };
+  const close = () => { box.hidden = true; document.body.style.overflow = ""; };
+  const build = () => {
+    box = document.createElement("div"); box.className = "zv"; box.hidden = true;
+    box.innerHTML = '<img alt=""><div class="zv-bar"><button type="button" data-z="out" aria-label="Alejar">−</button><button type="button" data-z="in" aria-label="Acercar">+</button><button type="button" data-z="x" aria-label="Cerrar">✕</button></div>';
+    document.body.appendChild(box); img = box.querySelector("img");
+    box.addEventListener("click", e => {
+      const b = e.target.closest("button");
+      if (b) { const r = box.getBoundingClientRect(); if (b.dataset.z === "x") close(); else zoomAt(b.dataset.z === "in" ? 1.5 : 1 / 1.5, r.width / 2, r.height / 2); return; }
+      if (e.target === box && sc === 1) close();
+    });
+    box.addEventListener("wheel", e => { e.preventDefault(); zoomAt(e.deltaY < 0 ? 1.2 : 1 / 1.2, e.clientX, e.clientY); }, { passive: false });
+    box.addEventListener("dblclick", e => { if (e.target === img) zoomAt(sc > 1 ? 1 / sc : 2.5, e.clientX, e.clientY); });
+    box.addEventListener("pointerdown", e => {
+      if (e.target.closest("button")) return;
+      box.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]);
+      if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); }
+      last = [e.clientX, e.clientY];
+      if (e.pointerType === "touch" && pts.size === 1) { const t = Date.now(); if (t - tapT < 300) zoomAt(sc > 1 ? 1 / sc : 2.5, e.clientX, e.clientY); tapT = t; }
+    });
+    box.addEventListener("pointermove", e => {
+      if (!pts.has(e.pointerId)) return; pts.set(e.pointerId, [e.clientX, e.clientY]);
+      if (pts.size === 2) { const [a, b] = [...pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch) zoomAt(d / pinch, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2); pinch = d; return; }
+      if (sc > 1 && last) { tx += e.clientX - last[0]; ty += e.clientY - last[1]; apply(); }
+      last = [e.clientX, e.clientY];
+    });
+    const up = e => { pts.delete(e.pointerId); if (pts.size < 2) pinch = null; if (!pts.size) last = null; };
+    box.addEventListener("pointerup", up); box.addEventListener("pointercancel", up);
+    document.addEventListener("keydown", e => { if (!box.hidden && e.key === "Escape") close(); });
+  };
+  document.addEventListener("click", e => {
+    const i = e.target.closest && e.target.closest(".qfig img");
+    if (!i || i.closest("a")) return;
+    e.preventDefault(); if (!box) build();
+    img.src = i.currentSrc || i.src; img.alt = i.alt; sc = 1; tx = ty = 0; apply();
+    box.hidden = false; document.body.style.overflow = "hidden";
+  });
+})();
