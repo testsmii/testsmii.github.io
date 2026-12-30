@@ -957,14 +957,14 @@ document.addEventListener("click", e => {
     if (!vals.some(v => v && v.some(x => x && x.trim()))) { r.innerHTML = `<p class="small muted mt">Rellena alguna casilla primero.</p>`; return; }
     const g = obGradeTable(q, T, vals), st = obStore(id);
     const txt = T.rows.map((row, i) => row[0] + " · " + T.head.slice(1).map((h, j) => h + ": " + ((vals[i] || [])[j + 1] || "—").trim()).join(" · ")).join("\n");
-    st.hist.push({ t: Date.now(), txt, nota: g.nota }); if (st.hist.length > 30) st.hist = st.hist.slice(-30); st.draftT = []; save();
+    st.hist.push({ t: Date.now(), txt, nota: g.nota }); if (st.hist.length > 30) st.hist = st.hist.slice(-30); st.draftT = []; if (S.quiz && S.quiz.ids && S.quiz.ids.includes(id)) { S.quiz.obN = Object.assign({}, S.quiz.obN, { [id]: g.nota }); } save();
     r.innerHTML = `<div class="ob-score"><b>Nota estimada: ${fmt1(g.nota)} / 10</b> <span class="tiny muted">· casilla a casilla, con la solución${q.unofficial ? " propuesta (no oficial)" : ""}; es orientativa</span></div>${g.html}<p class="tiny muted mb0">Verde: bien · amarillo: a medias · rojo: mal o vacía. Debajo de cada casilla, lo que pone la solución.</p>`;
     return;
   }
   const txt = box.querySelector(".ob-txt").value.trim();
   if (!txt) { r.innerHTML = `<p class="small muted mt">Escribe algo primero.</p>`; return; }
   const g = obGrade(q, txt), st = obStore(id);
-  st.hist.push({ t: Date.now(), txt, nota: g.nota }); if (st.hist.length > 30) st.hist = st.hist.slice(-30); st.draft = ""; save();
+  st.hist.push({ t: Date.now(), txt, nota: g.nota }); if (st.hist.length > 30) st.hist = st.hist.slice(-30); st.draft = ""; if (S.quiz && S.quiz.ids && S.quiz.ids.includes(id)) { S.quiz.obN = Object.assign({}, S.quiz.obN, { [id]: g.nota }); } save();
   r.innerHTML = obResHtml(q, g);
 });
 const explainHtml = q => `${q.official ? `<div class="official">${q.official}</div>` : ""}${q.expHtml ? `<div class="exp-html"><b>${q.expLabel ? esc(q.expLabel) : "Explicación del recopilatorio"}:</b>${q.expHtml}</div>` : (q.bank === "exam" ? `<b>${q.official ? "Comentario" : "Explicación orientativa (no oficial)"}:</b> ` : "") + escF(q.exp)}
@@ -1006,7 +1006,7 @@ function viewQuiz() {
     ${fb}
   </article>
   <div class="lesson-nav">${Z.i > 0 ? `<button class="btn ghost" id="z-prev">${ic("back")}</button>` : "<span></span>"}
-    ${!answered && q.multi ? `<button class="btn primary big" id="z-check" ${sel.length ? "" : "disabled"}>Comprobar</button>` : answered ? `<button class="btn primary big" id="z-next">${Z.i < Z.ids.length - 1 ? "Siguiente" : "Ver resultado"} ${ic("arrow")}</button>` : "<span></span>"}</div>`;
+    ${!answered && q.multi ? `<button class="btn primary big" id="z-check" ${sel.length ? "" : "disabled"}>Comprobar</button>` : answered ? `<button class="btn primary big" id="z-next">${Z.i < Z.ids.length - 1 ? "Siguiente" : "Ver resultado"} ${ic("arrow")}</button>` : q.open ? `<button class="btn primary big" id="z-skip">${Z.i < Z.ids.length - 1 ? "Siguiente" : "Ver resultado"} ${ic("arrow")}</button>` : "<span></span>"}</div>`;
   const rer = () => { save(); viewQuiz(); renderMath(app); };
   const answer = selArr => { const r = scoreQ(q, selArr); Z.ans[id] = { sel: selArr, score: r.score, status: r.status }; recordAnswer(q, r.status); Z.showExp = null; rer(); };
   $$(".opt").forEach(b => b.onclick = () => { const oi = +b.dataset.oi; if (q.multi) { const s = new Set(Z.sel[id] || []); s.has(oi) ? s.delete(oi) : s.add(oi); Z.sel[id] = Array.from(s); rer(); } else answer([oi]); });
@@ -1018,6 +1018,11 @@ function viewQuiz() {
   const idk = $("#z-idk"); if (idk) idk.onclick = () => { Z.ans[id] = { sel: [], score: 0, status: q.a.length ? "ko" : "nokey", idk: true }; recordAnswer(q, q.a.length ? "ko" : "nokey"); Z.showExp = true; rer(); };
   const ex = $("#z-exp"); if (ex) ex.onclick = () => { const cur = Z.showExp != null ? Z.showExp : answered.status !== "ok"; Z.showExp = !cur; rer(); };
   const pv = $("#z-prev"); if (pv) pv.onclick = () => { Z.i--; Z.showExp = null; rer(); };
+  const sk = $("#z-skip"); if (sk) sk.onclick = () => {
+    const nt = Z.obN && Z.obN[id];
+    if (nt != null) { const ok = nt >= 5; Z.ans[id] = { sel: [], score: 0, status: ok ? "ok" : "ko" }; recordAnswer(q, ok ? "ok" : "ko"); }
+    if (Z.i < Z.ids.length - 1) { Z.i++; Z.showExp = null; rer(); window.scrollTo(0, 0); } else finishQuiz();
+  };
   const nx = $("#z-next"); if (nx) nx.onclick = () => { if (Z.i < Z.ids.length - 1) { Z.i++; Z.showExp = null; rer(); window.scrollTo(0, 0); } else finishQuiz(); };
   $("#z-end").onclick = () => { if (!Object.keys(Z.ans).length) { S.quiz = null; save(); return history.back(); } confirmBox("Terminar", `Has respondido ${Object.keys(Z.ans).length} de ${Z.ids.length}. Las no respondidas no cuentan.`, "Ver resultado", finishQuiz); };
 }
