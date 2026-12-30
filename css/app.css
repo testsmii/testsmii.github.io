@@ -868,3 +868,9 @@ mark.mk i{font-style:normal;display:inline-grid;place-items:center;width:1.25em;
 .ob-list li{padding:3px 9px;border-radius:999px;font-size:.88em}
 .ob-list li.ok{background:#dff3e8;color:#0f6b46}.ob-list li.half{background:#fff1cc;color:#8a5a00}.ob-list li.ko{background:#fde2e1;color:#a4302a}
 .ob-h{border-top:1px solid var(--line,#e3e7ec);padding:8px 0}.ob-htxt{white-space:pre-wrap;font-size:.92em}
+.ob-tw{overflow-x:auto;margin-top:6px}
+.ob-tbl{width:100%;min-width:640px}.ob-tbl td{vertical-align:top;padding:4px}
+.ob-n{font-weight:700;text-align:center;width:36px}
+.ob-cell{width:100%;box-sizing:border-box;border:1px solid var(--line,#d5dbe3);border-radius:6px;padding:5px 7px;font:inherit;font-size:.92em;resize:vertical;min-height:2.4em;background:#fff}
+.ob-tbl td.ob-c.ok{background:#e6f5ec!important}.ob-tbl td.ob-c.half{background:#fff4d6!important}.ob-tbl td.ob-c.ko{background:#fde7e6!important}
+.ob-sol{margin-top:4px;color:#475467}

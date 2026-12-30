@@ -913,20 +913,55 @@ const obStore = id => (S.openAns = S.openAns || {}, S.openAns[id] = S.openAns[id
 const obResHtml = (q, g) => `<div class="ob-score"><b>Nota estimada: ${fmt1(g.nota)} / 10</b> <span class="tiny muted">· contando las palabras clave de la solución${q.unofficial ? " propuesta (no oficial)" : ""}; es orientativa</span></div>
   <ul class="ob-list">${g.res.map(r => `<li class="${r.st}">${r.st === "ok" ? "✓" : r.st === "half" ? "≈" : "✗"} ${esc(r.k)}</li>`).join("")}</ul>
   <p class="tiny muted mb0">✓ lo has dicho · ≈ a medias · ✗ te falta</p>`;
+/* Preguntas con cuadro (Nº | Nombre | Material | Función…): tabla para rellenar y corrección casilla a casilla */
+function obTable(q) {
+  const d = document.createElement("div"); d.innerHTML = explainHtml(q); d.querySelectorAll(".modelo,mark i").forEach(e => e.remove());
+  const t = [...d.querySelectorAll("table")].find(x => x.querySelector("thead th")); if (!t) return null;
+  const head = [...t.querySelectorAll("thead th")].map(x => x.textContent.trim());
+  const rows = [...t.querySelectorAll("tbody tr")].map(r => [...r.children].map(c => c.textContent.replace(/\s+/g, " ").trim()));
+  if (!rows.length || head.length < 2) return null;
+  return { head, rows };
+}
+function obCell(key, ans) {
+  const ws = obWords(key), aw = obWords(ans); if (!ws.length) return "ok"; if (!aw.length) return "ko";
+  const hit = ws.filter(w => { const st = obStem(w); return aw.some(a => a.startsWith(st) || (st.length >= 5 && a.length >= 5 && st.startsWith(a.slice(0, 5)))); }).length, r = hit / ws.length;
+  return r >= (ws.length <= 2 ? 1 : ws.length <= 4 ? 0.67 : 0.5) ? "ok" : r >= 0.25 ? "half" : "ko";
+}
+function obTableHtml(q, T, vals) {
+  return `<div class="ob-tw"><table class="tbl ob-tbl"><thead><tr>${T.head.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${T.rows.map((r, i) => `<tr><td class="ob-n">${esc(r[0])}</td>${T.head.slice(1).map((_, j) => `<td><textarea class="ob-cell" rows="2" data-r="${i}" data-c="${j + 1}">${esc(((vals || [])[i] || [])[j + 1] || "")}</textarea></td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+function obGradeTable(q, T, vals) {
+  let p = 0, n = 0;
+  const html = `<div class="ob-tw"><table class="tbl ob-tbl"><thead><tr>${T.head.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${T.rows.map((r, i) => `<tr><td class="ob-n">${esc(r[0])}</td>${r.slice(1).map((sol, j) => { const a = ((vals[i] || [])[j + 1] || "").trim(), st = obCell(sol, a); n++; p += st === "ok" ? 1 : st === "half" ? 0.5 : 0; return `<td class="ob-c ${st}"><div>${a ? esc(a) : '<span class="muted">(vacía)</span>'}</div><div class="tiny ob-sol">${st === "ok" ? "✓" : st === "half" ? "≈" : "✗"} ${esc(sol)}</div></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
+  return { nota: Math.round(p / (n || 1) * 100) / 10, html };
+}
 function openBox(q) {
   const st = obStore(q.id);
-  return `<div class="ob" data-qid="${esc(q.id)}"><label class="small"><b>Tu respuesta</b></label>
-  <textarea class="ob-txt" rows="6" placeholder="Escribe aquí tu respuesta como en el examen…">${esc(st.draft || "")}</textarea>
+  const T = obTable(q);
+  return `<div class="ob" data-qid="${esc(q.id)}"><label class="small"><b>Tu respuesta</b>${T ? " · rellena el cuadro" : ""}</label>
+  ${T ? obTableHtml(q, T, st.draftT) : `<textarea class="ob-txt" rows="6" placeholder="Escribe aquí tu respuesta como en el examen…">${esc(st.draft || "")}</textarea>`}
   <div class="row mt"><button type="button" class="btn primary sm ob-check">Corregir mi respuesta</button></div>
   <div class="ob-res"></div>
   ${st.hist.length ? `<details class="ob-hist mt"><summary class="small">Tus respuestas anteriores (${st.hist.length})</summary>${st.hist.slice().reverse().map(h => `<div class="ob-h"><div class="tiny muted">${new Date(h.t).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" })} · nota estimada ${fmt1(h.nota)} / 10</div><div class="ob-htxt">${esc(h.txt)}</div></div>`).join("")}</details>` : ""}</div>`;
 }
 let obTimer = null;
+addEventListener("pagehide", () => { clearTimeout(obTimer); save(); });
+document.addEventListener("input", e => { const c = e.target.closest && e.target.closest(".ob-cell"); if (c) { const st = obStore(c.closest(".ob").dataset.qid); st.draftT = st.draftT || []; (st.draftT[+c.dataset.r] = st.draftT[+c.dataset.r] || [])[+c.dataset.c] = c.value; clearTimeout(obTimer); obTimer = setTimeout(save, 600); return; } });
 document.addEventListener("input", e => { const t = e.target.closest && e.target.closest(".ob-txt"); if (!t) return; obStore(t.closest(".ob").dataset.qid).draft = t.value; clearTimeout(obTimer); obTimer = setTimeout(save, 600); });
 document.addEventListener("click", e => {
   const b = e.target.closest && e.target.closest(".ob-check"); if (!b) return;
-  const box = b.closest(".ob"), id = box.dataset.qid, q = QMAP[id], txt = box.querySelector(".ob-txt").value.trim();
+  const box = b.closest(".ob"), id = box.dataset.qid, q = QMAP[id];
   if (!q) return; const r = box.querySelector(".ob-res");
+  if (box.querySelector(".ob-cell")) {
+    const T = obTable(q), vals = []; box.querySelectorAll(".ob-cell").forEach(c => { (vals[+c.dataset.r] = vals[+c.dataset.r] || [])[+c.dataset.c] = c.value; });
+    if (!vals.some(v => v && v.some(x => x && x.trim()))) { r.innerHTML = `<p class="small muted mt">Rellena alguna casilla primero.</p>`; return; }
+    const g = obGradeTable(q, T, vals), st = obStore(id);
+    const txt = T.rows.map((row, i) => row[0] + " · " + T.head.slice(1).map((h, j) => h + ": " + ((vals[i] || [])[j + 1] || "—").trim()).join(" · ")).join("\n");
+    st.hist.push({ t: Date.now(), txt, nota: g.nota }); if (st.hist.length > 30) st.hist = st.hist.slice(-30); st.draftT = []; save();
+    r.innerHTML = `<div class="ob-score"><b>Nota estimada: ${fmt1(g.nota)} / 10</b> <span class="tiny muted">· casilla a casilla, con la solución${q.unofficial ? " propuesta (no oficial)" : ""}; es orientativa</span></div>${g.html}<p class="tiny muted mb0">Verde: bien · amarillo: a medias · rojo: mal o vacía. Debajo de cada casilla, lo que pone la solución.</p>`;
+    return;
+  }
+  const txt = box.querySelector(".ob-txt").value.trim();
   if (!txt) { r.innerHTML = `<p class="small muted mt">Escribe algo primero.</p>`; return; }
   const g = obGrade(q, txt), st = obStore(id);
   st.hist.push({ t: Date.now(), txt, nota: g.nota }); if (st.hist.length > 30) st.hist = st.hist.slice(-30); st.draft = ""; save();
